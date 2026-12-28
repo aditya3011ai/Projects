@@ -58,7 +58,7 @@ For each batch `ch X-Y`, once ALL part audio files (`Part-1` through `Part-N`) a
 1. **Merge Audio:**
    - If the merged audio file does not exist (or any part was newly regenerated), concatenate all part audio files in strict numeric order (`Part-1`, `Part-2`, ..., `Part-N`) into one merged audio file inside `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\` (e.g., `ch X-Y_complete.mp3`).
 2. **Generate Transcript:**
-   - If the merged transcript does not exist inside `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\`, generate/merge the timestamped transcript for the merged audio and save it inside `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\` (prefer `complete-timestamped.md` so it plugs directly into `Prompts\Thumnail\title-description.txt` and `Prompts\video eiditing\motions.txt.txt`).
+   - If the merged transcript does not exist inside `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\`, generate/merge the timestamped transcript for the merged audio and save it inside `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\` (prefer `complete-timestamped.md` so it plugs directly into `Template\Prompts\Thumnail\title-description.txt` and `Template\Prompts\video eiditing\motions.txt.txt`).
 3. **Verify:** Confirm the merged audio duration equals the sum of all part audio durations (within rounding tolerance) and the transcript is non-empty and inside `Auido\ch X-Y\`.
 
 ---

@@ -1,1 +1,0 @@
-in this folder you have to trim the images file name and remove the hash from the begining, Like - PAGE_1 , PAGE_2 , PAGE_3 and so on , if there is any dublicate , rename it like PAGE_2_v2 and so on , at end tell me which pages are missing from PAGE_1 to PAGE_(max page number)

@@ -11,7 +11,7 @@ The workspace follows this sibling folder layout:
 
 ```text
 <PROJECTS_ROOT>/
-├── Template/          <-- Master template (all Prompts/, Auido/saved_voices.txt, exact folder structure)
+├── Template/          <-- Single central Master Prompts folder (Prompts/, Workflow_Stages/) + project scaffold (Auido/saved_voices.txt, tts_tools)
 ├── Superman/          <-- Story project folder (contains story.txt / all chapters.txt, or partially completed)
 ├── MCP/               <-- Story project folder
 ├── Marvel/            <-- Story project folder
@@ -54,7 +54,7 @@ The workspace follows this sibling folder layout:
    - `Comic Pages`
    - `Create Comic Pages prompts`
    - `Final video`
-   - `Prompts` (and exact subfolders: `Create Comic Pages`, `Create_Character_Sheets`, `divide story prompt`, `intro outro`, `Thumnail`, `video eiditing`) + `Workflow_Stages` in `Template\`
+   - `Template\Prompts` and `Template\Workflow_Stages` (single central source of truth — never duplicated inside individual projects)
    - `Story`
    - `Global_chracter_inventory.txt` (exact filename expected by the Comic Page Generator prompt)
 
@@ -66,8 +66,8 @@ The workspace follows this sibling folder layout:
 3. **ZERO MISPLACED FILES & ZERO OVERLAPS:**
    - Full story file + all `ch X-Y` batch folders live strictly inside `Story\`.
    - All batch audio folders (`ch X-Y`, matching `Story\` folder names 1:1), part audio files, merged audio files, and transcripts live strictly inside `Auido\ch X-Y\`.
-   - `Global_chracter_inventory.txt` and `characters_prompts_v*.txt` live strictly inside `Character create prompts\`.
-   - Each batch's `page_prompts_v4_*.txt` and `Sequence.txt` live strictly inside its own batch folder `Create Comic Pages prompts\ch X-Y\` so batches never overwrite each other.
+   - `Global_chracter_inventory.txt` and `characters_prompts_v*.txt` live strictly inside `Character create Template\Prompts\`.
+   - Each batch's `page_prompts_v4_*.txt` and `Sequence.txt` live strictly inside its own batch folder `Create Comic Pages Template\Prompts\ch X-Y\` so batches never overwrite each other.
    - Do NOT create stray temp files, duplicate folders, or unrequested image files.
 
 4. **HARD STOP GATES (ASK THE USER BEFORE PROCEEDING WHEN TRIGGERED):**
@@ -90,8 +90,8 @@ For each target project folder, verify:
 - **0. Template & Story File:** Are all `Template\` folders/files present? Is the full story `.txt` inside `Story\`?
 - **1. Story Division:** Do all `Story\ch X-Y\` folders exist with `ch X-Y.txt` and `ch X-Y_Part-*.txt` (each <= 24,000 chars)?
 - **2. Audio & Transcript:** Does the existing TTS Python folder exist? For each `ch X-Y`, do `Auido\ch X-Y\` part audios, merged audio, and transcript exist? What is each batch's exact duration and `Page Count = round(total_seconds / 5)`?
-- **3. Character Sheet Prompts:** Does `Character create prompts\Global_chracter_inventory.txt` + `characters_prompts_v*.txt` cover the full story?
-- **4. Comic Page Prompts:** For each `ch X-Y`, how many pages exist in `Create Comic Pages prompts\ch X-Y\` vs. target `Page Count`? Does `Sequence.txt` match?
+- **3. Character Sheet Prompts:** Does `Character create Template\Prompts\Global_chracter_inventory.txt` + `characters_prompts_v*.txt` cover the full story?
+- **4. Comic Page Prompts:** For each `ch X-Y`, how many pages exist in `Create Comic Pages Template\Prompts\ch X-Y\` vs. target `Page Count`? Does `Sequence.txt` match?
 
 Print this table first, then execute ONLY the stages marked `NOT STARTED` or `PARTIAL` in exact numerical order (Stage 1 → Stage 2 → Stage 3 → Stage 4) for each selected target project folder.
 
@@ -100,9 +100,9 @@ Print this table first, then execute ONLY the stages marked `NOT STARTED` or `PA
 ## EXECUTION PIPELINE (STRICT ORDER)
 
 ### STAGE 1 — TEMPLATE SETUP & STORY DIVISION
-- **Follow:** `<PROJECTS_ROOT>\Template\Workflow_Stages\01_Template_Setup_and_Story_Divide.txt` + `Prompts\divide story prompt\divide story and create parts.txt`
+- **Follow:** `<PROJECTS_ROOT>\Template\Workflow_Stages\01_Template_Setup_and_Story_Divide.txt` + `Template\Prompts\divide story prompt\divide story and create parts.txt`
 - **Summary of Required Outcome:**
-  1. Copy only missing folders/files from `<PROJECTS_ROOT>\Template` into `[TARGET_PROJECT_FOLDER]`.
+  1. Copy only missing scaffold folders/files from `<PROJECTS_ROOT>\Template` into `[TARGET_PROJECT_FOLDER]` (do NOT copy `Template\Prompts\` into individual projects — read all prompts directly from `<PROJECTS_ROOT>\Template\Prompts\`).
   2. Place the full story file (`story.txt` / `all chapters.txt`) inside `[TARGET_PROJECT_FOLDER]\Story\`.
   3. Divide the full story inside `Story\` into 10-chapter batch folders (`ch 1-10`, `ch 11-20`, ..., matching the final chapter number at the end).
   4. Inside each `Story\ch X-Y\`, generate:
@@ -127,14 +127,14 @@ Print this table first, then execute ONLY the stages marked `NOT STARTED` or `PA
 ---
 
 ### STAGE 3 — CHARACTER SHEET PROMPTS (FULL STORY INPUT)
-- **Follow:** `<PROJECTS_ROOT>\Template\Workflow_Stages\03_Character_Sheet_Prompts.txt` + `Prompts\Create_Character_Sheets\Prompt.txt`
+- **Follow:** `<PROJECTS_ROOT>\Template\Workflow_Stages\03_Character_Sheet_Prompts.txt` + `Template\Prompts\Create_Character_Sheets\Prompt.txt`
 - **Summary of Required Outcome:**
   1. Input MUST be the **FULL story file** (`Story\<master_story_file>.txt` covering ALL chapters), NOT a single batch.
-  2. Check `Character create prompts\Global_chracter_inventory.txt`:
+  2. Check `Character create Template\Prompts\Global_chracter_inventory.txt`:
      - If complete for the full story → skip.
      - If partial → append ONLY new characters without altering existing entries.
      - If absent → generate fresh from the full story.
-  3. Output strictly inside `Character create prompts\`:
+  3. Output strictly inside `Character create Template\Prompts\`:
      - `Global_chracter_inventory.txt`
      - `characters_prompts_v{N}.txt` (split into max 20 characters per batch file if total > 24, with the mandatory rename reminder line at the end of every batch).
   4. Do NOT generate images—prompts only.
@@ -143,13 +143,13 @@ Print this table first, then execute ONLY the stages marked `NOT STARTED` or `PA
 ---
 
 ### STAGE 4 — COMIC PAGE PROMPTS (PER 10-CHAPTER BATCH)
-- **Follow:** `<PROJECTS_ROOT>\Template\Workflow_Stages\04_Comic_Page_Prompts.txt` + `Prompts\Create Comic Pages\prompt.txt` (Version 4)
+- **Follow:** `<PROJECTS_ROOT>\Template\Workflow_Stages\04_Comic_Page_Prompts.txt` + `Template\Prompts\Create Comic Pages\prompt.txt` (Version 4)
 - **Summary of Required Outcome (repeat for each `ch X-Y` batch):**
   1. Inputs for batch `ch X-Y`:
-     - Character references: `Character create prompts\Global_chracter_inventory.txt` (`ALIAS MAPPING TABLE`)
+     - Character references: `Character create Template\Prompts\Global_chracter_inventory.txt` (`ALIAS MAPPING TABLE`)
      - Exact **Page count**: `round(total_audio_seconds / 5)` from Stage 2 (overriding the `1250` default in `prompt.txt`)
      - Complete 10-chapter story text: `Story\ch X-Y\ch X-Y.txt`
-  2. Output strictly inside `Create Comic Pages prompts\ch X-Y\`:
+  2. Output strictly inside `Create Comic Pages Template\Prompts\ch X-Y\`:
      - Batched prompt files with max 20 pages each (`page_prompts_v4_1_to_20.txt`, `page_prompts_v4_21_to_40.txt`, ...)
      - Every `# FINAL IMAGE PROMPT — PAGE K` MUST use clean IP-safe `the [plain neutral role] from CHAR-<WordID>` English-word ID references (zero numeric `CHAR-###` IDs, zero franchise-hinting labels), lock any recurring unsheeted side characters/creatures/key objects consistently across pages, and end on its own standalone final line: `Mandatory page number: Add the page number "<K>" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).`
      - `Sequence.txt` covering `PAGE 0001` through `PAGE {N}`
@@ -160,13 +160,13 @@ Print this table first, then execute ONLY the stages marked `NOT STARTED` or `PA
 
 ### STAGE 5 — OPTIONAL DOWNSTREAM HANDOFF
 Once Stages 1–4 are verified complete, report the final folder map and let the user know the project is ready for downstream steps in `<PROJECTS_ROOT>\Template\Workflow_Stages\05_Downstream_Prompts_Reference.txt`:
-- Image generation (`Prompts\Create Comic Pages\rules_google_flow.txt`)
-- Safety rewrites (`Prompts\Create Comic Pages\Safe Prompt.txt`)
-- Post-generation image rename & missing-page check (`Prompts\Create Comic Pages\renmae.txt`)
-- Intro & Outro Audio, Transcripts & 16:9 Host Prompts (`Prompts\intro outro\intro_outro_prompt.txt`)
-- YouTube Title & Description (`Prompts\Thumnail\title-description.txt`)
-- Thumbnail Prompt (`Prompts\Thumnail\thumnail-prompt-genrator.txt`)
-- Video Motion Editing (`Prompts\video eiditing\motions.txt.txt`)
+- Image generation (`Template\Prompts\Create Comic Pages\rules_google_flow.txt`)
+- Safety rewrites (`Template\Prompts\Create Comic Pages\Safe Prompt.txt`)
+- Post-generation image rename & missing-page check (`Template\Prompts\Create Comic Pages\renmae.txt`)
+- Intro & Outro Audio, Transcripts & 16:9 Host Prompts (`Template\Prompts\intro outro\intro_outro_prompt.txt`)
+- YouTube Title & Description (`Template\Prompts\Thumnail\title-description.txt`)
+- Thumbnail Prompt (`Template\Prompts\Thumnail\thumnail-prompt-genrator.txt`)
+- Video Motion Editing (`Template\Prompts\video eiditing\motions.txt.txt`)
 
 ---
 
@@ -175,6 +175,6 @@ Before ending your response, verify:
 - [ ] Zero Template folders or existing prompt files were renamed or overwritten.
 - [ ] Every `Story\ch X-Y\` folder has `ch X-Y.txt` + `ch X-Y_Part-*.txt` (all <= 24,000 chars).
 - [ ] Every `Auido\ch X-Y\` folder matches its `Story\` folder name exactly, has per-part audios, one merged audio, and one transcript.
-- [ ] `Character create prompts\Global_chracter_inventory.txt` and character prompt file(s) exist and were built from the full story.
-- [ ] Every processed `Create Comic Pages prompts\ch X-Y\` folder has all `page_prompts_v4_*.txt` (<= 20 pages/file) matching `total_audio_seconds / 5`, with the standalone bottom-right page number line at the end of every `# FINAL IMAGE PROMPT — PAGE K`, plus `Sequence.txt`.
+- [ ] `Character create Template\Prompts\Global_chracter_inventory.txt` and character prompt file(s) exist and were built from the full story.
+- [ ] Every processed `Create Comic Pages Template\Prompts\ch X-Y\` folder has all `page_prompts_v4_*.txt` (<= 20 pages/file) matching `total_audio_seconds / 5`, with the standalone bottom-right page number line at the end of every `# FINAL IMAGE PROMPT — PAGE K`, plus `Sequence.txt`.
 - [ ] Report clearly what was skipped (already done), what was newly generated, and any user action needed next.
