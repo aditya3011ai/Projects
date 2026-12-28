@@ -1,0 +1,2277 @@
+# PAGE PLAN
+
+- **Selected page count:** 862 (Batch Pages 381–400)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Sequential, contiguous, lossless division of lines 647–672 of `ch 1-10.txt` across Pages 381–400, matching natural dramatic, comedic, UI, and combat beats without omitting or reordering any source text.
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `Holographic System Window` — Translucent sky-blue floating holographic interface panel with thin glowing white border lines, crisp white sans-serif text, and clean rectangular interactive buttons hovering in mid-air.
+  - `Perfect Wolf-Level Monster Cell` — Palm-sized, warm, knobbly, irregular lump of dark purple organic flesh with subtle pulsing veins and a matte-damp textured surface.
+  - `Training Wristband` — Snug red-and-white horizontal-striped elastic cotton athletic sports wristband worn on the right wrist of `CHAR-BlackHairedYouth`.
+  - `Modest City Z Apartment Bedroom` — Compact, tidy Japanese-style one-room apartment with a simple low bed with plain light-gray bedding against a pale beige wall, warm wooden floor, simple wooden wardrobe with a tall rectangular full-length mirror beside it, small desk, and curtained window showing evening/night darkness outside, lit by a warm overhead ceiling lamp.
+
+# PAGE 381 — CHECKING THE MIRROR
+
+**Scene:** Scene 23 — Testing His New Strength (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 381
+**Exact source excerpt:**
+
+> He strode over to the full-length mirror by his wardrobe.
+
+**Page description:** Curious to confirm the 'no appearance change' guarantee, he strides across his bedroom to the tall full-length mirror beside his wooden wardrobe.
+
+**Panel 1:** Wide shot inside the modest City Z apartment bedroom: CHAR-BlackHairedYouth walks briskly across the warm wooden floor from his bed toward the simple wooden wardrobe and tall rectangular full-length mirror.
+**Panel 2:** Medium over-the-shoulder shot from behind CHAR-BlackHairedYouth as he steps squarely in front of the full-length mirror, his reflection looking straight back at him.
+**Panel 3:** Medium front-view reflection shot through the mirror glass showing CHAR-BlackHairedYouth inspecting himself head-to-toe (red-and-white Training Wristband clearly visible on his right wrist).
+
+# FINAL IMAGE PROMPT — PAGE 381
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Wide shot inside the warmly lit modest City Z apartment bedroom of the black-haired young man from CHAR-BlackHairedYouth—wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist—striding across the warm wooden floor toward his wooden wardrobe and tall rectangular full-length mirror.
+- **Panel 2 (Modest City Z Apartment Bedroom):** Over-the-shoulder shot from behind the black-haired young man from CHAR-BlackHairedYouth as he stops squarely in front of the full-length mirror beside the wardrobe.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Front-facing mirror reflection shot of the black-haired young man from CHAR-BlackHairedYouth inspecting himself from head to toe, a snug red-and-white horizontal-striped elastic cotton athletic sports wristband clearly visible on his right wrist.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "381" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 382 — NO SIGN OF TRANSFORMATION
+
+**Scene:** Scene 23 — Testing His New Strength (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 382
+**Exact source excerpt:**
+
+> Black hair, black eyes, the same regular features.
+> No sign of a transformation.
+
+**Page description:** Black hair, dark eyes, regular human features—not a single horn, claw, or monstrous mutation anywhere.
+
+**Panel 1:** Close-up of CHAR-BlackHairedYouth's reflection in the mirror as he leans closer, checking his neat black hair and clear dark eyes.
+**Panel 2:** Medium close-up of CHAR-BlackHairedYouth turning his head slightly left and right in front of the mirror, lightly touching his cheek to verify everything looks completely normal.
+**Panel 3:** Medium shot of CHAR-BlackHairedYouth stepping back half a pace with a pleased, relieved smile—completely human on the outside.
+
+# FINAL IMAGE PROMPT — PAGE 382
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Close-up of the mirror reflection of the black-haired young man from CHAR-BlackHairedYouth leaning closer to inspect his neat black hair, clear dark eyes, and ordinary human features in the warmly lit bedroom.
+- **Panel 2 (Modest City Z Apartment Bedroom):** Medium close-up of the black-haired young man from CHAR-BlackHairedYouth turning his face side to side before the mirror, fingers of his right hand (wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband) briefly touching his smooth cheek.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Medium shot of the black-haired young man from CHAR-BlackHairedYouth stepping back slightly with a relieved, satisfied smile, a snug red-and-white horizontal-striped elastic cotton athletic sports wristband clearly visible on his right wrist.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "382" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 383 — SURGING STRENGTH
+
+**Scene:** Scene 23 — Testing His New Strength (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 383
+**Exact source excerpt:**
+
+> But when he clenched his fist, he felt just how much stronger he was.
+
+**Page description:** When he clenches his fist, explosive, dense power coils effortlessly in his grip—far stronger than before.
+
+**Panel 1:** Tight dramatic close-up of CHAR-BlackHairedYouth's right hand (wearing the red-and-white Training Wristband) curling tightly into a rock-solid fist, subtle air tension rippling crisply around his knuckles.
+**Panel 2:** Medium close-up of CHAR-BlackHairedYouth gazing down at his clenched fist in awe, feeling the dense superhuman strength coursing through his arm.
+**Panel 3:** Wide shot of CHAR-BlackHairedYouth standing tall before the full-length mirror, confident posture radiating newfound physical power.
+
+# FINAL IMAGE PROMPT — PAGE 383
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Dramatic close-up inside the warmly lit modest City Z apartment bedroom of the right hand of the black-haired young man from CHAR-BlackHairedYouth—wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist—clenching into a tight, powerful fist with a crisp subtle air-pressure ripple around his knuckles. SFX: "CLENCH!"
+- **Panel 2 (Modest City Z Apartment Bedroom):** Medium close-up of the black-haired young man from CHAR-BlackHairedYouth staring at his fist with bright, exhilarated eyes.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Wide shot inside the bedroom of the black-haired young man from CHAR-BlackHairedYouth standing tall and confident before his full-length mirror, a snug red-and-white horizontal-striped elastic cotton athletic sports wristband clearly visible on his right wrist.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "383" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 384 — READY FOR TOMORROW'S EXAM
+
+**Scene:** Scene 23 — Testing His New Strength (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 384
+**Exact source excerpt:**
+
+> He'd breeze through the Hero Association test for a C-Class license tomorrow.
+
+**Page description:** With this level of physical power, passing tomorrow's C-Class pro-hero licensing exam will be an absolute breeze.
+
+**Panel 1:** Medium close-up of CHAR-BlackHairedYouth relaxing his fist with a confident, relaxed smirk while glancing toward his curtained bedroom window.
+**Panel 2:** Brief stylized mental-vision inset panel (soft sunlit gym backdrop): CHAR-BlackHairedYouth casually acing a physical fitness test—effortlessly leaping high in a bright athletic testing hall.
+**Panel 3:** Back in the modest City Z apartment bedroom: CHAR-BlackHairedYouth turns back toward his bed, energized and thinking ahead.
+
+# FINAL IMAGE PROMPT — PAGE 384
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Medium close-up inside the warmly lit modest City Z apartment bedroom of the black-haired young man from CHAR-BlackHairedYouth—wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist—smiling confidently as he glances toward the curtained night window.
+- **Panel 2 (Mental Vision Vignette — Athletic Testing Hall):** Bright mental-vision vignette panel inside a sunlit athletic testing hall: the black-haired young man from CHAR-BlackHairedYouth (wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist) effortlessly clearing a high vertical leap with ease.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Back in the warmly lit modest City Z apartment bedroom: medium shot of the black-haired young man from CHAR-BlackHairedYouth turning back toward his bed with purposeful energy.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "384" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 385 — 3,500 POINTS STILL LEFT
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 385
+**Exact source excerpt:**
+
+> He still had 3,500 Popularity Points.
+
+**Page description:** Sitting back down on his bed, he glances at his remaining balance of 3,500 Popularity Points.
+
+**Panel 1:** Medium shot of CHAR-BlackHairedYouth sitting back down on the edge of his low bed in the warmly lit bedroom, summoning the floating Holographic System Window again.
+**Panel 2:** Close-up of the balance line on the sky-blue Holographic System Window clearly displaying: `Remaining Balance: 3,500 Popularity Points`.
+**Panel 3:** Medium close-up of CHAR-BlackHairedYouth resting his elbow on his knee (red-and-white Training Wristband visible on his right wrist), thinking about how best to invest the rest.
+
+# FINAL IMAGE PROMPT — PAGE 385
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Medium shot inside the warmly lit modest City Z apartment bedroom of the black-haired young man from CHAR-BlackHairedYouth—wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist—sitting back down on his bed in front of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air.
+- **Panel 2 (Modest City Z Apartment Bedroom):** Close-up of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air clearly displaying: "Remaining Balance: 3,500 Popularity Points".
+- **Panel 3 (Modest City Z Apartment Bedroom):** Medium close-up of the black-haired young man from CHAR-BlackHairedYouth resting his elbow on his knee thoughtfully, a snug red-and-white horizontal-striped elastic cotton athletic sports wristband clearly visible on his right wrist.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "385" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 386 — ANOTHER SHOT AT CUSTOMIZING
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 386
+**Exact source excerpt:**
+
+> He decided to try customizing a talent again.
+
+**Page description:** Deciding to give Talent Creation one more try—this time with a smarter, more grounded goal—he reopens the customization screen.
+
+**Panel 1:** Close-up of CHAR-BlackHairedYouth's right hand (wearing the red-and-white Training Wristband) tapping the `[Talent Creation]` tab on the floating sky-blue Holographic System Window.
+**Panel 2:** Medium shot of the blank `[Create Talent]` form opening crisply in mid-air before him.
+**Panel 3:** Close-up of CHAR-BlackHairedYouth's focused dark eyes reflecting the blank blue interface as he plans his design carefully.
+
+# FINAL IMAGE PROMPT — PAGE 386
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Close-up inside the warmly lit modest City Z apartment bedroom of the right hand of the black-haired young man from CHAR-BlackHairedYouth—wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist—tapping "Talent Creation" on a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air.
+- **Panel 2 (Modest City Z Apartment Bedroom):** Medium shot of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air opening a fresh blank "Create Talent" form hovering above his bed.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Close-up of the focused dark eyes of the black-haired young man from CHAR-BlackHairedYouth reflecting the glowing blue interface.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "386" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 387 — THE BEATING STILL FRESH
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man), CHAR-WhiteBeardedElderMaster (the white-bearded elderly master)
+**Active location(s):** Panel 1: Modest City Z Apartment Bedroom | Panel 2: Brief Memory Flash (Pure White Training Void) | Panel 3: Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet + Red-and-white Training Wristband on right wrist (real world) | Panel 2 Memory Flash -> CHAR-WhiteBeardedElderMaster (Training Projection)
+**Panels on this page:** 3
+**Story part:** Part 387
+**Exact source excerpt:**
+
+> The beating he'd just taken was fresh in his mind.
+
+**Page description:** The memory of getting effortlessly dismantled by the martial arts master's projection is still painfully fresh in his mind.
+
+**Panel 1:** Close-up of CHAR-BlackHairedYouth in his warmly lit bedroom frowning slightly as a vivid memory flashes back.
+**Panel 2:** Brief tinted memory-flashback panel in the pure white Actor Training space: CHAR-WhiteBeardedElderMaster effortlessly parrying a wild punch with one calm hand.
+**Panel 3:** Back in the warmly lit modest City Z apartment bedroom: CHAR-BlackHairedYouth exhales through his nose with determined resolve, red-and-white Training Wristband visible on his right wrist.
+
+# FINAL IMAGE PROMPT — PAGE 387
+
+Use - sheet reference CHAR-BlackHairedYouth, CHAR-WhiteBeardedElderMaster
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: PANELS 1 & 3: WARM EVENING INDOOR APARTMENT LIGHTING; PANEL 2: BRIEF MEMORY FLASH IN PURE WHITE TRAINING VOID.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Brief Memory Flash — Pure White Actor Training Space; Panel 3 Location: Modest City Z Apartment Bedroom. Zero background bleed between memory flash and apartment.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet. In Panel 2's brief memory flash only, the white-bearded elderly master from CHAR-WhiteBeardedElderMaster appears in his pale-blue-edged training projection state.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Close-up inside the warmly lit modest City Z apartment bedroom of the black-haired young man from CHAR-BlackHairedYouth frowning slightly in recollection.
+- **Panel 2 (Brief Memory Flash — Pure White Actor Training Space):** Brief memory-flashback panel in the pure white training void: the white-bearded elderly master from CHAR-WhiteBeardedElderMaster effortlessly deflecting an amateur punch with a single relaxed palm, faint pale-blue projection shimmer on his edges.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Back inside the warmly lit modest City Z apartment bedroom: medium close-up of the black-haired young man from CHAR-BlackHairedYouth—wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist—looking sharply determined.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "387" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 388 — STRENGTH NEEDS TECHNIQUE
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 388
+**Exact source excerpt:**
+
+> A stronger body could only get him so far if he didn't know how to use it.
+
+**Page description:** Raw physical strength alone will only take him so far if he doesn't actually know how to fight—he needs combat skill and instincts.
+
+**Panel 1:** Medium close-up of CHAR-BlackHairedYouth looking at his own right fist (red-and-white Training Wristband clearly visible) with cool self-awareness.
+**Panel 2:** Over-the-shoulder shot past CHAR-BlackHairedYouth looking at the glowing empty Talent Name field on the sky-blue Holographic System Window.
+**Panel 3:** Close-up of CHAR-BlackHairedYouth's lips curving into a focused half-smile as the perfect concept clicks into place.
+
+# FINAL IMAGE PROMPT — PAGE 388
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Medium close-up inside the warmly lit modest City Z apartment bedroom of the black-haired young man from CHAR-BlackHairedYouth looking thoughtfully at his clenched right fist wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband.
+- **Panel 2 (Modest City Z Apartment Bedroom):** Over-the-shoulder shot past the black-haired young man from CHAR-BlackHairedYouth facing the blank Talent Creation screen on a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Close-up of the black-haired young man from CHAR-BlackHairedYouth smiling sharply as a clear idea clicks into place.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "388" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 389 — NAMING IT: COMBAT PRODIGY
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 389
+**Exact source excerpt:**
+
+> [Create Talent]
+> [Combat Prodigy]
+
+**Page description:** He types the title of his new custom talent into the holographic window: Combat Prodigy.
+
+**Panel 1:** Close-up of CHAR-BlackHairedYouth's right hand (red-and-white Training Wristband visible) tapping swiftly on the luminous floating blue keypad.
+**Panel 2:** Clear close-up of the top of the Holographic System Window displaying the crisp white title text: `Create Talent` and `Combat Prodigy`.
+**Panel 3:** Medium shot of CHAR-BlackHairedYouth leaning forward eagerly on his bed, ready to pack in three dream combat effects.
+
+# FINAL IMAGE PROMPT — PAGE 389
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Close-up inside the warmly lit modest City Z apartment bedroom of the right hand of the black-haired young man from CHAR-BlackHairedYouth—wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist—typing quickly on a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air.
+- **Panel 2 (Modest City Z Apartment Bedroom):** Clear close-up of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air displaying the bold header "Create Talent" and title "Combat Prodigy".
+- **Panel 3 (Modest City Z Apartment Bedroom):** Medium shot of the black-haired young man from CHAR-BlackHairedYouth leaning forward eagerly on his bed, a snug red-and-white horizontal-striped elastic cotton athletic sports wristband clearly visible on his right wrist.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "389" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 390 — EFFECT 1: INSTANT MASTERY
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 390
+**Exact source excerpt:**
+
+> [Effect 1: Gain mastery of every combat technique without prerequisites.]
+
+**Page description:** For Effect 1, he aims sky-high: gain mastery of every combat technique without prerequisites.
+
+**Panel 1:** Clear close-up of the Holographic System Window showing the newly typed first line: `Effect 1: Gain mastery of every combat technique without prerequisites.`
+**Panel 2:** Medium close-up of CHAR-BlackHairedYouth grinning mischievously—he knows the system will negotiate him down, so he's anchoring high!
+**Panel 3:** Close-up of his finger moving cleanly down to the Effect 2 input line (red-and-white Training Wristband visible at the edge of the frame).
+
+# FINAL IMAGE PROMPT — PAGE 390
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Clear close-up inside the bedroom of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air displaying: "Effect 1: Gain mastery of every combat technique without prerequisites."
+- **Panel 2 (Modest City Z Apartment Bedroom):** Medium close-up of the black-haired young man from CHAR-BlackHairedYouth grinning slyly in the blue holographic glow.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Close-up of his right hand—wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist—tapping the second input line on a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "390" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 391 — EFFECT 2: EXTREME PRECISION BLOCKING
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 391
+**Exact source excerpt:**
+
+> [Effect 2: React with extreme speed and block incoming attacks with precision.]
+
+**Page description:** For Effect 2, he enters ultra-fast defensive reflexes: react with extreme speed and block incoming attacks with precision.
+
+**Panel 1:** Clear close-up of the Holographic System Window showing the second line appearing cleanly: `Effect 2: React with extreme speed and block incoming attacks with precision.`
+**Panel 2:** Medium shot of CHAR-BlackHairedYouth briefly raising his forearms in a sharp mock defensive guard on his bed (red-and-white Training Wristband clearly visible on his right wrist), picturing never being a punching bag again.
+**Panel 3:** Close-up of CHAR-BlackHairedYouth nodding with satisfaction before typing the third and final effect.
+
+# FINAL IMAGE PROMPT — PAGE 391
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Clear close-up inside the bedroom of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air displaying: "Effect 2: React with extreme speed and block incoming attacks with precision."
+- **Panel 2 (Modest City Z Apartment Bedroom):** Medium shot inside the warmly lit bedroom of the black-haired young man from CHAR-BlackHairedYouth playfully raising his arms in a crisp defensive guard, a snug red-and-white horizontal-striped elastic cotton athletic sports wristband clearly visible on his right wrist.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Close-up of the black-haired young man from CHAR-BlackHairedYouth nodding briskly with focused eyes.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "391" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 392 — EFFECT 3: THREE-MINUTE FLOW STATE
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 392
+**Exact source excerpt:**
+
+> [Effect 3: Enter a flow state once every 24 hours, making opponents appear to move in slow motion for three minutes.]
+
+**Page description:** For Effect 3, he adds an ace in the hole: a daily flow state that makes opponents appear to move in slow motion for three full minutes.
+
+**Panel 1:** Clear close-up of the Holographic System Window showing the third line: `Effect 3: Enter a flow state once every 24 hours, making opponents appear to move in slow motion for three minutes.`
+**Panel 2:** Tight dramatic close-up of CHAR-BlackHairedYouth's dark eyes reflecting a crisp blue shimmer as he imagines perceiving every strike in crisp slow motion.
+**Panel 3:** Wide side-angle shot of CHAR-BlackHairedYouth sitting on his bed before the completed three-effect Combat Prodigy draft, red-and-white Training Wristband clearly visible on his right wrist.
+
+# FINAL IMAGE PROMPT — PAGE 392
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Clear close-up inside the bedroom of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air displaying: "Effect 3: Enter a flow state once every 24 hours, making opponents appear to move in slow motion for three minutes."
+- **Panel 2 (Modest City Z Apartment Bedroom):** Tight close-up of the sharp dark eyes of the black-haired young man from CHAR-BlackHairedYouth reflecting the cool blue holographic glow.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Wide side-angle shot inside the warmly lit modest City Z apartment bedroom of the black-haired young man from CHAR-BlackHairedYouth—wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist—reviewing the finished draft on a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "392" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 393 — HITTING SAVE
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 393
+**Exact source excerpt:**
+
+> "Let's see what that gets me."
+> Shu hit Save.
+
+**Page description:** Curious to see how the system scales his bold draft to 3,500 points, he says 'Let's see what that gets me' and hits Save.
+
+**Panel 1:** Medium close-up of CHAR-BlackHairedYouth wearing an intrigued, expectant smile as he speaks aloud to the glowing screen.
+**Panel 2:** Close-up of CHAR-BlackHairedYouth's right hand (red-and-white Training Wristband clearly visible) pressing the glowing `[Save]` button on the Holographic System Window.
+**Panel 3:** Medium shot of the blue Holographic System Window flashing brightly as it begins calculating the revision.
+
+# FINAL IMAGE PROMPT — PAGE 393
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Medium close-up inside the warmly lit modest City Z apartment bedroom of the black-haired young man from CHAR-BlackHairedYouth smiling expectantly. Speech bubble: "Let's see what that gets me."
+- **Panel 2 (Modest City Z Apartment Bedroom):** Close-up of the right hand of the black-haired young man from CHAR-BlackHairedYouth—wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist—tapping the glowing "Save" button on a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air. SFX: "BEEP!"
+- **Panel 3 (Modest City Z Apartment Bedroom):** Medium shot inside the bedroom as a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air pulses brightly with calculating light.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "393" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 394 — CALCULATING FOR 3,500 POINTS
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 394
+**Exact source excerpt:**
+
+> [Talent creation activated.
+> Creating a talent worth 3,500 Popularity Points.]
+
+**Page description:** The system activates Talent Creation, evaluating a custom talent budgeted at 3,500 Popularity Points.
+
+**Panel 1:** Clear close-up of the Holographic System Window displaying a smooth cyan loading bar and text: `Talent creation activated. Creating a talent worth 3,500 Popularity Points.`
+**Panel 2:** Medium close-up of CHAR-BlackHairedYouth leaning back slightly with calm, pragmatic curiosity—totally expecting a downgrade this time.
+**Panel 3:** Close-up of the loading bar reaching 100% on the glowing blue display with a crisp pulse.
+
+# FINAL IMAGE PROMPT — PAGE 394
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Clear close-up inside the bedroom of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air showing a glowing loading bar and text: "Talent creation activated. Creating a talent worth 3,500 Popularity Points."
+- **Panel 2 (Modest City Z Apartment Bedroom):** Medium close-up of the black-haired young man from CHAR-BlackHairedYouth waiting calmly on his bed, a snug red-and-white horizontal-striped elastic cotton athletic sports wristband visible on his right wrist.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Close-up of the progress bar on a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air hitting 100% with a crisp flash of light.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "394" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 395 — EFFECTS REDUCED
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 395
+**Exact source excerpt:**
+
+> [Warning: 3,500 Popularity Points is insufficient to create this talent as entered.
+> Effects reduced.]
+
+**Page description:** Right on cue, the amber warning banner pops up announcing that 3,500 Popularity Points is insufficient and the effects have been reduced.
+
+**Panel 1:** Clear close-up of the amber warning banner on the Holographic System Window: `Warning: 3,500 Popularity Points is insufficient to create this talent as entered. Effects reduced.`
+**Panel 2:** Close-up of CHAR-BlackHairedYouth totally unfazed this time—just a knowing slight nod as he waits for the revised lines to load.
+**Panel 3:** Over-the-shoulder shot past CHAR-BlackHairedYouth as the revised talent card unfurls cleanly beneath the warning banner.
+
+# FINAL IMAGE PROMPT — PAGE 395
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Clear close-up inside the bedroom of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air displaying an amber warning banner: "Warning: 3,500 Popularity Points is insufficient to create this talent as entered. Effects reduced." SFX: "BUZZ!"
+- **Panel 2 (Modest City Z Apartment Bedroom):** Close-up of the black-haired young man from CHAR-BlackHairedYouth reacting calmly with a knowing, unsurprised look.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Over-the-shoulder shot past the black-haired young man from CHAR-BlackHairedYouth as the revised talent readout expands smoothly on a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "395" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 396 — COMBAT PRODIGY (BEGINNER) — UPGRADABLE!
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 396
+**Exact source excerpt:**
+
+> [Combat Prodigy (Beginner): Reach Expert in a martial art to upgrade this talent.]
+
+**Page description:** The revised header catches his eye immediately: Combat Prodigy (Beginner)—with an explicit condition to upgrade it upon reaching Expert in a martial art!
+
+**Panel 1:** Clear close-up of the Holographic System Window displaying the revised title banner: `Combat Prodigy (Beginner): Reach Expert in a martial art to upgrade this talent.`
+**Panel 2:** Close-up of CHAR-BlackHairedYouth's eyes widening subtly with genuine intrigue at the word 'upgrade'.
+**Panel 3:** Medium close-up of CHAR-BlackHairedYouth leaning closer to inspect each of the three revised effects one by one (red-and-white Training Wristband visible on his right wrist).
+
+# FINAL IMAGE PROMPT — PAGE 396
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Clear close-up inside the bedroom of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air displaying: "Combat Prodigy (Beginner): Reach Expert in a martial art to upgrade this talent."
+- **Panel 2 (Modest City Z Apartment Bedroom):** Close-up of the black-haired young man from CHAR-BlackHairedYouth with eyes widening in sharp intrigue as he spots the upgrade path.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Medium close-up of the black-haired young man from CHAR-BlackHairedYouth leaning closer on his bed to read the revised effects, a snug red-and-white horizontal-striped elastic cotton athletic sports wristband clearly visible on his right wrist.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "396" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 397 — REVISED EFFECT 1: QUICK LEARNING
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 397
+**Exact source excerpt:**
+
+> [Effect 1: Quickly pick up any combat technique.]
+
+**Page description:** Revised Effect 1 scales down instant mastery into the ability to quickly pick up any combat technique.
+
+**Panel 1:** Clear close-up of the first revised bullet on the Holographic System Window: `Effect 1: Quickly pick up any combat technique.`
+**Panel 2:** Medium close-up of CHAR-BlackHairedYouth tilting his head slightly, silently weighing how useful fast learning will be inside the Actor Training space.
+**Panel 3:** Close-up of his dark eyes dropping smoothly to the second revised line below.
+
+# FINAL IMAGE PROMPT — PAGE 397
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Clear close-up inside the bedroom of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air displaying: "Effect 1: Quickly pick up any combat technique."
+- **Panel 2 (Modest City Z Apartment Bedroom):** Medium close-up of the black-haired young man from CHAR-BlackHairedYouth tilting his head thoughtfully in the warm bedroom light, a snug red-and-white horizontal-striped elastic cotton athletic sports wristband visible on his right wrist.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Close-up of the dark eyes of the black-haired young man from CHAR-BlackHairedYouth scanning down to the next line.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "397" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 398 — REVISED EFFECT 2: FAST BLOCKING
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 398
+**Exact source excerpt:**
+
+> [Effect 2: React quickly and block incoming attacks.]
+
+**Page description:** Revised Effect 2 trims extreme precision down to a solid, practical reflex: react quickly and block incoming attacks.
+
+**Panel 1:** Clear close-up of the second revised bullet on the Holographic System Window: `Effect 2: React quickly and block incoming attacks.`
+**Panel 2:** Medium close-up of CHAR-BlackHairedYouth giving an approving tiny nod—even a straightforward reliable block is huge for a beginner.
+**Panel 3:** Over-the-shoulder shot past CHAR-BlackHairedYouth focusing on the third revised effect glowing at the bottom of the list.
+
+# FINAL IMAGE PROMPT — PAGE 398
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Clear close-up inside the bedroom of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air displaying: "Effect 2: React quickly and block incoming attacks."
+- **Panel 2 (Modest City Z Apartment Bedroom):** Medium close-up of the black-haired young man from CHAR-BlackHairedYouth giving a small, approving nod in the soft blue glow.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Over-the-shoulder shot past the black-haired young man from CHAR-BlackHairedYouth looking down at the bottom section of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "398" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 399 — REVISED EFFECT 3: FIVE-SECOND FLOW STATE
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 399
+**Exact source excerpt:**
+
+> [Effect 3: Enter a flow state once every 24 hours, making opponents appear to move in slow motion for five seconds.]
+> [Save the revised talent?]
+
+**Page description:** Revised Effect 3 shrinks three minutes of slow-motion flow state down to five seconds once every 24 hours, prompting him to save or cancel.
+
+**Panel 1:** Clear close-up of the bottom of the Holographic System Window displaying: `Effect 3: Enter a flow state once every 24 hours, making opponents appear to move in slow motion for five seconds.` and `Save the revised talent?` with `[Yes]` and `[Cancel]` buttons.
+**Panel 2:** Close-up of CHAR-BlackHairedYouth blinking mildly at the jump from three minutes down to five seconds—still, five seconds of slow motion in a real fight is a lifesaver.
+**Panel 3:** Medium shot of CHAR-BlackHairedYouth sitting quietly before the glowing `[Yes]` / `[Cancel]` prompt in his softly lit apartment bedroom.
+
+# FINAL IMAGE PROMPT — PAGE 399
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Clear close-up inside the bedroom of a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air displaying: "Effect 3: Enter a flow state once every 24 hours, making opponents appear to move in slow motion for five seconds." and "Save the revised talent?" with "Yes" and "Cancel" buttons.
+- **Panel 2 (Modest City Z Apartment Bedroom):** Close-up of the black-haired young man from CHAR-BlackHairedYouth blinking calmly as he weighs the five-second duration.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Medium shot inside the warmly lit modest City Z apartment bedroom of the black-haired young man from CHAR-BlackHairedYouth—wearing a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist—sitting calmly before the prompt on a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "399" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 400 — WEIGHING THE WATERED-DOWN EFFECTS
+
+**Scene:** Scene 24 — Creating Combat Prodigy (Modest City Z Apartment Bedroom)
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)
+**Active location(s):** CHAR-BlackHairedYouth -> Modest City Z Apartment Bedroom
+**Active character states:** CHAR-BlackHairedYouth -> Base sheet (fresh, unbruised face) + Red-and-white horizontal-striped Training Wristband worn on right wrist (active since Page 371)
+**Panels on this page:** 3
+**Story part:** Part 400
+**Exact source excerpt:**
+
+> Shu rubbed his chin as he looked over the drastically watered-down effects.
+
+**Page description:** Rubbing his chin thoughtfully, the black-haired young man studies the drastically watered-down effects—realizing there might still be real gold here.
+
+**Panel 1:** Medium close-up of CHAR-BlackHairedYouth lifting his right hand—clearly showing the snug red-and-white horizontal-striped Training Wristband on his right wrist—to rub his chin thoughtfully as he studies the floating screen.
+**Panel 2:** Over-the-shoulder shot past CHAR-BlackHairedYouth framing the entire revised `Combat Prodigy (Beginner)` card glowing cleanly in his quiet evening bedroom.
+**Panel 3:** Tight atmospheric close-up of CHAR-BlackHairedYouth's calculating dark eyes reflecting the sky-blue window, on the verge of making his decision.
+
+# FINAL IMAGE PROMPT — PAGE 400
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour 3:4 Korean Manhwa comic page with exactly 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Lighting & Time-of-Day Continuity: CONTINUOUS EVENING/NIGHT INDOOR APARTMENT LIGHTING — warm overhead ceiling lamp illuminating the modest City Z apartment bedroom, with dark evening sky outside the curtained window and soft sky-blue glow cast by the floating Holographic System Window.
+Locked Panel Backgrounds: Panel 1 Location: Modest City Z Apartment Bedroom; Panel 2 Location: Modest City Z Apartment Bedroom; Panel 3 Location: Modest City Z Apartment Bedroom. Real-world apartment bedroom only; any holographic UI stays strictly inside its floating window frame.
+Active Character State Overrides: The black-haired young man from CHAR-BlackHairedYouth wears a snug red-and-white horizontal-striped elastic cotton athletic sports wristband on his right wrist (overriding his bare right wrist on the base reference sheet), with a completely clear, healthy, unbruised face matching his base reference sheet.
+
+Panel-by-Panel Visual Specification:
+- **Panel 1 (Modest City Z Apartment Bedroom):** Medium close-up inside the warmly lit modest City Z apartment bedroom of the black-haired young man from CHAR-BlackHairedYouth rubbing his chin thoughtfully with his right hand, a snug red-and-white horizontal-striped elastic cotton athletic sports wristband clearly visible on his right wrist.
+- **Panel 2 (Modest City Z Apartment Bedroom):** Over-the-shoulder shot past the black-haired young man from CHAR-BlackHairedYouth framing the full revised "Combat Prodigy (Beginner)" window glowing cleanly on a translucent sky-blue floating Holographic System Window with thin glowing white border lines and crisp white sans-serif text hovering in mid-air in the quiet bedroom.
+- **Panel 3 (Modest City Z Apartment Bedroom):** Tight close-up of the sharp, calculating dark eyes of the black-haired young man from CHAR-BlackHairedYouth illuminated by the soft sky-blue holographic glow. No speech bubbles.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "400" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

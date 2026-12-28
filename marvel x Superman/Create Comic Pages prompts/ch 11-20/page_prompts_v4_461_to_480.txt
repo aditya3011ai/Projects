@@ -1,0 +1,538 @@
+# PAGE PLAN
+
+- **Selected page count:** 960 (Batch 24/48: Pages 461–480 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 11-20\ch 11-20.txt` (Pages 461–480 covering the walk through the sanctuary courtyard and timber corridor, meeting the bald robed Supreme Sorcerer in her quiet Zen room, Chapter 16 opening, conjured mystic tea, and her unexpected words of gratitude).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Hidden Mountain Sanctuary Courtyard]` — Serene ancient Himalayan compound featuring dark carved-wood pavilions with tiered tiled roofs, stone-flagged courtyards, ornate bronze incense braziers trailing pale smoke, and distant hooded apprentices in muted earth-toned robes practicing glowing golden geometric sigils.
+  - `[Sanctuary Timber Corridor]` — Long open-sided traditional dark-cedar walkway with intricately carved wooden pillars, hanging brass lanterns, stone paving slabs, and warm shafts of Himalayan daylight slanting across the floor.
+  - `[Quiet Zen Tea Room]` — Minimalist traditional timber meditation chamber with warm polished wood floors, shoji-style lattice windows overlooking sunlit Himalayan mountains, low dark-wood tea table, woven floor cushions, and gentle golden afternoon sunbeams illuminating drifting dust motes.
+  - `[Ceramic Tea Cup & Tray]` — Small hand-thrown dark-celadon ceramic teacup without handles resting on a smooth carved teak saucer, filled with clear amber tea sending up delicate curls of warm steam tinged with a barely perceptible golden shimmer.
+
+---
+
+# PAGE 461 — Holy Land of Earth Magic
+
+**Scene:** Hidden Mountain Sanctuary Courtyard — Walking Through the Sacred Grounds  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-DarkSkinnedRobedMan (the dark-skinned robed man)  
+**Active location(s):** CHAR-ManInDarkArmor -> Hidden Mountain Sanctuary Courtyard; CHAR-DarkSkinnedRobedMan -> Hidden Mountain Sanctuary Courtyard  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (observing with quiet respect); CHAR-DarkSkinnedRobedMan -> State Override: Layered dark-blue mystic robes, leading calmly  
+**Panels on this page:** 3  
+**Story part:** Part 461  
+**Exact source excerpt:**
+
+> This is the holy land of earth magic.
+
+**Page description:** Strolling across the tranquil stone-flagged courtyard framed by tiered wooden temples and distant mist-wrapped peaks, the man in dark armor takes in the timeless majesty of Earth's mystic sanctuary.
+
+**Panel 1:** Majestic high-angle wide establishing shot of the [Hidden Mountain Sanctuary Courtyard] (serene ancient Himalayan compound featuring dark carved-wood pavilions with tiered tiled roofs, stone-flagged courtyards, ornate bronze incense braziers trailing pale smoke, and distant hooded apprentices practicing glowing golden geometric sigils); narrator box reads "This was the sacred heart of Earth's magic."  
+**Panel 2:** Medium shot along the courtyard path showing the dark-skinned robed man from CHAR-DarkSkinnedRobedMan in layered dark-blue mystic robes walking smoothly ahead while the man in dark armor from CHAR-ManInDarkArmor follows calmly, drawing brief curious glances from distant robed apprentices.  
+**Panel 3:** Atmospheric close-up of a carved wooden pagoda eave hanging with small bronze wind bells glinting gently in the clear Himalayan sun.
+
+# FINAL IMAGE PROMPT — PAGE 461
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-DarkSkinnedRobedMan
+Create a full-colour 3:4 vertical comic page (Page 461) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNLIT HIMALAYAN DAYLIGHT — clear golden mountain sun washing across carved timber pavilions, incense smoke, and stone flagstones across all panels. Panel Locations (Locked): Panel 1: Hidden Mountain Sanctuary Courtyard; Panel 2: Hidden Mountain Sanctuary Courtyard; Panel 3: Hidden Mountain Sanctuary Courtyard (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-DarkSkinnedRobedMan (the dark-skinned robed man) wears layered dark-blue mystic robes over Base sheet identity. Panel 1: Majestic high-angle wide establishing shot of the serene ancient Himalayan compound featuring dark carved-wood pavilions with tiered tiled roofs, stone-flagged courtyards, ornate bronze incense braziers trailing pale smoke, and distant hooded apprentices practicing glowing golden geometric sigils; narrator box reads "This was the sacred heart of Earth's magic." Panel 2: Medium shot along the courtyard path showing the dark-skinned robed man from CHAR-DarkSkinnedRobedMan in layered dark-blue mystic robes walking smoothly ahead while the man in dark armor from CHAR-ManInDarkArmor follows calmly, drawing brief curious glances from distant robed apprentices. Panel 3: Atmospheric close-up of a carved wooden pagoda eave hanging with small bronze wind bells glinting gently in the clear mountain sunlight. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "461" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 462 — Waiting Ahead
+
+**Scene:** Sanctuary Timber Corridor — Guided Escort  
+**Characters used:** CHAR-DarkSkinnedRobedMan (the dark-skinned robed man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-DarkSkinnedRobedMan -> Sanctuary Timber Corridor; CHAR-ManInDarkArmor -> Sanctuary Timber Corridor  
+**Active character states:** CHAR-DarkSkinnedRobedMan -> State Override: Layered dark-blue mystic robes, calm composed stride; CHAR-ManInDarkArmor -> Base sheet (silent, attentive)  
+**Panels on this page:** 3  
+**Story part:** Part 462  
+**Exact source excerpt:**
+
+> Mordo walked ahead, his tone calm: "The Supreme Sorcerer is waiting for you."
+
+**Page description:** Stepping off the courtyard into a quiet carved-timber corridor, the robed guide leads steadily forward and informs his guest calmly that the Supreme Sorcerer is already waiting.
+
+**Panel 1:** Medium-wide shot down the [Sanctuary Timber Corridor] (long open-sided traditional dark-cedar walkway with intricately carved wooden pillars, hanging brass lanterns, stone paving slabs, and warm shafts of Himalayan daylight slanting across the floor) showing the dark-skinned robed man from CHAR-DarkSkinnedRobedMan walking steadily ahead of the man in dark armor from CHAR-ManInDarkArmor.  
+**Panel 2:** Medium over-the-shoulder close-up on the dark-skinned robed man from CHAR-DarkSkinnedRobedMan glancing slightly back as he speaks in an even, formal tone; speech bubble reads "The Supreme Sorcerer is waiting for you."  
+**Panel 3:** Close-up on the calm, inscrutable face of the man in dark armor from CHAR-ManInDarkArmor walking effortlessly through alternating bands of sunlight and cedar pillar shadow.
+
+# FINAL IMAGE PROMPT — PAGE 462
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-DarkSkinnedRobedMan
+Create a full-colour 3:4 vertical comic page (Page 462) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNLIT HIMALAYAN DAYLIGHT WITH CORRIDOR PILLAR SHADOWS — warm diagonal sunbeams slanting between dark carved-cedar columns across all panels. Panel Locations (Locked): Panel 1: Sanctuary Timber Corridor; Panel 2: Sanctuary Timber Corridor; Panel 3: Sanctuary Timber Corridor (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-DarkSkinnedRobedMan (the dark-skinned robed man) wears layered dark-blue mystic robes over Base sheet identity. Panel 1: Medium-wide shot down the long open-sided traditional dark-cedar walkway with intricately carved wooden pillars, hanging brass lanterns, and stone paving slabs showing the dark-skinned robed man from CHAR-DarkSkinnedRobedMan walking steadily ahead of the man in dark armor from CHAR-ManInDarkArmor. Panel 2: Medium over-the-shoulder close-up on the dark-skinned robed man from CHAR-DarkSkinnedRobedMan glancing slightly back as he speaks evenly; speech bubble reads "The Supreme Sorcerer is waiting for you." Panel 3: Close-up on the calm, inscrutable face of the man in dark armor from CHAR-ManInDarkArmor walking effortlessly through alternating bands of sunlight and shadow. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "462" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 463 — Arriving at the Zen Room
+
+**Scene:** Sanctuary Timber Corridor — Reaching the Quiet Chamber  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-DarkSkinnedRobedMan (the dark-skinned robed man)  
+**Active location(s):** CHAR-ManInDarkArmor -> End of Sanctuary Timber Corridor outside Zen room door; CHAR-DarkSkinnedRobedMan -> End of Sanctuary Timber Corridor  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (quietly poised); CHAR-DarkSkinnedRobedMan -> State Override: Layered dark-blue mystic robes, halting respectfully at the wooden door  
+**Panels on this page:** 3  
+**Story part:** Part 463  
+**Exact source excerpt:**
+
+> Xiao Han didn't say much, followed him through the corridor, and finally came to a quiet Zen room.
+
+**Page description:** Without wasting words, the man in dark armor follows his guide down the peaceful timber walkway until they arrive before the intricately latticed sliding door of a secluded Zen chamber.
+
+**Panel 1:** Quiet wide shot of the far end of the [Sanctuary Timber Corridor] where the walkway opens onto a serene garden alcove framing a pair of traditional dark-wood and rice-paper sliding doors.  
+**Panel 2:** Medium two-shot as the dark-skinned robed man from CHAR-DarkSkinnedRobedMan halts respectfully beside the sliding doors and gives a subtle gesture of arrival while the man in dark armor from CHAR-ManInDarkArmor steps calmly up to the threshold.  
+**Panel 3:** Close-up on the serene carved-wood lattice door handle as warm golden light glows faintly from within the peaceful chamber beyond.
+
+# FINAL IMAGE PROMPT — PAGE 463
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-DarkSkinnedRobedMan
+Create a full-colour 3:4 vertical comic page (Page 463) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNLIT HIMALAYAN DAYLIGHT — serene golden afternoon light illuminating the quiet end of the carved timber corridor across all panels. Panel Locations (Locked): Panel 1: Sanctuary Timber Corridor; Panel 2: Sanctuary Timber Corridor Outside Zen Room Door; Panel 3: Zen Room Sliding Door Threshold (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-DarkSkinnedRobedMan (the dark-skinned robed man) wears layered dark-blue mystic robes over Base sheet identity. Panel 1: Quiet wide shot of the far end of the traditional dark-cedar walkway where the corridor meets a serene garden alcove framing a pair of traditional dark-wood and rice-paper sliding doors. Panel 2: Medium two-shot as the dark-skinned robed man from CHAR-DarkSkinnedRobedMan halts respectfully beside the sliding doors and gives a subtle gesture of arrival while the man in dark armor from CHAR-ManInDarkArmor steps calmly up to the threshold. Panel 3: Close-up on the carved-wood lattice door frame as warm golden light glows softly from within the peaceful chamber beyond. Lettering rules: No speech bubbles, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "463" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 464 — Tea in the Quiet Chamber
+
+**Scene:** Quiet Zen Tea Room — The Door Slides Open  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-BaldRobedWoman -> Seated inside the Quiet Zen Tea Room  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet (seated cross-legged in serene meditation posture, golden-yellow robes draped smoothly)  
+**Panels on this page:** 3  
+**Story part:** Part 464  
+**Exact source excerpt:**
+
+> The door slowly opened, and Master Ancient One was sitting cross-legged on a cushion with a cup of steaming tea in front of him.
+
+**Page description:** As the wooden lattice door glides silently open, the bald robed Supreme Sorcerer is revealed seated cross-legged upon a woven floor cushion in the sunlit Zen room, a steaming ceramic cup of tea resting peacefully before her.
+
+**Panel 1:** Atmospheric medium shot as the carved wooden sliding door glides slowly open on its track with a soft wooden SFX "SHHHH...", revealing a warm sunbeam slanting across the polished timber floor of the [Quiet Zen Tea Room].  
+**Panel 2:** Serene wide symmetrical shot inside the [Quiet Zen Tea Room] (minimalist traditional timber meditation chamber with warm polished wood floors, shoji-style lattice windows overlooking sunlit Himalayan mountains, low dark-wood tea table, woven floor cushions, and gentle golden sunbeams illuminating drifting dust motes) showing the bald robed woman from CHAR-BaldRobedWoman sitting gracefully cross-legged on a floor cushion behind the low tea table.  
+**Panel 3:** Close-up on the [Ceramic Tea Cup & Tray] (small hand-thrown dark-celadon ceramic teacup without handles resting on a smooth carved teak saucer, filled with clear amber tea sending up delicate curls of warm steam tinged with a barely perceptible golden shimmer) resting calmly before her.
+
+# FINAL IMAGE PROMPT — PAGE 464
+
+Use - sheet reference CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 464) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR — gentle shafts of Himalayan afternoon sunlight streaming through shoji-style lattice windows across warm polished wood and drifting tea steam in all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room Doorway; Panel 2: Quiet Zen Tea Room; Panel 3: Quiet Zen Tea Room Low Tea Table (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Atmospheric medium shot as the carved wooden sliding door glides slowly open with a soft SFX "SHHHH...", revealing a warm sunbeam slanting across the polished timber floor of the quiet Zen meditation room. Panel 2: Serene wide symmetrical shot inside the minimalist traditional timber meditation chamber with warm polished wood floors, shoji-style lattice windows overlooking sunlit Himalayan mountains, low dark-wood tea table, and woven floor cushions, showing the bald robed woman from CHAR-BaldRobedWoman sitting gracefully cross-legged on a cushion behind the low tea table. Panel 3: Close-up on a small hand-thrown dark-celadon ceramic teacup without handles resting on a smooth carved teak saucer, filled with clear amber tea sending up delicate curls of warm steam tinged with a barely perceptible golden shimmer. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "464" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 465 — A Gentle Welcome
+
+**Scene:** Quiet Zen Tea Room — Warm Greeting  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman -> Quiet Zen Tea Room; CHAR-ManInDarkArmor -> Doorway of Quiet Zen Tea Room  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet (raising her head with a gentle, wise smile); CHAR-ManInDarkArmor -> Base sheet (standing calmly at the doorway)  
+**Panels on this page:** 3  
+**Story part:** Part 465  
+**Exact source excerpt:**
+
+> She raised her head and smiled slightly: "Mr. Xiao Han, welcome to Kama Taj."
+
+**Page description:** Lifting her serene gaze from the steaming teacup, the bald robed woman offers a warm, enigmatic smile and welcomes the visitor into her hidden mountain sanctuary.
+
+**Panel 1:** Close-up on the bald robed woman from CHAR-BaldRobedWoman inside the [Quiet Zen Tea Room] raising her head gracefully, her eyes bright with ancient calm and quiet amusement.  
+**Panel 2:** Medium close-up on the bald robed woman from CHAR-BaldRobedWoman offering a gentle, welcoming smile against the sunlit lattice windows; serene speech bubble reads "Welcome to our mountain sanctuary."  
+**Panel 3:** Medium shot framed from inside the [Quiet Zen Tea Room] looking toward the man in dark armor from CHAR-ManInDarkArmor standing poised in the open doorway, returning her gaze with quiet curiosity.
+
+# FINAL IMAGE PROMPT — PAGE 465
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 465) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR — tranquil golden Himalayan sunbeams illuminating the minimalist timber meditation room across all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Quiet Zen Tea Room; Panel 3: Quiet Zen Tea Room Doorway (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Close-up on the bald robed woman from CHAR-BaldRobedWoman inside the minimalist timber meditation room raising her head gracefully, her eyes bright with ancient calm. Panel 2: Medium close-up on the bald robed woman from CHAR-BaldRobedWoman offering a gentle, welcoming smile against the sunlit shoji lattice windows; serene speech bubble reads "Welcome to our mountain sanctuary." Panel 3: Medium shot framed from inside the Zen room looking toward the man in dark armor from CHAR-ManInDarkArmor standing poised in the open doorway, returning her gaze with quiet curiosity. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "465" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 466 — Chapter 16 Title Page
+
+**Scene:** Quiet Zen Tea Room — Chapter 16 Opening  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman -> Quiet Zen Tea Room; CHAR-ManInDarkArmor -> Quiet Zen Tea Room  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet (serene silhouette framed by golden mandala glow); CHAR-ManInDarkArmor -> Base sheet (standing opposite in dark armor)  
+**Panels on this page:** 3  
+**Story part:** Part 466  
+**Exact source excerpt:**
+
+> Chapter 16 Ancient One's Request
+
+**Page description:** Chapter 16 title page contrasting cosmic physical might with ancient mystic wisdom as the man in dark armor faces Earth's Supreme Sorcerer across the sunlit Zen chamber.
+
+**Panel 1:** Dramatic wide vertical-feel establishing panel inside the [Quiet Zen Tea Room] showing the bald robed woman from CHAR-BaldRobedWoman seated calmly on the left and the man in dark armor from CHAR-ManInDarkArmor standing poised on the right, separated by a golden shaft of sunlight falling across the low tea table; bold styled title banner at top reads "CHAPTER 16: THE SORCERER'S REQUEST".  
+**Panel 2:** Atmospheric close-up on the drifting golden-tinted steam rising from the [Ceramic Tea Cup & Tray] as faint geometric mandala patterns shimmer almost imperceptibly in the sunbeam.  
+**Panel 3:** Split-focus dramatic eye-line panel pairing the calm, fathomless gaze of the bald robed woman from CHAR-BaldRobedWoman with the sharp, guarded eyes of the man in dark armor from CHAR-ManInDarkArmor.
+
+# FINAL IMAGE PROMPT — PAGE 466
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 466) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR — radiant afternoon sunbeams slanting across the minimalist timber meditation chamber across all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Quiet Zen Tea Room Low Tea Table; Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Dramatic wide establishing panel inside the minimalist traditional timber meditation chamber showing the bald robed woman from CHAR-BaldRobedWoman seated calmly on a floor cushion on the left and the man in dark armor from CHAR-ManInDarkArmor standing poised on the right, separated by a golden shaft of sunlight falling across the low dark-wood tea table; bold styled title banner at top reads "CHAPTER 16: THE SORCERER'S REQUEST". Panel 2: Atmospheric close-up on the drifting golden-tinted steam rising from the dark-celadon ceramic teacup on its teak saucer as faint geometric mandala patterns shimmer almost imperceptibly in the sunbeam. Panel 3: Dramatic close-up pairing the calm, fathomless gaze of the bald robed woman from CHAR-BaldRobedWoman with the sharp, guarded eyes of the man in dark armor from CHAR-ManInDarkArmor. Lettering rules: Include ONLY the exact quoted title banner above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "466" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 467 — Stepping Into the Zen Room
+
+**Scene:** Quiet Zen Tea Room — Appraising the Supreme Sorcerer  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor -> Stepping inside Quiet Zen Tea Room; CHAR-BaldRobedWoman -> Seated inside Quiet Zen Tea Room  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (measured stride, observant gaze); CHAR-BaldRobedWoman -> Base sheet (calmly seated)  
+**Panels on this page:** 3  
+**Story part:** Part 467  
+**Exact source excerpt:**
+
+> Xiao Han stepped into the Zen room and his gaze lingered on Gu Yi for a moment.
+
+**Page description:** Stepping smoothly across the wooden threshold as the sliding door closes quietly behind him, the man in dark armor lets his keen gaze linger thoughtfully on the serene bald woman before him.
+
+**Panel 1:** Medium full shot of the man in dark armor from CHAR-ManInDarkArmor stepping gracefully across the threshold into the [Quiet Zen Tea Room], the sliding lattice door closing softly behind him.  
+**Panel 2:** Over-the-shoulder shot past the man in dark armor from CHAR-ManInDarkArmor looking directly at the bald robed woman from CHAR-BaldRobedWoman sitting effortlessly upright on her woven cushion before the sunlit lattice windows.  
+**Panel 3:** Tight close-up on the sharp, analytical eyes of the man in dark armor from CHAR-ManInDarkArmor pausing as his superhuman senses register something astonishingly deep beneath her quiet exterior.
+
+# FINAL IMAGE PROMPT — PAGE 467
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 467) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR — gentle golden mountain sunlight illuminating polished timber floors and shoji lattice windows across all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Quiet Zen Tea Room; Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Medium full shot of the man in dark armor from CHAR-ManInDarkArmor stepping gracefully across the threshold into the minimalist traditional timber meditation chamber, the sliding lattice door closing softly behind him. Panel 2: Over-the-shoulder shot past the man in dark armor from CHAR-ManInDarkArmor looking directly at the bald robed woman from CHAR-BaldRobedWoman sitting effortlessly upright on her woven cushion before the sunlit lattice windows. Panel 3: Tight close-up on the sharp, analytical eyes of the man in dark armor from CHAR-ManInDarkArmor pausing as his senses register something astonishingly deep beneath her quiet exterior. Lettering rules: No speech bubbles, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "467" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 468 — Unfathomable Power
+
+**Scene:** Quiet Zen Tea Room — Sensing Ancient Depth  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman -> Quiet Zen Tea Room; CHAR-ManInDarkArmor -> Quiet Zen Tea Room  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet (ordinary gentle exterior concealing vast subtle mystic aura); CHAR-ManInDarkArmor -> Base sheet (quiet respect)  
+**Panels on this page:** 3  
+**Story part:** Part 468  
+**Exact source excerpt:**
+
+> This guardian of the earth looks so ordinary, yet he possesses unfathomable power.
+
+**Page description:** Outwardly she appears as unassuming as any peaceful monk enjoying afternoon tea—yet to his heightened senses, a vast, bottomless ocean of mystic energy sleeps calmly beneath her tranquil presence.
+
+**Panel 1:** Calm medium shot of the bald robed woman from CHAR-BaldRobedWoman sitting peacefully with folded hands in the sunlit [Quiet Zen Tea Room], looking utterly serene and unassuming; narrator box reads "This guardian of Earth looked completely ordinary..."  
+**Panel 2:** Stylized sensory-perception overlay of the exact same seated silhouette of the bald robed woman from CHAR-BaldRobedWoman surrounded by an immense, softly luminous concentric web of translucent golden astral rings and cosmic energy currents swirling silently behind her; narrator box reads "...yet possessed unfathomable power."  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor acknowledging her stature with a subtle, respectful glint in his eyes.
+
+# FINAL IMAGE PROMPT — PAGE 468
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 468) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR WITH SUBTLE ASTRAL OVERLAY — natural golden sunlight inside the Zen room in Panels 1 and 3, paired with a radiant translucent golden astral-energy aura overlay in Panel 2. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Quiet Zen Tea Room (Sensory Aura Perception Overlay); Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Calm medium shot of the bald robed woman from CHAR-BaldRobedWoman sitting peacefully with folded hands in the sunlit minimalist timber meditation room, looking utterly serene and unassuming; narrator box reads "This guardian of Earth looked completely ordinary...". Panel 2: Stylized sensory-perception overlay of the seated silhouette of the bald robed woman from CHAR-BaldRobedWoman surrounded by an immense, softly luminous concentric web of translucent golden astral rings and cosmic energy currents swirling silently behind her; narrator box reads "...yet possessed unfathomable power." Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor acknowledging her stature with a subtle, respectful glint in his eyes. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "468" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 469 — Attracting Attention
+
+**Scene:** Quiet Zen Tea Room — Polite Acknowledgment  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor -> Quiet Zen Tea Room; CHAR-BaldRobedWoman -> Quiet Zen Tea Room  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (slight respectful nod); CHAR-BaldRobedWoman -> Base sheet (serene smile, lifting one hand gracefully)  
+**Panels on this page:** 3  
+**Story part:** Part 469  
+**Exact source excerpt:**
+
+> "Supreme Mage."
+> Xiao Han nodded slightly, "It seems that my arrival has attracted your attention."
+
+**Page description:** Offering a slight, courteous nod to Earth's Supreme Sorcerer, the man in dark armor remarks smoothly that his arrival in this world has clearly caught her attention.
+
+**Panel 1:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor inclining his head in a brief, respectful nod inside the [Quiet Zen Tea Room]; speech bubble reads "Supreme Sorcerer."  
+**Panel 2:** Medium two-shot across the low dark-wood tea table showing the man in dark armor from CHAR-ManInDarkArmor standing composed opposite the seated bald robed woman from CHAR-BaldRobedWoman; speech bubble reads "It seems my arrival has attracted your attention."  
+**Panel 3:** Close-up on the bald robed woman from CHAR-BaldRobedWoman tilting her head with a gentle, knowing smile as she begins to raise one open hand gracefully above the empty side of the low table.
+
+# FINAL IMAGE PROMPT — PAGE 469
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 469) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR — serene golden mountain sun streaming through shoji lattice windows across all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Quiet Zen Tea Room; Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor inclining his head in a brief, respectful nod inside the minimalist timber meditation chamber; speech bubble reads "Supreme Sorcerer." Panel 2: Medium two-shot across the low dark-wood tea table showing the man in dark armor from CHAR-ManInDarkArmor standing composed opposite the seated bald robed woman from CHAR-BaldRobedWoman; speech bubble reads "It seems my arrival has attracted your attention." Panel 3: Close-up on the bald robed woman from CHAR-BaldRobedWoman tilting her head with a gentle, knowing smile as she begins to raise one open hand gracefully above the empty side of the low tea table. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "469" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 470 — Conjured Tea
+
+**Scene:** Quiet Zen Tea Room — Effortless Magic  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman -> Quiet Zen Tea Room; CHAR-ManInDarkArmor -> Quiet Zen Tea Room  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet (graceful effortless wave of her hand); CHAR-ManInDarkArmor -> Base sheet (mildly intrigued)  
+**Panels on this page:** 3  
+**Story part:** Part 470  
+**Exact source excerpt:**
+
+> Gu Yi waved his hand lightly, and a cup of tea appeared out of thin air in front of Xiao Han.
+
+**Page description:** With a single effortless flick of her wrist, the bald robed woman conjures a second steaming ceramic teacup out of thin air in a delicate burst of golden sparks right across the low table.
+
+**Panel 1:** Graceful close-up on the hand of the bald robed woman from CHAR-BaldRobedWoman sweeping lightly through the sunlit air of the [Quiet Zen Tea Room], trailing a faint ribbon of shimmering golden dust.  
+**Panel 2:** Dynamic tabletop close-up as a swirling pinpoint of golden sparks blossoms cleanly on the empty side of the low dark-wood tea table, instantly materializing a matching [Ceramic Tea Cup & Tray] (small hand-thrown dark-celadon ceramic teacup without handles resting on a smooth carved teak saucer, filled with clear amber tea sending up delicate curls of warm steam); soft magical SFX reads "SHIMMER!".  
+**Panel 3:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor glancing down at the freshly conjured steaming cup with an appreciative half-smile.
+
+# FINAL IMAGE PROMPT — PAGE 470
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 470) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR WITH DELICATE MAGIC SPARKS — golden afternoon sunlight inside the timber meditation room accented by tiny sparkling golden conjuration motes across all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Quiet Zen Tea Room Low Tea Table; Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Graceful close-up on the hand of the bald robed woman from CHAR-BaldRobedWoman sweeping lightly through the sunlit air of the Zen room, trailing a faint ribbon of shimmering golden dust. Panel 2: Tabletop close-up as a swirling pinpoint of golden sparks blossoms cleanly on the empty side of the low dark-wood tea table, instantly materializing a matching small hand-thrown dark-celadon ceramic teacup without handles resting on a smooth carved teak saucer filled with steaming amber tea; soft SFX reads "SHIMMER!". Panel 3: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor glancing down at the freshly conjured steaming cup with an appreciative half-smile. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "470" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 471 — A Torch in the Darkness
+
+**Scene:** Quiet Zen Tea Room — Invitation to Sit  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman -> Quiet Zen Tea Room; CHAR-ManInDarkArmor -> Quiet Zen Tea Room  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet (gesturing graciously to the opposite floor cushion); CHAR-ManInDarkArmor -> Base sheet (stepping toward cushion)  
+**Panels on this page:** 3  
+**Story part:** Part 471  
+**Exact source excerpt:**
+
+> "Please take a seat.
+> Your presence is like a torch in the darkness, it's hard not to notice."
+
+**Page description:** Gesturing graciously toward the woven cushion opposite her, the bald robed woman invites him to sit—remarking lightly that his sheer presence blazes like a torch in the darkness, impossible to miss.
+
+**Panel 1:** Medium close-up on the bald robed woman from CHAR-BaldRobedWoman gesturing warmly toward the empty woven floor cushion across the low tea table in the [Quiet Zen Tea Room]; speech bubble reads "Please take a seat."  
+**Panel 2:** Close-up on the serene, perceptive eyes of the bald robed woman from CHAR-BaldRobedWoman with a gentle smile curving her lips; speech bubble reads "Your presence is like a torch in the darkness—it's hard not to notice."  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor walking calmly around the low wooden table toward the woven cushion.
+
+# FINAL IMAGE PROMPT — PAGE 471
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 471) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR — tranquil golden sunlight streaming through the shoji lattice windows across all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Quiet Zen Tea Room; Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Medium close-up on the bald robed woman from CHAR-BaldRobedWoman gesturing warmly toward the empty woven floor cushion across the low dark-wood tea table in the Zen meditation room; speech bubble reads "Please take a seat." Panel 2: Close-up on the serene, perceptive eyes of the bald robed woman from CHAR-BaldRobedWoman with a gentle smile curving her lips; speech bubble reads "Your presence is like a torch in the darkness—it's hard not to notice." Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor walking calmly around the low wooden table toward the woven cushion. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "471" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 472 — Taking a Seat
+
+**Scene:** Quiet Zen Tea Room — Sitting Cross-Legged  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor -> Quiet Zen Tea Room (seated cross-legged); CHAR-BaldRobedWoman -> Quiet Zen Tea Room  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (seated comfortably cross-legged, holding teacup); CHAR-BaldRobedWoman -> Base sheet (seated serenely opposite)  
+**Panels on this page:** 3  
+**Story part:** Part 472  
+**Exact source excerpt:**
+
+> Xiao Han took the teacup and sat down cross-legged.
+
+**Page description:** Settling easily cross-legged onto the woven cushion in his dark armor, the visitor lifts the warm dark-celadon teacup from its teak saucer.
+
+**Panel 1:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor lowering himself smoothly onto the woven floor cushion across the low dark-wood table in the [Quiet Zen Tea Room], sitting comfortably cross-legged.  
+**Panel 2:** Close-up on his dark-armored fingers lifting the [Ceramic Tea Cup & Tray] (small hand-thrown dark-celadon ceramic teacup without handles, filled with steaming clear amber tea) effortlessly from its teak saucer.  
+**Panel 3:** Balanced wide two-shot across the sunlit [Quiet Zen Tea Room] showing the man in dark armor from CHAR-ManInDarkArmor and the bald robed woman from CHAR-BaldRobedWoman seated directly opposite each other like equals across the low tea table.
+
+# FINAL IMAGE PROMPT — PAGE 472
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 472) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR — peaceful golden mountain sunlight illuminating the polished timber room and steaming tea across all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Quiet Zen Tea Room Low Tea Table; Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Medium shot of the man in dark armor from CHAR-ManInDarkArmor lowering himself smoothly onto the woven floor cushion across the low dark-wood table in the minimalist timber meditation chamber, sitting comfortably cross-legged. Panel 2: Close-up on his dark-armored fingers lifting the small hand-thrown dark-celadon ceramic teacup filled with steaming clear amber tea effortlessly from its smooth carved teak saucer. Panel 3: Balanced wide two-shot across the sunlit Zen room showing the man in dark armor from CHAR-ManInDarkArmor and the bald robed woman from CHAR-BaldRobedWoman seated directly opposite each other across the low tea table. Lettering rules: No speech bubbles, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "472" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 473 — Fragrant Mystic Tea
+
+**Scene:** Quiet Zen Tea Room — Sensing the Tea's Energy  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Quiet Zen Tea Room  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (holding teacup near his face, mildly intrigued by the mystic aroma)  
+**Panels on this page:** 3  
+**Story part:** Part 473  
+**Exact source excerpt:**
+
+> The aroma of tea permeated the air, carrying with it some strange energy fluctuations.
+
+**Page description:** Delicate ribbons of fragrant amber steam drift upward from the celadon cup, laced with subtle golden mystic energy fluctuations that tickle the visitor's heightened senses.
+
+**Panel 1:** Artistic macro close-up on the clear amber tea inside the [Ceramic Tea Cup & Tray] rippling softly as translucent curls of aromatic steam rise upward, laced with microscopic shimmering golden energy motes.  
+**Panel 2:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor holding the teacup lightly before him in the [Quiet Zen Tea Room], inhaling the calming herbal fragrance as faint golden wisps drift past his face; narrator box reads "The aroma of tea filled the air, carrying subtle mystic energy fluctuations."  
+**Panel 3:** Close-up on his eyes flickering down toward the warm cup with amused respect—even the tea here isn't ordinary.
+
+# FINAL IMAGE PROMPT — PAGE 473
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 473) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR WITH SUBTLE GOLDEN STEAM SHIMMER — warm afternoon sunbeams illuminating translucent amber tea steam and faint golden mystic motes across all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room Low Tea Table; Panel 2: Quiet Zen Tea Room; Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Artistic macro close-up on the clear amber tea inside the dark-celadon ceramic teacup rippling softly as translucent curls of aromatic steam rise upward, laced with microscopic shimmering golden energy motes. Panel 2: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor holding the teacup lightly before him in the sunlit Zen meditation room, inhaling the calming fragrance as faint golden wisps drift past his face; narrator box reads "The aroma of tea filled the air, carrying subtle mystic energy fluctuations." Panel 3: Close-up on his eyes flickering down toward the warm cup with amused respect. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "473" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 474 — On the Contrary
+
+**Scene:** Quiet Zen Tea Room — An Unexpected Purpose  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor -> Quiet Zen Tea Room; CHAR-BaldRobedWoman -> Quiet Zen Tea Room  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (direct, slightly wry question); CHAR-BaldRobedWoman -> Base sheet (calmly sipping tea, serene reply)  
+**Panels on this page:** 3  
+**Story part:** Part 474  
+**Exact source excerpt:**
+
+> "So, you're here to warn me to leave Earth?"
+> "On the contrary."
+> Ancient One took a sip of tea, "I came to thank you."
+
+**Page description:** Cutting straight to the chase, the man in dark armor asks whether she summoned him to warn him off Earth—only for the bald robed woman to take a serene sip of tea and reply that she actually wants to thank him.
+
+**Panel 1:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor setting his teacup lightly back onto its teak saucer in the [Quiet Zen Tea Room] and looking straight across the table; speech bubble reads "So, you're here to warn me to leave Earth?"  
+**Panel 2:** Medium close-up on the bald robed woman from CHAR-BaldRobedWoman lifting her [Ceramic Tea Cup & Tray] gracefully to her lips for a slow, tranquil sip; speech bubble reads "On the contrary."  
+**Panel 3:** Close-up on the bald robed woman from CHAR-BaldRobedWoman lowering her teacup with a warm, genuinely grateful smile; speech bubble reads "I invited you here to thank you."
+
+# FINAL IMAGE PROMPT — PAGE 474
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 474) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR — peaceful golden afternoon sun streaming through the shoji lattice windows across all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Quiet Zen Tea Room; Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor setting his dark-celadon ceramic teacup lightly back onto its carved teak saucer in the Zen room and looking straight across the low table; speech bubble reads "So, you're here to warn me to leave Earth?" Panel 2: Medium close-up on the bald robed woman from CHAR-BaldRobedWoman lifting her ceramic teacup gracefully to her lips for a slow, tranquil sip; speech bubble reads "On the contrary." Panel 3: Close-up on the bald robed woman from CHAR-BaldRobedWoman lowering her teacup with a warm, genuinely grateful smile; speech bubble reads "I invited you here to thank you." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "474" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 475 — Thank Me?
+
+**Scene:** Quiet Zen Tea Room — Genuine Surprise  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor -> Quiet Zen Tea Room; CHAR-BaldRobedWoman -> Quiet Zen Tea Room  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (raised eyebrows, genuinely puzzled); CHAR-BaldRobedWoman -> Base sheet (turning calmly toward the lattice window)  
+**Panels on this page:** 3  
+**Story part:** Part 475  
+**Exact source excerpt:**
+
+> Xiao Han raised his eyebrows: "Thank you?"
+
+**Page description:** Caught genuinely off guard by her gratitude, the man in dark armor raises his eyebrows and repeats the unexpected words back to her across the quiet tea table.
+
+**Panel 1:** Close-up on the man in dark armor from CHAR-ManInDarkArmor inside the [Quiet Zen Tea Room], both eyebrows rising in unmistakable surprise; speech bubble reads "Thank me?"  
+**Panel 2:** Medium two-shot across the low dark-wood tea table showing the man in dark armor from CHAR-ManInDarkArmor leaning slightly forward in curiosity while the bald robed woman from CHAR-BaldRobedWoman sets her teacup down gently.  
+**Panel 3:** Close-up on the bald robed woman from CHAR-BaldRobedWoman turning her serene gaze slowly toward the open shoji lattice window overlooking the sunlit Himalayan peaks.
+
+# FINAL IMAGE PROMPT — PAGE 475
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 475) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR — tranquil golden Himalayan sunbeams illuminating the timber meditation room across all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Quiet Zen Tea Room; Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Close-up on the man in dark armor from CHAR-ManInDarkArmor inside the minimalist timber meditation chamber, both eyebrows rising in unmistakable surprise; speech bubble reads "Thank me?" Panel 2: Medium two-shot across the low dark-wood tea table showing the man in dark armor from CHAR-ManInDarkArmor leaning slightly forward in curiosity while the bald robed woman from CHAR-BaldRobedWoman sets her ceramic teacup down gently. Panel 3: Close-up on the bald robed woman from CHAR-BaldRobedWoman turning her serene gaze slowly toward the open shoji lattice window overlooking the sunlit mountain peaks. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "475" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 476 — Averting a War of Nine Realms
+
+**Scene:** Quiet Zen Tea Room — Gazing Beyond the Mountains  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-BaldRobedWoman -> Quiet Zen Tea Room looking out lattice window toward sunlit Himalayan peaks  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet (contemplative, serene profile)  
+**Panels on this page:** 3  
+**Story part:** Part 476  
+**Exact source excerpt:**
+
+> "You stopped Loki's conspiracy and avoided the war between the nine realms."
+> Ancient One looked into the distance through the window.
+
+**Page description:** Looking peacefully out through the carved lattice window toward the mist-ringed Himalayan horizon, the bald robed woman explains that his intervention foiled a cosmic conspiracy and prevented war from erupting across the nine worlds.
+
+**Panel 1:** Atmospheric side-profile medium shot of the bald robed woman from CHAR-BaldRobedWoman inside the [Quiet Zen Tea Room] gazing thoughtfully out through the open shoji lattice window toward the vast sunlit Himalayan mountain range; speech bubble reads "You stopped the trickster's conspiracy..."  
+**Panel 2:** Sweeping view through the wooden window frame showing sunlit snow-dusted Himalayan peaks beneath drifting high-altitude clouds, peaceful and untouched by cosmic war; floating speech bubble reads "...and avoided a war across the nine worlds."  
+**Panel 3:** Close-up on the serene profile of the bald robed woman from CHAR-BaldRobedWoman bathed in warm golden window light, her expression tranquil and far-seeing.
+
+# FINAL IMAGE PROMPT — PAGE 476
+
+Use - sheet reference CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 476) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR AND HIMALAYAN VISTA — golden afternoon sunlight streaming through the lattice window onto the bald robed woman and illuminating the distant mountain peaks across all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room by Window; Panel 2: Sunlit Himalayan Mountain Vista Framed by Zen Room Window; Panel 3: Quiet Zen Tea Room by Window (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Atmospheric side-profile medium shot of the bald robed woman from CHAR-BaldRobedWoman inside the minimalist timber meditation chamber gazing thoughtfully out through the open shoji lattice window toward the sunlit mountain range; speech bubble reads "You stopped the trickster's conspiracy...". Panel 2: Sweeping view framed by the dark-wood window lattice showing sunlit snow-dusted Himalayan peaks beneath drifting clouds; speech bubble reads "...and avoided a war across the nine worlds." Panel 3: Close-up on the serene profile of the bald robed woman from CHAR-BaldRobedWoman bathed in warm golden window light, her expression tranquil and far-seeing. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "476" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 477 — A Lesson in Humility
+
+**Scene:** Quiet Zen Tea Room — Praising the Outcome  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman -> Quiet Zen Tea Room; CHAR-ManInDarkArmor -> Quiet Zen Tea Room  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet (turning gaze warmly back from window); CHAR-ManInDarkArmor -> Base sheet (listening skeptically)  
+**Panels on this page:** 3  
+**Story part:** Part 477  
+**Exact source excerpt:**
+
+> "And you taught Thor humility, which is essential for a future king of Asgard."
+
+**Page description:** Turning her calm gaze back from the mountains to her guest, the bald robed woman adds that he also taught the brash thunder warrior a vital lesson in humility—one essential for a future king.
+
+**Panel 1:** Medium close-up on the bald robed woman from CHAR-BaldRobedWoman turning gracefully back from the window toward the low tea table in the [Quiet Zen Tea Room]; speech bubble reads "And you taught the thunder warrior humility...".  
+**Panel 2:** Close-up on the bald robed woman from CHAR-BaldRobedWoman smiling softly with quiet wisdom as golden afternoon light touches her yellow robes; speech bubble reads "...which is essential for a future king of the golden realm."  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor sitting motionless across the table, his expression growing subtly guarded as he listens.
+
+# FINAL IMAGE PROMPT — PAGE 477
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 477) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR — peaceful golden afternoon sunlight streaming through the shoji lattice windows across all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Quiet Zen Tea Room; Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Medium close-up on the bald robed woman from CHAR-BaldRobedWoman turning gracefully back from the window toward the low dark-wood tea table in the Zen room; speech bubble reads "And you taught the thunder warrior humility...". Panel 2: Close-up on the bald robed woman from CHAR-BaldRobedWoman smiling softly with quiet wisdom as golden afternoon light touches her yellow robes; speech bubble reads "...which is essential for a future king of the golden realm." Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor sitting motionless across the table, his expression growing subtly guarded as he listens. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "477" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 478 — Narrowing Eyes
+
+**Scene:** Quiet Zen Tea Room — Silent Suspicion  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor -> Quiet Zen Tea Room; CHAR-BaldRobedWoman -> Quiet Zen Tea Room  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (eyes narrowing cautiously); CHAR-BaldRobedWoman -> Base sheet (unreadable gentle serenity)  
+**Panels on this page:** 3  
+**Story part:** Part 478  
+**Exact source excerpt:**
+
+> Xiao Han narrowed his eyes.
+> He didn't know what Gu Yi was up to.
+
+**Page description:** Narrowing his eyes subtly over the steaming tea, the man in dark armor studies the unreadable sorcerer closely—unable to tell what game she is really playing.
+
+**Panel 1:** Tight close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor narrowing sharply in quiet suspicion inside the [Quiet Zen Tea Room].  
+**Panel 2:** Over-the-shoulder shot past the man in dark armor from CHAR-ManInDarkArmor looking across the curling tea steam at the bald robed woman from CHAR-BaldRobedWoman, whose serene smile gives nothing away; narrator box reads "He couldn't tell what she was really up to."  
+**Panel 3:** Close-up on the dark-armored fingers of the man in dark armor from CHAR-ManInDarkArmor resting calmly on his knee as he mentally weighs her hidden motives.
+
+# FINAL IMAGE PROMPT — PAGE 478
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 478) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR — serene golden sunbeams streaming through the lattice windows with subtle thoughtful shadow across the visitor's brow in all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Quiet Zen Tea Room; Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Tight close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor narrowing sharply in quiet suspicion inside the minimalist timber meditation room. Panel 2: Over-the-shoulder shot past the man in dark armor from CHAR-ManInDarkArmor looking across the curling amber tea steam at the bald robed woman from CHAR-BaldRobedWoman, whose serene smile gives nothing away; narrator box reads "He couldn't tell what she was really up to." Panel 3: Close-up on the dark-armored hand of the man in dark armor from CHAR-ManInDarkArmor resting calmly on his knee as he mentally weighs her motives. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "478" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 479 — Expecting a Timeline Lecture
+
+**Scene:** Quiet Zen Tea Room — Questioning the Praise  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Quiet Zen Tea Room  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (puzzled reflection, subtle inner skepticism)  
+**Panels on this page:** 3  
+**Story part:** Part 479  
+**Exact source excerpt:**
+
+> According to his understanding, Gu Yi should have said that he disrupted the timeline instead of praising him.
+
+**Page description:** By everything he knows about the guardian of time, she ought to be lecturing him for meddling with the sacred timeline—not pouring him tea and praising his interference.
+
+**Panel 1:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor seated cross-legged in the [Quiet Zen Tea Room], brow furrowing slightly in silent calculation; narrator box reads "By everything he understood, she should have accused him of disrupting the timeline..."  
+**Panel 2:** Stylized translucent golden thought-vignette rising softly beside his profile depicting a luminous river of golden time-threads branching smoothly rather than fracturing; narrator box reads "...instead of praising him."  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor deciding not to overthink it yet, his guarded expression easing back into his trademark casual composure.
+
+# FINAL IMAGE PROMPT — PAGE 479
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 479) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR WITH GOLDEN TIMELINE THOUGHT-VIGNETTE — golden afternoon sunlight inside the Zen room in Panels 1 and 3 paired with a translucent golden timeline-thread visual motif in Panel 2. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Stylized Translucent Golden Timeline Thought Vignette; Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor seated cross-legged in the minimalist timber meditation room, brow furrowing slightly in silent calculation; narrator box reads "By everything he understood, she should have accused him of disrupting the timeline...". Panel 2: Stylized translucent golden thought-vignette depicting a luminous river of golden time-threads branching smoothly through deep space; narrator box reads "...instead of praising him." Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor letting his guarded expression ease back into casual composure. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "479" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 480 — Rare Purity
+
+**Scene:** Quiet Zen Tea Room — Quiet Understanding  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor -> Quiet Zen Tea Room; CHAR-BaldRobedWoman -> Quiet Zen Tea Room  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (light chuckle, lifting teacup); CHAR-BaldRobedWoman -> Base sheet (warm, appreciative smile)  
+**Panels on this page:** 3  
+**Story part:** Part 480  
+**Exact source excerpt:**
+
+> But he still chuckled: "I just did what I wanted to do."
+> "It is this kind of purity that is rare."
+
+**Page description:** Letting out a light, candid chuckle, the man in dark armor replies simply that he just did whatever he felt like doing—drawing a warm, approving smile from the Supreme Sorcerer, who remarks how rare such purity truly is.
+
+**Panel 1:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor chuckling easily as he lifts his [Ceramic Tea Cup & Tray] in the sunlit [Quiet Zen Tea Room]; speech bubble reads "I just did what I wanted to do."  
+**Panel 2:** Close-up on the bald robed woman from CHAR-BaldRobedWoman smiling with genuine, tranquil appreciation, her eyes crinkling warmly in the golden mountain light; speech bubble reads "It is this kind of purity that is rare."  
+**Panel 3:** Peaceful wide closing shot of the sunlit [Quiet Zen Tea Room] as both figures sit calmly across the steaming low dark-wood tea table while golden Himalayan sunbeams drift gently through the open lattice window.
+
+# FINAL IMAGE PROMPT — PAGE 480
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 480) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN SUNLIT ZEN INTERIOR — serene golden Himalayan afternoon sunlight streaming through the shoji lattice windows across all panels. Panel Locations (Locked): Panel 1: Quiet Zen Tea Room; Panel 2: Quiet Zen Tea Room; Panel 3: Quiet Zen Tea Room (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance. Panel 1: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor chuckling easily as he lifts his dark-celadon ceramic teacup in the sunlit Zen meditation room; speech bubble reads "I just did what I wanted to do." Panel 2: Close-up on the bald robed woman from CHAR-BaldRobedWoman smiling with genuine, tranquil appreciation, her eyes crinkling warmly in the golden mountain light; speech bubble reads "It is this kind of purity that is rare." Panel 3: Peaceful wide closing shot of the sunlit minimalist timber meditation chamber as both figures sit calmly across the steaming low dark-wood tea table while golden Himalayan sunbeams drift gently through the open lattice window. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "480" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

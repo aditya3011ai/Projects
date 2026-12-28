@@ -1,0 +1,535 @@
+# PAGE PLAN
+
+- **Selected page count:** 120 pages in Worker 3 (Batch 2/6: Pages 261–280 — `ch 11-20` under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 11-20\ch 11-20.txt` (Pages 261–280).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Golden Palace Throne Room]` — Monumental vaulted hall of polished honey-gold marble and tall fluted pillars rising toward a sunlit clerestory, with a raised stepped dais leading to an ornate high-backed golden throne and long crimson-and-gold ceremonial banners.
+  - `[Grand Arcane Library & Rune Scrolls]` — Towering circular hall of gilded bookshelves and floating luminous amber-gold holographic rune diagrams suspended above a carved marble study table.
+  - `[Palace Training Arena & Armored Warriors]` — Broad sunlit white-and-gold stone sparring courtyard ringed by spectator colonnades where unnamed armored palace guards in polished gold-and-steel breastplates and crimson capes watch in awe.
+  - `[Golden Energy Dungeon Cell]` — Subterranean stone-and-gold chamber divided by a seamless floor-to-ceiling shimmering translucent amber-gold force barrier containing minimal carved stone furnishings.
+  - `[Ornate Golden Mead Goblet]` — Heavy hammered-gold ceremonial drinking chalice with braided relief bands along its rim and stem, filled with frothy amber mead.
+  - `[Prismatic Teleportation Beam]` — Vertical pillar of swirling iridescent rainbow-hued cosmic light inscribed with concentric glowing geometric rings on the ground below.
+
+---
+
+# PAGE 261 — A Solemn Warning
+
+**Scene:** Golden Palace Throne Room — Forbidden Secrets  
+**Characters used:** CHAR-BeardedOlderKing (the bearded older king), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedOlderKing, CHAR-YoungMan -> Golden Palace Throne Room  
+**Active character states:** CHAR-BeardedOlderKing -> Base sheet (grave, warning tone); CHAR-YoungMan -> Base sheet (calmly attentive)  
+**Panels on this page:** 3  
+**Story part:** Part 261  
+**Exact source excerpt:**
+
+> But remember..."
+> His voice was low, "Some secrets are not meant for mortals to touch."
+
+**Page description:** Before dismissing his guest, the bearded older king lowers his voice with grave authority, warning that certain realm secrets are forbidden to mortal hands.
+
+**Panel 1:** Medium close-up of the bearded older king from CHAR-BeardedOlderKing raising one cautionary finger from his gilded armrest inside the `[Golden Palace Throne Room]`, expression turning solemn; speech bubble from CHAR-BeardedOlderKing reads "But remember...".  
+**Panel 2:** Tight dramatic close-up on the bearded older king from CHAR-BeardedOlderKing framed in deeper shadow beneath his brow, speaking in a low, resonant rumble; speech bubble from CHAR-BeardedOlderKing reads "Some secrets are not meant for mortals to touch."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan standing calmly at the foot of the golden dais, absorbing the warning without a flicker of unease; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 261
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedOlderKing
+Create a full-colour 3:4 vertical comic page (Page 261) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MAJESTIC SUNLIT PALACE DAYTIME — warm golden clerestory sunlight paired with solemn shadow framing around the king's brow across all panels. Panel Locations (Locked): Panel 1: Golden Palace Throne Room; Panel 2: Golden Palace Throne Room; Panel 3: Golden Palace Throne Room (zero location bleed). Active Character State Overrides: CHAR-BeardedOlderKing (the bearded older king) and CHAR-YoungMan (the young man) use Base sheet appearances. Panel 1: Medium close-up of the bearded older king from CHAR-BeardedOlderKing raising one cautionary finger from his gilded armrest inside a monumental vaulted hall of polished honey-gold marble and tall fluted pillars, expression turning solemn; speech bubble from CHAR-BeardedOlderKing reads "But remember...". Panel 2: Tight dramatic close-up on the bearded older king from CHAR-BeardedOlderKing framed in deeper shadow beneath his brow, speaking in a low, resonant rumble; speech bubble from CHAR-BeardedOlderKing reads "Some secrets are not meant for mortals to touch." Panel 3: Medium shot of the young man from CHAR-YoungMan standing calmly at the foot of the raised stepped dais, absorbing the warning without a flicker of unease; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "261" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 262 — Seeking Only the Truth
+
+**Scene:** Golden Palace Throne Room — Composed Reply  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Golden Palace Throne Room  
+**Active character states:** CHAR-YoungMan -> Base sheet (faint confident smile)  
+**Panels on this page:** 3  
+**Story part:** Part 262  
+**Exact source excerpt:**
+
+> Xiao Han smiled slightly: "Don't worry, I'm not interested in secrets, I'm only interested in the truth."
+
+**Page description:** Offering an easy, assured half-smile, the young man reassures the king that he has no interest in forbidden secrets—only in uncovering the truth of how the universe works.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan as the corners of his mouth curve into a relaxed, knowing half-smile bathed in warm throne-room light; no dialogue.  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan lifting one hand slightly in an open, reassuring gesture inside the `[Golden Palace Throne Room]`; speech bubble from CHAR-YoungMan reads "Don't worry—I have no interest in secrets."  
+**Panel 3:** Tight eye-level close-up on the young man from CHAR-YoungMan, his dark eyes steady and bright with pure intellectual clarity; speech bubble from CHAR-YoungMan reads "I am only interested in the truth."
+
+# FINAL IMAGE PROMPT — PAGE 262
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 262) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MAJESTIC SUNLIT PALACE DAYTIME — warm golden sunbeams illuminating the young man's calm face against polished marble columns across all panels. Panel Locations (Locked): Panel 1: Golden Palace Throne Room; Panel 2: Golden Palace Throne Room; Panel 3: Golden Palace Throne Room (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the young man from CHAR-YoungMan as the corners of his mouth curve into a relaxed, knowing half-smile bathed in warm throne-room light; no dialogue. Panel 2: Medium shot of the young man from CHAR-YoungMan lifting one hand slightly in an open, reassuring gesture inside a monumental vaulted hall of polished honey-gold marble and tall fluted pillars; speech bubble from CHAR-YoungMan reads "Don't worry—I have no interest in secrets." Panel 3: Tight eye-level close-up on the young man from CHAR-YoungMan, his dark eyes steady and bright with pure intellectual clarity; speech bubble from CHAR-YoungMan reads "I am only interested in the truth." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "262" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 263 — An Interesting Answer
+
+**Scene:** Golden Palace Throne Room — Mutual Respect  
+**Characters used:** CHAR-BeardedOlderKing (the bearded older king), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedOlderKing, CHAR-YoungMan -> Golden Palace Throne Room  
+**Active character states:** CHAR-BeardedOlderKing -> Base sheet (rare subtle approving smile); CHAR-YoungMan -> Base sheet (calmly standing)  
+**Panels on this page:** 3  
+**Story part:** Part 263  
+**Exact source excerpt:**
+
+> The corners of Odin's mouth rose slightly: "Interesting answer."
+
+**Page description:** Amused and quietly impressed by the distinction, the bearded older king allows a rare faint smile to touch his lips, sealing their unspoken understanding.
+
+**Panel 1:** Close-up on the bearded older king from CHAR-BeardedOlderKing as the stern line of his mouth lifts into a subtle, amused half-smile; no dialogue.  
+**Panel 2:** Medium shot of the bearded older king from CHAR-BeardedOlderKing seated gracefully upon the ornate golden throne, nodding once with genuine intrigue; speech bubble from CHAR-BeardedOlderKing reads "An interesting answer."  
+**Panel 3:** Wide concluding shot of the `[Golden Palace Throne Room]` bathed in tranquil golden afternoon sunlight, the young man from CHAR-YoungMan bowing slightly in polite farewell before turning to begin his studies; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 263
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedOlderKing
+Create a full-colour 3:4 vertical comic page (Page 263) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MAJESTIC SUNLIT PALACE DAYTIME — peaceful warm golden shafts of light filling the tall marble hall across all panels. Panel Locations (Locked): Panel 1: Golden Palace Throne Room; Panel 2: Golden Palace Throne Room; Panel 3: Golden Palace Throne Room (zero location bleed). Active Character State Overrides: CHAR-BeardedOlderKing (the bearded older king) and CHAR-YoungMan (the young man) use Base sheet appearances. Panel 1: Close-up on the bearded older king from CHAR-BeardedOlderKing as the stern line of his mouth lifts into a subtle, amused half-smile; no dialogue. Panel 2: Medium shot of the bearded older king from CHAR-BeardedOlderKing seated gracefully upon the ornate high-backed golden throne, nodding once with genuine intrigue; speech bubble from CHAR-BeardedOlderKing reads "An interesting answer." Panel 3: Wide concluding shot of a monumental vaulted hall of polished honey-gold marble and tall fluted pillars bathed in tranquil golden sunlight, the young man from CHAR-YoungMan bowing slightly in polite farewell before turning to begin his studies; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "263" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 264 — Passage of Time in the Golden Realm
+
+**Scene:** Golden Sky-Palace Exterior — Days Turning to Weeks  
+**Characters used:** None  
+**Active location(s):** Environment only -> Golden sky-palace spires, waterfalls, and celestial horizon  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 264  
+**Exact source excerpt:**
+
+> .....
+
+**Page description:** A quiet visual time-lapse sequence over the gleaming golden sky-palace—shifting from sunlit morning to starry twilight to radiant dawn—marking the passage of days as the young man immerses himself in study.
+
+**Panel 1:** Wide panoramic shot of gleaming golden palace spires and terraced white-marble courtyards rising beside cascading waterfalls under a bright azure sky with drifting sunlit clouds; no dialogue.  
+**Panel 2:** Wide twilight shot of the same golden palace spires glowing softly with warm lantern light beneath a deep indigo cosmos streaked with luminous pastel nebulae and stars; no dialogue.  
+**Panel 3:** Serene golden dawn shot across the high palace colonnades as fresh morning sunbeams spill across the ancient bridges and towering spires; narrator box reads "Days slipped quietly into weeks..."
+
+# FINAL IMAGE PROMPT — PAGE 264
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 264) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: TIME-LAPSE TRANSITION — bright clear daylight in Panel 1, starry indigo cosmic twilight with warm golden palace lights in Panel 2, and soft radiant golden dawn in Panel 3. Panel Locations (Locked): Panel 1: Golden Sky-Palace Exterior (Day); Panel 2: Golden Sky-Palace Exterior (Night); Panel 3: Golden Sky-Palace Exterior (Dawn) (zero location bleed). Panel 1: Wide panoramic shot of gleaming golden palace spires and terraced white-marble courtyards rising beside cascading waterfalls under a bright azure sky with drifting sunlit clouds; no dialogue. Panel 2: Wide twilight shot of the same golden palace spires glowing softly with warm lantern light beneath a deep indigo cosmos streaked with luminous pastel nebulae and stars; no dialogue. Panel 3: Serene golden dawn shot across the high palace colonnades as fresh morning sunbeams spill across the ancient bridges and towering spires; narrator box reads "Days slipped quietly into weeks..." Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "264" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 265 — Immersed in Ancient Wisdom
+
+**Scene:** Golden Palace Study Halls — Library, Forge, and Magic Hall  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Grand Arcane Library, Celestial Forge Workshop, and Palace Magic Hall  
+**Active character states:** CHAR-YoungMan -> Base sheet (absorbed, eager concentration)  
+**Panels on this page:** 3  
+**Story part:** Part 265  
+**Exact source excerpt:**
+
+> Xiao Han traveled through Asgard's library, workshop, and even the magic hall, absorbing knowledge eagerly.
+
+**Page description:** A three-part study montage follows the young man moving tirelessly across the golden realm's grand library, forging workshop, and arcane magic hall, soaking up centuries of knowledge.
+
+**Panel 1:** Wide shot inside the `[Grand Arcane Library & Rune Scrolls]` showing the young man from CHAR-YoungMan standing beside a marble table stacked with ancient gilded tomes, scanning glowing amber pages rapidly; narrator box reads "He moved through the grand library...".  
+**Panel 2:** Medium shot inside the warm firelit forge workshop showing the young man from CHAR-YoungMan examining intricate star-metal gear blueprints and crystalline energy conduits with keen focus; narrator box reads "...the master forging workshops...".  
+**Panel 3:** Atmospheric wide shot inside a domed golden magic hall where the young man from CHAR-YoungMan stands amid hovering geometric light-circles and shimmering arcane diagrams, absorbing every detail eagerly; narrator box reads "...and even the high magic hall, absorbing knowledge tirelessly."
+
+# FINAL IMAGE PROMPT — PAGE 265
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 265) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MONTAGE INTERIOR LIGHTING — warm golden sunlit library in Panel 1, molten amber firelit workshop in Panel 2, and luminous gold-and-cyan arcane hall lighting in Panel 3. Panel Locations (Locked): Panel 1: Grand Arcane Library; Panel 2: Celestial Forge Workshop; Panel 3: Palace Magic Hall (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Wide shot inside a towering circular hall of gilded bookshelves and floating luminous amber-gold holographic rune diagrams suspended above a carved marble study table, showing the young man from CHAR-YoungMan scanning ancient gilded tomes rapidly; narrator box reads "He moved through the grand library...". Panel 2: Medium shot inside the warm firelit stone forge workshop showing the young man from CHAR-YoungMan examining intricate star-metal gear blueprints and crystalline energy conduits with keen focus; narrator box reads "...the master forging workshops...". Panel 3: Atmospheric wide shot inside a domed golden magic hall where the young man from CHAR-YoungMan stands amid hovering geometric light-circles and shimmering arcane diagrams, absorbing every detail eagerly; narrator box reads "...and even the high magic hall, absorbing knowledge tirelessly." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "265" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 266 — Runes, Cosmic Tree, and Space Folding
+
+**Scene:** Palace Magic Hall — Decoding Arcane Physics  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Palace Magic Hall  
+**Active character states:** CHAR-YoungMan -> Base sheet (focused, gesturing gracefully with glowing runes)  
+**Panels on this page:** 3  
+**Story part:** Part 266  
+**Exact source excerpt:**
+
+> He analyzed the rune magic, understood the energy flow of the World Tree, and even learned simple space teleportation techniques.
+
+**Page description:** Tracing floating golden runes in the air, the young man decodes the energy currents of the great cosmic tree and successfully opens his first miniature dark-blue spatial teleportation rift.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan raising his right hand inside the magic hall as intricate golden geometric rune circuits rotate in mid-air before his eyes; narrator box reads "He decoded ancient rune magic...".  
+**Panel 2:** Medium-wide shot of the young man from CHAR-YoungMan studying a grand shimmering translucent projection of a luminous branching cosmic tree whose energy roots connect nine glowing celestial spheres; narrator box reads "...mapped the energy currents of the cosmic tree...".  
+**Panel 3:** Dynamic medium shot of the young man from CHAR-YoungMan swirling two fingers to conjure a crisp palm-sized dark-blue spatial vortex edged with golden runes, floating a small carved stone effortlessly from one hand through the rift to the other; narrator box reads "...and even mastered spatial teleportation."
+
+# FINAL IMAGE PROMPT — PAGE 266
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 266) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LUMINOUS ARCANE HALL LIGHTING — warm golden marble hall illuminated by glowing amber runes, starry cosmic-tree projections, and crisp dark-blue portal light across all panels. Panel Locations (Locked): Panel 1: Palace Magic Hall; Panel 2: Palace Magic Hall; Panel 3: Palace Magic Hall (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the young man from CHAR-YoungMan raising his right hand inside the domed golden magic hall as intricate golden geometric rune circuits rotate in mid-air before his eyes; narrator box reads "He decoded ancient rune magic...". Panel 2: Medium-wide shot of the young man from CHAR-YoungMan studying a grand shimmering translucent projection of a luminous branching cosmic tree whose glowing energy currents connect distant celestial spheres; narrator box reads "...mapped the energy currents of the cosmic tree...". Panel 3: Dynamic medium shot of the young man from CHAR-YoungMan swirling two fingers to conjure a crisp palm-sized dark-blue spatial vortex edged with golden runes, shifting a small carved stone effortlessly from one hand through the rift to the other; narrator box reads "...and even mastered spatial teleportation." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "266" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 267 — Eidetic Retention
+
+**Scene:** Grand Arcane Library — Total Recall  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Grand Arcane Library  
+**Active character states:** CHAR-YoungMan -> Base sheet (serene closed-eye recall with subtle golden mental shimmer)  
+**Panels on this page:** 3  
+**Story part:** Part 267  
+**Exact source excerpt:**
+
+> All the knowledge he had read was memorized in his mind so that he could recall it at any time.
+
+**Page description:** Speed-reading through towering stacks of ancient gilded volumes, the young man commits every diagram, formula, and rune permanently to his eidetic memory for instant recall.
+
+**Panel 1:** Medium shot inside the `[Grand Arcane Library & Rune Scrolls]` showing the young man from CHAR-YoungMan flipping swiftly through pages of an open gilded tome while tall stacks of already-read volumes rise beside him; no dialogue.  
+**Panel 2:** Close-up on the calm face of the young man from CHAR-YoungMan closing his eyes briefly as faint translucent golden diagrams, runes, and star-charts orbit softly around his silhouette in stylized mental-palace imagery; narrator box reads "Every volume he read was locked permanently into his mind...".  
+**Panel 3:** Tight close-up on the young man from CHAR-YoungMan opening his clear, confident eyes with a subtle satisfied smile, ready to recall any lesson at will; narrator box reads "...ready to be recalled at a single thought."
+
+# FINAL IMAGE PROMPT — PAGE 267
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 267) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNLIT LIBRARY WITH GOLDEN MENTAL GLOW — soft honey-gold daylight across the gilded bookshelves accented by ethereal translucent golden schematic reflections in Panel 2. Panel Locations (Locked): Panel 1: Grand Arcane Library; Panel 2: Grand Arcane Library; Panel 3: Grand Arcane Library (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium shot inside a towering circular hall of gilded bookshelves and floating luminous amber-gold holographic rune diagrams suspended above a carved marble study table, showing the young man from CHAR-YoungMan flipping swiftly through pages of an open gilded tome while tall stacks of read volumes rise beside him; no dialogue. Panel 2: Close-up on the calm face of the young man from CHAR-YoungMan closing his eyes briefly as faint translucent golden diagrams, runes, and star-charts orbit softly around him in stylized mental-recall imagery; narrator box reads "Every volume he read was locked permanently into his mind...". Panel 3: Tight close-up on the young man from CHAR-YoungMan opening his clear, confident eyes with a subtle satisfied smile; narrator box reads "...ready to be recalled at a single thought." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "267" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 268 — Friendly Sparring Matches
+
+**Scene:** Palace Training Arena — Testing Their Might  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-YoungMan, CHAR-TallBeardedWarrior -> Palace Training Arena  
+**Active character states:** CHAR-YoungMan -> Base sheet (agile combat stance, slight grin); CHAR-TallBeardedWarrior -> Base sheet (excited warrior grin, lightning crackling faintly around his hammer)  
+**Panels on this page:** 3  
+**Story part:** Part 268  
+**Exact source excerpt:**
+
+> At the same time, he also sparred with Thor several times.
+
+**Page description:** Between his studies, the young man steps onto the sunlit palace training arena to trade exhilarating high-impact sparring blows with the tall bearded warrior.
+
+**Panel 1:** Wide establishing shot of the `[Palace Training Arena & Armored Warriors]`, where the young man from CHAR-YoungMan and the tall bearded warrior from CHAR-TallBeardedWarrior face off across the broad sunlit stone courtyard; narrator box reads "Between his studies, he sparred with the thunder warrior several times."  
+**Panel 2:** Dynamic low-angle action shot as the tall bearded warrior from CHAR-TallBeardedWarrior charges forward with a joyful battle grin, swinging his lightning-rimmed warhammer while the young man from CHAR-YoungMan braces cleanly to meet the strike; no dialogue.  
+**Panel 3:** Explosive close-range impact panel showing the young man from CHAR-YoungMan catching the warhammer's sweeping blow cleanly against his crossed forearm, radial dust rings and blue-gold sparks bursting across the flagstones; crisp impact SFX reads "BOOM!".
+
+# FINAL IMAGE PROMPT — PAGE 268
+
+Use - sheet reference CHAR-YoungMan, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 268) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT SUNLIT ARENA DAYTIME — crisp golden midday sunlight across white-and-gold stone flagstones accented by bright electric blue-white sparks in Panels 2–3. Panel Locations (Locked): Panel 1: Palace Training Arena; Panel 2: Palace Training Arena; Panel 3: Palace Training Arena (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Panel 1: Wide establishing shot of a broad sunlit white-and-gold stone sparring courtyard ringed by spectator colonnades where unnamed armored palace guards in polished gold-and-steel breastplates and crimson capes watch, as the young man from CHAR-YoungMan and the tall bearded warrior from CHAR-TallBeardedWarrior face off across the flagstones; narrator box reads "Between his studies, he sparred with the thunder warrior several times." Panel 2: Dynamic low-angle action shot as the tall bearded warrior from CHAR-TallBeardedWarrior charges forward with a joyful battle grin, swinging his lightning-rimmed warhammer while the young man from CHAR-YoungMan braces cleanly to meet the strike; no dialogue. Panel 3: Explosive close-range impact panel showing the young man from CHAR-YoungMan catching the warhammer's sweeping blow cleanly against his forearm, radial dust rings and blue-gold sparks bursting across the flagstones; crisp impact SFX reads "BOOM!". Lettering rules: Include ONLY the exact quoted narrator box and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "268" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 269 — Thunder Meets Heat Vision
+
+**Scene:** Palace Training Arena — Sky-Shaking Clash  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-YoungMan, CHAR-TallBeardedWarrior -> Palace Training Arena  
+**Active character states:** CHAR-YoungMan -> Base sheet with glowing crimson heat-vision beams firing from his eyes; CHAR-TallBeardedWarrior -> Base sheet surrounded by surging blue-white lightning  
+**Panels on this page:** 3  
+**Story part:** Part 269  
+**Exact source excerpt:**
+
+> The battle between the two shook the entire Asgard, and the collision of thunder and heat vision left the Asgardian warriors watching the battle dumbfounded.
+
+**Page description:** Their friendly spar escalates into a realm-shaking spectacle as roaring blue lightning collides head-on with twin crimson beams of heat vision, leaving the watching palace warriors utterly stunned.
+
+**Panel 1:** Sweeping high-angle wide shot of the `[Palace Training Arena & Armored Warriors]` shaking beneath an expanding shockwave dome of blue lightning and scarlet energy that ripples outward toward the golden palace towers; thunderous SFX reads "KRA-KOOM!".  
+**Panel 2:** Dynamic diagonal clash panel showing the tall bearded warrior from CHAR-TallBeardedWarrior unleashing a torrent of blinding blue-white lightning from his raised hammer straight into twin blazing crimson heat-vision beams fired from the eyes of the young man from CHAR-YoungMan, meeting in a dazzling star-burst explosion; narrator box reads "Thunder and searing heat vision collided, shaking the entire golden realm."  
+**Panel 3:** Medium reaction shot along the spectator colonnade of the `[Palace Training Arena & Armored Warriors]`, showing several unnamed armored palace guards in polished gold-and-steel breastplates and crimson capes clutching their spears and staring in slack-jawed awe; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 269
+
+Use - sheet reference CHAR-YoungMan, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 269) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT SUNLIT ARENA DAYTIME WITH BLAZING ENERGY CLASH — bright daylight overwashed by intense electric-blue lightning and vivid crimson beam glare across all panels. Panel Locations (Locked): Panel 1: Palace Training Arena; Panel 2: Palace Training Arena; Panel 3: Palace Training Arena (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with blazing crimson heat-vision beams firing from his eyes in Panel 2; CHAR-TallBeardedWarrior (the tall bearded warrior) uses Base sheet appearance wreathed in surging blue-white lightning. Panel 1: Sweeping high-angle wide shot of a broad sunlit white-and-gold stone sparring courtyard ringed by spectator colonnades shaking beneath an expanding shockwave dome of blue lightning and scarlet energy rippling outward toward the golden palace towers; thunderous SFX reads "KRA-KOOM!". Panel 2: Dynamic diagonal clash panel showing the tall bearded warrior from CHAR-TallBeardedWarrior unleashing a torrent of blinding blue-white lightning from his raised hammer straight into twin blazing crimson heat-vision beams fired from the eyes of the young man from CHAR-YoungMan, meeting in a dazzling star-burst explosion; narrator box reads "Thunder and searing heat vision collided, shaking the entire golden realm." Panel 3: Medium reaction shot along the spectator colonnade showing several unnamed armored palace guards in polished gold-and-steel breastplates and crimson capes clutching their spears and staring in slack-jawed awe; no dialogue. Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "269" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 270 — Royal Magic and Master Praise
+
+**Scene:** Palace Garden Terrace & Celestial Forge — Guided by Masters  
+**Characters used:** CHAR-RegalOlderWoman (the regal older woman), CHAR-YoungMan (the young man), CHAR-GiantBeardedBlacksmith (the giant bearded blacksmith)  
+**Active location(s):** Panel 1–2: Sunlit palace garden terrace; Panel 3: Celestial forge workshop  
+**Active character states:** CHAR-RegalOlderWoman -> Base sheet (graceful, warm mentoring smile); CHAR-YoungMan -> Base sheet (respectful student); CHAR-GiantBeardedBlacksmith -> Base sheet (hearty approving grin)  
+**Panels on this page:** 3  
+**Story part:** Part 270  
+**Exact source excerpt:**
+
+> Frigga would occasionally personally instruct him in the use of magic, and the Dwarf King Aitri praised his forging talent highly.
+
+**Page description:** The regal older queen personally guides the young man in weaving delicate golden illusion magic on a sunlit terrace, while down in the forge the giant blacksmith beams with hearty praise for his forging gift.
+
+**Panel 1:** Graceful medium two-shot on a sunlit marble palace garden terrace where the regal older woman from CHAR-RegalOlderWoman guides the hands of the young man from CHAR-YoungMan as shimmering golden light-petals bloom between their palms; narrator box reads "The queen herself occasionally instructed him in the finer arts of magic...".  
+**Panel 2:** Close-up on the regal older woman from CHAR-RegalOlderWoman smiling warmly with gentle approval as the young man from CHAR-YoungMan mirrors her delicate arcane hand-weave effortlessly; no dialogue.  
+**Panel 3:** Warm firelit medium shot back in the celestial forge workshop showing the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith holding up a gleaming finished star-metal piece and laughing with hearty admiration beside the young man from CHAR-YoungMan; narrator box reads "...while the master blacksmith praised his forging talent to the skies."
+
+# FINAL IMAGE PROMPT — PAGE 270
+
+Use - sheet reference CHAR-YoungMan, CHAR-RegalOlderWoman, CHAR-GiantBeardedBlacksmith
+Create a full-colour 3:4 vertical comic page (Page 270) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM GOLDEN PALACE DAYTIME TO FIRELIT FORGE — soft sunlit garden terrace lighting with golden magic shimmer in Panels 1–2, transitioning cleanly to warm amber forge firelight in Panel 3. Panel Locations (Locked): Panel 1: Sunlit Palace Garden Terrace; Panel 2: Sunlit Palace Garden Terrace; Panel 3: Celestial Forge Workshop (zero location bleed). Active Character State Overrides: CHAR-RegalOlderWoman (the regal older woman), CHAR-YoungMan (the young man), and CHAR-GiantBeardedBlacksmith (the giant bearded blacksmith) use Base sheet appearances. Panel 1: Graceful medium two-shot on a sunlit marble palace garden terrace where the regal older woman from CHAR-RegalOlderWoman guides the hands of the young man from CHAR-YoungMan as shimmering golden light-petals bloom between their palms; narrator box reads "The queen herself occasionally instructed him in the finer arts of magic...". Panel 2: Close-up on the regal older woman from CHAR-RegalOlderWoman smiling warmly with gentle approval as the young man from CHAR-YoungMan mirrors her delicate arcane hand-weave effortlessly; no dialogue. Panel 3: Warm firelit medium shot inside the stone celestial forge workshop showing the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith holding up a gleaming finished star-metal piece and laughing with hearty admiration beside the young man from CHAR-YoungMan; narrator box reads "...while the master blacksmith praised his forging talent to the skies." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "270" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 271 — Unfinished Conspiracy in the Dungeon
+
+**Scene:** Subterranean Palace Dungeon — The Imprisoned Trickster  
+**Characters used:** CHAR-DarkHairedManInGreen (the dark-haired man in green), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-DarkHairedManInGreen -> Inside the Golden Energy Dungeon Cell; CHAR-YoungMan -> Outside the cell corridor  
+**Active character states:** CHAR-DarkHairedManInGreen -> Base sheet (unarmored dark-green tunic, composed sinister half-smile); CHAR-YoungMan -> Base sheet (observant, wary gaze)  
+**Panels on this page:** 3  
+**Story part:** Part 271  
+**Exact source excerpt:**
+
+> Loki was imprisoned in the dungeon, but Xiao Han could feel that his conspiracy was not over.
+
+**Page description:** Down in the subterranean golden-barred dungeons, the dark-haired man in green sits calmly behind a shimmering force barrier—yet the young man senses his scheming is far from finished.
+
+**Panel 1:** Wide atmospheric shot along the quiet subterranean dungeon corridor as the young man from CHAR-YoungMan pauses outside the `[Golden Energy Dungeon Cell]` where the dark-haired man in green from CHAR-DarkHairedManInGreen sits casually on a carved stone bench; narrator box reads "The trickster remained locked deep within the palace dungeon...".  
+**Panel 2:** Close-up through the shimmering translucent amber-gold force barrier on the dark-haired man in green from CHAR-DarkHairedManInGreen glancing sideways with a cool, calculating half-smile; no dialogue.  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan looking away down the dim stone corridor, eyes narrowed slightly with quiet intuition; narrator box reads "...yet he could sense that the schemer's plot was far from over."
+
+# FINAL IMAGE PROMPT — PAGE 271
+
+Use - sheet reference CHAR-YoungMan, CHAR-DarkHairedManInGreen
+Create a full-colour 3:4 vertical comic page (Page 271) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DIM SUBTERRANEAN DUNGEON WITH AMBER FORCE-BARRIER GLOW — cool shadowy stone corridors contrasted by warm shimmering golden-amber light radiating from the cell barrier across all panels. Panel Locations (Locked): Panel 1: Subterranean Palace Dungeon; Panel 2: Subterranean Palace Dungeon; Panel 3: Subterranean Palace Dungeon (zero location bleed). Active Character State Overrides: CHAR-DarkHairedManInGreen (the dark-haired man in green) wears a simpler unarmored dark-green tunic inside the cell while keeping his exact face and hair; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Wide atmospheric shot along the quiet subterranean dungeon corridor as the young man from CHAR-YoungMan pauses outside a subterranean stone-and-gold chamber divided by a seamless floor-to-ceiling shimmering translucent amber-gold force barrier containing minimal carved stone furnishings, where the dark-haired man in green from CHAR-DarkHairedManInGreen sits casually on a stone bench; narrator box reads "The trickster remained locked deep within the palace dungeon...". Panel 2: Close-up through the shimmering translucent amber-gold force barrier on the dark-haired man in green from CHAR-DarkHairedManInGreen glancing sideways with a cool, calculating half-smile; no dialogue. Panel 3: Close-up on the young man from CHAR-YoungMan looking away down the dim stone corridor, eyes narrowed slightly with quiet intuition; narrator box reads "...yet he could sense that the schemer's plot was far from over." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "271" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 272 — Early Morning Breaking
+
+**Scene:** Golden Sky-Palace — Dawn Over the Horizon  
+**Characters used:** None  
+**Active location(s):** Environment only -> Highest golden spires and mist-veiled bridges of the sky-palace at dawn  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 272  
+**Exact source excerpt:**
+
+> early morning
+
+**Page description:** A quiet, luminous dawn breaks over the golden sky-palace, bathing the towering spires, crystalline waterfalls, and empty morning balustrades in pale rose-and-gold light.
+
+**Panel 1:** Extreme wide establishing shot of the golden sky-palace spires emerging from cool pastel morning mist as the first pale rose-gold rays crest the starry cosmic horizon; styled time label reads "EARLY MORNING".  
+**Panel 2:** Medium-wide scenic shot of shimmering morning mist rising off the crystal waterfalls and gilded arches below the highest palace tower; no dialogue.  
+**Panel 3:** Quiet atmospheric detail shot of an empty white-and-gold carved balcony balustrade at the palace's highest peak catching the warm early sunrise; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 272
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 272) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SERENE EARLY MORNING DAWN — cool pale lavender-blue sky warming into soft rose-gold and honey sunrise highlights across all panels. Panel Locations (Locked): Panel 1: Golden Sky-Palace Horizon (Dawn); Panel 2: Palace Waterfalls and Bridges (Dawn); Panel 3: Highest Palace Balcony Balustrade (Dawn) (zero location bleed). Panel 1: Extreme wide establishing shot of the golden sky-palace spires emerging from cool pastel morning mist as the first pale rose-gold rays crest the starry cosmic horizon; styled time label reads "EARLY MORNING". Panel 2: Medium-wide scenic shot of shimmering morning mist rising off the crystal waterfalls and gilded arches below the highest palace tower; no dialogue. Panel 3: Quiet atmospheric detail shot of an empty white-and-gold carved balcony balustrade at the palace's highest peak catching the warm early sunrise; no dialogue. Lettering rules: Include ONLY the exact quoted time label above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "272" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 273 — Overlooking the Distant Realms
+
+**Scene:** Highest Palace Balcony — Solitary Vista  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Highest balcony of the golden sky-palace  
+**Active character states:** CHAR-YoungMan -> Base sheet (reflective, tranquil, morning breeze in his hair)  
+**Panels on this page:** 3  
+**Story part:** Part 273  
+**Exact source excerpt:**
+
+> Xiao Han stood at the highest point of the Immortal Palace, overlooking the Nine Realms.
+
+**Page description:** Standing alone at the highest overlook of the golden sky-palace, the young man gazes peacefully across the glittering spires and the vast cosmic sea where distant realms shimmer in the morning light.
+
+**Panel 1:** Sweeping wide rear shot of the young man from CHAR-YoungMan standing at the stone balustrade of the palace's highest balcony, overlooking the glittering golden city below and the vast starry expanse beyond; no dialogue.  
+**Panel 2:** Medium side-profile shot of the young man from CHAR-YoungMan resting his hands lightly on the sunlit marble railing as a gentle dawn breeze ruffles his dark hair; no dialogue.  
+**Panel 3:** Close-up on the calm eyes of the young man from CHAR-YoungMan reflecting the distant sunlit nebulae and shimmering celestial realms across the sky; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 273
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 273) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SERENE EARLY MORNING DAWN — soft golden sunrise rim light and cool pastel cosmic horizon glow across all panels. Panel Locations (Locked): Panel 1: Highest Palace Balcony; Panel 2: Highest Palace Balcony; Panel 3: Highest Palace Balcony (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Sweeping wide rear shot of the young man from CHAR-YoungMan standing at the stone balustrade of the golden sky-palace's highest balcony, overlooking the glittering golden city below and the vast starry cosmic expanse beyond; no dialogue. Panel 2: Medium side-profile shot of the young man from CHAR-YoungMan resting his hands lightly on the sunlit marble railing as a gentle dawn breeze ruffles his dark hair; no dialogue. Panel 3: Close-up on the calm eyes of the young man from CHAR-YoungMan reflecting the distant sunlit nebulae and shimmering celestial realms across the sky; no dialogue. Lettering rules: Zero dialogue, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "273" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 274 — Learned Enough
+
+**Scene:** Highest Palace Balcony — Quiet Decision  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Highest balcony of the golden sky-palace  
+**Active character states:** CHAR-YoungMan -> Base sheet (quietly resolved, faint smile)  
+**Panels on this page:** 3  
+**Story part:** Part 274  
+**Exact source excerpt:**
+
+> "I've learned enough," he muttered to himself.
+
+**Page description:** Taking in the tranquil dawn one last time, the young man softly murmurs to himself that he has absorbed everything he came here to learn.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan gazing outward over the sunlit golden spires, breathing in the crisp morning air; no dialogue.  
+**Panel 2:** Tight close-up on the young man from CHAR-YoungMan as a soft, satisfied half-smile crosses his face; quiet speech bubble from CHAR-YoungMan reads "I've learned enough."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan turning smoothly away from the marble balustrade, ready to depart; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 274
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 274) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SERENE EARLY MORNING DAWN — warm golden morning sunlight illuminating the balcony and the young man's calm face across all panels. Panel Locations (Locked): Panel 1: Highest Palace Balcony; Panel 2: Highest Palace Balcony; Panel 3: Highest Palace Balcony (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium close-up of the young man from CHAR-YoungMan gazing outward over the sunlit golden spires, breathing in the crisp morning air; no dialogue. Panel 2: Tight close-up on the young man from CHAR-YoungMan as a soft, satisfied half-smile crosses his face; quiet speech bubble from CHAR-YoungMan reads "I've learned enough." Panel 3: Medium shot of the young man from CHAR-YoungMan turning smoothly away from the marble balustrade, ready to depart; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "274" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 275 — A Farewell Cup of Mead
+
+**Scene:** Highest Palace Balcony — Time to Return  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-YoungMan, CHAR-TallBeardedWarrior -> Highest balcony of the golden sky-palace  
+**Active character states:** CHAR-YoungMan -> Base sheet (calm); CHAR-TallBeardedWarrior -> Base sheet (friendly, carrying two golden goblets)  
+**Panels on this page:** 3  
+**Story part:** Part 275  
+**Exact source excerpt:**
+
+> "It's time to go back to Earth."
+> Thor walked up to him and handed him a glass of mead: "Are you leaving?"
+
+**Page description:** As the young man resolves to return to Earth, the tall bearded warrior strolls onto the sunlit balcony and offers him a gleaming golden goblet of mead, asking if he is leaving.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan glancing toward the distant starry horizon with quiet determination; speech bubble from CHAR-YoungMan reads "It's time to go back to Earth."  
+**Panel 2:** Medium wide shot of the tall bearded warrior from CHAR-TallBeardedWarrior striding warmly across the sunlit marble terrace toward the young man from CHAR-YoungMan, holding two `[Ornate Golden Mead Goblet]`s filled with frothy amber mead; no dialogue.  
+**Panel 3:** Two-shot medium close-up as the tall bearded warrior from CHAR-TallBeardedWarrior extends one `[Ornate Golden Mead Goblet]` toward the young man from CHAR-YoungMan with a warm, slightly wistful expression; speech bubble from CHAR-TallBeardedWarrior reads "Are you leaving?"
+
+# FINAL IMAGE PROMPT — PAGE 275
+
+Use - sheet reference CHAR-YoungMan, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 275) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SERENE EARLY MORNING DAWN — bright warm sunrise light reflecting off golden armor, marble columns, and hammered-gold goblets across all panels. Panel Locations (Locked): Panel 1: Highest Palace Balcony; Panel 2: Highest Palace Balcony; Panel 3: Highest Palace Balcony (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Panel 1: Medium close-up of the young man from CHAR-YoungMan glancing toward the distant starry horizon with quiet determination; speech bubble from CHAR-YoungMan reads "It's time to go back to Earth." Panel 2: Medium wide shot of the tall bearded warrior from CHAR-TallBeardedWarrior striding warmly across the sunlit marble terrace toward the young man from CHAR-YoungMan, holding two heavy hammered-gold ceremonial drinking chalices with braided relief bands along their rims and stems, filled with frothy amber mead; no dialogue. Panel 3: Two-shot medium close-up as the tall bearded warrior from CHAR-TallBeardedWarrior extends one heavy hammered-gold ceremonial drinking chalice with braided relief bands filled with frothy amber mead toward the young man from CHAR-YoungMan with a warm, slightly wistful expression; speech bubble from CHAR-TallBeardedWarrior reads "Are you leaving?" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "275" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 276 — One Last Toast
+
+**Scene:** Highest Palace Balcony — Drinking the Mead  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-YoungMan, CHAR-TallBeardedWarrior -> Highest balcony of the golden sky-palace  
+**Active character states:** CHAR-YoungMan -> Base sheet (relaxed, appreciative); CHAR-TallBeardedWarrior -> Base sheet (nodding warmly)  
+**Panels on this page:** 3  
+**Story part:** Part 276  
+**Exact source excerpt:**
+
+> Xiao Han took the wine glass and drank it all: "Well, there are still things to deal with on Earth."
+
+**Page description:** Accepting the golden goblet gracefully, the young man drains the amber mead in one smooth draught and explains that unfinished business still awaits him back on Earth.
+
+**Panel 1:** Close-up on the hands of the young man from CHAR-YoungMan accepting the `[Ornate Golden Mead Goblet]` from the tall bearded warrior from CHAR-TallBeardedWarrior against the sunlit sky; no dialogue.  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan tilting his head back to drink the amber mead cleanly in one smooth motion, sunrise glinting off the hammered gold; no dialogue.  
+**Panel 3:** Medium two-shot as the young man from CHAR-YoungMan lowers the empty `[Ornate Golden Mead Goblet]` with a relaxed nod toward the tall bearded warrior from CHAR-TallBeardedWarrior; speech bubble from CHAR-YoungMan reads "Yes. There are still things to handle back on Earth."
+
+# FINAL IMAGE PROMPT — PAGE 276
+
+Use - sheet reference CHAR-YoungMan, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 276) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SERENE EARLY MORNING DAWN — warm golden sunlight illuminating both friends on the high palace terrace across all panels. Panel Locations (Locked): Panel 1: Highest Palace Balcony; Panel 2: Highest Palace Balcony; Panel 3: Highest Palace Balcony (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Panel 1: Close-up on the hands of the young man from CHAR-YoungMan accepting a heavy hammered-gold ceremonial drinking chalice with braided relief bands along its rim and stem, filled with frothy amber mead, from the tall bearded warrior from CHAR-TallBeardedWarrior against the sunlit sky; no dialogue. Panel 2: Medium close-up of the young man from CHAR-YoungMan tilting his head back to drink the amber mead cleanly in one smooth motion, sunrise glinting off the hammered gold; no dialogue. Panel 3: Medium two-shot as the young man from CHAR-YoungMan lowers the empty heavy hammered-gold ceremonial drinking chalice with a relaxed nod toward the tall bearded warrior from CHAR-TallBeardedWarrior; speech bubble from CHAR-YoungMan reads "Yes. There are still things to handle back on Earth." Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "276" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 277 — Bring Good Earth Wine Next Time
+
+**Scene:** Highest Palace Balcony — Hearty Request  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-YoungMan -> Highest balcony of the golden sky-palace  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (boisterous warm grin); CHAR-YoungMan -> Base sheet (amused)  
+**Panels on this page:** 3  
+**Story part:** Part 277  
+**Exact source excerpt:**
+
+> Thor grinned and said, "Next time you come, remember to bring some of the good wine from the atrium."
+
+**Page description:** Breaking into a broad, boisterous grin, the tall bearded warrior claps a friendly hand toward the young man and reminds him to bring fine mortal wine on his next visit.
+
+**Panel 1:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior breaking into a wide, jovial grin, raising his own `[Ornate Golden Mead Goblet]` in salute; no dialogue.  
+**Panel 2:** Medium two-shot on the sunlit palace balcony as the tall bearded warrior from CHAR-TallBeardedWarrior leans in warmly toward the young man from CHAR-YoungMan with hearty camaraderie; speech bubble from CHAR-TallBeardedWarrior reads "Next time you visit, remember to bring some fine wine from Earth!"  
+**Panel 3:** Medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior chuckling happily as the morning breeze lifts his crimson cape against the bright golden skyline; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 277
+
+Use - sheet reference CHAR-YoungMan, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 277) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SERENE EARLY MORNING DAWN — bright warm morning sunshine casting cheerful golden highlights across both characters on the balcony. Panel Locations (Locked): Panel 1: Highest Palace Balcony; Panel 2: Highest Palace Balcony; Panel 3: Highest Palace Balcony (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) and CHAR-YoungMan (the young man) use Base sheet appearances. Panel 1: Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior breaking into a wide, jovial grin, raising his heavy hammered-gold ceremonial drinking chalice with braided relief bands along its rim and stem in salute; no dialogue. Panel 2: Medium two-shot on the sunlit palace balcony as the tall bearded warrior from CHAR-TallBeardedWarrior leans in warmly toward the young man from CHAR-YoungMan with hearty camaraderie; speech bubble from CHAR-TallBeardedWarrior reads "Next time you visit, remember to bring some fine wine from Earth!" Panel 3: Medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior chuckling happily as the morning breeze lifts his crimson cape against the bright golden skyline; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "277" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 278 — A Promise Between Friends
+
+**Scene:** Highest Palace Balcony — Warm Farewell  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-YoungMan, CHAR-TallBeardedWarrior -> Highest balcony of the golden sky-palace  
+**Active character states:** CHAR-YoungMan -> Base sheet (genuine warm smile); CHAR-TallBeardedWarrior -> Base sheet (friendly parting wave)  
+**Panels on this page:** 3  
+**Story part:** Part 278  
+**Exact source excerpt:**
+
+> Xiao Han also smiled: "Of course."
+
+**Page description:** Answering with a genuine smile, the young man promises to bring the finest Earth vintage next time before stepping back into the open terrace center to depart.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan smiling warmly with genuine camaraderie, morning sunlight catching his face; speech bubble from CHAR-YoungMan reads "Of course."  
+**Panel 2:** Medium two-shot of the young man from CHAR-YoungMan and the tall bearded warrior from CHAR-TallBeardedWarrior sharing a brief, firm forearm clasp of friendship on the golden terrace; no dialogue.  
+**Panel 3:** Wide shot as the young man from CHAR-YoungMan steps back to the open circular stonework in the center of the terrace while the tall bearded warrior from CHAR-TallBeardedWarrior watches from the balustrade; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 278
+
+Use - sheet reference CHAR-YoungMan, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 278) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SERENE EARLY MORNING DAWN — warm golden sunrise glow illuminating the marble terrace and distant golden towers across all panels. Panel Locations (Locked): Panel 1: Highest Palace Balcony; Panel 2: Highest Palace Balcony; Panel 3: Highest Palace Balcony (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Panel 1: Close-up on the young man from CHAR-YoungMan smiling warmly with genuine camaraderie, morning sunlight catching his face; speech bubble from CHAR-YoungMan reads "Of course." Panel 2: Medium two-shot of the young man from CHAR-YoungMan and the tall bearded warrior from CHAR-TallBeardedWarrior sharing a brief, firm forearm clasp of friendship on the golden terrace; no dialogue. Panel 3: Wide shot as the young man from CHAR-YoungMan steps back to the open circular stonework in the center of the terrace while the tall bearded warrior from CHAR-TallBeardedWarrior watches from the balustrade; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "278" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 279 — Departing in Prismatic Light
+
+**Scene:** Highest Palace Balcony — Prismatic Bridge Activated  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-YoungMan, CHAR-TallBeardedWarrior -> Highest balcony of the golden sky-palace  
+**Active character states:** CHAR-YoungMan -> Base sheet (engulfed in shimmering rainbow-hued light); CHAR-TallBeardedWarrior -> Base sheet (shielding eyes slightly in farewell)  
+**Panels on this page:** 3  
+**Story part:** Part 279  
+**Exact source excerpt:**
+
+> The light of the Rainbow Bridge lit up again, and Xiao Han's figure disappeared in the beam of light.
+
+**Page description:** A dazzling pillar of iridescent prismatic light erupts from the heavens around the young man, whisking his silhouette away across the cosmos in a flash of rainbow radiance.
+
+**Panel 1:** Dramatic wide vertical shot as the `[Prismatic Teleportation Beam]` descends straight down onto the marble terrace, enveloping the young man from CHAR-YoungMan in swirling bands of rainbow-hued cosmic light; radiant SFX reads "VROOOM!".  
+**Panel 2:** Medium close-up inside the blazing `[Prismatic Teleportation Beam]` as the calm figure of the young man from CHAR-YoungMan dissolves smoothly into streaking ribbons of iridescent starlight; no dialogue.  
+**Panel 3:** Wide quiet aftermath shot showing the `[Prismatic Teleportation Beam]` snapping shut, leaving only faint glowing geometric scorch-rings on the empty terrace as the tall bearded warrior from CHAR-TallBeardedWarrior lowers his hand; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 279
+
+Use - sheet reference CHAR-YoungMan, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 279) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MORNING DAWN FLASHED WITH IRIDESCENT PRISMATIC LIGHT — brilliant rainbow cosmic light illuminating Panels 1–2 before returning to tranquil golden dawn light in Panel 3. Panel Locations (Locked): Panel 1: Highest Palace Balcony; Panel 2: Highest Palace Balcony; Panel 3: Highest Palace Balcony (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Panel 1: Dramatic wide vertical shot as a vertical pillar of swirling iridescent rainbow-hued cosmic light inscribed with concentric glowing geometric rings on the ground below descends straight down onto the marble terrace, enveloping the young man from CHAR-YoungMan; radiant SFX reads "VROOOM!". Panel 2: Medium close-up inside the blazing iridescent rainbow-hued cosmic light pillar as the calm figure of the young man from CHAR-YoungMan dissolves smoothly into streaking ribbons of starlight; no dialogue. Panel 3: Wide quiet aftermath shot showing the cosmic light pillar snapping shut, leaving only faint glowing geometric rings on the empty terrace as the tall bearded warrior from CHAR-TallBeardedWarrior lowers his hand; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "279" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 280 — Back on New York Streets
+
+**Scene:** New York City Street — Instant Arrival  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Busy overcast New York City sidewalk  
+**Active character states:** CHAR-YoungMan -> Base sheet (calm, blinking open his eyes on Earth)  
+**Panels on this page:** 3  
+**Story part:** Part 280  
+**Exact source excerpt:**
+
+> When he opened his eyes again, he was already standing on the streets of New York.
+
+**Page description:** As the last rainbow shimmer fades, the young man opens his eyes to find himself standing cleanly on a bustling New York City avenue surrounded by towering modern skyscrapers and yellow cabs.
+
+**Panel 1:** Close-up on the face of the young man from CHAR-YoungMan slowly opening his eyes as the last faint iridescent sparkle vanishes from the air around him; no dialogue.  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan standing calmly on a concrete Manhattan sidewalk beside a streetlamp and passing yellow cabs, adjusting effortlessly to Earth's gravity and noise; no dialogue.  
+**Panel 3:** Wide establishing shot pulling back along the crowded New York avenue lined with steel-and-glass skyscrapers, steam rising from a street grate as the young man from CHAR-YoungMan looks around calmly; styled location label reads "NEW YORK CITY".
+
+# FINAL IMAGE PROMPT — PAGE 280
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 280) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST NEW YORK DAYTIME — cool diffused grey-blue urban daylight reflecting off wet asphalt, glass storefronts, and yellow cabs across all panels. Panel Locations (Locked): Panel 1: New York City Street; Panel 2: New York City Street; Panel 3: New York City Street (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the face of the young man from CHAR-YoungMan slowly opening his eyes as the last faint iridescent sparkle vanishes from the air around him; no dialogue. Panel 2: Medium shot of the young man from CHAR-YoungMan standing calmly on a concrete Manhattan sidewalk beside a streetlamp and passing yellow cabs, adjusting effortlessly to the city; no dialogue. Panel 3: Wide establishing shot pulling back along the crowded New York avenue lined with steel-and-glass skyscrapers, steam rising from a street grate as the young man from CHAR-YoungMan looks around calmly; styled location label reads "NEW YORK CITY". Lettering rules: Include ONLY the exact quoted location label above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "280" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

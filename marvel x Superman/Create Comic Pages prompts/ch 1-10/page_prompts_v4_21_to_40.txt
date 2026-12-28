@@ -1,0 +1,537 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 2/49: Pages 21–40 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 21–40 covering the serum countdown, violent neck injection, cellular mutation agony, and fading consciousness).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Cylindrical Experimental Chamber]` — Tall vertical cylindrical glass-and-brushed-steel containment pod (~2.5 m tall, ~1.1 m diameter), heavy dark-grey steel base and cap rings with hydraulic pistons, thick curved transparent glass front wall, subtle vertical seam struts, faint bluish interior edge-glow beneath harsh overhead white floodlight.
+  - `[Alloy Limb Restraints]` — Wide, heavy matte-gunmetal alloy cuff brackets bolted to the chamber interior wall around both wrists, upper arms, waist, and ankles, featuring thin glowing pale-cyan lock seam strips.
+  - `[Heavy Metal Collar]` — Thick dark-slate steel containment collar locked snugly around the test subject's neck with riveted side clasps and a single small circular flashing crimson LED indicator light on the front center.
+  - `[Lab Subject Garment]` — Plain pale-grey sleeveless cotton-blend pullover tunic and matching knee-length trousers, clean and unbranded, with simple flat seams.
+  - `[White Protective-Suit Technicians]` — Unnamed laboratory personnel wearing full-body sealed matte-white biohazard protective suits with pale-blue nitrile gloves, translucent anti-fog visor helmets hiding their faces, dark grey boots, and a small stylized crimson geometric crest patch on the upper left chest.
+  - `[Lab Operating Console]` — Wide angled brushed-steel and dark-slate control desk with twin glowing pale-cyan glass status monitors, mechanical toggle banks, and a mounted tabletop microphone intercom unit.
+  - `[Overhead Robotic Injector Arm]` — Articulated matte-silver surgical robotic arm descending from the upper steel cap ring of the containment pod, tipped with a gleaming steel syringe cylinder holding glowing pale-blue translucent serum and a slender metallic needle.
+
+---
+
+# PAGE 21 — Cold Expectation
+
+**Scene:** Alpha Station Lab — The Female Researcher's Cold Remark  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Alpha Station Main Lab — `[Lab Operating Console]` / Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, tense and listening intently  
+**Panels on this page:** 3  
+**Story part:** Part 21  
+**Exact source excerpt:**
+
+> "Hopefully, this will survive the first phase," the female researcher replied coldly.
+
+**Page description:** A female technician in a sealed white biohazard suit checks the digital console readouts and makes a chillingly detached remark about whether the new subject will survive stage one.
+
+**Panel 1:** Medium close-up at the `[Lab Operating Console]` of a female `[White Protective-Suit Technician]` (slender build, sealed matte-white biohazard suit, pale-blue nitrile gloves, translucent anti-fog visor helmet, small crimson geometric crest patch on left chest) tapping a cyan glass screen with clinical indifference; speech bubble reads "Hopefully, this one survives the first phase."  
+**Panel 2:** Over-the-shoulder shot past the female technician's white-suited shoulder looking toward the `[Cylindrical Experimental Chamber]` where the young man from CHAR-YoungMan stands restrained behind curved glass, glaring outward.  
+**Panel 3:** Close-up on the face of the young man from CHAR-YoungMan inside the pod, his brow furrowing in sudden alarmed comprehension as the intercom words echo inside the chamber.
+
+# FINAL IMAGE PROMPT — PAGE 21
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 21) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — sterile cool-white overhead fluorescent illumination with pale-cyan monitor reflections across all panels. Panel Locations (Locked): Panel 1: Alpha Station Lab Operating Console; Panel 2: Alpha Station Main Lab Facing Containment Pod; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a plain pale-grey sleeveless cotton-blend pullover tunic and matching knee-length trousers, wide matte-gunmetal alloy cuff brackets with pale-cyan lock strips, and a thick dark-slate steel neck collar with a small flashing crimson LED (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Unsheeted Cast & Objects: Female technician in a full-body sealed matte-white biohazard protective suit, pale-blue nitrile gloves, translucent anti-fog visor helmet hiding her face, and small crimson geometric crest patch on upper left chest; angled brushed-steel operating console with twin pale-cyan monitors; tall cylindrical glass-and-brushed-steel containment pod with dark-grey steel base and cap rings. Panel 1: Medium close-up of the female white-suited technician tapping the cyan console monitor coldly; speech bubble reads "Hopefully, this one survives the first phase." Panel 2: Over-the-shoulder shot past the technician toward the cylindrical glass pod where the young man from CHAR-YoungMan stands restrained and staring out. Panel 3: Close-up on the alarmed, focused face of the young man from CHAR-YoungMan inside the glass pod as he registers the threat. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "21" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 22 — Two Days of Cleanup
+
+**Scene:** Alpha Station Lab — Casual Memory of Last Month's Failure  
+**Characters used:** None (unsheeted white-suited technicians only)  
+**Active location(s):** Alpha Station Main Lab — `[Lab Operating Console]` and stained empty pods in background  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 22  
+**Exact source excerpt:**
+
+> "When that test subject exploded last month, the cleanup took us two full days."
+
+**Page description:** The female researcher casually complains about the two-day cleanup required after the previous month's test subject ruptured, emphasizing the laboratory's utter disregard for human life.
+
+**Panel 1:** Medium two-shot of the female and male `[White Protective-Suit Technicians]` standing beside the `[Lab Operating Console]` as the female technician shrugs dismissively while adjusting a toggle switch; speech bubble reads "When that test subject ruptured last month, the cleanup took us two full days."  
+**Panel 2:** Stylized muted-slate flashback panel showing two `[White Protective-Suit Technicians]` hosing down the dark soot-stained interior of an open empty `[Cylindrical Experimental Chamber]` amid rising steam clouds (clean PG-13 visual metaphor, no graphic gore).  
+**Panel 3:** Close-up on the female technician's blank, reflective translucent helmet visor mirroring the glowing blue console readouts and the silhouette of the active containment pod.
+
+# FINAL IMAGE PROMPT — PAGE 22
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 22) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — sterile cool-white ceiling light in Panels 1 and 3, desaturated cool-slate lighting for the brief flashback in Panel 2. Panel Locations (Locked): Panel 1: Alpha Station Lab Operating Console; Panel 2: Flashback Inside Empty Stained Pod; Panel 3: Alpha Station Lab Operating Console (zero location bleed). Recurring Locked Unsheeted Cast & Objects: Technicians in full-body sealed matte-white biohazard protective suits, pale-blue nitrile gloves, translucent anti-fog visor helmets, dark grey boots, and small crimson geometric crest patch on upper left chest; angled brushed-steel operating console with pale-cyan monitors; tall cylindrical glass-and-steel containment pod. Panel 1: Medium two-shot of the white-suited technicians at the console as the female technician shrugs coldly; speech bubble reads "When that test subject ruptured last month, the cleanup took us two full days." Panel 2: Muted-slate flashback panel showing two white-suited technicians spraying steam hoses inside an empty soot-stained cylindrical steel pod (clean PG-13, no graphic gore). Panel 3: Tight close-up on the female technician's reflective visor mirroring glowing blue data screens and the silhouette of the containment pod. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "22" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 23 — Throat Tightened
+
+**Scene:** Alpha Station Lab — Silent Dread Inside the Pod  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, cold dread  
+**Panels on this page:** 3  
+**Story part:** Part 23  
+**Exact source excerpt:**
+
+> Xiao Han's throat tightened.
+
+**Page description:** The chilling realization hits the young man all at once, making his throat constrict against the heavy steel collar as cold fear grips him.
+
+**Panel 1:** Tight close-up on the neck and jaw of the young man from CHAR-YoungMan swallowing hard against the `[Heavy Metal Collar]` (dark-slate steel with riveted side clasps and flashing crimson LED), tendon strained beneath his skin.  
+**Panel 2:** Medium close-up inside the `[Cylindrical Experimental Chamber]` showing the young man from CHAR-YoungMan frozen rigid in his `[Alloy Limb Restraints]`, chest heaving slightly beneath the harsh overhead white beam.  
+**Panel 3:** Extreme close-up of his wide, dark eyes reflecting the faint blue edge-glow of the pod glass as dread sharpens into survival focus; narrator box reads "His throat tightened."
+
+# FINAL IMAGE PROMPT — PAGE 23
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 23) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — stark sterile white overhead pod floodlight casting crisp downward shadows with cool bluish glass edge-glow across all panels. Panel Locations (Locked): Panel 1: Inside Cylindrical Experimental Chamber; Panel 2: Inside Cylindrical Experimental Chamber; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a plain pale-grey sleeveless cotton-blend pullover tunic and knee-length trousers, heavy matte-gunmetal alloy cuff brackets with pale-cyan lock strips, and a thick dark-slate steel neck collar with a small flashing crimson LED (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Tall cylindrical glass-and-brushed-steel containment pod with heavy dark-grey steel rings. Panel 1: Tight close-up on the neck and jaw of the young man from CHAR-YoungMan swallowing hard against the dark-slate steel collar as its crimson LED glows. Panel 2: Medium close-up of him rigid inside the restrained containment pod beneath the harsh white floodlight. Panel 3: Extreme close-up of his wide, focused eyes reflecting cool blue pod light; narrator box reads "His throat tightened." Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "23" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 24 — Fluent Understanding
+
+**Scene:** Brief Past-Life Flashback & Present Pod — Understanding Every Word  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Panel 1–2: Bright modern office / desk flashback; Panel 3: Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** Panels 1–2: CHAR-YoungMan -> Modern business-casual shirt (flashback); Panel 3: `[Lab Subject Garment]` + `[Heavy Metal Collar]`  
+**Panels on this page:** 3  
+**Story part:** Part 24  
+**Exact source excerpt:**
+
+> Fortunately, he had learned a foreign language specifically in order to apply for a foreign trade job, and all the American clients he met said that he spoke English well.
+
+**Page description:** A quick pair of warm-toned flashback panels explains why the young man understood every word of the English-speaking technicians—he had mastered the language for his previous foreign trade career.
+
+**Panel 1:** Warm sepia-gold flashback medium shot of the young man from CHAR-YoungMan in a crisp white button-down shirt studying thick language textbooks at a sunlit desk with sticky notes and a laptop; narrator box reads "Back in his old life, he had studied English relentlessly for a foreign trade job..."  
+**Panel 2:** Warm flashback medium two-shot in a bright modern conference room showing the young man from CHAR-YoungMan shaking hands confidently with a smiling Western business client in a grey suit; narrator box reads "...and every overseas client had praised how fluently he spoke."  
+**Panel 3:** Sharp cut back to cold sterile blue-white light inside the `[Cylindrical Experimental Chamber]`—close-up on the young man from CHAR-YoungMan in his `[Heavy Metal Collar]`, eyes grimly clear because he understood every syllable.
+
+# FINAL IMAGE PROMPT — PAGE 24
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 24) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM DAYLIGHT FLASHBACK (Panels 1–2) contrasting sharply with COLD STERILE UNDERGROUND LAB LIGHTING (Panel 3). Panel Locations (Locked): Panel 1: Flashback Sunlit Study Desk; Panel 2: Flashback Modern Office Conference Room; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: In Panels 1–2 (flashback), CHAR-YoungMan (the young man) wears a clean white collared button-down shirt with rolled sleeves; in Panel 3 (present), CHAR-YoungMan wears the plain pale-grey sleeveless lab tunic and thick dark-slate steel neck collar with flashing crimson LED (preserving exact face and hair from CHAR-YoungMan across all panels). Panel 1: Warm-toned flashback medium shot of the young man from CHAR-YoungMan studying language textbooks at a bright desk; narrator box reads "Back in his old life, he had studied English relentlessly for a foreign trade job..." Panel 2: Warm flashback medium shot in a glass conference room showing him shaking hands smoothly with a smiling suited overseas client; narrator box reads "...and every overseas client had praised how fluently he spoke." Panel 3: Cold blue-white close-up back inside the cylindrical glass pod on the young man from CHAR-YoungMan, eyes grim with unmistakable comprehension. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "24" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 25 — Seventy-Two Before Him
+
+**Scene:** Alpha Station Lab — Realizing He Is Subject Seventy-Three  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, grim realization  
+**Panels on this page:** 3  
+**Story part:** Part 25  
+**Exact source excerpt:**
+
+> He realized that he had become Hydra's human experiment, and from what he heard, he knew that the previous 72 test subjects had not survived.
+
+**Page description:** Putting the emblem, the stained chambers, and the technicians' words together, the young man realizes he is an illicit syndicate's seventy-third test subject—and none of the previous seventy-two survived.
+
+**Panel 1:** Close-up on the small stylized crimson geometric crest patch stitched onto a white-suited technician's chest beyond the curved pod glass; narrator box reads "He realized he had been taken as a secret syndicate's human test subject..."  
+**Panel 2:** Stylized dark-blue mind's-eye montage panel showing ghostly shadowed rows of seventy-two blank numbered containment silhouettes fading into darkness; narrator box reads "...and not a single one of the previous seventy-two subjects had survived."  
+**Panel 3:** Medium shot inside the `[Cylindrical Experimental Chamber]` looking slightly up at the young man from CHAR-YoungMan gripping his clenched fists inside the `[Alloy Limb Restraints]`, jaw set hard as panic gives way to fierce refusal to die.
+
+# FINAL IMAGE PROMPT — PAGE 25
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 25) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — cold fluorescent lighting in Panels 1 and 3, stark moody indigo-slate symbolic montage lighting in Panel 2. Panel Locations (Locked): Panel 1: Alpha Station Lab View Through Pod Glass; Panel 2: Symbolic Mental Montage Backdrop; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, knee-length trousers, heavy matte-gunmetal alloy cuff brackets with pale-cyan lock strips, and thick dark-slate steel neck collar with flashing crimson LED (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Tall cylindrical glass-and-steel containment pod; sealed white biohazard suit with small crimson geometric crest patch. Panel 1: Close-up seen through curved glass of the small stylized crimson geometric crest patch on a white-suited technician's chest; narrator box reads "He realized he had been taken as a secret syndicate's human test subject..." Panel 2: Moody symbolic montage of long shadowed rows of seventy-two silent dark containment silhouettes fading into the void; narrator box reads "...and not a single one of the previous seventy-two subjects had survived." Panel 3: Low-angle medium shot inside the containment pod of the young man from CHAR-YoungMan clenching his fists inside the gunmetal restraints, jaw set tightly. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "25" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 26 — The Countdown Begins
+
+**Scene:** Alpha Station Lab — Injection Sequence Initiated  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Alpha Station Main Lab — `[Lab Operating Console]` and `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, alarmed  
+**Panels on this page:** 3  
+**Story part:** Part 26  
+**Exact source excerpt:**
+
+> "Injection countdown, 10, 9, 8..."
+
+**Page description:** A pale-blue gloved finger depresses the activation switch at the console, lighting up a red digital countdown across the laboratory display as the mechanical countdown begins.
+
+**Panel 1:** Close-up on a pale-blue nitrile-gloved finger pressing a glowing amber-red physical activation key on the brushed-steel `[Lab Operating Console]`.  
+**Panel 2:** Tight shot on the glowing cyan-and-red overhead laboratory status display flashing bold red digital numerals `10... 9... 8...`; mechanical intercom speech bubble reads "Injection countdown: 10... 9... 8..."  
+**Panel 3:** Medium shot inside the `[Cylindrical Experimental Chamber]` as the ceiling hatch rings click open with crisp hiss lines of compressed air above the young man from CHAR-YoungMan, who snaps his head upward in alarm.
+
+# FINAL IMAGE PROMPT — PAGE 26
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 26) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — sterile cool-white ceiling panels accented by sharp crimson-amber console indicator glow across all panels. Panel Locations (Locked): Panel 1: Alpha Station Lab Operating Console; Panel 2: Alpha Station Overhead Digital Display; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, heavy matte-gunmetal alloy cuff brackets with pale-cyan lock strips, and thick dark-slate steel neck collar with flashing crimson LED (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Angled brushed-steel operating console; tall cylindrical glass-and-brushed-steel containment pod with dark-grey steel cap ring. Panel 1: Close-up of a pale-blue gloved finger depressing a lit amber-red switch on the brushed-steel console. Panel 2: Tight shot of the wall-mounted digital display flashing stark crimson numerals; electronic intercom bubble reads "Injection countdown: 10... 9... 8..." Panel 3: Medium shot inside the glass pod as the upper steel cap ring vents crisp white pneumatic steam and the young man from CHAR-YoungMan snaps his head upward in alarm. Lettering rules: Include ONLY the exact quoted electronic speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "26" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 27 — Straining Against Alloy
+
+**Scene:** Alpha Station Lab — Desperate Struggle in Restraints  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, thrashing fiercely with light crimson scuffs/streaks at both wrists  
+**Panels on this page:** 3  
+**Story part:** Part 27  
+**Exact source excerpt:**
+
+> Xiao Han twisted his body wildly, the metal restraints cut into his flesh, and blood flowed down his wrists.
+
+**Page description:** The young man thrashes with every ounce of strength against the unyielding gunmetal restraints, scraping his wrists raw until thin red streaks run down his forearms.
+
+**Panel 1:** Dynamic tilted medium full shot inside the `[Cylindrical Experimental Chamber]` of the young man from CHAR-YoungMan wrenching his shoulders and torso wildly against the bolted `[Alloy Limb Restraints]`, dynamic motion streaks emphasizing his desperate force.  
+**Panel 2:** Tight close-up on his right wrist locked inside the thick matte-gunmetal alloy cuff bracket; skin is chafed red against the steel edge with thin crimson streaks trickling down his forearm (dramatic PG-13 action, no graphic gore).  
+**Panel 3:** Close-up on the strained, sweat-streaked face of the young man from CHAR-YoungMan gritting his teeth furiously as the gunmetal brackets refuse to budge by even a millimeter.
+
+# FINAL IMAGE PROMPT — PAGE 27
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 27) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — harsh overhead white pod floodlight with sharp specular highlights on gunmetal steel and sweat across all panels. Panel Locations (Locked): Panel 1: Inside Cylindrical Experimental Chamber; Panel 2: Inside Cylindrical Experimental Chamber; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, knee-length trousers, heavy matte-gunmetal alloy cuff brackets with pale-cyan lock strips, and thick dark-slate steel neck collar with flashing crimson LED, now sweating heavily with red chafed marks and thin crimson streaks along his wrists from pulling against the cuffs (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Tall cylindrical glass-and-brushed-steel containment pod. Panel 1: Tilted dynamic medium full shot of the young man from CHAR-YoungMan twisting violently against the bolted alloy restraints inside the glass pod. Panel 2: Tight close-up on his right wrist straining inside the matte-gunmetal cuff as thin red streaks trickle down his skin (clean PG-13 drama, no graphic gore). Panel 3: Close-up on his fiercely gritted, sweat-beaded face refusing to yield. Lettering rules: No speech bubbles, captions, or labels. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "27" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 28 — Refusal to Die Again
+
+**Scene:** Alpha Station Lab — Defiant Inner Vow  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, chafed wrists, fierce defiant eyes  
+**Panels on this page:** 3  
+**Story part:** Part 28  
+**Exact source excerpt:**
+
+> He couldn't die here, couldn't die in such a ridiculous way again!
+
+**Page description:** Refusing to let his second chance at life end on a cold laboratory slab, the young man pulls against the cuffs with burning defiance.
+
+**Panel 1:** Low-angle medium shot of the young man from CHAR-YoungMan arching forward against the waist and arm `[Alloy Limb Restraints]` inside the `[Cylindrical Experimental Chamber]`, veins standing out along his neck and forearms; inner thought box reads "I can't die here..."  
+**Panel 2:** Brief jagged dark-flash panel evoking a blurred screech of headlights on wet asphalt—a split-second memory of his absurd past death—before snapping right back to cold lab light.  
+**Panel 3:** Extreme close-up on the blazing, defiant eyes of the young man from CHAR-YoungMan staring upward toward the descending ceiling mechanism; inner thought box reads "...not in such a ridiculous way all over again!"
+
+# FINAL IMAGE PROMPT — PAGE 28
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 28) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — harsh white overhead pod light in Panels 1 and 3, contrasted by a brief dark rainy-night headlight glare memory flash in Panel 2. Panel Locations (Locked): Panel 1: Inside Cylindrical Experimental Chamber; Panel 2: Abstract Memory Flash of Rainy Street Headlights; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, heavy matte-gunmetal alloy cuff brackets, and thick dark-slate steel neck collar with flashing crimson LED, with red chafed wrists and sweat on his brow (preserving exact face and hair from CHAR-YoungMan). Panel 1: Low-angle medium shot of the young man from CHAR-YoungMan straining forward against the bolted restraints inside the glass pod; thought box reads "I can't die here..." Panel 2: Stylized dark rainy-night memory flash of blinding twin headlights streaking across wet asphalt. Panel 3: Extreme close-up of the fiercely defiant eyes of the young man from CHAR-YoungMan glaring upward; thought box reads "...not in such a ridiculous way all over again!" Lettering rules: Include ONLY the exact quoted thought boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "28" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 29 — Three, Two, One
+
+**Scene:** Alpha Station Lab — Final Seconds of the Countdown  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Alpha Station Main Lab — `[Lab Operating Console]` & Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, chafed wrists, bracing himself  
+**Panels on this page:** 3  
+**Story part:** Part 29  
+**Exact source excerpt:**
+
+> "...3, 2, 1, injection begins."
+
+**Page description:** The countdown hits zero with mechanical finality as the laboratory lights pulse red and the injection protocol locks in.
+
+**Panel 1:** Close-up on the glowing digital monitor at the `[Lab Operating Console]` flashing crisp crimson numerals `3... 2... 1...` beside pulsing waveform bars; electronic intercom bubble reads "...3, 2, 1—injection begins."  
+**Panel 2:** Wide shot of the `[Lab Operating Console]` where the two `[White Protective-Suit Technicians]` stand motionless behind the glass barrier, arms folded, watching the containment pod coolly.  
+**Panel 3:** High-angle shot looking straight down from the top steel ring of the `[Cylindrical Experimental Chamber]` onto the young man from CHAR-YoungMan straining upward as mechanical servos whirr to life above him.
+
+# FINAL IMAGE PROMPT — PAGE 29
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 29) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — sterile cool-white ceiling panels tinted with crisp red countdown reflections across all panels. Panel Locations (Locked): Panel 1: Alpha Station Lab Console Screen; Panel 2: Alpha Station Main Lab Console Area; Panel 3: Inside Cylindrical Experimental Chamber High Angle (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, heavy matte-gunmetal alloy cuff brackets, and thick dark-slate steel neck collar with flashing crimson LED, wrists lightly chafed (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Unsheeted Cast & Objects: Technicians in sealed matte-white biohazard suits with translucent visor helmets, pale-blue gloves, and small crimson geometric crest patches; brushed-steel operating console; tall cylindrical glass-and-steel containment pod. Panel 1: Close-up on the glowing console display pulsing red countdown graphics; electronic intercom bubble reads "...3, 2, 1—injection begins." Panel 2: Wide shot of the two white-suited technicians watching coldly from behind the console. Panel 3: Dramatic high-angle shot looking down from the pod's steel cap ring onto the young man from CHAR-YoungMan straining upward. Lettering rules: Include ONLY the exact quoted electronic speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "29" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 30 — The Descending Needle
+
+**Scene:** Alpha Station Lab — Robotic Arm Injects the Serum  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, chafed wrists, pinned helplessly as needle pierces neck  
+**Panels on this page:** 3  
+**Story part:** Part 30  
+**Exact source excerpt:**
+
+> A robotic arm extended from the top of the experimental cabin, and the needle flashed with cold light as it slowly pierced into the vein in Xiao Han's neck.
+
+**Page description:** An articulated metallic injector arm unfolds from the ceiling of the pod, its cold glinting needle lowering steadily to pierce the side of the young man's neck.
+
+**Panel 1:** Medium shot inside the `[Cylindrical Experimental Chamber]` as the `[Overhead Robotic Injector Arm]` (articulated matte-silver surgical arm tipped with a steel syringe cylinder holding glowing pale-blue serum and a slender metallic needle) unfolds smoothly down from the top steel cap ring toward the young man from CHAR-YoungMan.  
+**Panel 2:** Dramatic close-up of the gleaming steel needle tip catching a sharp cold white star-glint of light mere millimeters from the tense side of his neck above the `[Heavy Metal Collar]`.  
+**Panel 3:** Tight side-angle close-up as the slender metallic needle pierces cleanly into his neck vein while the young man from CHAR-YoungMan winces hard with clenched jaw and wide eyes (clean PG-13 medical tension, no graphic gore).
+
+# FINAL IMAGE PROMPT — PAGE 30
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 30) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — cold sterile white overhead pod floodlight with sharp metallic glints and luminous pale-blue syringe glow across all panels. Panel Locations (Locked): Panel 1: Inside Cylindrical Experimental Chamber; Panel 2: Inside Cylindrical Experimental Chamber; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, heavy matte-gunmetal alloy cuff brackets, and thick dark-slate steel neck collar with flashing crimson LED, wrists lightly chafed (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Tall cylindrical glass-and-brushed-steel containment pod; articulated matte-silver overhead robotic surgical injector arm tipped with a gleaming steel syringe cylinder holding luminous pale-blue translucent serum and a slender metallic needle. Panel 1: Medium shot of the matte-silver robotic injector arm unfolding down from the pod ceiling toward the restrained young man from CHAR-YoungMan. Panel 2: Dramatic close-up of the glinting metallic needle tip hovering millimeters from the side of his neck above the steel collar. Panel 3: Tight side close-up as the slender needle presses into his neck while the young man from CHAR-YoungMan clenches his jaw sharply (clean PG-13, no graphic gore). Lettering rules: No speech bubbles, captions, or labels. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "30" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 31 — Boiling Veins
+
+**Scene:** Alpha Station Lab — The Cold Serum Ignites Like Fire  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, pale-blue glowing serum pulsing into fiery crimson veins  
+**Panels on this page:** 3  
+**Story part:** Part 31  
+**Exact source excerpt:**
+
+> The cold liquid flowed into his blood vessels, and Xiao Han instantly felt the blood in his body boiling.
+
+**Page description:** As the robotic plunger forces the icy blue serum into his bloodstream, a searing thermal shock races through the young man's veins like molten fire.
+
+**Panel 1:** Tight close-up on the `[Overhead Robotic Injector Arm]` syringe cylinder as its mechanical plunger drives downward, pushing the glowing pale-blue serum through the needle into his neck.  
+**Panel 2:** Stylized comic close-up across the neck and collarbones of the young man from CHAR-YoungMan as luminous pale-blue streaks beneath his skin abruptly flare into blazing fiery-orange and crimson vein glow.  
+**Panel 3:** Medium shot inside the `[Cylindrical Experimental Chamber]` as the young man from CHAR-YoungMan arches his back violently, eyes blown wide in shock as faint heat-shimmer ripples rise off his skin; narrator box reads "The icy serum surged into his veins—and instantly felt like boiling lava."
+
+# FINAL IMAGE PROMPT — PAGE 31
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 31) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — sterile white pod floodlight disrupted by intense pale-blue shifting to fiery orange-crimson bioluminescent glow radiating from beneath the young man's skin across Panels 2–3. Panel Locations (Locked): Panel 1: Inside Cylindrical Experimental Chamber; Panel 2: Inside Cylindrical Experimental Chamber; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, heavy matte-gunmetal alloy cuff brackets, and thick dark-slate steel neck collar with flashing crimson LED, now with glowing fiery-crimson energy veins pulsing visibly along his neck and arms (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Tall cylindrical glass-and-brushed-steel containment pod; matte-silver robotic injector arm with steel syringe cylinder. Panel 1: Close-up on the syringe plunger pressing downward, emptying the luminous pale-blue serum into his neck. Panel 2: Stylized comic close-up of his neck and shoulders as glowing pale-blue streaks beneath his skin flare into fiery orange-crimson pulsing lines. Panel 3: Medium shot of the young man from CHAR-YoungMan arching back sharply inside the pod as faint heat-shimmer ripples rise from his shoulders; narrator box reads "The icy serum surged into his veins—and instantly felt like boiling lava." Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "31" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 32 — Primal Scream
+
+**Scene:** Alpha Station Lab — Agony Erupts  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, glowing crimson veins, screaming in agony  
+**Panels on this page:** 3  
+**Story part:** Part 32  
+**Exact source excerpt:**
+
+> "Ahhh!"
+
+**Page description:** A raw, earsplitting scream rips from the young man's throat as the injector arm retracts and the serum's agony detonates through his body.
+
+**Panel 1:** Dramatic low-angle medium close-up of the young man from CHAR-YoungMan throwing his head back inside the `[Cylindrical Experimental Chamber]`, mouth wide open in an agonizing roar as the `[Overhead Robotic Injector Arm]` retracts upward; bold jagged speech bubble reads "AHHH!!"  
+**Panel 2:** Wide shot from outside the reinforced glass of the `[Cylindrical Experimental Chamber]` showing faint vibration ripples ringing across the curved glass panel as the muffled scream shakes the pod while the overhead light flickers slightly.  
+**Panel 3:** Close-up on his knuckles turning white as his hands clench convulsively inside the `[Alloy Limb Restraints]`, glowing crimson energy veins spiderwebbing along his forearms.
+
+# FINAL IMAGE PROMPT — PAGE 32
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 32) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — flickering sterile white overhead light overpowered by intense crimson-orange vein glow inside the pod across all panels. Panel Locations (Locked): Panel 1: Inside Cylindrical Experimental Chamber; Panel 2: Alpha Station Main Lab Exterior of Containment Pod; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, heavy matte-gunmetal alloy cuff brackets, and thick dark-slate steel neck collar with flashing crimson LED, veins glowing fiery crimson along his neck and forearms (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Tall cylindrical glass-and-brushed-steel containment pod; retracting matte-silver robotic injector arm. Panel 1: Low-angle medium close-up of the young man from CHAR-YoungMan throwing his head back inside the pod in an agonizing scream as the robotic arm retracts above him; bold jagged speech bubble reads "AHHH!!" Panel 2: Wide shot from outside the curved glass showing subtle comic shock-ripple lines vibrating across the pod wall. Panel 3: Close-up on his fists clenching white-knuckled inside the gunmetal restraints as crimson energy veins pulse along his arms. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "32" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 33 — Every Nerve Screaming
+
+**Scene:** Alpha Station Lab — Total Sensory Agony  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, writhing in intense luminous energy pain  
+**Panels on this page:** 3  
+**Story part:** Part 33  
+**Exact source excerpt:**
+
+> Severe pain instantly swept through his body, and every nerve in his body was screaming.
+
+**Page description:** Unbearable pain floods every inch of the young man's nervous system, visualized in crackling electric comic arcs coursing through his restrained frame.
+
+**Panel 1:** Stylized comic X-ray-style silhouette panel of the young man from CHAR-YoungMan's torso and limbs lit up by a branching web of jagged golden-crimson lightning arcs representing every screaming nerve; narrator box reads "Blinding agony swept through him—every single nerve screaming in unison."  
+**Panel 2:** Medium shot inside the `[Cylindrical Experimental Chamber]` showing the young man from CHAR-YoungMan trembling violently against the `[Alloy Limb Restraints]`, sweat flying off his brow as steam curls faintly off his shoulders.  
+**Panel 3:** Extreme close-up on his tightly shut eyes and clenched teeth, brow furrowed deep under the blinding white overhead glare and pulsing crimson sheen.
+
+# FINAL IMAGE PROMPT — PAGE 33
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 33) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — stylized high-contrast electric crimson-gold nerve glow in Panel 1 transitioning seamlessly to harsh white pod floodlight with pulsing red underglow in Panels 2–3. Panel Locations (Locked): Panel 1: Stylized Internal Silhouette Inside Pod; Panel 2: Inside Cylindrical Experimental Chamber; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, heavy matte-gunmetal alloy cuff brackets, and thick dark-slate steel neck collar with flashing crimson LED, sweating profusely with glowing crimson veins (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Tall cylindrical glass-and-brushed-steel containment pod. Panel 1: Stylized comic graphic silhouette of his restrained body coursing with jagged crimson-gold electric nerve-web lightning; narrator box reads "Blinding agony swept through him—every single nerve screaming in unison." Panel 2: Medium shot inside the glass pod of the young man from CHAR-YoungMan trembling violently in the restraints with faint wisps of heat steam rising off his shoulders. Panel 3: Extreme close-up of his tightly squeezed eyes and clenched jaw drenched in sweat. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "33" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 34 — Violent Mutation
+
+**Scene:** Alpha Station Lab — Unstable Cellular Transformation  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, stylized glowing energy fissures along skin, muscles swelling and straining  
+**Panels on this page:** 3  
+**Story part:** Part 34  
+**Exact source excerpt:**
+
+> Xiao Han saw his skin begin to crack, his muscles expand and contract abnormally, and his bones making a teeth-grinding friction sound.
+
+**Page description:** Looking down in horror, the young man watches luminous energy fissures fracture across his skin as his muscles swell erratically and his skeleton groans under immense internal strain.
+
+**Panel 1:** POV close-up looking down at the forearms of the young man from CHAR-YoungMan locked in the `[Alloy Limb Restraints]` as thin glowing orange-red energy cracks spiderweb across his taut skin (clean stylized PG-13 sci-fi energy fissures, no graphic gore).  
+**Panel 2:** Medium shot inside the `[Cylindrical Experimental Chamber]` showing his shoulders and upper arms visibly swelling and flexing abnormally against the plain pale-grey `[Lab Subject Garment]` and steel cuffs; crisp comic SFX reads "CREEAAAK!"  
+**Panel 3:** Tight close-up on the horrified, agonized face of the young man from CHAR-YoungMan looking down at his own body as faint glowing hairline fissures trace near his collarbone above the `[Heavy Metal Collar]`.
+
+# FINAL IMAGE PROMPT — PAGE 34
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 34) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — harsh white overhead floodlight heavily rimmed by fiery orange-crimson energy glow radiating from stylized fissures on the young man's skin across all panels. Panel Locations (Locked): Panel 1: Inside Cylindrical Experimental Chamber; Panel 2: Inside Cylindrical Experimental Chamber; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, heavy matte-gunmetal alloy cuff brackets, and thick dark-slate steel neck collar with flashing crimson LED, now with muscles abnormally swollen and taut, and stylized glowing orange-red sci-fi energy fissures tracing across his forearms and shoulders (clean PG-13, no graphic gore; preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Tall cylindrical glass-and-brushed-steel containment pod. Panel 1: Close-up POV of his forearms locked in gunmetal cuffs as glowing orange-red energy fissures spiderweb across his taut skin. Panel 2: Medium shot inside the pod showing his shoulders and arms visibly expanding and flexing abnormally against the steel restraints; stylized comic SFX reads "CREEAAAK!" Panel 3: Tight close-up on the horrified, sweat-streaked face of the young man from CHAR-YoungMan looking down at his glowing collarbones. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "34" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 35 — Spiking Vitals
+
+**Scene:** Alpha Station Lab — Console Alarms Trigger  
+**Characters used:** None (unsheeted white-suited technicians only)  
+**Active location(s):** Alpha Station Main Lab — `[Lab Operating Console]`  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 35  
+**Exact source excerpt:**
+
+> "Vital signs are rising rapidly!
+
+**Page description:** Outside the pod, the console monitors erupt in crimson alert graphs as a technician shouts out the subject's skyrocketing vital signs.
+
+**Panel 1:** Close-up on the twin glass screens of the `[Lab Operating Console]` as calm cyan biometric curves abruptly spike upward into flashing crimson peaks with warning triangles.  
+**Panel 2:** Medium shot of a `[White Protective-Suit Technician]` leaning sharply forward over the `[Lab Operating Console]`, pale-blue gloved hands hovering over the keyboard in sudden alarm; speech bubble reads "Vital signs are rising rapidly!"  
+**Panel 3:** Wide shot across the laboratory showing the amber-red warning strobe above the `[Cylindrical Experimental Chamber]` beginning to spin while the silhouette inside thrashes amid orange-red light.
+
+# FINAL IMAGE PROMPT — PAGE 35
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 35) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — sterile cool-white lab light increasingly overtaken by flashing red alert monitors and amber-red strobe glow across all panels. Panel Locations (Locked): Panel 1: Alpha Station Lab Console Monitors; Panel 2: Alpha Station Lab Operating Console; Panel 3: Alpha Station Main Lab Wide View (zero location bleed). Recurring Locked Unsheeted Cast & Objects: Technicians in sealed matte-white biohazard protective suits with pale-blue nitrile gloves, translucent anti-fog visor helmets, dark grey boots, and small crimson geometric crest patch on upper left chest; angled brushed-steel operating console with twin glass status monitors; tall cylindrical glass-and-steel containment pod. Panel 1: Close-up on the twin console monitors flashing steep crimson vital-sign spikes and alert icons. Panel 2: Medium shot of a white-suited technician leaning sharply forward over the console in alarm; speech bubble reads "Vital signs are rising rapidly!" Panel 3: Wide lab shot showing a spinning red alert beacon above the containment pod while a fiery orange-red glow pulses inside the curved glass. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "35" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 36 — Off the Charts
+
+**Scene:** Alpha Station Lab — Biometrics Exceeding Instrument Limits  
+**Characters used:** None (unsheeted white-suited technicians only)  
+**Active location(s):** Alpha Station Main Lab — `[Lab Operating Console]`  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 36  
+**Exact source excerpt:**
+
+> Heart rate 200, blood pressure 220/150!"
+> "My brain waves are incredibly active, exceeding the instrument's range!"
+
+**Page description:** The technicians call out impossible cardiovascular and neural readings as the brain-wave oscilloscope jams violently past the top edge of its display.
+
+**Panel 1:** Close-up on a glowing console panel showing rapid jagged heartbeat telemetry flashing `HR: 200` and `BP: 220/150` in urgent crimson digits; speech bubble reads "Heart rate 200, blood pressure 220 over 150!"  
+**Panel 2:** Medium shot of the female `[White Protective-Suit Technician]` stepping quickly up to the secondary neural-scan console, staring wide-postured at an overflowing holographic brain-wave graph.  
+**Panel 3:** Tight shot on the neural-wave oscilloscope display where jagged cyan-and-red sine waves slam violently past the top grid border with static bursts; speech bubble reads "His brain waves are insanely active—they're exceeding the instrument's range!"
+
+# FINAL IMAGE PROMPT — PAGE 36
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 36) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — sterile overhead light bathed in urgent pulsing crimson monitor glow and electric cyan oscilloscope glare across all panels. Panel Locations (Locked): Panel 1: Alpha Station Lab Biometric Monitor; Panel 2: Alpha Station Lab Operating Console; Panel 3: Alpha Station Lab Neural Monitor (zero location bleed). Recurring Locked Unsheeted Cast & Objects: Technicians in sealed matte-white biohazard protective suits with pale-blue nitrile gloves, translucent anti-fog visor helmets, and small crimson geometric crest patches; brushed-steel operating console with glowing glass status monitors. Panel 1: Close-up on the biometric screen displaying sharp red heartbeat spikes; speech bubble reads "Heart rate 200, blood pressure 220 over 150!" Panel 2: Medium shot of the female white-suited technician leaning rapidly over the secondary neural console in shock. Panel 3: Tight shot on the neural oscilloscope screen as intense jagged waveforms smash past the top edge of the graph with static sparks; speech bubble reads "His brain waves are insanely active—they're exceeding the instrument's range!" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "36" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 37 — Three Hundred Percent Density
+
+**Scene:** Alpha Station Lab — Astonishing Muscle-Density Surge  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Alpha Station Main Lab — `[Lab Operating Console]` & Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, intensely dense swollen muscles, glowing fissures  
+**Panels on this page:** 3  
+**Story part:** Part 37  
+**Exact source excerpt:**
+
+> "Oh my god, his muscle density has increased by 300%!
+
+**Page description:** A technician gasps in disbelief as the structural scan shows the subject's muscle density tripling in seconds inside the straining containment pod.
+
+**Panel 1:** Close-up on a 3D holographic body-density wireframe hovering above the `[Lab Operating Console]`, glowing blazing crimson-gold as a readout flashes `+300%`.  
+**Panel 2:** Medium shot of the male `[White Protective-Suit Technician]` raising both pale-blue gloved hands beside his helmet in stunned shock; speech bubble reads "Oh my god—his muscle density has increased by 300 percent!"  
+**Panel 3:** Low-angle medium shot through the curved glass of the `[Cylindrical Experimental Chamber]` showing the young man from CHAR-YoungMan straining heavily, his densely packed shoulders and arms glowing with orange-red energy cracks as the steel cuffs creak under pressure.
+
+# FINAL IMAGE PROMPT — PAGE 37
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 37) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — cold white ceiling light mixed with pulsing crimson alert strobes and bright fiery-orange glow from the containment pod across all panels. Panel Locations (Locked): Panel 1: Alpha Station Lab Console Hologram; Panel 2: Alpha Station Lab Operating Console; Panel 3: Alpha Station Main Lab Exterior of Containment Pod (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, heavy matte-gunmetal alloy cuff brackets, and thick dark-slate steel neck collar with flashing crimson LED, muscles visibly denser and swollen with stylized glowing orange-red energy fissures (clean PG-13, no graphic gore; preserving exact face and hair from CHAR-YoungMan). Recurring Locked Unsheeted Cast & Objects: White-suited biohazard technicians with translucent visors, pale-blue gloves, and small crimson geometric crest patches; brushed-steel operating console; tall cylindrical glass-and-steel containment pod. Panel 1: Close-up on a glowing crimson-gold 3D human wireframe hologram pulsing above the console. Panel 2: Medium shot of the male white-suited technician recoiling in disbelief; speech bubble reads "Oh my god—his muscle density has increased by 300 percent!" Panel 3: Low-angle shot through the curved glass of the pod showing the young man from CHAR-YoungMan straining fiercely as fiery fissures glow along his dense arms. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "37" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 38 — Abort the Experiment
+
+**Scene:** Alpha Station Lab — Panic at the Console & Crimson Vision  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Alpha Station Main Lab — `[Lab Operating Console]` & Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, overwhelmed by red-tinted vision and glowing energy stress  
+**Panels on this page:** 3  
+**Story part:** Part 38  
+**Exact source excerpt:**
+
+> He's going to explode!
+> Stop the experiment!"
+> Xiao Han's vision was flooded with blood.
+
+**Page description:** Panicking technicians scramble for the emergency abort switch, fearing another catastrophic rupture, while the young man's own vision dissolves into a blinding crimson wash.
+
+**Panel 1:** Dynamic medium shot of the female `[White Protective-Suit Technician]` lunging across the `[Lab Operating Console]` toward a red emergency-stop lever while shouting in panic; speech bubble reads "He's going to explode! Stop the experiment!"  
+**Panel 2:** Stylized crimson-drenched POV shot from inside the `[Cylindrical Experimental Chamber]` looking out at the blurred silhouettes of the panicking white-suited technicians through a pulsing red haze; narrator box reads "His vision flooded entirely with red."  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan inside the pod, his head tilting slightly forward, eyes glazed with crimson light as intense fiery energy hums around his body.
+
+# FINAL IMAGE PROMPT — PAGE 38
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 38) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — flashing red emergency strobes across Panels 1 and 3, deep stylized crimson POV wash in Panel 2. Panel Locations (Locked): Panel 1: Alpha Station Lab Operating Console; Panel 2: Inside Cylindrical Experimental Chamber POV; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, heavy matte-gunmetal alloy cuff brackets, and thick dark-slate steel neck collar with flashing crimson LED, glowing orange-red fissures pulsing across his shoulders, eyes glazed in crimson light (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Unsheeted Cast & Objects: Female technician in sealed matte-white biohazard suit with translucent visor, pale-blue gloves, and small crimson geometric crest patch; brushed-steel operating console; tall cylindrical glass-and-steel containment pod. Panel 1: Dynamic medium shot of the female white-suited technician lunging for the red emergency abort switch at the console; speech bubble reads "He's going to explode! Stop the experiment!" Panel 2: Stylized crimson-tinted POV shot from inside the pod showing blurred silhouettes of technicians beyond curved glass; narrator box reads "His vision flooded entirely with red." Panel 3: Close-up on the exhausted, red-lit face of the young man from CHAR-YoungMan as his head begins to droop. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "38" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 39 — Cellular Awakening
+
+**Scene:** Alpha Station Lab — Tearing Apart and Reorganizing  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Inside `[Cylindrical Experimental Chamber]` & microscopic stylized cellular view  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, violent fiery aura colliding with a nascent deep-gold spark  
+**Panels on this page:** 3  
+**Story part:** Part 39  
+**Exact source excerpt:**
+
+> He felt that his cells were being torn apart and reorganized, and some primitive and violent power was awakening in his body.
+
+**Page description:** Deep inside his body, chaotic mutation forces tear at his cellular structure even as a primal, explosive latent power begins to stir beneath the chaos.
+
+**Panel 1:** Stylized comic microscopic panel showing luminous crimson-blue cellular strands fracturing apart and violently colliding in swirling energy eddies; narrator box reads "His cells felt torn apart and forcibly rebuilt..."  
+**Panel 2:** Medium full shot inside the `[Cylindrical Experimental Chamber]` of the young man from CHAR-YoungMan suspended limp yet trembling against the `[Alloy Limb Restraints]` as volatile orange-red energy ribbons whip around his silhouette.  
+**Panel 3:** Close-up on his chest beneath the plain pale-grey `[Lab Subject Garment]` where a fierce, raw pulse of blinding white-gold light ignites deep inside the chaotic crimson haze; narrator box reads "...as something primal and violent stirred awake within him."
+
+# FINAL IMAGE PROMPT — PAGE 39
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 39) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB — dark crimson-lit pod interior pierced by a fierce nascent white-gold core glow in Panel 3, paired with stylized glowing cellular imagery in Panel 1. Panel Locations (Locked): Panel 1: Stylized Microscopic Cellular View; Panel 2: Inside Cylindrical Experimental Chamber; Panel 3: Inside Cylindrical Experimental Chamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, knee-length trousers, heavy matte-gunmetal alloy cuff brackets, and thick dark-slate steel neck collar with flashing crimson LED, surrounded by volatile orange-red energy wisps (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Tall cylindrical glass-and-brushed-steel containment pod. Panel 1: Stylized graphic microscopic panel of glowing blue-and-crimson cellular helices tearing apart and recombining in bright energy arcs; narrator box reads "His cells felt torn apart and forcibly rebuilt..." Panel 2: Medium full shot of the young man from CHAR-YoungMan trembling inside the restrained pod amid swirling volatile red-orange energy ribbons. Panel 3: Close-up on his heaving chest beneath the pale-grey tunic as a raw white-gold pulse flares beneath the crimson glow; narrator box reads "...as something primal and violent stirred awake within him." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "39" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 40 — The Thunderous Heartbeat
+
+**Scene:** Alpha Station Lab — Fading Consciousness  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Inside `[Cylindrical Experimental Chamber]`  
+**Active character states:** CHAR-YoungMan -> `[Lab Subject Garment]` + `[Alloy Limb Restraints]` + `[Heavy Metal Collar]`, half-conscious, eyes closing  
+**Panels on this page:** 3  
+**Story part:** Part 40  
+**Exact source excerpt:**
+
+> His consciousness gradually blurred, and the only sound in his ears was the thundering sound of his own heartbeat.
+
+**Page description:** As the young man slips toward the edge of unconsciousness, the panicked lab fades into silent darkness until only the booming, thunder-like rhythm of his own heart remains.
+
+**Panel 1:** Close-up on the drooping face of the young man from CHAR-YoungMan inside the `[Cylindrical Experimental Chamber]`, eyelids fluttering heavily shut as the harsh white overhead light softens into dark vignette edges; narrator box reads "His consciousness began to blur..."  
+**Panel 2:** Atmospheric dark-vignette medium shot of the young man from CHAR-YoungMan hanging limply in the `[Alloy Limb Restraints]` while concentric luminous sonic-ripple rings radiate outward from his chest; deep echoing SFX reads "THUMP... THUMP..."  
+**Panel 3:** Minimalist dark-void panel showing a single massive luminous crimson-gold heartbeat pulse wave echoing across black silence; narrator box reads "...until the only sound left in the world was the thunder of his own heartbeat."
+
+# FINAL IMAGE PROMPT — PAGE 40
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 40) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB FADING TO DARKNESS — harsh pod light dimming into deep shadow vignette in Panels 1–2, full pitch-black silence lit by a single luminous pulse wave in Panel 3. Panel Locations (Locked): Panel 1: Inside Cylindrical Experimental Chamber; Panel 2: Inside Cylindrical Experimental Chamber; Panel 3: Abstract Dark Consciousness Void (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the plain pale-grey sleeveless lab tunic, heavy matte-gunmetal alloy cuff brackets, and thick dark-slate steel neck collar with flashing crimson LED, head drooping and eyelids nearly shut (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Tall cylindrical glass-and-brushed-steel containment pod. Panel 1: Close-up on the exhausted face of the young man from CHAR-YoungMan as his eyes flutter shut in deep shadow vignette; narrator box reads "His consciousness began to blur..." Panel 2: Moody dark-vignette medium shot of him hanging limply in the restraints as concentric luminous sonic ripples radiate from his chest; stylized SFX reads "THUMP... THUMP..." Panel 3: Pitch-black abstract panel split by a single booming crimson-gold heartbeat waveform; narrator box reads "...until the only sound left in the world was the thunder of his own heartbeat." Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "40" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

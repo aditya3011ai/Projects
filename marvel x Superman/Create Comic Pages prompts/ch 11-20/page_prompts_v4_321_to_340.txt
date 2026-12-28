@@ -1,0 +1,544 @@
+# PAGE PLAN
+
+- **Selected page count:** 120 pages in Worker 3 (Batch 5/6: Pages 321–340 — `ch 11-20` under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 11-20\ch 11-20.txt` (Pages 321–340).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Top-Floor High-Tech Laboratory]` — Expansive glass-walled penthouse tech workshop with brushed-steel workbenches, articulated robotic assembly arms, floating cyan holographic diagnostic screens, and floor-to-ceiling windows overlooking a golden-orange Manhattan sunset skyline.
+  - `[Shattered Heavy Armor Wreckage]` — Pile of scorched, twisted matte charcoal-and-gunmetal mech-suit armor plates, severed hydraulic cables, and cracked chest plating stacked on the polished concrete lab floor.
+  - `[Dark-Patterned Metallic Containment Chest]` — Large rectangular brushed-obsidian alloy storage box (~0.7 m wide) etched with fine dark geometric rune patterns along its beveled lid and side clasps.
+  - `[Blue-Glowing Star-Metal Ingot]` — Dense rectangular block of dark silvery-slate extraterrestrial metal resting on velvet-lined foam inside the chest, radiating a steady faint ice-blue inner luminescence.
+
+---
+
+# PAGE 321 — Avoiding Tomorrow's Headlines
+
+**Scene:** Midtown Manhattan Street — Ready for Takeoff  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-ManInRedAndGoldArmor -> Midtown Manhattan street  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (wry amused grin); CHAR-ManInRedAndGoldArmor -> Base sheet with faceplate snapping shut  
+**Panels on this page:** 3  
+**Story part:** Part 321  
+**Exact source excerpt:**
+
+> "Unless you want to be in all the headlines tomorrow."
+
+**Page description:** Quipping that they'd better lift off unless they want to plaster every front page tomorrow, the man in dark armor gets an immediate wry grin from his friend as the red-and-gold faceplate snaps shut.
+
+**Panel 1:** Close-up on the man in dark armor from CHAR-ManInDarkArmor glancing toward the flashing phones with a wry half-smile; speech bubble from CHAR-ManInDarkArmor reads "Unless you want to be plastered across every headline tomorrow."  
+**Panel 2:** Medium close-up on the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor flashing a quick, self-aware smirk as his golden faceplate snaps smoothly shut; crisp mechanical SFX reads "CLANK!".  
+**Panel 3:** Wide street-level shot of both the man in dark armor from CHAR-ManInDarkArmor and the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor preparing to launch skyward as the red-and-gold boot thrusters ignite bright blue-white; thruster SFX reads "FSHHHH!".
+
+# FINAL IMAGE PROMPT — PAGE 321
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-ManInRedAndGoldArmor
+Create a full-colour 3:4 vertical comic page (Page 321) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE AFTERNOON BREAKING SUNLIGHT — cool Manhattan street daylight warmed by low golden afternoon rays and bright thruster flare in Panel 3. Panel Locations (Locked): Panel 1: Midtown Manhattan Street; Panel 2: Midtown Manhattan Street; Panel 3: Midtown Manhattan Street (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) snaps his faceplate closed in Panel 2 and uses Base sheet appearance in Panel 3. Panel 1: Close-up on the man in dark armor from CHAR-ManInDarkArmor glancing toward the surrounding crowd with a wry half-smile; speech bubble from CHAR-ManInDarkArmor reads "Unless you want to be plastered across every headline tomorrow." Panel 2: Medium close-up on the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor flashing a quick smirk as his golden faceplate snaps smoothly shut; mechanical SFX reads "CLANK!". Panel 3: Wide street-level shot of both the man in dark armor from CHAR-ManInDarkArmor and the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor preparing to launch skyward as the red-and-gold boot thrusters ignite bright blue-white; thruster SFX reads "FSHHHH!". Lettering rules: Include ONLY the exact quoted speech bubble and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "321" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 322 — Twin Streaks Across the Sky
+
+**Scene:** Midtown Manhattan Street — Dual Liftoff  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-ManInRedAndGoldArmor -> Soaring upward above Manhattan skyscrapers  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (gliding effortlessly upward); CHAR-ManInRedAndGoldArmor -> Base sheet (blasting upward on twin bright thruster trails)  
+**Panels on this page:** 3  
+**Story part:** Part 322  
+**Exact source excerpt:**
+
+> The two of them soared into the sky, leaving behind a burst of exclamations on the street.
+
+**Page description:** Launching side-by-side into the clearing late-afternoon sky, the two armored figures streak above the Manhattan towers, leaving a chorus of amazed cheers echoing down the avenue.
+
+**Panel 1:** Dynamic low-angle vertical shot as the man in dark armor from CHAR-ManInDarkArmor and the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor rocket upward side-by-side from the midtown street, billowing golden-white vapor and jet exhaust below them; roaring takeoff SFX reads "FSHOOOOM!".  
+**Panel 2:** Sweeping aerial wide shot of both heroes flying gracefully in formation between sunlit glass skyscrapers toward a towering distant penthouse skyscraper; no dialogue.  
+**Panel 3:** Street-level crowd shot of cheering pedestrians and off-duty onlookers gazing skyward with delighted smiles and raised hands; excited crowd bubbles read "Whoa!!" and "Did you see that?!".
+
+# FINAL IMAGE PROMPT — PAGE 322
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-ManInRedAndGoldArmor
+Create a full-colour 3:4 vertical comic page (Page 322) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE AFTERNOON BREAKING SUNLIGHT — warm golden late-day light catching glass skyscrapers and swirling jet exhaust across all panels. Panel Locations (Locked): Panel 1: Midtown Manhattan Street Takeoff; Panel 2: Skies Above Midtown Manhattan; Panel 3: Midtown Manhattan Street Crowd (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) and CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) use Base sheet appearances. Panel 1: Dynamic low-angle vertical shot as the man in dark armor from CHAR-ManInDarkArmor and the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor rocket upward side-by-side from the midtown street, billowing vapor and jet exhaust below them; roaring takeoff SFX reads "FSHOOOOM!". Panel 2: Sweeping aerial wide shot of both heroes flying gracefully in formation between sunlit glass skyscrapers toward a tall modern tower in the distance; no dialogue. Panel 3: Street-level crowd shot of cheering unnamed pedestrians gazing skyward with delighted smiles and raised hands; excited crowd bubbles read "Whoa!!" and "Did you see that?!". Lettering rules: Include ONLY the exact quoted SFX and speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "322" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 323 — Cheering Kids on the Street
+
+**Scene:** Midtown Manhattan Street — Young Fans  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor)  
+**Active location(s):** Panel 1–2: Midtown Manhattan sidewalk; Panel 3: Distant sunlit sky above Manhattan  
+**Active character states:** CHAR-ManInDarkArmor, CHAR-ManInRedAndGoldArmor -> Tiny distant flying silhouettes high above the skyscrapers in Panel 3  
+**Panels on this page:** 3  
+**Story part:** Part 323  
+**Exact source excerpt:**
+
+> Several children jumped and shouted excitedly, "It's Iron Man and Superman!
+
+**Page description:** Down on the sunlit sidewalk, a group of thrilled young children leap into the air pointing excitedly at the twin contrails vanishing across the afternoon sky.
+
+**Panel 1:** Joyful eye-level shot of three unnamed elementary-school children in colorful hoodies and backpacks jumping excitedly on the sidewalk beside their smiling parents, pointing straight up; speech bubble from a child reads "Look! Look!"  
+**Panel 2:** Close-up on an ecstatic young boy with a bright grin throwing both fists up in sheer superhero awe against the warm sunlit street; speech bubble reads "It's the armored hero and the man of steel!"  
+**Panel 3:** High scenic shot of the two tiny gleaming silhouettes of the man in dark armor from CHAR-ManInDarkArmor and the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor streaking side-by-side into the golden-orange late-afternoon sky; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 323
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-ManInRedAndGoldArmor
+Create a full-colour 3:4 vertical comic page (Page 323) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LATE-AFTERNOON GOLDEN HOUR — rich honey-gold sunlight warming the Manhattan sidewalk and high sky across all panels. Panel Locations (Locked): Panel 1: Midtown Manhattan Sidewalk; Panel 2: Midtown Manhattan Sidewalk; Panel 3: High Golden-Hour Sky Over Manhattan (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) and CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) appear as distant flying figures in Panel 3 using Base sheet appearances. Panel 1: Joyful eye-level shot of three unnamed young children in colorful hoodies and backpacks jumping excitedly on the sidewalk beside smiling parents, pointing straight up; speech bubble reads "Look! Look!" Panel 2: Close-up on an ecstatic unnamed young boy with a bright grin throwing both fists up in sheer awe against the warm sunlit street; speech bubble reads "It's the armored hero and the man of steel!" Panel 3: High scenic shot of the two distant gleaming figures of the man in dark armor from CHAR-ManInDarkArmor and the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor streaking side-by-side into the golden-orange late-afternoon sky; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "323" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 324 — Inside the Penthouse Laboratory
+
+**Scene:** Top-Floor High-Tech Laboratory — Examining the Teleported Wreckage  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** Panel 1: Midtown sidewalk; Panel 2–3: Top-Floor High-Tech Laboratory at dusk  
+**Active character states:** CHAR-BeardedMan -> Base sheet (civilian lab attire, out of his exo-armor, rushing eagerly toward the wreckage)  
+**Panels on this page:** 3  
+**Story part:** Part 324  
+**Exact source excerpt:**
+
+> They are in the same group!"
+> In the laboratory on the top floor of Stark Tower, Tony couldn't wait to check the armor wreckage that appeared out of thin air.
+
+**Page description:** As the children cheer that the two heroes are on the same team, the scene cuts to the expansive top-floor penthouse laboratory at dusk, where the bearded inventor hurries eagerly over to inspect the teleported heavy armor wreckage.
+
+**Panel 1:** Cheerful street-level close-up of a smiling young girl clapping her hands beside her friends on the Manhattan sidewalk; speech bubble reads "They're on the same team!"  
+**Panel 2:** Wide establishing shot of the `[Top-Floor High-Tech Laboratory]` bathed in warm amber-orange sunset light streaming through floor-to-ceiling windows, showing the `[Shattered Heavy Armor Wreckage]` piled neatly in the center of the polished floor; styled location label reads "TOP-FLOOR PENTHOUSE LAB".  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan (now in his civilian attire) striding eagerly up to the `[Shattered Heavy Armor Wreckage]` with glowing cyan holographic scanners sweeping over the scorched plates; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 324
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 324) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON STREET TO GOLDEN DUSK LAB — warm late-afternoon light in Panel 1 transitioning cleanly to warm amber-orange sunset light mixing with cool cyan lab holograms in Panels 2–3. Panel Locations (Locked): Panel 1: Midtown Manhattan Sidewalk; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet civilian appearance in Panels 2–3. Panel 1: Cheerful street-level close-up of a smiling unnamed young girl clapping her hands beside her friends on the Manhattan sidewalk; speech bubble reads "They're on the same team!" Panel 2: Wide establishing shot of an expansive glass-walled penthouse tech workshop with brushed-steel workbenches, articulated robotic assembly arms, floating cyan holographic diagnostic screens, and floor-to-ceiling windows overlooking a golden-orange Manhattan sunset skyline, showing a pile of scorched, twisted matte charcoal-and-gunmetal mech-suit armor plates, severed hydraulic cables, and cracked chest plating stacked on the floor; styled location label reads "TOP-FLOOR PENTHOUSE LAB". Panel 3: Medium shot of the bearded man from CHAR-BeardedMan striding eagerly up to the pile of scorched, twisted matte charcoal-and-gunmetal mech-suit armor plates as glowing cyan holographic scanners sweep over them; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and location label above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "324" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 325 — This Is Incredible!
+
+**Scene:** Top-Floor High-Tech Laboratory — Scientific Amazement  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (crouching enthusiastically over the wreckage, eyes wide with fascination)  
+**Panels on this page:** 3  
+**Story part:** Part 325  
+**Exact source excerpt:**
+
+> "This is incredible!"
+
+**Page description:** Kneeling beside the jagged pile of heavy armor debris while cyan diagnostic graphs flicker in the air, the bearded inventor marvels aloud at the impossibility of what he's seeing.
+
+**Panel 1:** Medium shot inside the `[Top-Floor High-Tech Laboratory]` showing the bearded man from CHAR-BeardedMan kneeling beside the `[Shattered Heavy Armor Wreckage]` while floating cyan holographic energy-signature graphs pulse zero anomalies; no dialogue.  
+**Panel 2:** Close-up on the glowing cyan holographic diagnostic display showing flat zero-residue spatial readings above a 3D wireframe scan of the shattered mech plates; no dialogue.  
+**Panel 3:** Tight close-up on the bearded man from CHAR-BeardedMan grinning in sheer, wide-eyed scientific exhilaration bathed in cyan screen light and golden sunset glow; speech bubble from CHAR-BeardedMan reads "This is incredible!"
+
+# FINAL IMAGE PROMPT — PAGE 325
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 325) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN DUSK LAB WITH CYAN HOLOGRAMS — rich amber Manhattan sunset light balanced with bright translucent cyan diagnostic displays across all panels. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Medium shot inside an expansive glass-walled penthouse tech workshop with brushed-steel workbenches and floor-to-ceiling sunset windows showing the bearded man from CHAR-BeardedMan kneeling beside a pile of scorched, twisted matte charcoal-and-gunmetal mech-suit armor plates while floating cyan holographic graphs hover nearby; no dialogue. Panel 2: Close-up on a glowing cyan holographic diagnostic display showing clean geometric waveform graphs and a 3D wireframe scan of shattered armor plates with zero text logos; no dialogue. Panel 3: Tight close-up on the bearded man from CHAR-BeardedMan grinning in sheer, wide-eyed scientific exhilaration bathed in cyan screen light and golden sunset glow; speech bubble from CHAR-BeardedMan reads "This is incredible!" Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "325" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 326 — Violating the Laws of Physics
+
+**Scene:** Top-Floor High-Tech Laboratory — Zero Energy Loss  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (holding up a twisted metal plate, animated and baffled)  
+**Panels on this page:** 3  
+**Story part:** Part 326  
+**Exact source excerpt:**
+
+> He picked up a twisted piece of metal.
+> "Instantaneous teleportation, zero energy loss, no spatial wrinkles, this completely violates the known laws of physics!"
+
+**Page description:** Lifting a twisted charcoal armor shard from the wreckage, the bearded inventor rattles off the impossible telemetry—instantaneous teleportation with zero energy loss and no spatial distortion, shattering every known law of physics.
+
+**Panel 1:** Close-up on the bare hand of the bearded man from CHAR-BeardedMan lifting a twisted, scorched charcoal-and-gunmetal armor plate up from the `[Shattered Heavy Armor Wreckage]`; no dialogue.  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan standing up and turning the twisted metal shard toward the glowing cyan holographic readouts inside the `[Top-Floor High-Tech Laboratory]`; speech bubble from CHAR-BeardedMan reads "Instantaneous teleportation, zero energy loss, zero spatial distortion..."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan gesturing emphatically with his free hand in thrilled disbelief; speech bubble from CHAR-BeardedMan reads "...this completely shatters every known law of physics!"
+
+# FINAL IMAGE PROMPT — PAGE 326
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 326) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN DUSK LAB WITH CYAN HOLOGRAMS — warm sunset light pouring through the tall penthouse windows mixed with crisp cyan diagnostic glow across all panels. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Close-up on the bare hand of the bearded man from CHAR-BeardedMan lifting a twisted, scorched charcoal-and-gunmetal armor plate up from the pile of shattered mech-suit wreckage; no dialogue. Panel 2: Medium shot of the bearded man from CHAR-BeardedMan standing up and turning the twisted metal shard toward glowing cyan holographic readouts inside the glass-walled penthouse tech workshop; speech bubble from CHAR-BeardedMan reads "Instantaneous teleportation, zero energy loss, zero spatial distortion..." Panel 3: Close-up on the bearded man from CHAR-BeardedMan gesturing emphatically with his free hand in thrilled disbelief; speech bubble from CHAR-BeardedMan reads "...this completely shatters every known law of physics!" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "326" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 327 — Overlooking Manhattan at Dusk
+
+**Scene:** Top-Floor High-Tech Laboratory — Tranquil Sunset View  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Standing before the floor-to-ceiling window of the Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> Base sheet (civilian attire, hands casually behind his back, calm and reflective)  
+**Panels on this page:** 3  
+**Story part:** Part 327  
+**Exact source excerpt:**
+
+> Xiao Han stood in front of the French window, overlooking the New York dusk.
+
+**Page description:** Across the sleek workshop, the young man stands quietly before the towering floor-to-ceiling glass wall, bathed in warm orange twilight as he gazes out over the glowing New York City skyline.
+
+**Panel 1:** Wide atmospheric shot inside the `[Top-Floor High-Tech Laboratory]` framing the calm silhouette of the young man from CHAR-YoungMan standing before the sweeping floor-to-ceiling glass windows overlooking Manhattan at sunset; no dialogue.  
+**Panel 2:** Medium side-profile shot of the young man from CHAR-YoungMan with warm amber-gold dusk light gilding his face as city lights begin twinkling across the distant skyline; no dialogue.  
+**Panel 3:** Close-up on the serene eyes of the young man from CHAR-YoungMan reflecting the glowing orange twilight and towering Manhattan silhouettes; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 327
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 327) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN-ORANGE MANHATTAN DUSK — rich warm sunset glow streaming through floor-to-ceiling windows as early city lights flicker on across all panels. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet civilian appearance. Panel 1: Wide atmospheric shot inside the expansive glass-walled penthouse tech workshop framing the calm figure of the young man from CHAR-YoungMan standing before the sweeping floor-to-ceiling glass windows overlooking Manhattan at sunset; no dialogue. Panel 2: Medium side-profile shot of the young man from CHAR-YoungMan with warm amber-gold dusk light gilding his face as city lights begin twinkling across the distant skyline; no dialogue. Panel 3: Close-up on the serene eyes of the young man from CHAR-YoungMan reflecting the glowing orange twilight and towering Manhattan silhouettes; no dialogue. Lettering rules: Zero dialogue, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "327" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 328 — The Gatekeeper's Blessing
+
+**Scene:** Top-Floor High-Tech Laboratory — Naming the Technique  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> Base sheet (calm, turning slightly from the window); CHAR-BeardedMan -> Base sheet (pausing to listen)  
+**Panels on this page:** 3  
+**Story part:** Part 328  
+**Exact source excerpt:**
+
+> "The Asgardians call it Heimdall's Blessing.
+
+**Page description:** Glancing casually over his shoulder from the sunset window, the young man explains what the celestial warriors of the golden realm call that spatial teleportation technique.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan turning halfway from the sunset-lit glass wall inside the `[Top-Floor High-Tech Laboratory]`, hands relaxed; no dialogue.  
+**Panel 2:** Close-up on the young man from CHAR-YoungMan speaking with an easy, informative tone as warm dusk light rims his shoulders; speech bubble from CHAR-YoungMan reads "The celestial warriors call it the Gatekeeper's Blessing."  
+**Panel 3:** Medium shot across the workshop of the bearded man from CHAR-BeardedMan pausing mid-motion with the twisted armor plate still in his hand, his eyebrows knitting at the unfamiliar term; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 328
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 328) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN-ORANGE MANHATTAN DUSK IN LAB — warm sunset window light contrasting with cool cyan lab holograms across all panels. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-BeardedMan (the bearded man) use Base sheet civilian appearances. Panel 1: Medium shot of the young man from CHAR-YoungMan turning halfway from the sunset-lit glass wall inside the expansive glass-walled penthouse tech workshop; no dialogue. Panel 2: Close-up on the young man from CHAR-YoungMan speaking with an easy, informative tone as warm dusk light rims his shoulders; speech bubble from CHAR-YoungMan reads "The celestial warriors call it the Gatekeeper's Blessing." Panel 3: Medium shot across the workshop of the bearded man from CHAR-BeardedMan pausing mid-motion with a twisted charcoal armor plate still in his hand, his eyebrows knitting at the unfamiliar phrase; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "328" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 329 — Folding Space with Cosmic Energy
+
+**Scene:** Top-Floor High-Tech Laboratory — Explaining the Mechanics  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> Base sheet (gesturing smoothly with a tiny glowing illustrative spark)  
+**Panels on this page:** 3  
+**Story part:** Part 329  
+**Exact source excerpt:**
+
+> It's essentially the use of the energy of the World Tree to fold space.
+
+**Page description:** Explaining it in clean scientific terms, the young man illustrates how the technique channels cosmic world-tree energy to fold two distant points of space seamlessly together.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan raising both hands slightly apart inside the `[Top-Floor High-Tech Laboratory]` as a faint golden thread of illustrative energy arcs between his fingertips; speech bubble from CHAR-YoungMan reads "In essence, it channels the energy of the cosmic tree..."  
+**Panel 2:** Stylized visual diagram floating cleanly between his palms showing a luminous golden-blue spatial sheet bending smoothly so two distant starry points touch; speech bubble from CHAR-YoungMan reads "...to fold space directly from one point to another."  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan lowering his hands as the faint golden shimmer fades cleanly into the dusk-lit air; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 329
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 329) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN-ORANGE MANHATTAN DUSK IN LAB — warm amber sunset light paired with delicate glowing golden-blue illustrative energy in Panels 1–2. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium close-up of the young man from CHAR-YoungMan raising both hands slightly apart inside the glass-walled penthouse tech workshop as a faint golden thread of illustrative energy arcs between his fingertips; speech bubble from CHAR-YoungMan reads "In essence, it channels the energy of the cosmic tree..." Panel 2: Close-up on a small glowing translucent spatial-fold diagram floating between the young man's palms showing a starry golden-blue grid bending smoothly so two points touch; speech bubble from CHAR-YoungMan reads "...to fold space directly from one point to another." Panel 3: Close-up on the young man from CHAR-YoungMan lowering his hands as the faint golden shimmer fades cleanly into the dusk-lit air; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "329" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 330 — The Mythical Golden Realm
+
+**Scene:** Top-Floor High-Tech Laboratory — Bombshell Reveal  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> Base sheet (breezy matter-of-fact tone); CHAR-BeardedMan -> Base sheet (whirling around in utter shock)  
+**Panels on this page:** 3  
+**Story part:** Part 330  
+**Exact source excerpt:**
+
+> I saved Thor and went to Asgard."
+> Tony turned around abruptly: "Asgard?
+> You mean the mythical one..."
+
+**Page description:** Casually dropping that he saved the thunder warrior and spent time in the golden realm, the young man makes the bearded inventor spin around abruptly in total shock.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan leaning relaxedly back against the window rail inside the `[Top-Floor High-Tech Laboratory]`, delivering the cosmic bombshell effortlessly; speech bubble from CHAR-YoungMan reads "I saved the thunder warrior and paid a visit to his golden realm."  
+**Panel 2:** Dynamic reaction shot of the bearded man from CHAR-BeardedMan whipping around abruptly from the wreckage pile, eyes popping wide open; speech bubble from CHAR-BeardedMan reads "The golden realm?!"  
+**Panel 3:** Tight close-up on the stunned face of the bearded man from CHAR-BeardedMan staring across the sunlit lab in disbelief; speech bubble from CHAR-BeardedMan reads "Wait—you mean the one from ancient myths...?"
+
+# FINAL IMAGE PROMPT — PAGE 330
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 330) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN-ORANGE MANHATTAN DUSK IN LAB — warm sunset glow and cool cyan lab screens illuminating both characters across all panels. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-BeardedMan (the bearded man) use Base sheet civilian appearances. Panel 1: Medium close-up of the young man from CHAR-YoungMan leaning relaxedly back against the window rail inside the expansive glass-walled penthouse tech workshop; speech bubble from CHAR-YoungMan reads "I saved the thunder warrior and paid a visit to his golden realm." Panel 2: Dynamic reaction shot of the bearded man from CHAR-BeardedMan whipping around abruptly from the wreckage pile, eyes popping wide open; speech bubble from CHAR-BeardedMan reads "The golden realm?!" Panel 3: Tight close-up on the stunned face of the bearded man from CHAR-BeardedMan staring across the dusk-lit lab in disbelief; speech bubble from CHAR-BeardedMan reads "Wait—you mean the one from ancient myths...?" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "330" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 331 — Exactly What You Think
+
+**Scene:** Top-Floor High-Tech Laboratory — Casual Confirmation  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> Base sheet (calm, friendly nod); CHAR-BeardedMan -> Base sheet (frozen in place)  
+**Panels on this page:** 3  
+**Story part:** Part 331  
+**Exact source excerpt:**
+
+> "Yes, it's just what you think."
+> Xiao Han nodded.
+
+**Page description:** With an easy, unhurried nod, the young man confirms that it is indeed the exact mythical realm his friend is thinking of.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan giving a relaxed, affirmative nod against the glowing orange dusk sky outside the `[Top-Floor High-Tech Laboratory]` glass; speech bubble from CHAR-YoungMan reads "Yes. It's exactly what you're thinking."  
+**Panel 2:** Wide two-shot across the spacious sleek workshop contrasting the young man from CHAR-YoungMan's complete serenity with the bearded man from CHAR-BeardedMan standing frozen beside the wreckage pile; no dialogue.  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan's fingers slowly loosening around the twisted charcoal metal plate as his brain struggles to process the confirmation; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 331
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 331) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN-ORANGE MANHATTAN DUSK IN LAB — warm sunset window light and cool cyan hologram glow across all panels. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-BeardedMan (the bearded man) use Base sheet appearances. Panel 1: Medium close-up of the young man from CHAR-YoungMan giving a relaxed, affirmative nod against the glowing orange dusk sky outside the floor-to-ceiling windows of the penthouse tech workshop; speech bubble from CHAR-YoungMan reads "Yes. It's exactly what you're thinking." Panel 2: Wide two-shot across the spacious sleek workshop contrasting the young man from CHAR-YoungMan's complete serenity with the bearded man from CHAR-BeardedMan standing frozen beside the pile of shattered mech-suit wreckage; no dialogue. Panel 3: Close-up on the bearded man from CHAR-BeardedMan's fingers slowly loosening around the twisted charcoal metal plate as he processes the confirmation; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "331" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 332 — Dropping the Metal Plate
+
+**Scene:** Top-Floor High-Tech Laboratory — Worldview Shaken  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (wide-eyed, stunned, dropping the metal plate)  
+**Panels on this page:** 3  
+**Story part:** Part 332  
+**Exact source excerpt:**
+
+> Tony's eyes widened, and the metal plate in his hand dropped to the ground with a clang.
+> "Wait, I'm a bit confused.
+
+**Page description:** Eyes stretching wide in shock, the bearded inventor lets the heavy metal shard slip straight from his fingers to clang loudly onto the lab floor as he admits his head is spinning.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan with eyes wide open in stunned disbelief, jaw slightly slack; no dialogue.  
+**Panel 2:** Low-angle detail shot of the heavy twisted charcoal-and-gunmetal armor plate clattering loudly onto the polished concrete floor of the `[Top-Floor High-Tech Laboratory]` beside his shoes; metallic SFX reads "CLANG!".  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan rubbing his temples lightly with one hand while staring across the room in bewildered amusement; speech bubble from CHAR-BeardedMan reads "Hold on—I'm a little scrambled here."
+
+# FINAL IMAGE PROMPT — PAGE 332
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 332) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN-ORANGE MANHATTAN DUSK IN LAB — warm sunset glare across the polished lab floor paired with soft cyan screen reflections across all panels. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Close-up on the bearded man from CHAR-BeardedMan with eyes wide open in stunned disbelief, jaw slightly slack; no dialogue. Panel 2: Low-angle detail shot of the heavy twisted charcoal-and-gunmetal armor plate clattering loudly onto the polished concrete floor of the penthouse tech workshop beside his shoes; metallic SFX reads "CLANG!". Panel 3: Medium shot of the bearded man from CHAR-BeardedMan rubbing his temples lightly with one hand while staring across the room in bewildered amusement; speech bubble from CHAR-BeardedMan reads "Hold on—I'm a little scrambled here." Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "332" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 333 — Flying Around With a Hammer?
+
+**Scene:** Top-Floor High-Tech Laboratory — Exaggerated Skepticism  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (gesturing wildly and dramatically in comedic disbelief)  
+**Panels on this page:** 3  
+**Story part:** Part 333  
+**Exact source excerpt:**
+
+> You just said... God?
+> Asgard?"
+> He gestured exaggeratedly, "Is that the guy in Norse mythology who flies around with a hammer?"
+
+**Page description:** Throwing his arms out in exaggerated theatrical gestures, the skeptical scientist asks if his friend is seriously talking about ancient gods and the legendary warrior who flies around swinging a hammer.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan pointing dramatically toward the ceiling inside the `[Top-Floor High-Tech Laboratory]` with raised eyebrows; speech bubble from CHAR-BeardedMan reads "You just said... gods? The golden sky-realm?!"  
+**Panel 2:** Comedic wide medium shot of the bearded man from CHAR-BeardedMan miming an exaggerated hammer-swinging pose with one arm outstretched and the other raised high in mocking incredulity; speech bubble from CHAR-BeardedMan reads "You mean the guy from ancient mythology who flies around swinging a warhammer?!"  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan freezing mid-gesture and squinting expectantly across the lab as if waiting for a punchline; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 333
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 333) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN-ORANGE MANHATTAN DUSK IN LAB — warm sunset glow and cool cyan diagnostic light across the penthouse workshop in all panels. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan pointing dramatically toward the ceiling inside the glass-walled penthouse tech workshop with raised eyebrows; speech bubble from CHAR-BeardedMan reads "You just said... gods? The golden sky-realm?!" Panel 2: Comedic wide medium shot of the bearded man from CHAR-BeardedMan miming an exaggerated hammer-swinging pose with one arm outstretched and the other raised high in mocking incredulity; speech bubble from CHAR-BeardedMan reads "You mean the guy from ancient mythology who flies around swinging a warhammer?!" Panel 3: Close-up on the bearded man from CHAR-BeardedMan freezing mid-gesture and squinting expectantly across the lab as if waiting for a punchline; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "333" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 334 — Every Legend Is Real
+
+**Scene:** Top-Floor High-Tech Laboratory — Confirming the Pantheon  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedOlderKing (the bearded older king), CHAR-DarkHairedManInGreen (the dark-haired man in green), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** Panel 1, 3: Top-Floor High-Tech Laboratory; Panel 2: Stylized golden silhouette montage inset representing the legends  
+**Active character states:** CHAR-YoungMan -> Base sheet (amused smile); CHAR-BeardedOlderKing, CHAR-DarkHairedManInGreen, CHAR-TallBeardedWarrior -> Stylized golden-tinted memory/myth silhouettes in Panel 2  
+**Panels on this page:** 3  
+**Story part:** Part 334  
+**Exact source excerpt:**
+
+> "Odin, Loki, Thor, all these are what you can think of."
+
+**Page description:** Ticking off the legendary figures on his fingers, the young man confirms that the one-eyed king, the scheming trickster, and the thunder warrior are all exactly as the old stories describe.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan casually counting off three fingers with an amused glint in his eyes inside the dusk-lit `[Top-Floor High-Tech Laboratory]`; speech bubble from CHAR-YoungMan reads "The one-eyed king, the trickster, the thunder warrior..."  
+**Panel 2:** Stylized golden-tinted triptych montage panel depicting majestic mythic portraits of the bearded older king from CHAR-BeardedOlderKing on his throne, the dark-haired man in green from CHAR-DarkHairedManInGreen with a sly smirk, and the tall bearded warrior from CHAR-TallBeardedWarrior raising his lightning-rimmed warhammer; no dialogue.  
+**Panel 3:** Close-up back in the `[Top-Floor High-Tech Laboratory]` on the young man from CHAR-YoungMan spreading his hands with a relaxed grin; speech bubble from CHAR-YoungMan reads "...every single one of them is exactly who you're imagining."
+
+# FINAL IMAGE PROMPT — PAGE 334
+
+Use - sheet reference CHAR-YoungMan, CHAR-TallBeardedWarrior, CHAR-BeardedOlderKing, CHAR-DarkHairedManInGreen
+Create a full-colour 3:4 vertical comic page (Page 334) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN-ORANGE MANHATTAN DUSK IN LAB WITH GOLDEN MYTH MONTAGE — warm dusk workshop light in Panels 1 and 3 framing a luminous golden-tinted mythic visualization panel in Panel 2. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Stylized Golden Myth Montage Backdrop; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance in Panels 1 and 3; CHAR-BeardedOlderKing (the bearded older king), CHAR-DarkHairedManInGreen (the dark-haired man in green), and CHAR-TallBeardedWarrior (the tall bearded warrior) appear as luminous golden-tinted mythic portraits in Panel 2. Panel 1: Medium close-up of the young man from CHAR-YoungMan casually counting off three fingers with an amused glint in his eyes inside the dusk-lit penthouse tech workshop; speech bubble from CHAR-YoungMan reads "The one-eyed king, the trickster, the thunder warrior..." Panel 2: Stylized golden-tinted triptych montage panel depicting majestic mythic portraits of the bearded older king from CHAR-BeardedOlderKing on his throne, the dark-haired man in green from CHAR-DarkHairedManInGreen with a sly smirk, and the tall bearded warrior from CHAR-TallBeardedWarrior raising his lightning-rimmed warhammer; no dialogue. Panel 3: Close-up back in the penthouse tech workshop on the young man from CHAR-YoungMan spreading his hands with a relaxed grin; speech bubble from CHAR-YoungMan reads "...every single one of them is exactly who you're imagining." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "334" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 335 — Am I Even Still on Earth?
+
+**Scene:** Top-Floor High-Tech Laboratory — Existential Disbelief  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> Base sheet (cheerful smile); CHAR-BeardedMan -> Base sheet (pacing bewilderedly)  
+**Panels on this page:** 3  
+**Story part:** Part 335  
+**Exact source excerpt:**
+
+> Xiao Han explained with a smile.
+> "Is this... real?
+> Am I not on Earth?
+
+**Page description:** As the young man watches with an amused smile, the bearded inventor paces past his glowing holograms muttering in disbelief, half-wondering whether he's still living on planet Earth.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan smiling warmly as he walks leisurely across the `[Top-Floor High-Tech Laboratory]` toward the central brushed-steel workbench; no dialogue.  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan pacing a couple steps sideways with both hands pressed to his hips, staring out the sunset window at Manhattan; speech bubble from CHAR-BeardedMan reads "Wait... is this actually real?"  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan glancing back with an exasperated, comical expression; speech bubble from CHAR-BeardedMan reads "Am I even still on Earth?!"
+
+# FINAL IMAGE PROMPT — PAGE 335
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 335) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN-ORANGE MANHATTAN DUSK IN LAB — deep amber twilight pouring through the penthouse glass balanced with cyan workstation glow across all panels. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-BeardedMan (the bearded man) use Base sheet appearances. Panel 1: Medium close-up of the young man from CHAR-YoungMan smiling warmly as he walks leisurely across the glass-walled penthouse tech workshop toward the central brushed-steel workbench; no dialogue. Panel 2: Medium shot of the bearded man from CHAR-BeardedMan pacing a couple steps sideways with both hands on his hips, staring out the sunset window at Manhattan; speech bubble from CHAR-BeardedMan reads "Wait... is this actually real?" Panel 3: Close-up on the bearded man from CHAR-BeardedMan glancing back with an exasperated, comical expression; speech bubble from CHAR-BeardedMan reads "Am I even still on Earth?!" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "335" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 336 — Myths Turning Into Reality
+
+**Scene:** Top-Floor High-Tech Laboratory — Refusing to Believe  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (shaking head in stubborn scientific disbelief); CHAR-YoungMan -> Base sheet (standing calmly beside the workbench)  
+**Panels on this page:** 3  
+**Story part:** Part 336  
+**Exact source excerpt:**
+
+> Why do myths become reality?"
+> Tony still couldn't believe it.
+
+**Page description:** Shaking his head in stubborn scientific disbelief, the bearded inventor mutters about ancient myths suddenly turning into reality while the young man prepares to offer undeniable physical proof.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan leaning both palms against the brushed-steel workbench inside the `[Top-Floor High-Tech Laboratory]`, shaking his head in exasperation; speech bubble from CHAR-BeardedMan reads "Since when do ancient myths just walk off the page into reality?!"  
+**Panel 2:** Tight close-up on the bearded man from CHAR-BeardedMan's skeptical eyes darting between the holographic screens and his calm friend, still refusing to buy it without hard evidence; no dialogue.  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan standing across the brushed-steel workbench with a knowing smirk, lifting one hand slightly over the empty tabletop; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 336
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 336) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN-ORANGE MANHATTAN DUSK IN LAB — warm twilight light fading slightly into violet-orange outside the glass windows while cool cyan lab lights brighten across all panels. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) and CHAR-YoungMan (the young man) use Base sheet appearances. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan leaning both palms against the brushed-steel workbench inside the glass-walled penthouse tech workshop, shaking his head in exasperation; speech bubble from CHAR-BeardedMan reads "Since when do ancient myths just walk off the page into reality?!" Panel 2: Tight close-up on the bearded man from CHAR-BeardedMan's skeptical eyes darting between the holographic screens and his calm friend; no dialogue. Panel 3: Medium shot of the young man from CHAR-YoungMan standing across the brushed-steel workbench with a knowing smirk, lifting one hand slightly over the empty tabletop; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "336" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 337 — Materializing the Storage Chest
+
+**Scene:** Top-Floor High-Tech Laboratory — Proof Out of Thin Air  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> Base sheet (summoning a large obsidian chest effortlessly); CHAR-BeardedMan -> Base sheet (jolting backward in surprise)  
+**Panels on this page:** 3  
+**Story part:** Part 337  
+**Exact source excerpt:**
+
+> Xiao Han took out a huge box from the system space: "It's much more real than you think."
+
+**Page description:** With a subtle ripple of shimmering golden-blue spatial light over the steel workbench, the young man materializes a large dark-patterned metallic chest right out of thin air, telling his friend it's far more real than he thinks.
+
+**Panel 1:** Dynamic medium shot as a crisp shimmer of pale golden-blue spatial light flashes right above the brushed-steel workbench under the outstretched hand of the young man from CHAR-YoungMan; crisp materialization SFX reads "FSHING!".  
+**Panel 2:** Medium-wide shot as the heavy `[Dark-Patterned Metallic Containment Chest]` settles solidly onto the brushed-steel workbench with a resonant metallic thud, making the bearded man from CHAR-BeardedMan jolt back half a step; heavy thud SFX reads "THOOM!".  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan resting one hand calmly on the beveled rune-etched lid of the `[Dark-Patterned Metallic Containment Chest]` with an assured smile; speech bubble from CHAR-YoungMan reads "It's far more real than you think."
+
+# FINAL IMAGE PROMPT — PAGE 337
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 337) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DUSK LAB WITH SPATIAL SUMMON FLASH — deep sunset dusk and cyan workstation lighting briefly illuminated by a bright golden-blue spatial flash in Panel 1. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-BeardedMan (the bearded man) use Base sheet appearances. Panel 1: Dynamic medium shot as a crisp shimmer of pale golden-blue spatial light flashes right above the brushed-steel workbench under the outstretched hand of the young man from CHAR-YoungMan inside the penthouse tech workshop; crisp SFX reads "FSHING!". Panel 2: Medium-wide shot as a large rectangular brushed-obsidian alloy storage box (~0.7 m wide) etched with fine dark geometric rune patterns along its beveled lid and side clasps settles solidly onto the brushed-steel workbench, making the bearded man from CHAR-BeardedMan jolt back half a step; heavy thud SFX reads "THOOM!". Panel 3: Close-up on the young man from CHAR-YoungMan resting one hand calmly on the beveled rune-etched lid of the large rectangular brushed-obsidian alloy storage box with an assured smile; speech bubble from CHAR-YoungMan reads "It's far more real than you think." Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "337" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 338 — The Blue-Glowing Star Metal
+
+**Scene:** Top-Floor High-Tech Laboratory — Unveiling the Gift  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> Base sheet (lifting the chest lid smoothly); CHAR-BeardedMan -> Base sheet (leaning forward mesmerized by the blue glow)  
+**Panels on this page:** 3  
+**Story part:** Part 338  
+**Exact source excerpt:**
+
+> He opened the box, and inside lay a piece of metal with a faint blue glow.
+> "This is the Uru metal Thor gave me.
+
+**Page description:** Unlatching the heavy obsidian chest, the young man reveals a dense extraterrestrial metal ingot radiating a hypnotic ice-blue inner glow, explaining that the thunder warrior gifted it to him.
+
+**Panel 1:** Medium two-shot across the workbench as the young man from CHAR-YoungMan unlatches and raises the lid of the `[Dark-Patterned Metallic Containment Chest]`, bathing both his face and the fascinated face of the bearded man from CHAR-BeardedMan in soft ice-blue luminescence; soft latch SFX reads "CLICK!".  
+**Panel 2:** Crisp high-angle close-up into the open `[Dark-Patterned Metallic Containment Chest]` revealing the `[Blue-Glowing Star-Metal Ingot]` nestled inside dark velvet-lined foam, radiating a steady faint ice-blue inner glow; no dialogue.  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan gesturing casually toward the glowing ingot while looking at his riveted friend; speech bubble from CHAR-YoungMan reads "This is star-forged metal gifted to me by the thunder warrior."
+
+# FINAL IMAGE PROMPT — PAGE 338
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 338) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DUSK LAB WITH ICE-BLUE METAL GLOW — deepening twilight outside the penthouse glass contrasted by the serene, radiant ice-blue luminescence rising from the open chest across all panels. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-BeardedMan (the bearded man) use Base sheet appearances. Panel 1: Medium two-shot across the brushed-steel workbench as the young man from CHAR-YoungMan unlatches and raises the lid of the large rectangular brushed-obsidian alloy storage box etched with fine dark geometric rune patterns, bathing both his face and the fascinated face of the bearded man from CHAR-BeardedMan in soft ice-blue luminescence; soft latch SFX reads "CLICK!". Panel 2: Crisp high-angle close-up into the open brushed-obsidian storage box revealing a dense rectangular block of dark silvery-slate extraterrestrial metal resting on velvet-lined foam, radiating a steady faint ice-blue inner luminescence; no dialogue. Panel 3: Medium close-up of the young man from CHAR-YoungMan gesturing casually toward the glowing ingot while looking at his riveted friend; speech bubble from CHAR-YoungMan reads "This is star-forged metal gifted to me by the thunder warrior." Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "338" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 339 — Material of Mythic Artifacts
+
+**Scene:** Top-Floor High-Tech Laboratory — Resigned Acceptance  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> Base sheet (calmly explaining); CHAR-BeardedMan -> Base sheet (raising both hands in amused surrender)  
+**Panels on this page:** 3  
+**Story part:** Part 339  
+**Exact source excerpt:**
+
+> It's the material used by Asgard to forge artifacts."
+> "Okay, I'm not surprised anymore."
+
+**Page description:** Learning that the glowing block is the very alloy used by the golden realm to forge mythic weapons, the bearded inventor raises both hands in wry surrender—nothing surprises him anymore.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan glancing down at the `[Blue-Glowing Star-Metal Ingot]` glowing softly on the workbench; speech bubble from CHAR-YoungMan reads "It's the exact material their realm uses to forge mythic weapons."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan lifting both hands in a dry, deadpan gesture of total surrender inside the `[Top-Floor High-Tech Laboratory]`, ice-blue light reflecting off his jaw; speech bubble from CHAR-BeardedMan reads "Okay. I'm officially not surprised anymore."  
+**Panel 3:** Two-shot across the glowing open `[Dark-Patterned Metallic Containment Chest]` as the bearded man from CHAR-BeardedMan leans slowly closer to inspect the impossible alloy while the young man from CHAR-YoungMan watches with a quiet smile; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 339
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 339) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DUSK LAB WITH ICE-BLUE METAL GLOW — deep violet-amber twilight skyline outside the tall windows and steady ice-blue glow illuminating both faces across all panels. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-BeardedMan (the bearded man) use Base sheet appearances. Panel 1: Close-up on the young man from CHAR-YoungMan glancing down at the dense rectangular block of dark silvery-slate extraterrestrial metal radiating a faint ice-blue inner luminescence on the workbench; speech bubble from CHAR-YoungMan reads "It's the exact material their realm uses to forge mythic weapons." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan lifting both hands in a dry, deadpan gesture of surrender inside the penthouse tech workshop; speech bubble from CHAR-BeardedMan reads "Okay. I'm officially not surprised anymore." Panel 3: Two-shot across the open brushed-obsidian storage box as the bearded man from CHAR-BeardedMan leans slowly closer to inspect the glowing ingot while the young man from CHAR-YoungMan watches with a quiet smile; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "339" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 340 — Taking a Deep Breath
+
+**Scene:** Top-Floor High-Tech Laboratory — Steeling His Nerves  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Top-Floor High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (exhaling deeply, trying to stay calm as an engineer); CHAR-YoungMan -> Base sheet (standing calmly opposite)  
+**Panels on this page:** 3  
+**Story part:** Part 340  
+**Exact source excerpt:**
+
+> Tony took a deep breath as he watched Xiao Han create objects out of thin air again.
+
+**Page description:** Taking a slow, steadying breath after watching his friend once again conjure impossible objects straight out of thin air, the bearded inventor focuses his sharp scientific eyes on the luminous extraterrestrial ingot.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan closing his eyes for a brief beat and drawing in a slow, steadying breath, chest rising beneath the ice-blue light of the open chest; no dialogue.  
+**Panel 2:** Medium two-shot across the brushed-steel workbench inside the `[Top-Floor High-Tech Laboratory]` showing the bearded man from CHAR-BeardedMan glancing wryly from the heavy `[Dark-Patterned Metallic Containment Chest]` up to the calm young man from CHAR-YoungMan; narrator box reads "Watching him conjure impossible objects out of thin air yet again, he took a deep breath."  
+**Panel 3:** Tight focus shot on the bearded man from CHAR-BeardedMan leaning down over the open `[Dark-Patterned Metallic Containment Chest]`, extending one cautious index finger toward the glowing `[Blue-Glowing Star-Metal Ingot]`; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 340
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 340) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DUSK LAB WITH ICE-BLUE METAL GLOW — deepening twilight Manhattan skyline outside the tall glass walls and crisp ice-blue light rising from the open chest across all panels. Panel Locations (Locked): Panel 1: Top-Floor High-Tech Laboratory; Panel 2: Top-Floor High-Tech Laboratory; Panel 3: Top-Floor High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) and CHAR-YoungMan (the young man) use Base sheet appearances. Panel 1: Close-up on the bearded man from CHAR-BeardedMan closing his eyes for a brief beat and drawing in a slow, steadying breath beneath the ice-blue light of the open chest; no dialogue. Panel 2: Medium two-shot across the brushed-steel workbench inside the glass-walled penthouse tech workshop showing the bearded man from CHAR-BeardedMan glancing wryly from the large rectangular brushed-obsidian alloy storage box up to the calm young man from CHAR-YoungMan; narrator box reads "Watching him conjure impossible objects out of thin air yet again, he took a deep breath." Panel 3: Tight focus shot on the bearded man from CHAR-BeardedMan leaning down over the open brushed-obsidian storage box, extending one cautious index finger toward the dense rectangular block of dark silvery-slate extraterrestrial metal radiating a faint ice-blue inner luminescence; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "340" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

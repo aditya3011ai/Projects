@@ -1,0 +1,538 @@
+# PAGE PLAN
+
+- **Selected page count:** 120 pages in Worker 3 (Batch 3/6: Pages 281–300 — `ch 11-20` under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 11-20\ch 11-20.txt` (Pages 281–300).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Sleek Glass Skyscraper Tower]` — Towering modern Manhattan glass-and-steel skyscraper with an angled upper deck and cantilevered landing platform rising cleanly against dark storm clouds.
+  - `[Three-Meter Heavy Villain Exo-Armor]` — Bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit with oversized hydraulic piston arms, heavy shoulder-mounted weapon pods, glowing crimson optic slit, and scorched steel chest plating.
+  - `[Fleeing New York Civilians]` — Diverse unnamed Manhattan pedestrians in modern jackets, coats, and casual urban attire running along wet asphalt past parked yellow cabs and glass storefronts.
+  - `[Helmet Interior HUD Display]` — Curved translucent cyan holographic tactical readout projected inside an armored visor, showing clean geometric targeting rings and velocity graphs with zero brand names.
+
+---
+
+# PAGE 281 — Storm Clouds and Distant Chaos
+
+**Scene:** New York City Street — Trouble Brewing  
+**Characters used:** None  
+**Active location(s):** Environment only -> Storm-shadowed New York City skyline and busy downtown avenue  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 281  
+**Exact source excerpt:**
+
+> The sky was covered with dark clouds, and sirens and explosions were heard in the distance.
+
+**Page description:** Heavy brooding storm clouds gather over Manhattan while wailing police sirens and distant orange plumes of explosion smoke rise from several blocks away.
+
+**Panel 1:** Wide upward-tilted establishing shot of towering Manhattan skyscrapers beneath a brooding canopy of heavy dark-grey storm clouds rolling across the afternoon sky; no dialogue.  
+**Panel 2:** High-angle cityscape shot looking down a crowded avenue where a faint orange flash and dark column of smoke rise between distant midtown towers; distant booming SFX reads "KA-BOOM!".  
+**Panel 3:** Street-level shot of rushing police cruisers with flashing red-and-blue roof bars weaving through stopped yellow cabs as pedestrians turn nervously toward the commotion; wailing SFX reads "WEE-OOO!".
+
+# FINAL IMAGE PROMPT — PAGE 281
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 281) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST STORM-SHADOWED DAYTIME — moody slate-grey cloud cover punctuated by distant orange explosion flashes and flashing red-and-blue siren reflections on wet streets across all panels. Panel Locations (Locked): Panel 1: New York City Skyline; Panel 2: Midtown Manhattan Rooftops; Panel 3: New York City Street (zero location bleed). Panel 1: Wide upward-tilted establishing shot of towering Manhattan skyscrapers beneath a brooding canopy of heavy dark-grey storm clouds rolling across the afternoon sky; no dialogue. Panel 2: High-angle cityscape shot looking down a crowded avenue where a faint orange flash and dark column of smoke rise between distant midtown towers; distant booming SFX reads "KA-BOOM!". Panel 3: Street-level shot of rushing police cruisers with flashing red-and-blue roof bars weaving through stopped yellow cabs as pedestrians turn nervously toward the commotion; wailing SFX reads "WEE-OOO!". Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "281" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 282 — Gazing Toward the Glass Tower
+
+**Scene:** New York City Street — Familiar Skyline  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Busy New York City sidewalk  
+**Active character states:** CHAR-YoungMan -> Base sheet (relaxed, slight amused smile)  
+**Panels on this page:** 3  
+**Story part:** Part 282  
+**Exact source excerpt:**
+
+> Xiao Han raised his head and looked towards the direction of Stark Tower, with a slight smile on his face:
+
+**Page description:** Hearing the distant explosions, the young man tilts his head up toward the unmistakable silhouette of the sleek glass skyscraper tower rising in the distance, a faint amused smile touching his lips.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan pausing calmly on the bustling Manhattan sidewalk while worried commuters hurry past behind him, raising his chin toward the midtown skyline; no dialogue.  
+**Panel 2:** Dramatic low-angle perspective shot of the `[Sleek Glass Skyscraper Tower]` piercing the dark storm clouds in the distance, faint wisps of battle smoke drifting several blocks beneath it; no dialogue.  
+**Panel 3:** Close-up on the face of the young man from CHAR-YoungMan bathed in cool overcast light as a relaxed, knowing half-smile curves his mouth; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 282
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 282) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST STORM-SHADOWED DAYTIME — cool diffused slate-grey daylight with crisp reflections off glass skyscrapers across all panels. Panel Locations (Locked): Panel 1: New York City Street; Panel 2: Manhattan Skyline View of Sleek Glass Skyscraper Tower; Panel 3: New York City Street (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium shot of the young man from CHAR-YoungMan pausing calmly on the bustling Manhattan sidewalk while worried commuters hurry past behind him, raising his chin toward the midtown skyline; no dialogue. Panel 2: Dramatic low-angle perspective shot of a towering modern Manhattan glass-and-steel skyscraper with an angled upper deck and cantilevered landing platform rising cleanly against dark storm clouds, with faint wisps of battle smoke drifting several blocks beneath it; no dialogue. Panel 3: Close-up on the face of the young man from CHAR-YoungMan bathed in cool overcast light as a relaxed, knowing half-smile curves his mouth; no dialogue. Lettering rules: Zero dialogue, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "282" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 283 — Back Just in Time
+
+**Scene:** New York City Street — Perfect Timing  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> New York City sidewalk  
+**Active character states:** CHAR-YoungMan -> Base sheet (amused, unhurried confidence)  
+**Panels on this page:** 3  
+**Story part:** Part 283  
+**Exact source excerpt:**
+
+> "It seems that I came back just in time."
+
+**Page description:** Watching distant emergency lights flicker against the darkening sky, the young man remarks lightly that he returned to Earth at the exact right moment.
+
+**Panel 1:** Over-the-shoulder shot past the young man from CHAR-YoungMan looking down the wet avenue toward distant flashing sirens and rising grey smoke beneath the dark clouds; no dialogue.  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan slipping his hands casually from his pockets as his expression sharpens with playful anticipation; speech bubble from CHAR-YoungMan reads "It seems I came back just in time."  
+**Panel 3:** Tight close-up on the eyes of the young man from CHAR-YoungMan focusing sharply into the distance, ready to scan across the city blocks; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 283
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 283) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST STORM-SHADOWED DAYTIME — cool overcast city daylight with subtle amber-and-blue reflections from distant sirens across all panels. Panel Locations (Locked): Panel 1: New York City Street; Panel 2: New York City Street; Panel 3: New York City Street (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Over-the-shoulder shot past the young man from CHAR-YoungMan looking down the wet avenue toward distant flashing sirens and rising grey smoke beneath dark clouds; no dialogue. Panel 2: Medium close-up of the young man from CHAR-YoungMan pulling his hands from his pockets as his expression sharpens with playful anticipation; speech bubble from CHAR-YoungMan reads "It seems I came back just in time." Panel 3: Tight close-up on the eyes of the young man from CHAR-YoungMan focusing sharply into the distance; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "283" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 284 — Chapter 14: Return to Earth
+
+**Scene:** New York City — Super Vision Locking On  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Panel 1: New York City sidewalk; Panel 2–3: Super-vision X-ray/telescopic sightline slicing through Manhattan skyscrapers to a chaotic street  
+**Active character states:** CHAR-YoungMan -> Base sheet with a crisp pale-cyan/golden focus sheen in his eyes  
+**Panels on this page:** 3  
+**Story part:** Part 284  
+**Exact source excerpt:**
+
+> Chapter 14 Return to Earth
+> Xiao Han's super vision penetrated the skyscrapers of New York and locked onto a chaotic street.
+
+**Page description:** Opening Chapter 14, the young man's super vision pierces effortlessly through layers of concrete and steel skyscrapers, zooming straight onto a chaotic midtown battleground.
+
+**Panel 1:** Extreme close-up on the focused eyes of the young man from CHAR-YoungMan gleaming faintly with crisp super-vision focus as city towers reflect in his irises; top styled chapter banner reads "CHAPTER 14: RETURN TO EARTH".  
+**Panel 2:** Stylized telescopic sightline shot slicing straight through translucent blue-white architectural layers of Manhattan glass and steel skyscrapers like overlapping X-ray planes; narrator box reads "His super vision pierced straight through the skyscrapers...".  
+**Panel 3:** Sharp telescopic zoom-in locking squarely onto a smoke-filled, cratered midtown intersection several blocks away where bright energy sparks erupt between overturned cars; narrator box reads "...and locked onto a chaotic street."
+
+# FINAL IMAGE PROMPT — PAGE 284
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 284) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST STORM-SHADOWED DAYTIME WITH SUPER-VISION VISUALIZATION — cool overcast daylight in Panel 1, translucent cyan-white X-ray sightline in Panel 2, and smoke-lit urban battleground glare in Panel 3. Panel Locations (Locked): Panel 1: New York City Street; Panel 2: Telescopic Sightline Through Manhattan Skyscrapers; Panel 3: Chaotic Midtown Street Intersection (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with subtle super-vision gleam in his eyes in Panel 1. Panel 1: Extreme close-up on the focused eyes of the young man from CHAR-YoungMan gleaming faintly with crisp super-vision focus as city towers reflect in his irises; top styled chapter banner reads "CHAPTER 14: RETURN TO EARTH". Panel 2: Stylized telescopic sightline shot slicing straight through translucent blue-white architectural layers of Manhattan glass and steel skyscrapers like overlapping X-ray planes; narrator box reads "His super vision pierced straight through the skyscrapers...". Panel 3: Sharp telescopic zoom-in locking squarely onto a smoke-filled, cratered midtown intersection several blocks away where bright energy sparks erupt between overturned cars; narrator box reads "...and locked onto a chaotic street." Lettering rules: Include ONLY the exact quoted chapter banner and narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "284" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 285 — Armor Against Giant Mech
+
+**Scene:** Chaotic Midtown Street — Fierce Clash  
+**Characters used:** CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor)  
+**Active location(s):** CHAR-ManInRedAndGoldArmor -> Cratered midtown Manhattan street  
+**Active character states:** CHAR-ManInRedAndGoldArmor -> Base sheet (sleek latest-model red-and-gold powered exo-armor, boot thrusters flaring, visor closed)  
+**Panels on this page:** 3  
+**Story part:** Part 285  
+**Exact source excerpt:**
+
+> Tony Stark was wearing the latest model of armor and was fighting fiercely with a heavy armor that was three meters tall.
+
+**Page description:** Amid the torn-up midtown street, the man in sleek red-and-gold powered exo-armor darts agilely around a towering three-meter heavy industrial villain mech-suit in a fierce urban duel.
+
+**Panel 1:** Dynamic wide low-angle action shot of the cratered midtown avenue where the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor hovers agilely on flaring boot thrusters opposite the towering `[Three-Meter Heavy Villain Exo-Armor]`; no dialogue.  
+**Panel 2:** High-energy mid-air action shot as the `[Three-Meter Heavy Villain Exo-Armor]` swings a massive hydraulic piston fist through a streetlamp while the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor banks sharply aside; metallic crunch SFX reads "KRASH!".  
+**Panel 3:** Close-up on the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor spinning mid-air with both glowing palm repulsors aimed squarely back at the towering charcoal-and-gunmetal giant; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 285
+
+Use - sheet reference CHAR-ManInRedAndGoldArmor
+Create a full-colour 3:4 vertical comic page (Page 285) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST STORM-SHADOWED DAYTIME WITH BRIGHT THRUSTER & REPULSOR GLOW — cool grey street daylight cut by blazing blue-white repulsor flares and crimson mech optics across all panels. Panel Locations (Locked): Panel 1: Chaotic Midtown Street; Panel 2: Chaotic Midtown Street; Panel 3: Chaotic Midtown Street (zero location bleed). Active Character State Overrides: CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) uses Base sheet appearance with visor closed and thrusters flaring. Panel 1: Dynamic wide low-angle action shot of the cratered midtown avenue where the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor hovers agilely on flaring boot thrusters opposite a bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit with oversized hydraulic piston arms, heavy shoulder-mounted weapon pods, glowing crimson optic slit, and scorched steel chest plating; no dialogue. Panel 2: High-energy mid-air action shot as the bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit swings a massive hydraulic piston fist through a streetlamp while the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor banks sharply aside; metallic crunch SFX reads "KRASH!". Panel 3: Close-up on the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor spinning mid-air with both glowing palm repulsors aimed squarely back at the towering charcoal-and-gunmetal mech-suit; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "285" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 286 — Energy Blasts and Fleeing Crowds
+
+**Scene:** Chaotic Midtown Street — Panic on the Avenue  
+**Characters used:** CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor)  
+**Active location(s):** CHAR-ManInRedAndGoldArmor -> Cratered midtown Manhattan street  
+**Active character states:** CHAR-ManInRedAndGoldArmor -> Base sheet (evading heavy energy fire in mid-air)  
+**Panels on this page:** 3  
+**Story part:** Part 286  
+**Exact source excerpt:**
+
+> Energy beams exploded on the street, and passers-by screamed and fled in all directions.
+
+**Page description:** Blazing crimson and blue energy beams blast craters across the asphalt as panicked pedestrians scream and scatter in every direction between parked taxis and storefronts.
+
+**Panel 1:** Explosive wide shot of the `[Three-Meter Heavy Villain Exo-Armor]` firing scorching crimson energy blasts from its shoulder weapon pods down the avenue, tearing up asphalt and shattering an abandoned taxi's windshield while the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor weaves overhead; blasting SFX reads "FZZT-BOOM!".  
+**Panel 2:** Dynamic street-level action shot of `[Fleeing New York Civilians]` sprinting in panic away from the billowing orange-and-grey explosion plume behind them; frantic shouts from the crowd read "Run!" and "Get back!".  
+**Panel 3:** High-angle overview of the chaotic intersection showing scorched blast marks, swirling smoke, and civilians ducking behind concrete planters as the two armored combatants circle overhead; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 286
+
+Use - sheet reference CHAR-ManInRedAndGoldArmor
+Create a full-colour 3:4 vertical comic page (Page 286) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST STORM-SHADOWED DAYTIME WITH EXPLOSION GLARE — stormy grey daylight dramatically lit by fiery orange blast plumes and crimson energy beams across all panels. Panel Locations (Locked): Panel 1: Chaotic Midtown Street; Panel 2: Chaotic Midtown Street; Panel 3: Chaotic Midtown Street (zero location bleed). Active Character State Overrides: CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) uses Base sheet appearance. Panel 1: Explosive wide shot of a bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit with oversized hydraulic piston arms, heavy shoulder-mounted weapon pods, glowing crimson optic slit, and scorched steel chest plating firing scorching crimson energy blasts down the avenue, tearing up asphalt while the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor weaves overhead; blasting SFX reads "FZZT-BOOM!". Panel 2: Dynamic street-level action shot of diverse unnamed Manhattan pedestrians in modern jackets, coats, and casual urban attire running in panic along wet asphalt past parked yellow cabs and glass storefronts away from the billowing explosion plume; frantic crowd bubbles read "Run!" and "Get back!". Panel 3: High-angle overview of the chaotic intersection showing scorched blast marks, swirling smoke, and pedestrians taking cover as the two armored combatants circle overhead; no dialogue. Lettering rules: Include ONLY the exact quoted SFX and speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "286" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 287 — The Billionaire Having Fun
+
+**Scene:** New York City Street — Playful Observation  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Quiet side alley / sidewalk several blocks from the battle  
+**Active character states:** CHAR-YoungMan -> Base sheet (relaxed, amused)  
+**Panels on this page:** 3  
+**Story part:** Part 287  
+**Exact source excerpt:**
+
+> "It seems that our billionaire is having a lot of fun."
+
+**Page description:** Stepping into a quiet stretch of pavement a few blocks away, the young man watches the distant armored skirmish with a wry, amused remark about his billionaire friend enjoying himself.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan stepping smoothly off the main sidewalk into a quiet brick-walled alleyway mouth away from pedestrians, gazing toward the distant smoke column; no dialogue.  
+**Panel 2:** Close-up on the young man from CHAR-YoungMan chuckling softly with an amused glint in his eyes; speech bubble from CHAR-YoungMan reads "Looks like our billionaire is having plenty of fun."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan rolling his shoulders casually as subtle dark-metallic ripples begin shimmering around his collar; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 287
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 287) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST STORM-SHADOWED DAYTIME — cool diffused urban shadows inside the quiet Manhattan alleyway mouth across all panels. Panel Locations (Locked): Panel 1: New York City Side Alley; Panel 2: New York City Side Alley; Panel 3: New York City Side Alley (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance, with subtle dark-metallic nano-suit shimmer beginning near his collar in Panel 3. Panel 1: Medium shot of the young man from CHAR-YoungMan stepping smoothly off the main sidewalk into a quiet brick-walled alleyway mouth away from pedestrians, gazing toward the distant smoke column; no dialogue. Panel 2: Close-up on the young man from CHAR-YoungMan chuckling softly with an amused glint in his eyes; speech bubble from CHAR-YoungMan reads "Looks like our billionaire is having plenty of fun." Panel 3: Medium shot of the young man from CHAR-YoungMan rolling his shoulders casually as subtle dark-metallic ripples begin shimmering around his collar; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "287" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 288 — Coiling for Takeoff
+
+**Scene:** New York City Side Alley — Nano-Armor Engaged  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Quiet New York City side alley  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (sleek black nano-armor with golden geometric patterns fully deployed, crouched slightly for launch, confident smirk)  
+**Panels on this page:** 3  
+**Story part:** Part 288  
+**Exact source excerpt:**
+
+> Xiao Han raised the corners of his mouth slightly and bent his legs slightly.
+
+**Page description:** Fully encased in his sleek black-and-gold battle suit, the man in dark armor smiles slightly and bends his knees, coiling immense kinetic power beneath his boots as hairline cracks spiderweb the concrete.
+
+**Panel 1:** Close-up on the face of the man in dark armor from CHAR-ManInDarkArmor as the corners of his mouth lift into a calm, confident half-smile, golden trim gleaming along his high black armor collar; no dialogue.  
+**Panel 2:** Low-angle full-body shot of the man in dark armor from CHAR-ManInDarkArmor crouching slightly on the concrete pavement inside the quiet Manhattan alley, muscles coiled and posture poised for supersonic launch; no dialogue.  
+**Panel 3:** Tight ground-level close-up on the dark armored boots of the man in dark armor from CHAR-ManInDarkArmor pressing down as tiny dust pebbles tremble and spiderweb hairline cracks form in the asphalt beneath him; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 288
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 288) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST STORM-SHADOWED DAYTIME — cool grey daylight highlighting the sleek matte-black armor plates and gleaming golden geometric accents across all panels. Panel Locations (Locked): Panel 1: New York City Side Alley; Panel 2: New York City Side Alley; Panel 3: New York City Side Alley (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up on the face of the man in dark armor from CHAR-ManInDarkArmor as the corners of his mouth lift into a calm, confident half-smile, golden trim gleaming along his high black armor collar; no dialogue. Panel 2: Low-angle full-body shot of the man in dark armor from CHAR-ManInDarkArmor crouching slightly on the concrete pavement inside the quiet Manhattan alley, muscles coiled and posture poised for supersonic launch; no dialogue. Panel 3: Tight ground-level close-up on the dark armored boots of the man in dark armor from CHAR-ManInDarkArmor pressing down as tiny dust pebbles tremble and hairline cracks spiderweb across the asphalt beneath him; no dialogue. Lettering rules: Zero dialogue, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "288" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 289 — Supersonic Ascent
+
+**Scene:** Skies Over Manhattan — Sonic Boom Launch  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Launching from alley into the overcast skies above Manhattan skyscrapers  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (streaking at supersonic speed through white vapor cones)  
+**Panels on this page:** 3  
+**Story part:** Part 289  
+**Exact source excerpt:**
+
+> boom!
+> The black figure quickly rose into the air, and Xiao Han crossed the sky at an extremely fast speed.
+
+**Page description:** With a thunderous sonic boom that sends dust rippling outward, the dark-armored figure rockets straight into the sky and tears across Manhattan at blinding supersonic speed.
+
+**Panel 1:** Explosive low-angle vertical shot as the man in dark armor from CHAR-ManInDarkArmor rockets straight upward out of the alley in a sudden ring of swirling dust and expanding white shockwave air; bold impact SFX reads "BOOM!".  
+**Panel 2:** Dynamic high-altitude diagonal tracking shot of the man in dark armor from CHAR-ManInDarkArmor tearing horizontally between gleaming Manhattan skyscraper roofs at blistering speed, trailing crisp white vapor rings and speed lines; no dialogue.  
+**Panel 3:** Sweeping wide aerial shot of a sleek black silhouette slicing like a meteor across the storm-clouded sky straight toward the distant smoke plume; whooshing SFX reads "KRA-SHOOOM!".
+
+# FINAL IMAGE PROMPT — PAGE 289
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 289) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST STORM-SHADOWED DAYTIME — dramatic grey cloudscape and cool metallic reflections off glass towers paired with bright white supersonic vapor cones across all panels. Panel Locations (Locked): Panel 1: New York City Side Alley Launch; Panel 2: High Skies Between Manhattan Skyscrapers; Panel 3: High Skies Over Midtown Manhattan (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Explosive low-angle vertical shot as the man in dark armor from CHAR-ManInDarkArmor rockets straight upward out of the alley in a sudden ring of swirling dust and expanding white shockwave air; bold impact SFX reads "BOOM!". Panel 2: Dynamic high-altitude diagonal tracking shot of the man in dark armor from CHAR-ManInDarkArmor tearing horizontally between gleaming Manhattan skyscraper roofs at blistering speed, trailing crisp white vapor rings and speed lines; no dialogue. Panel 3: Sweeping wide aerial shot of the sleek dark-armored figure slicing like a meteor across the storm-clouded sky straight toward the distant smoke plume; whooshing SFX reads "KRA-SHOOOM!". Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "289" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 290 — Eyes Turned Skyward
+
+**Scene:** Chaotic Midtown Street — The Crowd Looks Up  
+**Characters used:** None  
+**Active location(s):** Environment / Crowd -> Midtown Manhattan street below the sonic trail  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 290  
+**Exact source excerpt:**
+
+> The crowd on the street looked up and exclaimed.
+
+**Page description:** Startled by the sudden sonic crack overhead, the fleeing pedestrians stop dead in their tracks, tilting their heads upward and pointing in awe at the dark streak blazing across the clouds.
+
+**Panel 1:** Low-angle street shot of `[Fleeing New York Civilians]` halting mid-stride beside yellow cabs and storefronts, craning their necks sharply toward the sky; startled crowd bubbles read "What was that?!" and "Look up there!".  
+**Panel 2:** Medium group shot of stunned pedestrians pointing skyward with wide eyes and hopeful expressions as a wind gust from the supersonic pass ruffles their coats; no dialogue.  
+**Panel 3:** Dramatic upward POV shot between towering Manhattan buildings showing a crisp white contrail carving straight through the dark clouds toward the intersection; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 290
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 290) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST STORM-SHADOWED DAYTIME — cool diffused urban daylight under heavy dark-grey clouds across all panels. Panel Locations (Locked): Panel 1: Chaotic Midtown Street; Panel 2: Chaotic Midtown Street; Panel 3: Sky Above Midtown Manhattan (zero location bleed). Panel 1: Low-angle street shot of diverse unnamed Manhattan pedestrians in modern jackets, coats, and casual urban attire halting mid-stride beside yellow cabs and storefronts, craning their necks sharply toward the sky; startled crowd bubbles read "What was that?!" and "Look up there!". Panel 2: Medium group shot of stunned pedestrians pointing skyward with wide eyes and hopeful expressions as a wind gust from the supersonic pass ruffles their coats; no dialogue. Panel 3: Dramatic upward POV shot between towering Manhattan buildings showing a crisp white contrail carving straight through the dark clouds toward the intersection; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "290" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 291 — High-Speed Target Detected
+
+**Scene:** Chaotic Midtown Street & Inside Exo-Armor Helmet — Incoming Ally  
+**Characters used:** CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** Panel 1: Chaotic Midtown Street; Panel 2–3: Inside the red-and-gold exo-armor helmet HUD  
+**Active character states:** CHAR-ManInRedAndGoldArmor -> Base sheet (hovering mid-battle); CHAR-BeardedMan -> Inside closed helmet, illuminated by glowing cyan HUD display  
+**Panels on this page:** 3  
+**Story part:** Part 291  
+**Exact source excerpt:**
+
+> "That's...Superman?!"
+> Jarvis' voice rang out from within Tony's armor mask: "Sir, a target approaching at high speed has been detected.
+
+**Page description:** Down on the street a stunned bystander gasps in recognition, while inside the red-and-gold helmet the AI assistant flashes a glowing cyan proximity alert of a high-speed incoming signature.
+
+**Panel 1:** Street-level medium close-up of an astonished unnamed young civilian pointing up at the approaching dark figure overhead with wide, thrilled eyes; speech bubble reads "Is that... the man of steel?!"  
+**Panel 2:** Exterior medium shot of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor banking mid-air over the smoking street as his helmet tilts slightly at an incoming alert chime; no dialogue.  
+**Panel 3:** Classic interior-helmet close-up on the face of the bearded man from CHAR-BeardedMan bathed in the glowing cyan light of the `[Helmet Interior HUD Display]` flashing a fast-moving radar blip; electronic AI speech box reads "Sir, a high-speed target has been detected approaching our position."
+
+# FINAL IMAGE PROMPT — PAGE 291
+
+Use - sheet reference CHAR-BeardedMan, CHAR-ManInRedAndGoldArmor
+Create a full-colour 3:4 vertical comic page (Page 291) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST DAYTIME EXTERIOR TO CYAN HELMET HUD — cool grey street daylight in Panels 1–2 transitioning to dark interior helmet lighting illuminated by glowing cyan holographic HUD graphics in Panel 3. Panel Locations (Locked): Panel 1: Chaotic Midtown Street; Panel 2: Airspace Above Chaotic Midtown Street; Panel 3: Inside Exo-Armor Helmet HUD (zero location bleed). Active Character State Overrides: CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) uses Base sheet appearance in Panel 2; CHAR-BeardedMan (the bearded man) is shown inside the closed helmet illuminated by cyan HUD readouts in Panel 3. Panel 1: Street-level medium close-up of an astonished unnamed young civilian pointing up at the sky with wide, thrilled eyes; speech bubble reads "Is that... the man of steel?!" Panel 2: Exterior medium shot of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor banking mid-air over the smoking street as his helmet tilts slightly; no dialogue. Panel 3: Interior-helmet close-up on the face of the bearded man from CHAR-BeardedMan bathed in the glowing cyan light of a curved translucent cyan holographic tactical readout projected inside an armored visor, showing clean geometric targeting rings and velocity graphs with zero brand names; electronic AI speech box reads "Sir, a high-speed target has been detected approaching our position." Lettering rules: Include ONLY the exact quoted speech bubble and electronic AI box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "291" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 292 — Energy Signature Matched
+
+**Scene:** Inside Exo-Armor Helmet HUD — Identity Confirmed  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Inside the red-and-gold exo-armor helmet HUD  
+**Active character states:** CHAR-BeardedMan -> Inside closed helmet, illuminated by glowing cyan HUD display, eyebrows lifting into a delighted grin  
+**Panels on this page:** 3  
+**Story part:** Part 292  
+**Exact source excerpt:**
+
+> The energy signature matches.
+> It's Mr. Xiao."
+
+**Page description:** Inside the armored visor, the tactical holographic display locks onto the incoming energy signature and confirms it belongs to his returning friend, sparking a cocky grin on the bearded man's face.
+
+**Panel 1:** Close-up on the glowing `[Helmet Interior HUD Display]` locking green-and-cyan confirmation brackets onto a sleek speeding humanoid silhouette; electronic AI speech box reads "The energy signature matches."  
+**Panel 2:** Interior-helmet close-up on the bearded man from CHAR-BeardedMan as his tense focus instantly relaxes, eyes lighting up with amused recognition; electronic AI speech box reads "It is our returning friend."  
+**Panel 3:** Tight interior-helmet close-up on the bearded man from CHAR-BeardedMan flashing a confident, playful smirk reflected in the glowing cyan HUD graphics; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 292
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 292) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DARK HELMET INTERIOR WITH CYAN HUD GLOW — crisp translucent cyan and emerald holographic light illuminating the visor readout and the bearded man's face across all panels. Panel Locations (Locked): Panel 1: Inside Exo-Armor Helmet HUD; Panel 2: Inside Exo-Armor Helmet HUD; Panel 3: Inside Exo-Armor Helmet HUD (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) is shown inside his closed exo-armor helmet bathed in cyan HUD lighting. Panel 1: Close-up on a curved translucent cyan holographic tactical readout projected inside an armored visor, showing clean geometric targeting rings and velocity graphs with zero brand names locking onto a speeding silhouette; electronic AI speech box reads "The energy signature matches." Panel 2: Interior-helmet close-up on the bearded man from CHAR-BeardedMan as his tense focus instantly relaxes, eyes lighting up with amused recognition; electronic AI speech box reads "It is our returning friend." Panel 3: Tight interior-helmet close-up on the bearded man from CHAR-BeardedMan flashing a confident, playful smirk reflected in the glowing cyan HUD graphics; no dialogue. Lettering rules: Include ONLY the exact quoted electronic AI boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "292" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 293 — Repulsor Blast and a Glance Upward
+
+**Scene:** Chaotic Midtown Street — Fighting While Welcoming an Ally  
+**Characters used:** CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor)  
+**Active location(s):** CHAR-ManInRedAndGoldArmor -> Chaotic midtown Manhattan street  
+**Active character states:** CHAR-ManInRedAndGoldArmor -> Base sheet (hovering, firing bright palm repulsor beam)  
+**Panels on this page:** 3  
+**Story part:** Part 293  
+**Exact source excerpt:**
+
+> "Finally back."
+> Tony fired a palm cannon at the enemy's armored chest and took the time to glance at the sky.
+
+**Page description:** Muttering that his friend is finally back, the man in red-and-gold armor blasts a dazzling repulsor beam straight into the towering mech's chest while casually tilting his helmet up toward the sky.
+
+**Panel 1:** Dynamic action shot of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor snapping his right palm forward mid-hover, unleashing a blinding blue-white repulsor beam across the smoky street; metallic radio speech bubble from CHAR-ManInRedAndGoldArmor reads "Finally back."  
+**Panel 2:** High-impact medium shot as the blazing blue-white energy beam slams squarely into the scorched steel chest plating of the `[Three-Meter Heavy Villain Exo-Armor]`, staggering the giant backward in a shower of sparks; blasting SFX reads "BWOOOM!".  
+**Panel 3:** Cool mid-air medium close-up of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor lowering his smoking gauntlet slightly and tilting his glowing-eyed faceplate casually upward toward the clouds; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 293
+
+Use - sheet reference CHAR-ManInRedAndGoldArmor
+Create a full-colour 3:4 vertical comic page (Page 293) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST STORM-SHADOWED DAYTIME WITH REPULSOR FLARE — cool stormy daylight cut sharply by brilliant blue-white repulsor light and orange impact sparks across all panels. Panel Locations (Locked): Panel 1: Chaotic Midtown Street; Panel 2: Chaotic Midtown Street; Panel 3: Chaotic Midtown Street (zero location bleed). Active Character State Overrides: CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) uses Base sheet appearance. Panel 1: Dynamic action shot of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor snapping his right palm forward mid-hover, unleashing a blinding blue-white repulsor beam across the smoky street; metallic radio speech bubble from CHAR-ManInRedAndGoldArmor reads "Finally back." Panel 2: High-impact medium shot as the blazing blue-white energy beam slams squarely into the scorched steel chest plating of a bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit with oversized hydraulic piston arms, heavy shoulder-mounted weapon pods, glowing crimson optic slit, and scorched steel chest plating, staggering the giant backward in a shower of sparks; blasting SFX reads "BWOOOM!". Panel 3: Cool mid-air medium close-up of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor lowering his smoking gauntlet slightly and tilting his glowing-eyed faceplate casually upward toward the clouds; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "293" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 294 — Showing Off the New Toy
+
+**Scene:** Chaotic Midtown Street — Pride in New Tech  
+**Characters used:** CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** Panel 1, 3: Chaotic Midtown Street; Panel 2: Inside Exo-Armor Helmet HUD  
+**Active character states:** CHAR-ManInRedAndGoldArmor -> Base sheet (sleek gleaming armor, flexing weaponized posture); CHAR-BeardedMan -> Inside closed helmet, cocky proud grin  
+**Panels on this page:** 3  
+**Story part:** Part 294  
+**Exact source excerpt:**
+
+> "Just in time to show him my new toy."
+
+**Page description:** Proudly flexing his gleaming latest-generation exo-armor, the bearded man grins inside his helmet, eager to show off his upgraded suit to his returning friend.
+
+**Panel 1:** Heroic low-angle full-body shot of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor hovering smoothly above the smoking asphalt as sleek micro-vents hiss and gold trim gleams along his upgraded chassis; no dialogue.  
+**Panel 2:** Interior-helmet close-up on the bearded man from CHAR-BeardedMan grinning proudly amid the glowing cyan `[Helmet Interior HUD Display]`; speech bubble from CHAR-BeardedMan reads "Just in time to show him my new toy."  
+**Panel 3:** Wide shot across the midtown intersection showing the `[Three-Meter Heavy Villain Exo-Armor]` recovering its footing across from the hovering man in red-and-gold armor from CHAR-ManInRedAndGoldArmor as a dark shadow dives swiftly from above; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 294
+
+Use - sheet reference CHAR-BeardedMan, CHAR-ManInRedAndGoldArmor
+Create a full-colour 3:4 vertical comic page (Page 294) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST DAYTIME EXTERIOR WITH HELMET HUD INSERT — cool grey urban daylight in Panels 1 and 3 with bright cyan interior HUD lighting in Panel 2. Panel Locations (Locked): Panel 1: Chaotic Midtown Street; Panel 2: Inside Exo-Armor Helmet HUD; Panel 3: Chaotic Midtown Street (zero location bleed). Active Character State Overrides: CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) uses Base sheet appearance in Panels 1 and 3; CHAR-BeardedMan (the bearded man) is shown inside the closed helmet bathed in cyan HUD light in Panel 2. Panel 1: Heroic low-angle full-body shot of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor hovering smoothly above the smoking asphalt as sleek micro-vents hiss and gold trim gleams along his upgraded chassis; no dialogue. Panel 2: Interior-helmet close-up on the bearded man from CHAR-BeardedMan grinning proudly amid a curved translucent cyan holographic tactical readout projected inside an armored visor, showing clean geometric targeting rings and velocity graphs with zero brand names; speech bubble from CHAR-BeardedMan reads "Just in time to show him my new toy." Panel 3: Wide shot across the midtown intersection showing the bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit recovering its footing across from the hovering man in red-and-gold armor from CHAR-ManInRedAndGoldArmor as a dark shadow dives swiftly from above; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "294" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 295 — Defying the Laws of Physics
+
+**Scene:** Chaotic Midtown Street — Instant Mid-Air Halt  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-ManInRedAndGoldArmor -> Airspace above chaotic midtown street  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (halting instantaneously from supersonic dive without inertia); CHAR-ManInRedAndGoldArmor -> Base sheet (hovering nearby)  
+**Panels on this page:** 3  
+**Story part:** Part 295  
+**Exact source excerpt:**
+
+> The black figure suddenly stopped in front of the two people in a way that violated the laws of physics.
+
+**Page description:** Plunging down from the storm clouds at supersonic velocity, the dark-armored figure snaps to an effortless, dead-still hover right between the two armored combatants, completely defying momentum and physics.
+
+**Panel 1:** Dynamic vertical diving shot of the man in dark armor from CHAR-ManInDarkArmor plummeting like a black comet straight down toward the smoky intersection between the two fighters; sharp whistling SFX reads "SHWOOOM!".  
+**Panel 2:** Dramatic wide horizontal panel capturing the exact instant the man in dark armor from CHAR-ManInDarkArmor comes to an abrupt, motionless hover right between the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor and the towering `[Three-Meter Heavy Villain Exo-Armor]`, only a crisp halo of displaced mist rippling smoothly off his shoulders; crisp halt SFX reads "FWOOP!".  
+**Panel 3:** Medium shot showing both the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor and the towering `[Three-Meter Heavy Villain Exo-Armor]` freezing momentarily at the sheer physics-defying arrival; narrator box reads "He halted dead in mid-air, defying every law of physics."
+
+# FINAL IMAGE PROMPT — PAGE 295
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-ManInRedAndGoldArmor
+Create a full-colour 3:4 vertical comic page (Page 295) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST STORM-SHADOWED DAYTIME — dramatic grey sky breaking slightly behind the dark-armored figure with crisp vapor rings across all panels. Panel Locations (Locked): Panel 1: Airspace Above Chaotic Midtown Street; Panel 2: Chaotic Midtown Street; Panel 3: Chaotic Midtown Street (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) and CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) use Base sheet appearances. Panel 1: Dynamic vertical diving shot of the man in dark armor from CHAR-ManInDarkArmor plummeting like a dark comet straight down toward the smoky intersection; sharp whistling SFX reads "SHWOOOM!". Panel 2: Dramatic wide horizontal panel capturing the exact instant the man in dark armor from CHAR-ManInDarkArmor comes to an abrupt, motionless hover right between the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor and a bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit with oversized hydraulic piston arms, heavy shoulder-mounted weapon pods, glowing crimson optic slit, and scorched steel chest plating, only a crisp halo of displaced mist rippling smoothly off his shoulders; crisp halt SFX reads "FWOOP!". Panel 3: Medium shot showing both the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor and the bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit freezing momentarily at his physics-defying arrival; narrator box reads "He halted dead in mid-air, defying every law of physics." Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "295" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 296 — Gleaming in Breaking Sunlight
+
+**Scene:** Chaotic Midtown Street — Suspended Above the Asphalt  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Hovering effortlessly above the midtown Manhattan intersection  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (arms relaxed, hovering serenely, golden patterns on his black battle suit gleaming in a shaft of sunlight)  
+**Panels on this page:** 3  
+**Story part:** Part 296  
+**Exact source excerpt:**
+
+> Xiao Han was suspended in the air, the golden patterns on his black battle suit sparkling in the sunlight.
+
+**Page description:** A dramatic shaft of sunlight parts the dark clouds overhead, catching the intricate golden patterns across the man in dark armor's black battle suit as he floats effortlessly above the smoking street.
+
+**Panel 1:** Majestic low-angle full-body hero shot of the man in dark armor from CHAR-ManInDarkArmor hovering effortlessly a few meters above the cracked asphalt with zero thrusters, a clean golden sunbeam parting the dark storm clouds behind him; no dialogue.  
+**Panel 2:** Crisp medium detail shot across the torso and shoulders of the man in dark armor from CHAR-ManInDarkArmor as the metallic golden geometric patterns etched along his sleek black battle suit sparkle brightly in the breaking sunlight; no dialogue.  
+**Panel 3:** Calm close-up on the face of the man in dark armor from CHAR-ManInDarkArmor bathed in the warm sunbeam, dark hair stirring gently in the high breeze; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 296
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 296) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BREAKING SUNBEAM THROUGH STORM CLOUDS — dramatic warm shaft of golden sunlight piercing the overcast grey sky to make the black-and-gold armor gleam across all panels. Panel Locations (Locked): Panel 1: Chaotic Midtown Street; Panel 2: Chaotic Midtown Street; Panel 3: Chaotic Midtown Street (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance, hovering effortlessly in mid-air with golden suit patterns sparkling in sunlight. Panel 1: Majestic low-angle full-body hero shot of the man in dark armor from CHAR-ManInDarkArmor hovering effortlessly a few meters above the cracked asphalt with zero thrusters, a clean golden sunbeam parting the dark storm clouds behind him; no dialogue. Panel 2: Crisp medium detail shot across the torso and shoulders of the man in dark armor from CHAR-ManInDarkArmor as the metallic golden geometric patterns etched along his sleek black battle suit sparkle brightly in the breaking sunlight; no dialogue. Panel 3: Calm close-up on the face of the man in dark armor from CHAR-ManInDarkArmor bathed in the warm sunbeam, dark hair stirring gently in the high breeze; no dialogue. Lettering rules: Zero dialogue, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "296" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 297 — Need a Hand?
+
+**Scene:** Chaotic Midtown Street — Casual Greeting  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-ManInRedAndGoldArmor -> Hovering above the midtown Manhattan street  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (relaxed, raised eyebrow, teasing smile); CHAR-ManInRedAndGoldArmor -> Base sheet (hovering opposite)  
+**Panels on this page:** 3  
+**Story part:** Part 297  
+**Exact source excerpt:**
+
+> "Do you need Superman's help?"
+> Xiao Han raised his eyebrows and looked at Tony.
+
+**Page description:** Hovering casually with his back completely turned to the towering villain mech, the man in dark armor raises an eyebrow at his armored friend and teasingly asks if he needs a hand.
+
+**Panel 1:** Medium two-shot in mid-air as the man in dark armor from CHAR-ManInDarkArmor floats effortlessly facing the hovering man in red-and-gold armor from CHAR-ManInRedAndGoldArmor, totally ignoring the giant mech looming behind him; no dialogue.  
+**Panel 2:** Close-up on the man in dark armor from CHAR-ManInDarkArmor raising one playful eyebrow with an easy, teasing grin; speech bubble from CHAR-ManInDarkArmor reads "Need a hand from a super-powered friend?"  
+**Panel 3:** Over-the-shoulder shot past the man in dark armor from CHAR-ManInDarkArmor toward the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor hovering on steady boot jets while the `[Three-Meter Heavy Villain Exo-Armor]` shifts menacingly in the background; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 297
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-ManInRedAndGoldArmor
+Create a full-colour 3:4 vertical comic page (Page 297) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BREAKING SUNBEAM THROUGH STORM CLOUDS — warm sunbeams catching both gleaming suits against overcast midtown skyscrapers across all panels. Panel Locations (Locked): Panel 1: Chaotic Midtown Street; Panel 2: Chaotic Midtown Street; Panel 3: Chaotic Midtown Street (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) and CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) use Base sheet appearances. Panel 1: Medium two-shot in mid-air as the man in dark armor from CHAR-ManInDarkArmor floats effortlessly facing the hovering man in red-and-gold armor from CHAR-ManInRedAndGoldArmor; no dialogue. Panel 2: Close-up on the man in dark armor from CHAR-ManInDarkArmor raising one playful eyebrow with an easy, teasing grin; speech bubble from CHAR-ManInDarkArmor reads "Need a hand from a super-powered friend?" Panel 3: Over-the-shoulder shot past the man in dark armor from CHAR-ManInDarkArmor toward the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor hovering on steady boot jets while a bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit shifts menacingly in the background; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "297" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 298 — Sucker Punch from Behind
+
+**Scene:** Chaotic Midtown Street — Sneak Attack  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Hovering above the midtown Manhattan street  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (utterly unbothered, not even turning around)  
+**Panels on this page:** 3  
+**Story part:** Part 298  
+**Exact source excerpt:**
+
+> The enemy armor seized the opportunity and punched Xiao Han in the back of the head.
+
+**Page description:** Spotting the newcomer's turned back, the towering three-meter villain mech lunges forward with roaring hydraulics and swings a colossal steel fist straight at the back of his head.
+
+**Panel 1:** Low-angle menacing shot of the `[Three-Meter Heavy Villain Exo-Armor]` flaring its glowing crimson optic slit and charging forward with hissing hydraulic pistons; mechanical whine SFX reads "WHIRRR-CLANG!".  
+**Panel 2:** Dynamic wide action panel as the towering `[Three-Meter Heavy Villain Exo-Armor]` leaps off the cracked street and drives a massive gunmetal piston-fist at full force straight toward the back of the head of the hovering man in dark armor from CHAR-ManInDarkArmor; whooshing impact SFX reads "WHOOOSH!".  
+**Panel 3:** Tense close-up from the side showing the gargantuan matte-charcoal steel fist hurtling inches behind the serene, unmoving profile of the man in dark armor from CHAR-ManInDarkArmor; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 298
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 298) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST DAYTIME WITH BREAKING SUNLIGHT — cool grey urban atmosphere accented by crimson mech optics and metallic motion highlights across all panels. Panel Locations (Locked): Panel 1: Chaotic Midtown Street; Panel 2: Chaotic Midtown Street; Panel 3: Chaotic Midtown Street (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance, hovering calmly with his back turned. Panel 1: Low-angle menacing shot of a bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit with oversized hydraulic piston arms, heavy shoulder-mounted weapon pods, glowing crimson optic slit, and scorched steel chest plating flaring its crimson optic and charging forward with hissing hydraulic pistons; mechanical SFX reads "WHIRRR-CLANG!". Panel 2: Dynamic wide action panel as the bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit leaps off the cracked street and drives a massive gunmetal piston-fist at full force straight toward the back of the head of the hovering man in dark armor from CHAR-ManInDarkArmor; whooshing SFX reads "WHOOOSH!". Panel 3: Tense close-up from the side showing the gargantuan matte-charcoal steel fist hurtling inches behind the serene, unmoving profile of the man in dark armor from CHAR-ManInDarkArmor; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "298" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 299 — Stopped by an Invisible Wall
+
+**Scene:** Chaotic Midtown Street — Effortless Bio-Field Defense  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Hovering above the midtown Manhattan street  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (completely stationary, not a hair out of place)  
+**Panels on this page:** 3  
+**Story part:** Part 299  
+**Exact source excerpt:**
+
+> The fist suddenly stopped when it was a few centimeters away from his hair, as if it had hit an invisible wall.
+
+**Page description:** Just centimeters from his hair, the massive steel fist slams dead-stop against a faint shimmering invisible barrier, rattling the entire giant mech while the man in dark armor doesn't even flinch.
+
+**Panel 1:** Dramatic tight close-up of the massive gunmetal fist of the `[Three-Meter Heavy Villain Exo-Armor]` stopping dead a few centimeters from the dark hair of the man in dark armor from CHAR-ManInDarkArmor, concentric translucent golden-white air ripples flashing where it struck an invisible wall; dull shockwave SFX reads "THOOM!".  
+**Panel 2:** Wide action shot showing the impact recoil reverberating backward through the straining hydraulic arm of the `[Three-Meter Heavy Villain Exo-Armor]`, sparks snapping from its shoulder joints while the man in dark armor from CHAR-ManInDarkArmor floats utterly unmoved; no dialogue.  
+**Panel 3:** Close-up on the calm, unruffled face of the man in dark armor from CHAR-ManInDarkArmor still gazing forward without even bothering to glance back; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 299
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 299) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST DAYTIME WITH BREAKING SUNLIGHT — cool urban light accented by crisp translucent air-ripple shockwaves and orange joint sparks across all panels. Panel Locations (Locked): Panel 1: Chaotic Midtown Street; Panel 2: Chaotic Midtown Street; Panel 3: Chaotic Midtown Street (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance, hovering completely unmoved. Panel 1: Dramatic tight close-up of the massive gunmetal fist of the bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit stopping dead a few centimeters from the dark hair of the man in dark armor from CHAR-ManInDarkArmor, concentric translucent golden-white air ripples flashing where it struck an invisible wall; shockwave SFX reads "THOOM!". Panel 2: Wide action shot showing the impact recoil reverberating backward through the straining hydraulic arm of the bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit, sparks snapping from its shoulder joints while the man in dark armor from CHAR-ManInDarkArmor floats utterly unmoved; no dialogue. Panel 3: Close-up on the calm, unruffled face of the man in dark armor from CHAR-ManInDarkArmor still gazing forward without even bothering to glance back; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "299" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 300 — Just Testing the New Armor
+
+**Scene:** Chaotic Midtown Street — Casual Shrug  
+**Characters used:** CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInRedAndGoldArmor, CHAR-ManInDarkArmor -> Hovering above the midtown Manhattan street  
+**Active character states:** CHAR-ManInRedAndGoldArmor -> Base sheet (relaxed mid-air shrug); CHAR-ManInDarkArmor -> Base sheet (listening with faint amusement)  
+**Panels on this page:** 3  
+**Story part:** Part 300  
+**Exact source excerpt:**
+
+> Tony shrugged.
+> "Thanks, but I'm just testing the performance parameters of the new armor."
+
+**Page description:** Completely unfazed by the blocked sneak attack, the man in red-and-gold armor gives a casual mid-air shrug, explaining that he's merely field-testing his new armor's performance parameters.
+
+**Panel 1:** Medium shot of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor hovering smoothly on faint boot jets and giving a relaxed, theatrical shrug with both gauntlets raised; metallic radio speech bubble from CHAR-ManInRedAndGoldArmor reads "Thanks for the offer, really."  
+**Panel 2:** Medium close-up of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor gesturing proudly along his gleaming red-and-gold chest plate; metallic radio speech bubble from CHAR-ManInRedAndGoldArmor reads "I'm just testing the performance parameters of the new armor."  
+**Panel 3:** Two-shot showing the man in dark armor from CHAR-ManInDarkArmor watching him with an amused half-smile while the `[Three-Meter Heavy Villain Exo-Armor]` stumbles back a step behind him in disbelief; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 300
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-ManInRedAndGoldArmor
+Create a full-colour 3:4 vertical comic page (Page 300) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: OVERCAST DAYTIME WITH BREAKING SUNLIGHT — cool midtown daylight with warm sunlight glinting off both sleek armors across all panels. Panel Locations (Locked): Panel 1: Chaotic Midtown Street; Panel 2: Chaotic Midtown Street; Panel 3: Chaotic Midtown Street (zero location bleed). Active Character State Overrides: CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) and CHAR-ManInDarkArmor (the man in dark armor) use Base sheet appearances. Panel 1: Medium shot of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor hovering smoothly on faint boot jets and giving a relaxed, theatrical shrug with both gauntlets raised; metallic radio speech bubble from CHAR-ManInRedAndGoldArmor reads "Thanks for the offer, really." Panel 2: Medium close-up of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor gesturing proudly along his gleaming red-and-gold chest plate; metallic radio speech bubble from CHAR-ManInRedAndGoldArmor reads "I'm just testing the performance parameters of the new armor." Panel 3: Two-shot showing the man in dark armor from CHAR-ManInDarkArmor watching him with an amused half-smile while the bulky 3-meter-tall matte charcoal-and-gunmetal industrial combat mech-suit stumbles back a step behind him in disbelief; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "300" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

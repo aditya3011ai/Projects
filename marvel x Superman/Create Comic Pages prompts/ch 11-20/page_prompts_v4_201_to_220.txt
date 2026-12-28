@@ -1,0 +1,536 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 11/49: Pages 201–220 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 11-20` (Pages 201–220).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Queen's Royal Bedchamber]` — Serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside.
+  - `[Grand Golden Library]` — Monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows.
+  - `[Engraved Metal Tome]` — Heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script.
+
+---
+
+# PAGE 201 — Permission Granted
+
+**Scene:** Queen's Royal Bedchamber — Arranging the Tour  
+**Characters used:** CHAR-RegalOlderWoman (the regal older woman), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-RegalOlderWoman, CHAR-YoungMan -> Inside the Queen's Royal Bedchamber  
+**Active character states:** CHAR-RegalOlderWoman -> Base sheet (gracious, welcoming); CHAR-YoungMan -> Base sheet (appreciative, nodding)  
+**Panels on this page:** 3  
+**Story part:** Part 201  
+**Exact source excerpt:**
+
+> "Okay, I'll arrange for someone to take you to the library and the workshop.
+
+**Page description:** Granting the visitor's request warmly, the regal older woman agrees to arrange an escort to both the palace library and the royal workshop.
+
+**Panel 1:** Medium close-up of the regal older woman from CHAR-RegalOlderWoman smiling warmly inside the [Queen's Royal Bedchamber] (serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside), gesturing gracefully; speech bubble reads "Okay, I'll arrange for someone to take you to the library and the workshop."  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan acknowledging her generosity with a polite, appreciative smile bathed in warm morning light.  
+**Panel 3:** Close-up on the regal older woman from CHAR-RegalOlderWoman as her warm smile gently softens into a more solemn, concerned expression as she prepares to ask about her husband.
+
+# FINAL IMAGE PROMPT — PAGE 201
+
+Use - sheet reference CHAR-RegalOlderWoman, CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 201) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM ROYAL MORNING — gentle golden morning sunlight filling the palace suite across all panels. Panel Locations (Locked): Panel 1: Queen's Royal Bedchamber; Panel 2: Queen's Royal Bedchamber; Panel 3: Queen's Royal Bedchamber (zero location bleed). Active Character State Overrides: CHAR-RegalOlderWoman (the regal older woman) and CHAR-YoungMan (the young man) use Base sheet appearances. Recurring Locked Objects & Sets: Serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside. Panel 1: Medium close-up of the regal older woman from CHAR-RegalOlderWoman gesturing graciously inside the serene high-ceilinged golden palace suite; speech bubble reads "Okay, I'll arrange for someone to take you to the library and the workshop." Panel 2: Medium shot of the young man from CHAR-YoungMan giving a polite, appreciative smile in the golden sunlight. Panel 3: Close-up of the regal older woman from CHAR-RegalOlderWoman shifting subtly from warmth to quiet personal concern. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "201" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 202 — Asking About the King
+
+**Scene:** Queen's Royal Bedchamber — A Heavy Question  
+**Characters used:** CHAR-RegalOlderWoman (the regal older woman), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-RegalOlderWoman, CHAR-TallBeardedWarrior -> Inside the Queen's Royal Bedchamber  
+**Active character states:** CHAR-RegalOlderWoman -> Base sheet (anxious, turning to her son); CHAR-TallBeardedWarrior -> Base sheet (expression darkening solemnly)  
+**Panels on this page:** 3  
+**Story part:** Part 202  
+**Exact source excerpt:**
+
+> But before that..."
+> She looked at Thor, "How is your father?"
+> Thor's expression darkened.
+
+**Page description:** Pausing before making any arrangements, the regal queen turns anxiously to her son to ask after the sleeping king, causing the warrior's face to darken with gravity.
+
+**Panel 1:** Medium close-up of the regal older woman from CHAR-RegalOlderWoman turning from the young visitor toward her son inside the [Queen's Royal Bedchamber] (serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside); speech bubble reads "But before that..."  
+**Panel 2:** Poignant medium two-shot of the regal older woman from CHAR-RegalOlderWoman clasping her hands anxiously as she looks up into the tall bearded warrior from CHAR-TallBeardedWarrior's eyes; speech bubble reads "How is your father?"  
+**Panel 3:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior lowering his gaze slightly as a shadow of solemn worry darkens his features.
+
+# FINAL IMAGE PROMPT — PAGE 202
+
+Use - sheet reference CHAR-RegalOlderWoman, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 202) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM ROYAL MORNING — golden daylight softened by quiet shadow across the warrior's face in Panel 3. Panel Locations (Locked): Panel 1: Queen's Royal Bedchamber; Panel 2: Queen's Royal Bedchamber; Panel 3: Queen's Royal Bedchamber (zero location bleed). Active Character State Overrides: CHAR-RegalOlderWoman (the regal older woman) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Recurring Locked Objects & Sets: Serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside. Panel 1: Medium close-up of the regal older woman from CHAR-RegalOlderWoman turning soberly toward her son inside the serene high-ceilinged golden palace suite; speech bubble reads "But before that..." Panel 2: Medium two-shot of the regal older woman from CHAR-RegalOlderWoman asking her son with quiet anxiety; speech bubble reads "How is your father?" Panel 3: Close-up of the tall bearded warrior from CHAR-TallBeardedWarrior with his expression darkening solemnly as he lowers his gaze. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "202" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 203 — Report on the Deep Sleep
+
+**Scene:** Queen's Royal Bedchamber — Giving the Report  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-RegalOlderWoman (the regal older woman)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-RegalOlderWoman -> Inside the Queen's Royal Bedchamber  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (solemn yet steady); CHAR-RegalOlderWoman -> Base sheet (listening intently, relieved)  
+**Panels on this page:** 3  
+**Story part:** Part 203  
+**Exact source excerpt:**
+
+> "Odin's sleep hasn't ended yet, but Loki's plot has been stopped, and the crisis at the Rainbow Bridge has been resolved.
+
+**Page description:** Steeling his voice to reassure his mother, the tall bearded warrior reports that his father's restorative sleep continues, while the scheme and bridge crisis have both been ended.
+
+**Panel 1:** Medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior speaking honestly and steadily inside the [Queen's Royal Bedchamber] (serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside); speech bubble reads "Father's deep sleep hasn't ended yet..."  
+**Panel 2:** Medium two-shot of the tall bearded warrior from CHAR-TallBeardedWarrior placing a comforting hand on the shoulder of the regal older woman from CHAR-RegalOlderWoman beside the sunlit window; speech bubble continues "...but the plot has been stopped, and the crisis at the bridge has been resolved."  
+**Panel 3:** Close-up on the regal older woman from CHAR-RegalOlderWoman listening quietly with visible relief softening her eyes.
+
+# FINAL IMAGE PROMPT — PAGE 203
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-RegalOlderWoman
+Create a full-colour 3:4 vertical comic page (Page 203) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM ROYAL MORNING — soft golden morning sunlight pouring through the tall arched windows across all panels. Panel Locations (Locked): Panel 1: Queen's Royal Bedchamber; Panel 2: Queen's Royal Bedchamber; Panel 3: Queen's Royal Bedchamber (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) and CHAR-RegalOlderWoman (the regal older woman) use Base sheet appearances. Recurring Locked Objects & Sets: Serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside. Panel 1: Medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior speaking solemnly inside the serene high-ceilinged golden palace suite; speech bubble reads "Father's deep sleep hasn't ended yet..." Panel 2: Medium two-shot of the tall bearded warrior from CHAR-TallBeardedWarrior resting a reassuring hand on the shoulder of the regal older woman from CHAR-RegalOlderWoman; speech bubble reads "...but the plot has been stopped, and the crisis at the bridge has been resolved." Panel 3: Close-up of the regal older woman from CHAR-RegalOlderWoman exhaling softly as quiet relief settles across her face. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "203" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 204 — Soon to Awaken
+
+**Scene:** Queen's Royal Bedchamber — Quiet Hope  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-RegalOlderWoman (the regal older woman)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-RegalOlderWoman -> Inside the Queen's Royal Bedchamber  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (reassuring smile); CHAR-RegalOlderWoman -> Base sheet (gazing peacefully toward the sunlit window)  
+**Panels on this page:** 3  
+**Story part:** Part 204  
+**Exact source excerpt:**
+
+> He should wake up soon."
+
+**Page description:** Offering a gentle word of hope, the tall bearded warrior assures his mother that the king should awaken very soon as calm morning light fills the suite.
+
+**Panel 1:** Warm close-up of the tall bearded warrior from CHAR-TallBeardedWarrior offering his mother a gentle, reassuring smile inside the [Queen's Royal Bedchamber] (serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside); speech bubble reads "He should wake up soon."  
+**Panel 2:** Medium shot of the regal older woman from CHAR-RegalOlderWoman resting her hand briefly over her son's armored forearm with quiet gratitude.  
+**Panel 3:** Peaceful wide shot looking out past the billowing cream-and-gold silk curtains of the tall arched balcony window toward the serene sunlit golden spires of the peaceful realm.
+
+# FINAL IMAGE PROMPT — PAGE 204
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-RegalOlderWoman
+Create a full-colour 3:4 vertical comic page (Page 204) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM ROYAL MORNING — peaceful golden morning sunbeams filling the chamber across all panels. Panel Locations (Locked): Panel 1: Queen's Royal Bedchamber; Panel 2: Queen's Royal Bedchamber; Panel 3: Queen's Royal Bedchamber Balcony View (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) and CHAR-RegalOlderWoman (the regal older woman) use Base sheet appearances in Panels 1–2. Recurring Locked Objects & Sets: Serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside. Panel 1: Warm close-up of the tall bearded warrior from CHAR-TallBeardedWarrior offering a comforting smile inside the serene high-ceilinged golden palace suite; speech bubble reads "He should wake up soon." Panel 2: Medium shot of the regal older woman from CHAR-RegalOlderWoman touching her son's forearm gently in quiet gratitude. Panel 3: Peaceful wide view past the gently swaying cream-and-gold silk curtains of the arched balcony window out toward the radiant sunlit golden palace spires. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "204" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 205 — Pointing to the World Tree
+
+**Scene:** Queen's Royal Bedchamber — A Scholarly Suggestion  
+**Characters used:** CHAR-RegalOlderWoman (the regal older woman), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-RegalOlderWoman, CHAR-YoungMan -> Inside the Queen's Royal Bedchamber  
+**Active character states:** CHAR-RegalOlderWoman -> Base sheet (nodding serenely, advising the guest); CHAR-YoungMan -> Base sheet (listening attentively)  
+**Panels on this page:** 3  
+**Story part:** Part 205  
+**Exact source excerpt:**
+
+> Frigga nodded, and then said to Xiao Han: "Xiao, if you really want to learn the knowledge of Asgard, perhaps you can start with the theory of the World Tree."
+
+**Page description:** Nodding with composed grace, the regal queen turns back to the young man and offers a wise starting point for his studies: the theory of the World Tree.
+
+**Panel 1:** Medium close-up of the regal older woman from CHAR-RegalOlderWoman giving a calm, dignified nod inside the [Queen's Royal Bedchamber] (serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside) as she turns smoothly back toward the young visitor.  
+**Panel 2:** Medium two-shot across the sunlit marble floor between the regal older woman from CHAR-RegalOlderWoman and the attentively listening young man from CHAR-YoungMan; speech bubble from the queen reads "If you really want to learn our realm's knowledge..."  
+**Panel 3:** Close-up on the regal older woman from CHAR-RegalOlderWoman speaking with quiet mystical wisdom; speech bubble continues "...perhaps you can start with the theory of the World Tree."
+
+# FINAL IMAGE PROMPT — PAGE 205
+
+Use - sheet reference CHAR-RegalOlderWoman, CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 205) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM ROYAL MORNING — warm golden sunlight illuminating the suite across all panels. Panel Locations (Locked): Panel 1: Queen's Royal Bedchamber; Panel 2: Queen's Royal Bedchamber; Panel 3: Queen's Royal Bedchamber (zero location bleed). Active Character State Overrides: CHAR-RegalOlderWoman (the regal older woman) and CHAR-YoungMan (the young man) use Base sheet appearances. Recurring Locked Objects & Sets: Serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside. Panel 1: Medium close-up of the regal older woman from CHAR-RegalOlderWoman giving a poised nod and turning smoothly back to the visitor inside the serene high-ceilinged golden palace suite. Panel 2: Medium two-shot of the regal older woman from CHAR-RegalOlderWoman addressing the young man from CHAR-YoungMan on the polished marble floor; speech bubble reads "If you really want to learn our realm's knowledge..." Panel 3: Close-up of the regal older woman from CHAR-RegalOlderWoman offering sage guidance; speech bubble reads "...perhaps you can start with the theory of the World Tree." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "205" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 206 — Intrigued by the Name
+
+**Scene:** Queen's Royal Bedchamber — Raising an Eyebrow  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-RegalOlderWoman (the regal older woman)  
+**Active location(s):** CHAR-YoungMan, CHAR-RegalOlderWoman -> Inside the Queen's Royal Bedchamber  
+**Active character states:** CHAR-YoungMan -> Base sheet (raising eyebrows in genuine curiosity); CHAR-RegalOlderWoman -> Base sheet (smiling knowingly)  
+**Panels on this page:** 3  
+**Story part:** Part 206  
+**Exact source excerpt:**
+
+> "World Tree?"
+> Xiao Han raised his eyebrows.
+
+**Page description:** Hearing the famed cosmic term, the young man raises his eyebrows with immediate intellectual interest.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan inside the [Queen's Royal Bedchamber] (serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside), raising both eyebrows in sharp curiosity.  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan tilting his head slightly with a spark of fascination; speech bubble reads "World Tree?"  
+**Panel 3:** Medium shot of the regal older woman from CHAR-RegalOlderWoman smiling serenely, raising one graceful hand slightly as if ready to explain its cosmic foundation.
+
+# FINAL IMAGE PROMPT — PAGE 206
+
+Use - sheet reference CHAR-YoungMan, CHAR-RegalOlderWoman
+Create a full-colour 3:4 vertical comic page (Page 206) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM ROYAL MORNING — warm golden sunlight illuminating the suite across all panels. Panel Locations (Locked): Panel 1: Queen's Royal Bedchamber; Panel 2: Queen's Royal Bedchamber; Panel 3: Queen's Royal Bedchamber (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-RegalOlderWoman (the regal older woman) use Base sheet appearances. Recurring Locked Objects & Sets: Serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside. Panel 1: Close-up of the young man from CHAR-YoungMan raising his eyebrows in sudden interest inside the serene high-ceilinged golden palace suite. Panel 2: Medium close-up of the young man from CHAR-YoungMan tilting his head curiously; speech bubble reads "World Tree?" Panel 3: Medium shot of the regal older woman from CHAR-RegalOlderWoman smiling warmly as she prepares to explain. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "206" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 207 — Source of All Magic
+
+**Scene:** Queen's Royal Bedchamber — Explaining the World Tree  
+**Characters used:** CHAR-RegalOlderWoman (the regal older woman)  
+**Active location(s):** CHAR-RegalOlderWoman -> Inside the Queen's Royal Bedchamber (with a stylized cosmic illustration panel of the World Tree)  
+**Active character states:** CHAR-RegalOlderWoman -> Base sheet (speaking with serene mystical authority)  
+**Panels on this page:** 3  
+**Story part:** Part 207  
+**Exact source excerpt:**
+
+> "It is the foundation of the Nine Realms and the source of all our magic," Frigga explained.
+
+**Page description:** The regal older woman explains that the vast cosmic World Tree anchors all nine realms together and serves as the true wellspring of their magic.
+
+**Panel 1:** Medium close-up of the regal older woman from CHAR-RegalOlderWoman speaking serenely inside the [Queen's Royal Bedchamber] (serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside); speech bubble reads "It is the foundation of the Nine Realms..."  
+**Panel 2:** Breathtaking stylized cosmic illustration panel depicting a colossal luminous nebula-like World Tree made of shimmering starlight, golden cosmic filaments, and glowing branches cradling nine distinct distant celestial worlds in deep space.  
+**Panel 3:** Close-up back on the regal older woman from CHAR-RegalOlderWoman inside the sunlit royal bedchamber, her eyes gleaming softly with ancient wisdom; speech bubble continues "...and the source of all our magic."
+
+# FINAL IMAGE PROMPT — PAGE 207
+
+Use - sheet reference CHAR-RegalOlderWoman
+Create a full-colour 3:4 vertical comic page (Page 207) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM ROYAL MORNING & COSMIC ILLUSTRATION — warm sunlit palace light in Panels 1 and 3, framing a radiant deep-space starlight illustration in Panel 2. Panel Locations (Locked): Panel 1: Queen's Royal Bedchamber; Panel 2: Cosmic World Tree Visualization; Panel 3: Queen's Royal Bedchamber (zero location bleed). Active Character State Overrides: CHAR-RegalOlderWoman (the regal older woman) uses Base sheet appearance in Panels 1 and 3. Recurring Locked Objects & Sets: Serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside. Panel 1: Medium close-up of the regal older woman from CHAR-RegalOlderWoman explaining calmly inside the serene high-ceilinged golden palace suite; speech bubble reads "It is the foundation of the Nine Realms..." Panel 2: Breathtaking stylized cosmic vision of a colossal luminous starlight tree of golden-blue nebula filaments cradling nine glowing worlds across deep space. Panel 3: Close-up back on the regal older woman from CHAR-RegalOlderWoman in the sunlit suite; speech bubble reads "...and the source of all our magic." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "207" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 208 — Key to the Realm's Nature
+
+**Scene:** Queen's Royal Bedchamber — Completing Her Counsel  
+**Characters used:** CHAR-RegalOlderWoman (the regal older woman), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-RegalOlderWoman, CHAR-YoungMan -> Inside the Queen's Royal Bedchamber  
+**Active character states:** CHAR-RegalOlderWoman -> Base sheet (gracious, wise); CHAR-YoungMan -> Base sheet (absorbing every word with keen focus)  
+**Panels on this page:** 3  
+**Story part:** Part 208  
+**Exact source excerpt:**
+
+> "If you can understand it, you can understand the nature of Asgard."
+
+**Page description:** Concluding her counsel, the queen tells the young man that grasping the World Tree unlocks the very nature of her civilization.
+
+**Panel 1:** Medium close-up of the regal older woman from CHAR-RegalOlderWoman smiling wisely inside the [Queen's Royal Bedchamber] (serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside); speech bubble reads "If you can understand it..."  
+**Panel 2:** Medium two-shot framing the regal older woman from CHAR-RegalOlderWoman and the young man from CHAR-YoungMan in warm morning sunbeams stretching across the polished marble floor; speech bubble continues "...you can understand the true nature of our realm."  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan absorbing the insight quietly, a subtle gleam of excitement awakening in his eyes.
+
+# FINAL IMAGE PROMPT — PAGE 208
+
+Use - sheet reference CHAR-RegalOlderWoman, CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 208) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM ROYAL MORNING — golden morning sunbeams crossing the polished marble floor across all panels. Panel Locations (Locked): Panel 1: Queen's Royal Bedchamber; Panel 2: Queen's Royal Bedchamber; Panel 3: Queen's Royal Bedchamber (zero location bleed). Active Character State Overrides: CHAR-RegalOlderWoman (the regal older woman) and CHAR-YoungMan (the young man) use Base sheet appearances. Recurring Locked Objects & Sets: Serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside. Panel 1: Medium close-up of the regal older woman from CHAR-RegalOlderWoman speaking warmly inside the serene high-ceilinged golden palace suite; speech bubble reads "If you can understand it..." Panel 2: Medium two-shot of the regal older woman from CHAR-RegalOlderWoman and the young man from CHAR-YoungMan framed by golden morning sunlight; speech bubble reads "...you can understand the true nature of our realm." Panel 3: Close-up of the young man from CHAR-YoungMan taking in her words with a quiet spark of anticipation. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "208" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 209 — Entering the Grand Library
+
+**Scene:** Queen's Royal Bedchamber -> Grand Golden Library  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-YoungMan -> Queen's Royal Bedchamber (Panels 1–2), then stepping with CHAR-TallBeardedWarrior into the Grand Golden Library (Panel 3)  
+**Active character states:** CHAR-YoungMan -> Base sheet (intrigued, eager); CHAR-TallBeardedWarrior -> Base sheet (guiding him inside)  
+**Panels on this page:** 3  
+**Story part:** Part 209  
+**Exact source excerpt:**
+
+> A hint of interest flashed in Xiao Han's eyes: "It sounds like exactly what I need."
+> Asgard Library
+
+**Page description:** Eyes lighting up with genuine interest, the young man remarks that it sounds like exactly what he needs—before the scene transitions to the soaring entrance of the Grand Golden Library.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan inside the [Queen's Royal Bedchamber] (serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside), a bright flash of genuine interest gleaming in his eyes.  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan smiling slightly with satisfied resolve; speech bubble reads "It sounds like exactly what I need."  
+**Panel 3:** Grand wide establishing shot of towering gilded double doors swinging open into the [Grand Golden Library] (monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows), with the tall bearded warrior from CHAR-TallBeardedWarrior leading the young man from CHAR-YoungMan across the threshold; clean styled location label reads "GRAND GOLDEN LIBRARY".
+
+# FINAL IMAGE PROMPT — PAGE 209
+
+Use - sheet reference CHAR-YoungMan, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 209) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM ROYAL MORNING — golden morning daylight in the bedchamber (Panels 1–2) transitioning into dramatic golden clerestory sunbeams inside the towering archive (Panel 3). Panel Locations (Locked): Panel 1: Queen's Royal Bedchamber; Panel 2: Queen's Royal Bedchamber; Panel 3: Grand Golden Library Entrance (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance in all panels; CHAR-TallBeardedWarrior (the tall bearded warrior) uses Base sheet appearance in Panel 3. Recurring Locked Objects & Sets: Serene high-ceilinged golden palace suite with tall arched balcony windows draped in cream-and-gold silk curtains, polished warm marble floors, inlaid gold wall reliefs, and a wide view of sunlit golden spires outside; monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows. Panel 1: Close-up of the young man from CHAR-YoungMan inside the serene high-ceilinged golden palace suite as a sharp flash of interest lights his eyes. Panel 2: Medium close-up of the young man from CHAR-YoungMan smiling faintly; speech bubble reads "It sounds like exactly what I need." Panel 3: Grand wide establishing shot of massive gilded doors opening into the monumental vaulted palace archive as the tall bearded warrior from CHAR-TallBeardedWarrior escorts the young man from CHAR-YoungMan inside amid soaring sunbeams; styled location label reads "GRAND GOLDEN LIBRARY". Lettering rules: Include ONLY the exact quoted speech bubble and location label above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "209" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 210 — Sea of Ancient Tomes
+
+**Scene:** Grand Golden Library — Architectural Majesty  
+**Characters used:** None  
+**Active location(s):** Environment only -> Interior of the Grand Golden Library  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 210  
+**Exact source excerpt:**
+
+> This is a magnificent golden palace, with towering bookshelves filled with countless ancient scrolls and metal tomes.
+
+**Page description:** Three sweeping architectural panels showcase the breathtaking scale of the golden archive, filled floor-to-vaulted-ceiling with millennia of ancient scrolls and engraved metallic volumes.
+
+**Panel 1:** Breathtaking ultra-wide upward establishing shot inside the [Grand Golden Library] (monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows), showing spiraling gilded balconies rising stories high into the golden dome.  
+**Panel 2:** Medium-close atmospheric shot along a gleaming golden shelf lined tightly with aged parchment scrolls bound in silk ribbons and rows of heavy bronze-and-gold metal books, dust motes dancing in a warm sunbeam.  
+**Panel 3:** Detailed close-up of a neatly racked [Engraved Metal Tome] (heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script) resting beside rolled ancient scrolls.
+
+# FINAL IMAGE PROMPT — PAGE 210
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 210) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LIBRARY MORNING — rich cathedral-like shafts of golden sunlight slicing through dust motes inside the vaulted golden archive across all panels. Panel Locations (Locked): Panel 1: Grand Golden Library Main Hall; Panel 2: Grand Golden Library Bookshelf Aisle; Panel 3: Grand Golden Library Shelf Detail (zero location bleed). Recurring Locked Objects & Sets: Monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows; heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script. Panel 1: Breathtaking ultra-wide low-angle shot of the monumental vaulted palace archive with towering multi-tiered golden bookshelves rising toward high stained-gold clerestory windows. Panel 2: Atmospheric medium shot along an aisle of soaring golden shelves packed tightly with ancient parchment scrolls and heavy metallic tomes glowing in warm sunbeams. Panel 3: Detailed close-up of a heavy bound folio with brushed-bronze covers and ornate brass corner clasps resting beside aged parchment scrolls on a golden shelf. Lettering rules: No speech bubbles, captions, or labels. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "210" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 211 — Standing at the Center
+
+**Scene:** Grand Golden Library — Taking It All In  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Center floor of the Grand Golden Library  
+**Active character states:** CHAR-YoungMan -> Base sheet (standing centered, looking upward in quiet awe)  
+**Panels on this page:** 3  
+**Story part:** Part 211  
+**Exact source excerpt:**
+
+> Xiao Han stood in the center and looked up.
+
+**Page description:** Stepping into the very center of the cavernous golden rotunda, the young man tilts his head back and takes in the endless tiers of ancient knowledge towering above him.
+
+**Panel 1:** Wide high-angle establishing shot looking down into the circular inlaid-marble center of the [Grand Golden Library] (monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows), where the young man from CHAR-YoungMan stands alone at the center ringed by soaring golden shelves.  
+**Panel 2:** Low-angle medium shot of the young man from CHAR-YoungMan tilting his head back slowly to survey the dizzying vertical tiers of scrolls and metallic tomes overhead.  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan's face illuminated warmly from above by golden skylight, his eyes gleaming with quiet focus and readiness.
+
+# FINAL IMAGE PROMPT — PAGE 211
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 211) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LIBRARY MORNING — dramatic golden sunbeams descending into the central rotunda across all panels. Panel Locations (Locked): Panel 1: Grand Golden Library Center; Panel 2: Grand Golden Library Center; Panel 3: Grand Golden Library Center (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Objects & Sets: Monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows. Panel 1: Wide high-angle shot looking down at the young man from CHAR-YoungMan standing in the circular center of the monumental vaulted palace archive surrounded by towering multi-tiered golden bookshelves. Panel 2: Low-angle medium shot of the young man from CHAR-YoungMan gazing upward toward the soaring galleries of scrolls and metallic volumes. Panel 3: Close-up of the young man from CHAR-YoungMan bathed in warm golden overhead light, eyes bright and focused. Lettering rules: No speech bubbles, captions, or labels. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "211" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 212 — Super-Vision Scan
+
+**Scene:** Grand Golden Library — Instantaneous Survey  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Center of the Grand Golden Library  
+**Active character states:** CHAR-YoungMan -> State Override: Base sheet civilian attire, eyes shimmering subtly with translucent pale-blue microscopic/telescopic optical focus rings  
+**Panels on this page:** 3  
+**Story part:** Part 212  
+**Exact source excerpt:**
+
+> His super vision allowed him to scan the contents of the entire library in an instant.
+
+**Page description:** Activating his superhuman vision, the young man sweeps his gaze across the towering tiers and visually indexes thousands of distant spines, scrolls, and runes in a heartbeat.
+
+**Panel 1:** Extreme close-up on the eyes of the young man from CHAR-YoungMan inside the [Grand Golden Library] (monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows), faint translucent crystalline cyan focus rings shimmering softly across his irises as his enhanced vision engages.  
+**Panel 2:** Stylized super-vision POV panoramic sweep across the towering multi-tiered golden bookshelves, zooming effortlessly through layers of shelves to highlight crisp golden spine titles, rolled scroll labels, and glowing geometric symbols all in crystal-clear microscopic detail at once.  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan lowering his gaze smoothly back to normal after a single heartbeat, a satisfied calm smile touching his lips as he finishes mapping the entire archive.
+
+# FINAL IMAGE PROMPT — PAGE 212
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 212) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LIBRARY MORNING — rich golden archive sunlight accented by subtle crystalline cyan super-vision optical shimmer in Panels 1–2. Panel Locations (Locked): Panel 1: Grand Golden Library; Panel 2: Grand Golden Library (Super-Vision POV); Panel 3: Grand Golden Library (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance, with subtle pale-cyan crystalline focus glint in his irises in Panel 1. Recurring Locked Objects & Sets: Monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows. Panel 1: Extreme close-up of the eyes of the young man from CHAR-YoungMan as delicate pale-cyan optical focus rings shimmer briefly across his pupils inside the grand golden archive. Panel 2: Stylized super-vision panoramic POV sweeping effortlessly across the soaring golden bookshelves, bringing thousands of distant scrolls, engraved book spines, and glowing geometric symbols into razor-sharp simultaneous focus. Panel 3: Medium shot of the young man from CHAR-YoungMan calmly lowering his eyes with a faint, satisfied smile after completing the instant scan. Lettering rules: No speech bubbles, captions, or labels. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "212" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 213 — Nine Realms of Wisdom
+
+**Scene:** Grand Golden Library — Proud Introduction  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-YoungMan -> Center floor of the Grand Golden Library  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (gesturing proudly around the hall); CHAR-YoungMan -> Base sheet (glancing around calmly)  
+**Panels on this page:** 3  
+**Story part:** Part 213  
+**Exact source excerpt:**
+
+> "The knowledge here covers the history, magic, technology, and war of the Nine Realms..."
+
+**Page description:** Sweeping his arm proudly around the towering golden rotunda, the tall bearded warrior explains the immense breadth of history, magic, science, and warfare archived within these walls.
+
+**Panel 1:** Wide two-shot inside the [Grand Golden Library] (monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows) of the tall bearded warrior from CHAR-TallBeardedWarrior gesturing broadly toward the towering galleries while standing beside the young man from CHAR-YoungMan; speech bubble reads "The knowledge here covers the history, magic, technology, and war of the Nine Realms..."  
+**Panel 2:** Atmospheric mid-shot scanning across distinct gilded alcoves of the archive—ancient celestial star charts, arcane runic tablets, mechanical schematics, and battle chronicles stacked neatly on golden pedestals.  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan nodding slowly with quiet appreciation as golden sunbeams slant past his shoulders.
+
+# FINAL IMAGE PROMPT — PAGE 213
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 213) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LIBRARY MORNING — luminous golden sunbeams streaming through clerestory windows across all panels. Panel Locations (Locked): Panel 1: Grand Golden Library; Panel 2: Grand Golden Library Alcoves; Panel 3: Grand Golden Library (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) and CHAR-YoungMan (the young man) use Base sheet appearances. Recurring Locked Objects & Sets: Monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows. Panel 1: Wide two-shot inside the monumental vaulted palace archive of the tall bearded warrior from CHAR-TallBeardedWarrior sweeping his arm proudly toward the soaring bookshelves beside the young man from CHAR-YoungMan; speech bubble reads "The knowledge here covers the history, magic, technology, and war of the Nine Realms..." Panel 2: Atmospheric medium shot showcasing golden library alcoves filled with ancient star charts, runic tablets, forged schematics, and scroll racks. Panel 3: Medium close-up of the young man from CHAR-YoungMan nodding with quiet, thoughtful appreciation. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "213" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 214 — Barely a Tenth Read
+
+**Scene:** Grand Golden Library — Warrior's Boast  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-YoungMan -> Inside the Grand Golden Library  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (hands on hips, grinning proudly); CHAR-YoungMan -> Base sheet (amused, glancing toward the shelves)  
+**Panels on this page:** 3  
+**Story part:** Part 214  
+**Exact source excerpt:**
+
+> Saul proudly introduced, "Even I haven't read one tenth of it yet."
+
+**Page description:** Resting his hands proudly on his hips, the tall bearded warrior cheerfully admits that even he has not read a single tenth of the library's collection—drawing a subtle amused smirk from the young man.
+
+**Panel 1:** Medium shot inside the [Grand Golden Library] (monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows) of the tall bearded warrior from CHAR-TallBeardedWarrior placing his hands proudly on his hips and puffing out his chest with a hearty grin.  
+**Panel 2:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior beaming with comical royal pride; speech bubble reads "Even I haven't read one tenth of it yet!"  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan glancing sideways at the warrior with a wry, quietly amused half-smile before turning toward a nearby golden bookshelf.
+
+# FINAL IMAGE PROMPT — PAGE 214
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 214) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LIBRARY MORNING — warm golden sunbeams illuminating the archive across all panels. Panel Locations (Locked): Panel 1: Grand Golden Library; Panel 2: Grand Golden Library; Panel 3: Grand Golden Library (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) and CHAR-YoungMan (the young man) use Base sheet appearances. Recurring Locked Objects & Sets: Monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows. Panel 1: Medium shot inside the monumental vaulted palace archive of the tall bearded warrior from CHAR-TallBeardedWarrior standing proudly with hands on his hips before the towering golden bookshelves. Panel 2: Close-up of the tall bearded warrior from CHAR-TallBeardedWarrior grinning with cheerful pride; speech bubble reads "Even I haven't read one tenth of it yet!" Panel 3: Medium close-up of the young man from CHAR-YoungMan giving a wry, quietly amused half-smile as he turns toward a shelf. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "214" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 215 — Selecting a Metal Tome
+
+**Scene:** Grand Golden Library — Reaching for the Shelf  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Beside a towering golden bookshelf in the Grand Golden Library  
+**Active character states:** CHAR-YoungMan -> Base sheet (relaxed, pulling a heavy metal book effortlessly with one hand)  
+**Panels on this page:** 3  
+**Story part:** Part 215  
+**Exact source excerpt:**
+
+> Xiao Han walked towards one of the bookshelves and casually took down a metal tome.
+
+**Page description:** Strolling calmly over to one of the towering gilded bookshelves, the young man effortlessly slides down a heavy engraved bronze-and-brass tome with one hand.
+
+**Panel 1:** Medium wide shot inside the [Grand Golden Library] (monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows) of the young man from CHAR-YoungMan walking unhurriedly up to a towering golden shelf lined with ancient scrolls and heavy metallic volumes.  
+**Panel 2:** Close-up of the young man from CHAR-YoungMan's hand reaching up and casually sliding an [Engraved Metal Tome] (heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script) straight off the shelf as though it were weightless.  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan holding the heavy [Engraved Metal Tome] effortlessly open in one palm, glancing down at its gleaming metallic pages.
+
+# FINAL IMAGE PROMPT — PAGE 215
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 215) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LIBRARY MORNING — warm golden sunbeams catching metallic book spines and swirling dust motes across all panels. Panel Locations (Locked): Panel 1: Grand Golden Library; Panel 2: Grand Golden Library; Panel 3: Grand Golden Library (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Objects & Sets: Monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows; heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script. Panel 1: Medium wide shot inside the monumental vaulted palace archive of the young man from CHAR-YoungMan strolling calmly toward a towering golden bookshelf. Panel 2: Close-up of the young man from CHAR-YoungMan's hand effortlessly drawing a heavy bound folio with brushed-bronze covers and ornate brass corner clasps off the shelf. Panel 3: Medium shot of the young man from CHAR-YoungMan opening the heavy brushed-bronze folio easily in one hand, peering down at its gleaming metallic leaves. Lettering rules: No speech bubbles, captions, or labels. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "215" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 216 — Super-Brain Decoding
+
+**Scene:** Grand Golden Library — Analyzing the Script  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Standing beside the bookshelves in the Grand Golden Library  
+**Active character states:** CHAR-YoungMan -> Base sheet (deeply focused, fingertips grazing glowing metallic pages)  
+**Panels on this page:** 3  
+**Story part:** Part 216  
+**Exact source excerpt:**
+
+> His fingertips lightly touched the pages of the book, and his super brain began to rapidly analyze the words and symbols in it.
+
+**Page description:** As his fingertips lightly brush the gleaming metallic leaves, the young man's superhuman intellect kicks into overdrive, decoding the ancient symbols and geometric diagrams at blinding speed.
+
+**Panel 1:** Tight close-up on the fingertips of the young man from CHAR-YoungMan gently touching the gleaming metallic page of the [Engraved Metal Tome] (heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script), causing the etched pale-gold runes beneath his fingers to shimmer softly.  
+**Panel 2:** Dynamic stylized cognitive-analysis shot framing the focused profile of the young man from CHAR-YoungMan surrounded by translucent floating golden-cyan holographic echoes of geometric rune diagrams, linguistic matrices, and cosmic equations spinning rapidly through his mind's eye.  
+**Panel 3:** Extreme close-up on the sharp, dark eyes of the young man from CHAR-YoungMan darting across the metallic leaves at lightning speed as pale-gold reflections flicker across his pupils.
+
+# FINAL IMAGE PROMPT — PAGE 216
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 216) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LIBRARY MORNING — warm golden archive sunlight accented by soft glowing pale-gold runic page reflections and subtle translucent analytical imagery in Panel 2. Panel Locations (Locked): Panel 1: Grand Golden Library; Panel 2: Grand Golden Library; Panel 3: Grand Golden Library (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Objects & Sets: Monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows; heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script. Panel 1: Tight close-up of the fingertips of the young man from CHAR-YoungMan resting lightly on the gleaming metallic leaves of the heavy bound folio as glowing pale-gold geometric rune-like script shimmers beneath his touch. Panel 2: Stylized medium profile shot of the young man from CHAR-YoungMan deeply focused inside the golden library as faint translucent echoes of geometric symbols and cosmic equations cascade around him representing rapid mental analysis. Panel 3: Extreme close-up of the sharp, focused eyes of the young man from CHAR-YoungMan scanning rapidly across the page, lit by soft pale-gold reflections. Lettering rules: No speech bubbles, captions, or labels. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "216" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 217 — Runes of Living Energy
+
+**Scene:** Grand Golden Library — Cracking the Rune System  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Inside the Grand Golden Library  
+**Active character states:** CHAR-YoungMan -> Base sheet (fascinated, studying the glowing runes)  
+**Panels on this page:** 3  
+**Story part:** Part 217  
+**Exact source excerpt:**
+
+> "Your rune system is very interesting."
+> Xiao Han whispered, "They are not just words, they also contain energy."
+
+**Page description:** Murmuring softly in genuine fascination, the young man points out that the ancient runes are far more than written language—each etched glyph channels living cosmic energy.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan looking down at the open [Engraved Metal Tome] (heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script) inside the [Grand Golden Library] (monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows), smiling faintly in fascination; quiet speech bubble reads "Your rune system is very interesting."  
+**Panel 2:** Macro close-up of the metallic page showing intricate geometric runes glowing warmly with tiny circulating currents of golden energy pulsing along every carved groove.  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan gazing intently at the glowing page with quiet scholarly awe; soft speech bubble reads "They are not just words—they also contain energy."
+
+# FINAL IMAGE PROMPT — PAGE 217
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 217) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LIBRARY MORNING — warm golden library light enriched by soft radiant pale-gold energy glowing upward from the open metallic folio across all panels. Panel Locations (Locked): Panel 1: Grand Golden Library; Panel 2: Grand Golden Library (Tome Page Close-Up); Panel 3: Grand Golden Library (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Objects & Sets: Monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows; heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script. Panel 1: Medium close-up of the young man from CHAR-YoungMan studying the open brushed-bronze folio inside the monumental vaulted palace archive; quiet speech bubble reads "Your rune system is very interesting." Panel 2: Macro close-up of the gleaming metallic page showing glowing pale-gold geometric rune-like script pulsing with delicate currents of energy inside each etched line. Panel 3: Close-up of the young man from CHAR-YoungMan illuminated warmly from below by the glowing tome; speech bubble reads "They are not just words—they also contain energy." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "217" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 218 — Shocked Warrior
+
+**Scene:** Grand Golden Library — Reading Without Pausing  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-YoungMan -> Inside the Grand Golden Library  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (wide-eyed surprise); CHAR-YoungMan -> Base sheet (completely absorbed, flipping pages)  
+**Panels on this page:** 3  
+**Story part:** Part 218  
+**Exact source excerpt:**
+
+> Thor was surprised: "Can you understand?"
+> Xiao Han did not answer, but continued to read.
+
+**Page description:** Astonished that an outsider can decipher ancient royal runes at first glance, the tall bearded warrior blurts out a question—while the young man silently keeps turning pages.
+
+**Panel 1:** Medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior blinking in startled surprise inside the [Grand Golden Library] (monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows), leaning in slightly; speech bubble reads "Can you understand?"  
+**Panel 2:** Medium two-shot showing the young man from CHAR-YoungMan completely absorbed in the [Engraved Metal Tome] (heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script), calmly flipping another gleaming metallic leaf without looking up or replying.  
+**Panel 3:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior rubbing his chin in bewildered amazement as he watches the outsider read smoothly.
+
+# FINAL IMAGE PROMPT — PAGE 218
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 218) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LIBRARY MORNING — warm golden sunbeams across the tall bookshelves in all panels. Panel Locations (Locked): Panel 1: Grand Golden Library; Panel 2: Grand Golden Library; Panel 3: Grand Golden Library (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) and CHAR-YoungMan (the young man) use Base sheet appearances. Recurring Locked Objects & Sets: Monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows; heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script. Panel 1: Medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior looking genuinely surprised inside the monumental vaulted palace archive; speech bubble reads "Can you understand?" Panel 2: Medium two-shot showing the young man from CHAR-YoungMan silently continuing to turn the gleaming metallic leaves of the heavy bound folio without answering while the warrior watches beside him. Panel 3: Close-up of the tall bearded warrior from CHAR-TallBeardedWarrior staring in quiet, impressed bewilderment. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "218" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 219 — Superhuman Speed-Reading
+
+**Scene:** Grand Golden Library — Blurring Pages  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-YoungMan, CHAR-TallBeardedWarrior -> Inside the Grand Golden Library  
+**Active character states:** CHAR-YoungMan -> Base sheet (flipping pages at superhuman blur speed); CHAR-TallBeardedWarrior -> Base sheet (jaw dropping in disbelief)  
+**Panels on this page:** 3  
+**Story part:** Part 219  
+**Exact source excerpt:**
+
+> His learning speed was much faster than that of ordinary people.
+
+**Page description:** Turning the heavy metallic leaves into a rhythmic golden blur, the young man devours the ancient folio at superhuman speed while the warrior stares in disbelief.
+
+**Panel 1:** Dynamic medium close-up of the young man from CHAR-YoungMan inside the [Grand Golden Library] (monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows), his hand moving in crisp motion-blur arcs as he flips page after page of the [Engraved Metal Tome] (heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script); crisp rhythmic SFX reads "FLIP-FLIP-FLIP!".  
+**Panel 2:** Tight close-up on the cascading golden-bronze leaves fanning rapidly through the warm sunbeams, glowing runes flashing cleanly across every passing sheet.  
+**Panel 3:** Comedic medium reaction shot of the tall bearded warrior from CHAR-TallBeardedWarrior leaning slightly forward with wide eyes and parted lips, stunned by the sheer speed of the young man's reading.
+
+# FINAL IMAGE PROMPT — PAGE 219
+
+Use - sheet reference CHAR-YoungMan, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 219) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LIBRARY MORNING — radiant golden sunbeams catching rapid metallic page flashes across all panels. Panel Locations (Locked): Panel 1: Grand Golden Library; Panel 2: Grand Golden Library; Panel 3: Grand Golden Library (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Recurring Locked Objects & Sets: Monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows; heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script. Panel 1: Dynamic medium close-up inside the monumental vaulted palace archive of the young man from CHAR-YoungMan flipping rapidly through the heavy bound folio in smooth motion-blur strokes; crisp SFX reads "FLIP-FLIP-FLIP!". Panel 2: Tight close-up of the gleaming metallic leaves fanning swiftly past in golden light, each sheet etched with glowing pale-gold runes. Panel 3: Comedic medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior watching with wide-eyed, jaw-dropped amazement. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "219" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 220 — Total Photographic Mastery
+
+**Scene:** Grand Golden Library — Instant Comprehension  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Inside the Grand Golden Library  
+**Active character states:** CHAR-YoungMan -> Base sheet (calm, effortlessly absorbing every page in one glance)  
+**Panels on this page:** 3  
+**Story part:** Part 220  
+**Exact source excerpt:**
+
+> He only needed to glance over the contents of each page once to fully understand and remember them.
+
+**Page description:** A single calm glance per page is all it takes for the young man to permanently engrave and master every intricate diagram and arcane principle inside the tome.
+
+**Panel 1:** Side-angle medium close-up of the young man from CHAR-YoungMan calmly glancing down across the gleaming metallic spread of the [Engraved Metal Tome] (heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script) inside the [Grand Golden Library] (monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows), completely unhurried despite the blistering page rate.  
+**Panel 2:** Crisp visual-metaphor close-up showing a single gleaming metallic page of cosmic tree diagrams and golden runes reflecting clearly inside the young man from CHAR-YoungMan's steady dark iris, locking cleanly into memory like a crystal snapshot.  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan turning smoothly to the final gleaming metallic leaf of the thick bronze volume, a calm spark of complete comprehension lighting his face.
+
+# FINAL IMAGE PROMPT — PAGE 220
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 220) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LIBRARY MORNING — serene golden archive sunlight with crisp pale-gold runic page glow across all panels. Panel Locations (Locked): Panel 1: Grand Golden Library; Panel 2: Grand Golden Library; Panel 3: Grand Golden Library (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Objects & Sets: Monumental vaulted palace archive with soaring multi-tiered golden bookshelves packed with ancient parchment scrolls and engraved metallic volumes, illuminated by warm shafts of sunlight streaming through high stained-gold clerestory windows; heavy bound folio with brushed-bronze covers, ornate brass corner clasps, and thin gleaming metallic leaves etched with glowing pale-gold geometric rune-like script. Panel 1: Side-angle medium close-up of the young man from CHAR-YoungMan glancing effortlessly across the open heavy bound folio inside the monumental vaulted palace archive. Panel 2: Extreme close-up of the young man from CHAR-YoungMan's dark eye reflecting an entire crisp page of glowing pale-gold runes and geometric diagrams locking seamlessly into memory. Panel 3: Medium shot of the young man from CHAR-YoungMan reaching the very last gleaming metallic leaf of the thick bronze tome with quiet, total mastery on his face. Lettering rules: No speech bubbles, captions, or labels. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "220" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

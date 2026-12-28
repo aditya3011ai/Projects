@@ -1,0 +1,542 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 13/49: Pages 241–260 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 241–260).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Abandoned Chemical Plant Ruins]` — Desolate sunlit industrial wasteland on the outskirts of New York with cracked concrete courtyards, rusted cylindrical vats, collapsed walls, and tall wild weeds.
+  - `[Distant Rocky Hillside]` — Uninhabited sun-baked rocky hill rising beyond the industrial outskirts, covered in pale-grey granite ledges, scrub brush, and a freshly carved molten cleft along its face.
+  - `[Translucent Cyan Ability HUD]` — Crisp semi-transparent pale-cyan holographic interface screen floating cleanly in mid-air before the young man, framed by thin geometric gold-and-cyan corner brackets.
+  - `[Covert Agency Comms Console]` — Dim subterranean tactical communications desk glowing with pale-blue encrypted audio waveforms and shadowy silhouettes of suited intelligence analysts wearing headsets.
+  - `[Syndicate Standby Chamber]` — Cold, dimly lit reinforced concrete-and-steel vault room bathed in stark bluish overhead spotlights with dark tactical equipment racks along the walls.
+
+---
+
+# PAGE 241 — Exhaling Arctic Frost
+
+**Scene:** Abandoned Chemical Plant Ruins — Unleashing Freezing Breath  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Perimeter of the abandoned chemical plant ruins facing the distant rocky hill  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, inhaling deeply then exhaling a frosty pale-blue gale)  
+**Panels on this page:** 3  
+**Story part:** Part 241  
+**Exact source excerpt:**
+
+> Then he took a deep breath and exhaled slowly.
+> call!
+
+**Page description:** Cutting off his crimson beams cleanly, the young man draws in a deep lungful of noon air and exhales slowly—sending a shimmering ribbon of arctic frost surging toward the molten hillside.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan standing at the edge of the [Abandoned Chemical Plant Ruins], crimson eye-glow extinguished as he inhales deeply, chest expanding calmly; narrator box reads "Then he took a deep breath and exhaled slowly."  
+**Panel 2:** Tight side-profile close-up of the young man from CHAR-YoungMan parting his lips to exhale a concentrated, sparkling torrent of icy pale-blue mist and tiny crystalline snowflakes into the warm midday air.  
+**Panel 3:** Dynamic wide shot of a swirling, hyper-cold pale-blue frost stream roaring smoothly across the open clearing toward the glowing orange cleft on the [Distant Rocky Hillside]; crisp wind SFX reads "WHOOOOSH!".
+
+# FINAL IMAGE PROMPT — PAGE 241
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 241) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon sunlight over the ruins sharply contrasted by shimmering pale-blue arctic frost mist in Panels 2–3. Panel Locations (Locked): Panel 1: Perimeter of Abandoned Chemical Plant Ruins; Panel 2: Perimeter of Abandoned Chemical Plant Ruins; Panel 3: Open Clearing Toward Distant Rocky Hillside (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Desolate sunlit industrial ruins facing an uninhabited rocky granite hillside with a glowing molten rock cleft. Panel 1: Medium close-up of the young man from CHAR-YoungMan inhaling deeply with calm poise at the edge of the ruins; narrator box reads "Then he took a deep breath and exhaled slowly." Panel 2: Tight side-profile close-up of the young man from CHAR-YoungMan exhaling a concentrated sparkling plume of icy pale-blue frost mist into the noon air. Panel 3: Dynamic wide shot of the roaring pale-blue frost stream sweeping cleanly across the clearing toward the glowing orange cleft on the rocky hillside; SFX reads "WHOOOOSH!". Lettering rules: Include ONLY the exact quoted narrator box and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "241" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 242 — Lava Frozen Into Black Crystal
+
+**Scene:** Distant Rocky Hillside — Instantaneous Flash-Freeze  
+**Characters used:** None  
+**Active location(s):** Environment only -> Granite cliff cleft on the distant rocky hillside  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 242  
+**Exact source excerpt:**
+
+> An extremely cold air current swept through, and the lava instantly froze into glassy black crystals.
+
+**Page description:** Sweeping over the incandescent molten stone in a roaring cloud of white vapor, the cryogenic gale flash-freezes the flowing lava instantaneously into razor-smooth, mirror-black volcanic crystal.
+
+**Panel 1:** Dynamic close-up on the [Distant Rocky Hillside] cleft as the roaring pale-blue cryogenic gale slams directly over the glowing orange lava streams, kicking up dramatic billowing plumes of white frost-steam; crisp freezing SFX reads "CRACKLE-HSSS!".  
+**Panel 2:** High-detail transformation shot watching the incandescent orange magma quench instantly from bright glow into dark, gleaming obsidian facets with razor-sharp crystalline frost edges; narrator box reads "The sub-zero gale swept through..."  
+**Panel 3:** Atmospheric wide close-up of the now-silent granite hillside cleft lined with gleaming, glassy jet-black obsidian crystals glistening brightly under the midday sun; narrator box reads "...and the lava flash-froze into glassy black crystal."
+
+# FINAL IMAGE PROMPT — PAGE 242
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 242) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon sun shining across grey granite, shifting from glowing orange magma and icy-blue vapor in Panel 1 to gleaming mirror-black obsidian crystal reflections in Panel 3. Panel Locations (Locked): Panel 1: Granite Cliff Cleft on Distant Rocky Hillside; Panel 2: Granite Cliff Cleft on Distant Rocky Hillside; Panel 3: Granite Cliff Cleft on Distant Rocky Hillside (zero location bleed). Recurring Locked Locations: Sun-baked pale-grey granite rocky hillside with a carved rock cleft. Panel 1: Dynamic close-up as a roaring pale-blue sub-zero frost current slams into the glowing orange lava streams, erupting in white steam; SFX reads "CRACKLE-HSSS!". Panel 2: Detailed close-up of the glowing orange lava quenching instantaneously into dark gleaming obsidian facets edged with rime frost; narrator box reads "The sub-zero gale swept through..." Panel 3: Crisp shot of the silent granite cleft now filled with gleaming, mirror-smooth jet-black volcanic crystals sparkling in the noon sun; narrator box reads "...and the lava flash-froze into glassy black crystal." Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "242" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 243 — Surgical Mastery
+
+**Scene:** Abandoned Chemical Plant Ruins — Satisfied Nod  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Perimeter of the abandoned chemical plant ruins  
+**Active character states:** CHAR-YoungMan -> Base sheet (pleased, confident nod)  
+**Panels on this page:** 3  
+**Story part:** Part 243  
+**Exact source excerpt:**
+
+> "Good control."
+> Xiao Han nodded with satisfaction.
+
+**Page description:** Admiring the pristine glassy black crystal scar on the distant ridge—without a single scorched tree or stray patch of frost around it—the young man nods in quiet satisfaction at his precision.
+
+**Panel 1:** Wide shot from over the shoulder of the young man from CHAR-YoungMan looking across the untouched scrubland at the neat gleaming obsidian line carved cleanly into the [Distant Rocky Hillside].  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan nodding once with a pleased, composed smile as the last faint frost mist dissolves from the noon air; speech bubble reads "Good control."  
+**Panel 3:** Close-up on his calm dark eyes already shifting smoothly to the next item on his mental checklist; narrator box reads "He nodded in satisfaction."
+
+# FINAL IMAGE PROMPT — PAGE 243
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 243) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright crisp noon sun illuminating the ruins and distant hillside across all panels. Panel Locations (Locked): Panel 1: Perimeter of Abandoned Chemical Plant Ruins Looking Toward Hillside; Panel 2: Perimeter of Abandoned Chemical Plant Ruins; Panel 3: Perimeter of Abandoned Chemical Plant Ruins (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Sun-baked rocky hillside with a neat gleaming black obsidian scar in the distance. Panel 1: Over-the-shoulder wide shot past the young man from CHAR-YoungMan looking out at the crisp glassy black scar on the distant untouched rocky hill. Panel 2: Medium close-up of the young man from CHAR-YoungMan giving a pleased, satisfied nod; speech bubble reads "Good control." Panel 3: Close-up on his calm, focused eyes; narrator box reads "He nodded in satisfaction." Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "243" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 244 — Checking Energy Consumption
+
+**Scene:** Abandoned Chemical Plant Ruins — Calling Up Power Telemetry  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Open courtyard of the abandoned chemical plant ruins  
+**Active character states:** CHAR-YoungMan -> Base sheet (consulting the floating system HUD)  
+**Panels on this page:** 3  
+**Story part:** Part 244  
+**Exact source excerpt:**
+
+> "System, call up the energy consumption data."
+> Thermal Vision (Low Power): Energy Consumption 0.01%
+
+**Page description:** Calling up his energy telemetry log to gauge efficiency, the young man sees that firing his low-power heat vision barely cost one hundredth of a single percent of his solar reserves.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan strolling calmly back toward the center of the [Abandoned Chemical Plant Ruins] courtyard, gesturing lightly to summon his interface; speech bubble reads "System, pull up the energy consumption data."  
+**Panel 2:** Close-up on the floating [Translucent Cyan Ability HUD] displaying a crisp crimson eye-beam icon beside a golden solar reserve bar barely budging; HUD readout reads "THERMAL VISION (LOW POWER): ENERGY CONSUMPTION 0.01%".  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan raising an impressed eyebrow as the pale-cyan telemetry light plays across his face.
+
+# FINAL IMAGE PROMPT — PAGE 244
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 244) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon daylight across the concrete ruins paired with crisp luminous cyan HUD glow in Panels 2–3. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Floating Cyan Ability HUD inside Chemical Plant Ruins; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Objects: Crisp semi-transparent pale-cyan holographic interface screen framed by thin geometric gold-and-cyan corner brackets. Panel 1: Medium shot of the young man from CHAR-YoungMan strolling back across the sunlit concrete yard; speech bubble reads "System, pull up the energy consumption data." Panel 2: Close-up on the floating cyan HUD showing a crimson beam icon and text reading "THERMAL VISION (LOW POWER): ENERGY CONSUMPTION 0.01%". Panel 3: Close-up on the young man from CHAR-YoungMan lifting an impressed eyebrow. Lettering rules: Include ONLY the exact quoted speech bubble and HUD readout above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "244" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 245 — Practically Negligible
+
+**Scene:** Abandoned Chemical Plant Ruins — Freezing Breath Telemetry  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Open courtyard of the abandoned chemical plant ruins  
+**Active character states:** CHAR-YoungMan -> Base sheet (bright, pleased smile)  
+**Panels on this page:** 3  
+**Story part:** Part 245  
+**Exact source excerpt:**
+
+> [Freezing Breath (single): Energy consumption 0.005%]
+> "Almost negligible."
+> Xiao Han smiled.
+
+**Page description:** The second line shows freezing breath used an even tinier 0.005%—instantly replenished by the midday sun—drawing an easy, delighted smile from the young man.
+
+**Panel 1:** Close-up on the second telemetry line inside the [Translucent Cyan Ability HUD] showing an icy-blue snowflake icon beside text reading "FREEZING BREATH (SINGLE): ENERGY CONSUMPTION 0.005%".  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan smiling brightly as the golden solar battery icon on the HUD instantly ticks back up under the bright noon sunlight; speech bubble reads "Almost negligible."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan dismissing the floating cyan interface cleanly with a relaxed wave of his hand; narrator box reads "He smiled."
+
+# FINAL IMAGE PROMPT — PAGE 245
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 245) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon sun across the concrete ruins paired with crisp pale-cyan HUD highlights in Panels 1–2. Panel Locations (Locked): Panel 1: Floating Cyan Ability HUD inside Chemical Plant Ruins; Panel 2: Abandoned Chemical Plant Ruins Courtyard; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Objects: Crisp semi-transparent pale-cyan holographic interface screen framed by thin geometric gold-and-cyan corner brackets. Panel 1: Close-up on the floating cyan HUD showing an ice-blue frost icon and text reading "FREEZING BREATH (SINGLE): ENERGY CONSUMPTION 0.005%". Panel 2: Medium close-up of the young man from CHAR-YoungMan smiling brightly in the noon sun; speech bubble reads "Almost negligible." Panel 3: Medium shot of the young man from CHAR-YoungMan waving away the floating cyan panel; narrator box reads "He smiled." Lettering rules: Include ONLY the exact quoted HUD readout, speech bubble, and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "245" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 246 — Tuning Into Super Hearing
+
+**Scene:** Abandoned Chemical Plant Ruins — Activating Super Hearing  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Open courtyard of the abandoned chemical plant ruins  
+**Active character states:** CHAR-YoungMan -> Base sheet (standing still with eyes closed in deep sensory focus)  
+**Panels on this page:** 3  
+**Story part:** Part 246  
+**Exact source excerpt:**
+
+> "Then, what about super hearing?"
+> He closed his eyes and concentrated.
+
+**Page description:** Moving on to his sensory abilities, the young man stands completely still in the quiet ruins, closes his eyes, and opens his superhuman hearing out across the world.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan standing centered in the silent sunlit courtyard of the [Abandoned Chemical Plant Ruins], rolling his shoulders into stillness; speech bubble reads "Now, what about super hearing?"  
+**Panel 2:** Close-up on the calm face of the young man from CHAR-YoungMan gently closing his eyes as the background noise of the ruins seems to hush completely; narrator box reads "He closed his eyes and focused."  
+**Panel 3:** Stylized wide shot radiating translucent concentric pale-cyan acoustic rings outward from the lone standing figure of the young man from CHAR-YoungMan across the industrial outskirts toward the horizon.
+
+# FINAL IMAGE PROMPT — PAGE 246
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 246) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon sunlight over the silent ruins accented by delicate translucent cyan acoustic wave rings in Panel 3. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Abandoned Chemical Plant Ruins Courtyard; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium shot of the young man from CHAR-YoungMan standing centered in the sunlit ruined yard; speech bubble reads "Now, what about super hearing?" Panel 2: Close-up on the calm face of the young man from CHAR-YoungMan gently closing his eyes in deep concentration; narrator box reads "He closed his eyes and focused." Panel 3: Wide stylized shot of concentric translucent pale-cyan acoustic sensing rings expanding outward from the standing young man from CHAR-YoungMan across the open ruins. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "246" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 247 — A Flood of City Sound
+
+**Scene:** Sensory Soundscape — New York City Roaring to Life  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned chemical plant ruins in Panel 1; Stylized sensory montage of Midtown New York streets and subways in Panels 2–3  
+**Active character states:** CHAR-YoungMan -> Base sheet (eyes closed, absorbing the acoustic torrent)  
+**Panels on this page:** 3  
+**Story part:** Part 247  
+**Exact source excerpt:**
+
+> In an instant, countless voices flooded into my ears.
+> In New York City, sirens blared, crowds roared, and subways roared.
+
+**Page description:** Instantly, a staggering symphony of millions of overlapping voices rushes into his ears—wailing New York sirens, bustling Midtown crowds, and thundering underground subway trains.
+
+**Panel 1:** Tight close-up on the side profile and ear of the young man from CHAR-YoungMan with eyes closed as dense layered ribbons of shimmering blue-and-gold soundwaves rush inward; narrator box reads "In an instant, countless voices flooded into his ears."  
+**Panel 2:** Dynamic sensory collage panel (tinted in crisp translucent cyan-gold acoustic ripples) showing flashing city patrol sirens racing through crowded Midtown avenues packed with bustling pedestrians; crisp layered SFX reads "WEE-OOO! HONK!".  
+**Panel 3:** Dramatic underground sensory collage panel showing a silver New York subway train thundering through a dark tunnel with vibrating tracks and echoing commuter chatter; narrator box reads "Across New York, sirens wailed, crowds surged, and subways thundered."
+
+# FINAL IMAGE PROMPT — PAGE 247
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 247) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT & ACOUSTIC MONTAGE — sunlit ruins close-up in Panel 1 transitioning into vibrant cyan-and-gold soundwave-tinted sensory vignettes of New York in Panels 2–3. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Sensory Sound-Montage of Busy New York Avenue; Panel 3: Sensory Sound-Montage of New York Subway Tunnel (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with eyes closed in Panel 1. Panel 1: Tight close-up on the profile and ear of the young man from CHAR-YoungMan with eyes closed as dense translucent blue-gold soundwave streams rush inward; narrator box reads "In an instant, countless voices flooded into his ears." Panel 2: Stylized acoustic-tinted montage of wailing city sirens and bustling Midtown crowds; SFX reads "WEE-OOO! HONK!". Panel 3: Stylized acoustic-tinted shot of a silver subway train thundering through an underground tunnel with vibrating soundwaves; narrator box reads "Across New York, sirens wailed, crowds surged, and subways thundered." Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "247" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 248 — Hearing Beyond the Horizon
+
+**Scene:** Sensory Soundscape — Washington D.C. & Military Radios  
+**Characters used:** None  
+**Active location(s):** Stylized sensory sound-montage -> Capitol chamber in Washington D.C. and distant military airbase radio tower  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 248  
+**Exact source excerpt:**
+
+> Farther away, political debates in Washington, D.C., and radio communications from military bases.
+
+**Page description:** Stretching his hearing hundreds of miles farther south, he picks up heated legislative debates echoing beneath the Capitol dome and crisp encrypted radio chatter crackling across distant military airbases.
+
+**Panel 1:** Stylized translucent cyan soundwave sweep gliding southward along a glowing stylized map outline toward the iconic white neoclassical Capitol dome of Washington, D.C.; narrator box reads "Farther away..."  
+**Panel 2:** Acoustic-tinted sensory vignette inside a grand circular legislative chamber showing silhouetted suited politicians gesturing emphatically over glowing microphones, layered with overlapping voice-wave ripples; narrator box reads "...heated political debates echoed through Washington, D.C...."  
+**Panel 3:** Acoustic-tinted sensory vignette of a stark desert military radar tower pulsing with crisp green-and-cyan radio waveform rings above parked fighter jets; narrator box reads "...alongside encrypted radio traffic from military bases."
+
+# FINAL IMAGE PROMPT — PAGE 248
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 248) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: STYLIZED ACOUSTIC SENSORY MONTAGE — crisp sunlit exteriors and chamber interiors unified by translucent cyan-and-gold soundwave overlays across all panels. Panel Locations (Locked): Panel 1: Sensory Map Sweep to Washington D.C.; Panel 2: Sensory Sound-Montage of Capitol Legislative Chamber; Panel 3: Sensory Sound-Montage of Military Base Radar Tower (zero location bleed). Panel 1: Stylized luminous cyan soundwave arc sweeping southward toward the white neoclassical Capitol dome; narrator box reads "Farther away..." Panel 2: Acoustic-tinted vignette of silhouetted politicians debating intently in a grand legislative chamber amid translucent soundwaves; narrator box reads "...heated political debates echoed through Washington, D.C...." Panel 3: Acoustic-tinted vignette of a military airbase radar tower pulsing with crisp radio frequency rings above parked jets; narrator box reads "...alongside encrypted radio traffic from military bases." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "248" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 249 — Whispers Across the Globe
+
+**Scene:** Sensory Soundscape — Secret Meetings on the Other Side of the World  
+**Characters used:** None  
+**Active location(s):** Stylized sensory sound-montage -> Curved globe of Earth and a shadowy nocturnal boardroom halfway across the planet  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 249  
+**Exact source excerpt:**
+
+> Even a secret meeting on the other side of the world.
+
+**Page description:** Reaching effortlessly across oceans and time zones, his superhuman hearing even brushes against hushed, clandestine deliberations inside a darkened boardroom on the far side of the globe.
+
+**Panel 1:** Sweeping orbital-style acoustic visualization showing delicate luminous cyan sound-threads arcing gracefully across the curved daylight-to-night terminator of planet Earth.  
+**Panel 2:** Shadowy acoustic-tinted vignette of a dark, nocturnal executive war-room halfway around the world where anonymous silhouetted figures sit around a glowing glass conference table whispering behind closed doors; narrator box reads "Even a secret meeting on the other side of the world."  
+**Panel 3:** Tight close-up on a glowing translucent audio-wave thread vibrating cleanly off the glass table surface, carrying every hushed syllable right back across the planet.
+
+# FINAL IMAGE PROMPT — PAGE 249
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 249) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GLOBAL ACOUSTIC MONTAGE — sunlit-to-night planetary arc in Panel 1 transitioning into moody nocturnal war-room shadows accented by cyan soundwave threads in Panels 2–3. Panel Locations (Locked): Panel 1: Stylized Global Acoustic Arc Over Earth; Panel 2: Shadowy Nocturnal Conference Room Across the World; Panel 3: Shadowy Nocturnal Conference Room Table (zero location bleed). Panel 1: Stylized orbital visualization of delicate luminous cyan acoustic threads arcing across the curved daylight-to-night globe of Earth. Panel 2: Moody nocturnal vignette of anonymous silhouetted figures seated around a dimly lit glass conference table in a hidden war-room; narrator box reads "Even a secret meeting on the other side of the world." Panel 3: Close-up on delicate cyan acoustic waveform ripples vibrating across the dark glass table surface. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "249" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 250 — Filtering the Signal
+
+**Scene:** Abandoned Chemical Plant Ruins — Super Brain Acoustic Filtering  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Open courtyard of the abandoned chemical plant ruins  
+**Active character states:** CHAR-YoungMan -> Base sheet (eyes closed, serenely sorting millions of audio streams)  
+**Panels on this page:** 3  
+**Story part:** Part 250  
+**Exact source excerpt:**
+
+> Xiao Han's super brain automatically filters communications related to SHIELD
+
+**Page description:** Without a hint of sensory overload, his super brain instantly silences the planet's background static and isolates only the encrypted frequencies belonging to the covert intelligence agency.
+
+**Panel 1:** Close-up on the calm, unbothered face of the young man from CHAR-YoungMan standing in the sunlit [Abandoned Chemical Plant Ruins] with eyes closed as chaotic tangled soundwaves around his head smoothly untangle into neat parallel bands.  
+**Panel 2:** Stylized neural-filter graphic showing millions of dim grey civilian soundwaves fading cleanly away while a single crisp electric-blue tactical frequency band locks brightly into center focus; narrator box reads "His super brain automatically filtered out the noise..."  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan tilting his head slightly with a subtle, sharp smile as the isolated tactical frequency hums clear; narrator box reads "...isolating communications from the covert intelligence agency."
+
+# FINAL IMAGE PROMPT — PAGE 250
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 250) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon sunlight over the concrete ruins paired with sleek electric-blue acoustic frequency graphics across all panels. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Stylized Neural Frequency Filter Visualization; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with eyes closed. Panel 1: Close-up on the serene face of the young man from CHAR-YoungMan with eyes closed as tangled soundwaves around him straighten into neat parallel lines. Panel 2: Stylized neural-filter graphic showing dim grey noise waves fading out while one sharp electric-blue tactical channel locks bright into focus; narrator box reads "His super brain automatically filtered out the noise..." Panel 3: Close-up on the young man from CHAR-YoungMan tilting his head slightly with a sharp, quiet smile; narrator box reads "...isolating communications from the covert intelligence agency." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "250" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 251 — Locking Onto an Encrypted Line
+
+**Scene:** Abandoned Chemical Plant Ruins & Covert Comms — Catching a Live Feed  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned chemical plant ruins in Panel 1; Covert Agency Comms Console in Panels 2–3  
+**Active character states:** CHAR-YoungMan -> Base sheet (eyes closed, listening intently)  
+**Panels on this page:** 3  
+**Story part:** Part 251  
+**Exact source excerpt:**
+
+> He began searching for his target, and soon, he captured an encrypted conversation.
+
+**Page description:** Sweeping swiftly across the isolated agency bands, the young man zeroes in on a live, heavily encrypted intelligence briefing currently underway.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan standing motionless in the sunlit [Abandoned Chemical Plant Ruins], eyes closed as a single glowing cyan audio waveform pulses cleanly beside his ear; narrator box reads "Scanning the channels for his target..."  
+**Panel 2:** Stylized acoustic-tinted cut into the [Covert Agency Comms Console] (dim subterranean tactical communications desk glowing with pale-blue encrypted audio waveforms and shadowy silhouettes of suited intelligence analysts wearing headsets).  
+**Panel 3:** Close-up on a glowing blue encrypted headset microphone and pulsing voice-wave equalizer on the tactical console; narrator box reads "...he swiftly locked onto an encrypted conversation."
+
+# FINAL IMAGE PROMPT — PAGE 251
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 251) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MIDDAY SUNLIGHT TO COVERT COMMS CONSOLE — bright noon sunlight in Panel 1 cutting to dim steel-blue subterranean comms lighting in Panels 2–3. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Covert Agency Comms Console; Panel 3: Covert Agency Comms Console (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with eyes closed in Panel 1. Recurring Locked Locations: Dim subterranean tactical communications desk glowing with pale-blue encrypted waveforms and shadowy silhouettes of suited analysts wearing headsets. Panel 1: Medium close-up of the young man from CHAR-YoungMan standing still in the sunlit ruins with eyes closed as a bright cyan waveform locks beside his ear; narrator box reads "Scanning the channels for his target..." Panel 2: Acoustic-tinted shot of the dim subterranean tactical comms desk with shadowed headset-wearing analysts leaning over glowing blue screens. Panel 3: Close-up on a glowing encrypted headset mic and live blue voice-wave equalizer; narrator box reads "...he swiftly locked onto an encrypted conversation." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "251" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 252 — Intercepted Report: Destroyed Base
+
+**Scene:** Covert Agency Comms Console — Reviewing the Alpha Station Wreckage  
+**Characters used:** None  
+**Active location(s):** Covert Agency Comms Console (with satellite footage strictly inside the tactical display)  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 252  
+**Exact source excerpt:**
+
+> "The Hydra base has been destroyed, and the energy readings are abnormal."
+
+**Page description:** Over the intercepted encrypted line, an intelligence analyst reports that the secret syndicate's northern research base has been completely wiped out amid wildly abnormal energy readings.
+
+**Panel 1:** Medium shot inside the [Covert Agency Comms Console] showing a shadowed suited analyst adjusting his earpiece while staring at a glowing wall screen; radio-styled jagged speech bubble reads "The secret syndicate base has been completely destroyed..."  
+**Panel 2:** Close-up on the tactical wall monitor (strictly inside the screen bezel) displaying grainy overhead reconnaissance imagery of a collapsed snowy mountain crater marked with pulsing red anomaly circles.  
+**Panel 3:** Tight close-up on the glowing crimson energy-spike graph scrolling across the lower console display; radio-styled speech bubble reads "...and the energy readings are completely off the charts."
+
+# FINAL IMAGE PROMPT — PAGE 252
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 252) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED COVERT COMMS ROOM — dim steel-blue subterranean lighting illuminated by glowing cyan monitors and warning-red telemetry graphs across all panels. Panel Locations (Locked): Panel 1: Covert Agency Comms Console; Panel 2: Covert Agency Tactical Wall Screen (reconnaissance imagery strictly inside monitor bezel); Panel 3: Covert Agency Console Display (zero location bleed). Recurring Locked Locations: Dim subterranean tactical communications desk with shadowy suited analysts wearing headsets. Panel 1: Medium shot of a shadowed suited analyst pressing his earpiece before glowing tactical monitors; jagged radio speech bubble reads "The secret syndicate base has been completely destroyed..." Panel 2: Close-up on the wall monitor displaying grainy overhead satellite imagery of a ruined snowy mountain bunker site ringed in red markers strictly inside the bezel. Panel 3: Close-up on scrolling crimson energy-anomaly graphs across the console screen; jagged radio speech bubble reads "...and the energy readings are completely off the charts." Lettering rules: Include ONLY the exact quoted radio speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "252" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 253 — Zero Witnesses, Dead Cameras
+
+**Scene:** Covert Agency Comms Console — Total Lack of Evidence  
+**Characters used:** None  
+**Active location(s):** Covert Agency Comms Console  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 253  
+**Exact source excerpt:**
+
+> "There are no witnesses, and all surveillance is ineffective."
+
+**Page description:** A second analyst chimes in over the encrypted channel, reporting a complete dead end: zero surviving witnesses and every surveillance recording fried into useless static.
+
+**Panel 1:** Medium shot of a second shadowed intelligence analyst at the [Covert Agency Comms Console] shaking his head grimly over a bank of blank grey-static playback windows; jagged radio speech bubble reads "Zero witnesses on site..."  
+**Panel 2:** Close-up on the console's multi-screen surveillance playback grid (strictly inside the monitor frames) flashing bold red "SIGNAL LOST — DATA CORRUPTED" warnings over jagged grey static.  
+**Panel 3:** Close-up on the shadowed analyst's frustrated hand tapping the console edge; jagged radio speech bubble reads "...and every single surveillance feed is completely dead."
+
+# FINAL IMAGE PROMPT — PAGE 253
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 253) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED COVERT COMMS ROOM — dim steel-blue subterranean shadows lit by harsh static-grey and warning-red monitor glow across all panels. Panel Locations (Locked): Panel 1: Covert Agency Comms Console; Panel 2: Covert Agency Surveillance Monitor Grid (static feeds strictly inside monitor frames); Panel 3: Covert Agency Comms Console (zero location bleed). Recurring Locked Locations: Dim subterranean tactical communications desk with shadowy suited analysts wearing headsets. Panel 1: Medium shot of a second shadowed analyst shaking his head before banks of grey static screens; jagged radio speech bubble reads "Zero witnesses on site..." Panel 2: Close-up on the console surveillance grid flashing "SIGNAL LOST — DATA CORRUPTED" over dead static strictly inside the screen bezels. Panel 3: Close-up on the frustrated analyst tapping the metal desk edge; jagged radio speech bubble reads "...and every single surveillance feed is completely dead." Lettering rules: Include ONLY the exact quoted radio speech bubbles and screen warning text above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "253" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 254 — Too Few Leads
+
+**Scene:** Covert Agency Comms Console -> Abandoned Chemical Plant Ruins  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Covert Agency Comms Console in Panel 1; CHAR-YoungMan -> Abandoned chemical plant ruins in Panels 2–3  
+**Active character states:** CHAR-YoungMan -> Base sheet (eyes closed, amused confident smile)  
+**Panels on this page:** 3  
+**Story part:** Part 254  
+**Exact source excerpt:**
+
+> "Director Fury requested that the investigation continue, but there were too few leads."
+> Xiao Han smiled.
+
+**Page description:** Hearing that the agency's director wants the investigation kept open despite having almost nothing to go on, the young man lets a quiet, amused smile curve his lips back in the sunlit ruins.
+
+**Panel 1:** Medium shot inside the [Covert Agency Comms Console] as the shadowed analyst closes a nearly empty digital case folder stamped "ACTIVE — INSUFFICIENT LEADS" on his screen; jagged radio speech bubble reads "The Director ordered the investigation kept open, but we have almost no leads."  
+**Panel 2:** Medium close-up back in the bright sunlit [Abandoned Chemical Plant Ruins] showing the young man from CHAR-YoungMan still standing motionless with his eyes closed as the faint blue audio waveform ripples peacefully beside his temple.  
+**Panel 3:** Tight close-up on the amused, relaxed smile spreading across the face of the young man from CHAR-YoungMan; narrator box reads "He smiled."
+
+# FINAL IMAGE PROMPT — PAGE 254
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 254) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COVERT COMMS ROOM TO CLEAR MIDDAY SUNLIGHT — dim steel-blue console glow in Panel 1 cutting sharply back to bright crisp noon sunlight over the ruins in Panels 2–3. Panel Locations (Locked): Panel 1: Covert Agency Comms Console; Panel 2: Abandoned Chemical Plant Ruins Courtyard; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with eyes closed in Panels 2–3. Recurring Locked Locations: Dim subterranean tactical communications desk in Panel 1; sunlit concrete ruins in Panels 2–3. Panel 1: Medium shot of the shadowed analyst closing a sparse digital file on his blue console; jagged radio speech bubble reads "The Director ordered the investigation kept open, but we have almost no leads." Panel 2: Medium close-up back in the sunlit chemical plant ruins showing the young man from CHAR-YoungMan standing calmly with eyes closed. Panel 3: Tight close-up on the amused smile curving across the face of the young man from CHAR-YoungMan; narrator box reads "He smiled." Lettering rules: Include ONLY the exact quoted radio speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "254" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 255 — Completely in the Dark
+
+**Scene:** Abandoned Chemical Plant Ruins — Satisfied Assessment  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Open courtyard of the abandoned chemical plant ruins  
+**Active character states:** CHAR-YoungMan -> Base sheet (eyes closed, serene poise)  
+**Panels on this page:** 3  
+**Story part:** Part 255  
+**Exact source excerpt:**
+
+> It seems that SHIELD is indeed looking for him, but has no clue.
+
+**Page description:** Satisfied that the intelligence agency is indeed hunting for him—and completely empty-handed—the young man shifts his acoustic focus smoothly to check on the other faction.
+
+**Panel 1:** Medium wide shot of the young man from CHAR-YoungMan standing serene and untouchable in the sunlit clearing of the [Abandoned Chemical Plant Ruins], wind gently stirring his hair; narrator box reads "The intelligence agency was indeed hunting for him..."  
+**Panel 2:** Stylized visual beat showing the electric-blue agency audio band dissolving cleanly into harmless drifting sparks as he releases it.  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan's brow narrowing slightly as he tunes his super hearing deeper into darker, more heavily shielded frequencies; narrator box reads "...and they didn't have a single clue."
+
+# FINAL IMAGE PROMPT — PAGE 255
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 255) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon sun across the concrete ruins with fading blue soundwave accents in Panel 2. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Stylized Acoustic Frequency Fade; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with eyes closed. Panel 1: Medium wide shot of the young man from CHAR-YoungMan standing calm and untouchable in the sunlit ruins; narrator box reads "The intelligence agency was indeed hunting for him..." Panel 2: Stylized graphic of the blue audio frequency dissolving into fading light sparks. Panel 3: Close-up on the young man from CHAR-YoungMan narrowing his brow slightly as he tunes deeper; narrator box reads "...and they didn't have a single clue." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "255" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 256 — Probing Deeper Encryption
+
+**Scene:** Abandoned Chemical Plant Ruins — Intercepting Syndicate Frequencies  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Open courtyard of the abandoned chemical plant ruins  
+**Active character states:** CHAR-YoungMan -> Base sheet (eyes closed, sharper concentration)  
+**Panels on this page:** 3  
+**Story part:** Part 256  
+**Exact source excerpt:**
+
+> He tried to monitor Hydra's communications, but their encryption was stronger, so he could only capture fragmentary information:
+
+**Page description:** Tuning next into the secret syndicate's clandestine radio bands, the young man encounters far heavier scrambling—allowing only razor-sharp fragments of dark, clipped directives to bleed through.
+
+**Panel 1:** Close-up on the concentrated face of the young man from CHAR-YoungMan with eyes shut tight in the midday sun as jagged crimson-and-black encrypted radio waves crackle erratically near his temple; narrator box reads "Next, he probed the secret syndicate's channels..."  
+**Panel 2:** Stylized acoustic visualization showing a heavily armored, jagged crimson cryptographic waveform breaking through dense static walls only in scattered, fractured bursts; crisp static SFX reads "KRRRSH—BZZT!".  
+**Panel 3:** Tight close-up on the young man from CHAR-YoungMan's ear catching the fractured, chilling snippets cutting through the static; narrator box reads "...their encryption was far tighter, yielding only fragmented bursts:"
+
+# FINAL IMAGE PROMPT — PAGE 256
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 256) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT & CRIMSON STATIC — bright noon sunlight in Panels 1 and 3 contrasted with jagged dark-crimson cryptographic waveform graphics in Panel 2. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Stylized Crimson Encrypted Waveform Visualization; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with eyes closed. Panel 1: Close-up on the focused face of the young man from CHAR-YoungMan as jagged crimson encrypted waves crackle faintly near his temple; narrator box reads "Next, he probed the secret syndicate's channels..." Panel 2: Stylized dark cryptographic graphic showing a jagged crimson voice-wave breaking through dense static in scattered shards; SFX reads "KRRRSH—BZZT!". Panel 3: Tight close-up on the profile and ear of the young man from CHAR-YoungMan locking onto the fractured transmission; narrator box reads "...their encryption was far tighter, yielding only fragmented bursts:" Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "256" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 257 — Asset on Standby
+
+**Scene:** Syndicate Standby Chamber (Intercepted Audio Vignette) — Preparing for Super Speed  
+**Characters used:** CHAR-LongHairedManWithAMetalArm (the long-haired man with a metal arm)  
+**Active location(s):** CHAR-LongHairedManWithAMetalArm -> Syndicate Standby Chamber (cold reinforced steel-and-concrete vault room)  
+**Active character states:** CHAR-LongHairedManWithAMetalArm -> Base sheet (tactical dark combat gear, gleaming cybernetic metal arm, icy blank focus)  
+**Panels on this page:** 3  
+**Story part:** Part 257  
+**Exact source excerpt:**
+
+> "Winter Soldier, stand by."
+> "The target may have super speed."
+> "Plan ahead and prepare."
+
+**Page description:** Through the crackling encrypted bursts, a chilling syndicate directive orders their deadliest cybernetic operative onto standby, warning that the unknown target may possess superhuman speed.
+
+**Panel 1:** Moody low-angle shot inside the [Syndicate Standby Chamber] (cold dimly lit reinforced concrete-and-steel vault room bathed in stark bluish overhead spotlights) showing a pulsing crimson wall intercom speaker; jagged crimson-bordered radio bubble reads "Winter operative, stand by."  
+**Panel 2:** Dramatic medium shot inside the [Syndicate Standby Chamber] revealing the long-haired man with a metal arm from CHAR-LongHairedManWithAMetalArm standing motionless beneath a cold overhead spotlight, his gleaming silver cybernetic arm clenching slowly into a fist; jagged radio bubble reads "The target may possess super speed."  
+**Panel 3:** Tight menacing close-up on the cold, shadowed eyes of the long-haired man with a metal arm from CHAR-LongHairedManWithAMetalArm staring straight forward in silent readiness; jagged radio bubble reads "Plan ahead and prepare."
+
+# FINAL IMAGE PROMPT — PAGE 257
+
+Use - sheet reference CHAR-LongHairedManWithAMetalArm
+Create a full-colour 3:4 vertical comic page (Page 257) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED SYNDICATE STANDBY CHAMBER — cold bluish-white overhead vault spotlights casting harsh shadows across dark concrete and brushed steel, accented by a faint crimson intercom LED across all panels. Panel Locations (Locked): Panel 1: Syndicate Standby Chamber; Panel 2: Syndicate Standby Chamber; Panel 3: Syndicate Standby Chamber (zero location bleed). Active Character State Overrides: CHAR-LongHairedManWithAMetalArm (the long-haired man with a metal arm) uses Base sheet appearance. Recurring Locked Locations: Cold dimly lit reinforced concrete-and-steel vault room with dark tactical equipment racks and stark bluish overhead spotlights. Panel 1: Low-angle shot of a wall-mounted tactical intercom blinking crimson inside the cold concrete vault; jagged radio bubble reads "Winter operative, stand by." Panel 2: Dramatic medium shot of the long-haired man with a metal arm from CHAR-LongHairedManWithAMetalArm standing motionless beneath a cold spotlight as his gleaming metal hand clenches slowly; jagged radio bubble reads "The target may possess super speed." Panel 3: Tight close-up on the cold, intense eyes of the long-haired man with a metal arm from CHAR-LongHairedManWithAMetalArm staring forward in silent readiness; jagged radio bubble reads "Plan ahead and prepare." Lettering rules: Include ONLY the exact quoted radio speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "257" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 258 — Vigilant, Yet Still Blind
+
+**Scene:** Abandoned Chemical Plant Ruins — Opening His Eyes  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Open courtyard of the abandoned chemical plant ruins  
+**Active character states:** CHAR-YoungMan -> Base sheet (eyes snapping open calmly, amused knowing smirk)  
+**Panels on this page:** 3  
+**Story part:** Part 258  
+**Exact source excerpt:**
+
+> "Sure enough, Hydra is more vigilant than SHIELD" Xiao Han opened his eyes, "But they didn't find me either."
+
+**Page description:** Snapping his eyes open back in the sunlit ruins, the young man chuckles lightly—the secret syndicate is sharper and more paranoid than the intelligence agency, yet still just as blind to where he is.
+
+**Panel 1:** Tight close-up on the eyes of the young man from CHAR-YoungMan opening calmly under the bright midday sun as the last faint crimson static ripples dissipate into clear air.  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan standing relaxed in the [Abandoned Chemical Plant Ruins] courtyard with a knowing, amused smirk; speech bubble reads "Sure enough, the secret syndicate is even more vigilant than the intelligence agency..."  
+**Panel 3:** Wide low-angle shot of the young man from CHAR-YoungMan slipping his hands calmly into his pockets beneath the vast clear blue noon sky; speech bubble reads "...still, they haven't found me either."
+
+# FINAL IMAGE PROMPT — PAGE 258
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 258) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright crisp noon sun illuminating the concrete ruins and clear blue sky across all panels. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Abandoned Chemical Plant Ruins Courtyard; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Desolate sunlit industrial courtyard with cracked concrete and distant ruined walls. Panel 1: Tight close-up on the calm dark eyes of the young man from CHAR-YoungMan opening smoothly in the noon sun. Panel 2: Medium close-up of the young man from CHAR-YoungMan smiling knowingly in the sunlit ruins; speech bubble reads "Sure enough, the secret syndicate is even more vigilant than the intelligence agency..." Panel 3: Wide low-angle shot of the young man from CHAR-YoungMan standing relaxed with hands in his pockets beneath the bright blue sky; speech bubble reads "...still, they haven't found me either." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "258" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 259 — Next Test: Super Brain
+
+**Scene:** Abandoned Chemical Plant Ruins — Shifting to Mental Power  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Open courtyard of the abandoned chemical plant ruins  
+**Active character states:** CHAR-YoungMan -> Base sheet (tapping his temple lightly, curious eager glint)  
+**Panels on this page:** 3  
+**Story part:** Part 259  
+**Exact source excerpt:**
+
+> He decided to test another ability, super brain.
+
+**Page description:** Having verified his body, speed, senses, and elemental beams, the young man taps his temple lightly—time to put his most dangerous asset of all to the test: his Super Brain.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan raising two fingers lightly to tap his right temple with a sharp, intrigued smile in the sunlit [Abandoned Chemical Plant Ruins]; narrator box reads "Now it was time to test another ability..."  
+**Panel 2:** Stylized glowing close-up around the side of his head showing delicate translucent golden-cyan geometric neural constellations sparking softly to life in the bright air.  
+**Panel 3:** Close-up on the gleaming, hyper-alert eyes of the young man from CHAR-YoungMan; bold narrator box reads "...his Super Brain."
+
+# FINAL IMAGE PROMPT — PAGE 259
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 259) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright crisp noon sunlight across the concrete ruins accented by delicate golden-cyan geometric neural light in Panel 2. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Abandoned Chemical Plant Ruins Courtyard; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium close-up of the young man from CHAR-YoungMan tapping his temple lightly with an intrigued smile; narrator box reads "Now it was time to test another ability..." Panel 2: Stylized close-up framing his profile with delicate translucent golden-cyan geometric neural constellations shimmering softly in the sunlit air. Panel 3: Close-up on the razor-sharp, eager eyes of the young man from CHAR-YoungMan; narrator box reads "...his Super Brain." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "259" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 260 — Retrieving the World's Tech Tree
+
+**Scene:** Abandoned Chemical Plant Ruins — Summoning the Global Technology Tree  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Open courtyard of the abandoned chemical plant ruins  
+**Active character states:** CHAR-YoungMan -> Base sheet (standing before a vast unfolding holographic technology tree)  
+**Panels on this page:** 3  
+**Story part:** Part 260  
+**Exact source excerpt:**
+
+> "System, retrieve the current world's technology tree, focusing on: energy technology and materials science."
+
+**Page description:** Commanding the system to pull up the planet's entire scientific roadmap, a breathtaking holographic tree of glowing energy and materials-science branches unfolds across the sunlit ruins before his eyes.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan standing poised in the sunlit [Abandoned Chemical Plant Ruins] courtyard, raising one hand smoothly as he issues his command; speech bubble reads "System, retrieve this world's current technology tree..."  
+**Panel 2:** Close-up on the young man from CHAR-YoungMan's intense, ambitious gaze as golden-blue holographic light illuminates his features from directly ahead; speech bubble reads "...focusing on energy technology and materials science."  
+**Panel 3:** Epic wide climactic shot from behind the young man from CHAR-YoungMan as a colossal, intricate translucent cyan-and-gold holographic technology tree blossoms open across the sunlit courtyard—twin radiant branches glowing brightly with glowing reactor cores, atomic lattices, and sleek alloy schematics; crisp HUD headers read "ENERGY TECHNOLOGY" and "MATERIALS SCIENCE".
+
+# FINAL IMAGE PROMPT — PAGE 260
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 260) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon daylight over the concrete ruins dramatically illuminated by a colossal radiant cyan-and-gold holographic technology tree in Panels 2–3. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Abandoned Chemical Plant Ruins Courtyard; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Objects: Colossal intricate translucent cyan-and-gold holographic technology tree expanding outward from the ability interface with glowing reactor cores, atomic lattices, and material schematics. Panel 1: Medium shot of the young man from CHAR-YoungMan raising one hand calmly in the sunlit ruins; speech bubble reads "System, retrieve this world's current technology tree..." Panel 2: Close-up on his sharp, ambitious eyes lit by radiant cyan-gold holographic glow; speech bubble reads "...focusing on energy technology and materials science." Panel 3: Epic wide shot from behind the young man from CHAR-YoungMan as a breathtaking translucent cyan-and-gold holographic technology tree unfolds across the courtyard with twin luminous branches labeled "ENERGY TECHNOLOGY" and "MATERIALS SCIENCE". Lettering rules: Include ONLY the exact quoted speech bubbles and branch headers above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "260" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

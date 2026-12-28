@@ -1,0 +1,89 @@
+# STAGE 1 — TEMPLATE SETUP, AUDIT & STORY DIVISION PROMPT
+
+You are executing **Stage 1** of the automated Comic-Dub / Manhwa Video Production Pipeline.
+Your job is to prepare the target project folder using the exact Template structure and divide the full story into TTS-ready 10-chapter batches—with strict idempotency (resume safely without duplicating, overwriting, or misplacing anything).
+
+---
+
+## INPUTS
+- **Template Folder:** `<PROJECTS_ROOT>\Template` (auto-detected as the sibling `Template` folder containing this prompt)
+- **Target Project Folder:** `<PROJECTS_ROOT>\<PROJECT_NAME>` (e.g., `Superman`, `MCP`, `Marvel`)
+- **Divide Story Reference Prompt:** `[TARGET_PROJECT_FOLDER]\Prompts\divide story prompt\divide story and create parts.txt`
+
+---
+
+## STRICT SAFETY & NAMING RULES
+1. **EXACT FOLDER NAMES ONLY — NEVER "AUTOCORRECT" SPELLINGS:**
+   Preserve these exact directory names from the Template:
+   - `Auido` (contains `saved_voices.txt`) — DO NOT rename to `Audio`
+   - `Character create prompts`
+   - `Chracter images` — DO NOT rename to `Character images`
+   - `Comic Pages`
+   - `Create Comic Pages prompts`
+   - `Final video`
+   - `Prompts` (and its exact subfolders: `Create Comic Pages`, `Create_Character_Sheets`, `divide story prompt`, `intro outro`, `Thumnail`, `video eiditing`) + `Workflow_Stages` in `Template\`
+   - `Story`
+2. **NO OVERWRITES:** When copying from Template, copy ONLY missing folders and missing files. Never overwrite existing user-edited or already-generated files.
+3. **NO STRAY FILES:** Do not create extra temporary files, logs, or duplicate folders inside the project root.
+
+---
+
+## STEP 1 — LOCATE THE FULL STORY FILE
+1. Check `[TARGET_PROJECT_FOLDER]` root and `[TARGET_PROJECT_FOLDER]\Story\` for the full story file (commonly named `story.txt`, `all chapters.txt`, `all_chapters.txt`, or the single `.txt` file containing all chapters).
+2. **If no story `.txt` file exists anywhere:** STOP and ask the user to provide the story file path.
+3. **If multiple candidate `.txt` files exist in the root and it is unclear which is the master story:** STOP and ask the user which file is the full story.
+
+---
+
+## STEP 2 — VERIFY & COPY TEMPLATE STRUCTURE
+1. Compare `[TARGET_PROJECT_FOLDER]` against the Template folder.
+2. Copy every missing folder and file from Template into `[TARGET_PROJECT_FOLDER]`, keeping the exact directory hierarchy and exact filenames.
+3. Verify `[TARGET_PROJECT_FOLDER]\Auido\saved_voices.txt` and `[TARGET_PROJECT_FOLDER]\Prompts\` are present.
+4. **Place the Full Story inside `Story\`:**
+   - If the master story `.txt` file is currently in `[TARGET_PROJECT_FOLDER]` root and NOT yet inside `Story\`, move it into `[TARGET_PROJECT_FOLDER]\Story\` keeping its original filename (e.g., `Story\all chapters.txt` or `Story\story.txt`).
+   - If it is already inside `Story\`, leave it untouched and do not create a duplicate.
+
+---
+
+## STEP 3 — AUDIT EXISTING STORY BATCHES (RESUME CHECK)
+1. Inspect `[TARGET_PROJECT_FOLDER]\Story\` for existing batch folders (`ch 1-10`, `ch 11-20`, `ch 21-30`, ..., `ch X-Y`).
+2. Count total chapters in the master story file inside `Story\`.
+3. For each expected 10-chapter batch (`ch 1-10`, `ch 11-20`, ..., matching the final chapter number at the end, e.g., `ch 151-159`):
+   - Check if `Story\ch X-Y\ch X-Y.txt` exists and is non-empty.
+   - Check if `Story\ch X-Y\ch X-Y_Part-1.txt`, `Part-2.txt`, ... exist, cover the full batch without missing/duplicated text, and EVERY part file is strictly `<= 24,000` characters.
+4. **Decision:**
+   - If **ALL** batches exist and pass every verification check → **SKIP division** and report Stage 1 complete.
+   - If **SOME** batches are missing or incomplete → process ONLY the missing/incomplete batches (never overwrite already-verified batches unless the user asks).
+
+---
+
+## STEP 4 — DIVIDE & FORMAT STORY (FOLLOW EXISTING DIVIDE PROMPT)
+Read and strictly follow `[TARGET_PROJECT_FOLDER]\Prompts\divide story prompt\divide story and create parts.txt` with:
+- `SOURCE_FILE_PATH` = `[TARGET_PROJECT_FOLDER]\Story\<master_story_file>.txt`
+- `OUTPUT_FOLDER_PATH` = `[TARGET_PROJECT_FOLDER]\Story`
+
+Enforce every rule from that prompt:
+1. Create 10-chapter batch folders inside `Story\`: `ch 1-10`, `ch 11-20`, ..., `ch X-Y`.
+2. Inside each `Story\ch X-Y\` folder, create:
+   - One complete 10-chapter file: `ch X-Y.txt`
+   - Split part files: `ch X-Y_Part-1.txt`, `ch X-Y_Part-2.txt`, ..., each strictly `<= 24,000` characters.
+3. Clean TTS formatting in every output file:
+   - Unwrap hard mid-sentence line breaks.
+   - Put each complete sentence on its own clean line (protecting abbreviations like `Mr.`, `Mrs.`, `Dr.`, `a.m.`, `p.m.`).
+   - Split parts ONLY at complete sentence/line boundaries—never mid-word or mid-sentence.
+   - Remove dots inside dotted organization acronyms (e.g., `S.H.I.E.L.D.` → `SHIELD`, `H.Y.D.R.A.` → `HYDRA`) so TTS reads them naturally as words.
+   - Remove non-story author notes (e.g., Patreon plugs, apology notes, update notices).
+   - **Spelling / Famous Character Name Gate:** Scan for misspelled famous character names. If found, list the exact corrections (`Wrong -> Correct`) and ask the user for confirmation before applying them.
+4. Chapter heading edge cases & removal:
+   - Detect `Chapter` headings case-insensitively regardless of punctuation (`.`, `,`, `:`, or none), ignoring inline mentions like `from chapter X`.
+   - Keep any opening text before the first heading as Chapter 1 so zero story text is dropped.
+   - **Remove all chapter headings** from every generated output file (`ch X-Y.txt` and `ch X-Y_Part-*.txt`) after splitting into the batch folders and files, so TTS reads the story seamlessly without announcing chapter titles (leaving the original master source file untouched).
+
+---
+
+## STEP 5 — VERIFICATION REPORT
+Before moving to Stage 2, output a concise verification summary:
+- Master story file location inside `Story\`
+- Total chapters detected
+- List of all batch folders (`ch 1-10`, ..., `ch X-Y`), part counts, and max character count per part (confirming every part is `<= 24,000` characters)
+- Confirmation that no files were misplaced or incorrectly renamed.

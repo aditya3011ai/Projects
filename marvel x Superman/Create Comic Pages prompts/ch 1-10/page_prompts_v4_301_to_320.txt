@@ -1,0 +1,532 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 16/49: Pages 301–320 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 301–320 covering the improved mental reactor design, atomic-level inspection of the rare kinetic-absorbing metal at the UN, quantum size-particle study in the old warehouse safe, dawn completion of his studies, and the Chapter 4 title page).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Dilapidated Chemical Plant Interior]` — Cavernous abandoned industrial warehouse with cracked concrete floors, towering rusted steel pipes, corroded chemical vats, broken high clerestory windows, and tangled overhead catwalks transitioning from cool pre-dawn moonlight to warm golden-amber dawn sunlight.
+  - `[Diplomat's Metallic Briefcase]` — Sleek matte-black reinforced titanium attaché case with biometric silver latches resting inside a dimly lit UN headquarters office, its cushioned velvet interior cradling a fist-sized chunk of `[Rare Kinetic-Absorbing Metal]`.
+  - `[Rare Kinetic-Absorbing Metal]` — Dense, smooth dark-silver metallic ingot with subtle faint violet-blue crystalline veins that shimmer softly along its faceted edges.
+  - `[Old Cluttered Warehouse]` — Dim, dust-filled brick-and-timber storage warehouse stacked with wooden crates, vintage oscilloscopes, and a heavy charcoal-grey bolted `[Steel Floor Safe]` tucked beneath a tarp.
+  - `[Quantum Particle Logbook]` — Thick leather-bound lab notebook with hand-drawn quantum equations, dimensional-folding schematics, and neatly taped subatomic particle graphs resting inside the dark steel safe beside small sealed red-and-blue glass vials.
+
+---
+
+# PAGE 301 — A Superior Reactor Blueprint
+
+**Scene:** Mental Virtual Space — Constructing a Next-Level Reactor Model  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (night) & Mental Virtual Blueprint Space  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, intense rapid mental construction)  
+**Panels on this page:** 3  
+**Story part:** Part 301  
+**Exact source excerpt:**
+
+> His mind raced, constructing a completely new model of the reactor in his mind, more efficient and more stable than Stark's version.
+
+**Page description:** Racing at superhuman speed, the young man's mind assembles a completely original reactor architecture—far cleaner, steadier, and more efficient than the penthouse prototype.
+
+**Panel 1:** Stylized conceptual wide shot of a sleek, newly invented circular reactor wireframe assembling itself rapidly in dark indigo space—precision concentric magnetic rings locking around a radiant pale-blue core with zero wasted heat; narrator box reads "His mind raced, constructing an entirely new reactor model from the ground up...".  
+**Panel 2:** Split conceptual comparison diagram showing an older flickering ring fading on the left while the young man's newly perfected symmetrical sapphire-gold reactor glows rock-steady on the right; narrator box reads "...far more efficient and far more stable than the tower's prototype."  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan standing calmly in the moonlit `[Dilapidated Chemical Plant Interior]`, storing the completed blueprint with a slight, satisfied exhale; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 301
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 301) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE NIGHTTIME — deep indigo conceptual blueprint space illuminated by crisp sapphire-and-gold energy light in Panels 1–2, returning to cool silver moonlight inside the abandoned chemical plant in Panel 3. Panel Locations (Locked): Panel 1: Abstract Mental Blueprint Space; Panel 2: Abstract Mental Blueprint Space; Panel 3: Dilapidated Chemical Plant Interior (night) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Stylized conceptual wide shot of a sleek, newly invented circular reactor wireframe assembling itself rapidly in dark indigo space—precision concentric magnetic rings locking around a radiant pale-blue core with zero wasted heat; narrator box reads "His mind raced, constructing an entirely new reactor model from the ground up...". Panel 2: Split conceptual comparison diagram showing an older flickering reactor ring fading on the left while the newly perfected symmetrical sapphire-gold reactor glows rock-steady on the right; narrator box reads "...far more efficient and far more stable than the tower's prototype." Panel 3: Medium close-up of the young man from CHAR-YoungMan standing calmly inside a cavernous abandoned industrial warehouse with rusted steel pipes in the shadows, storing the completed blueprint with a slight, satisfied exhale; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "301" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 302 — Molecular Structure of the Rare Metal
+
+**Scene:** Midtown East — Second Black-Tech Target  
+**Characters used:** None  
+**Active location(s):** Remote Vision View -> Stylized metallic lattice & Manhattan waterfront (night)  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 302  
+**Exact source excerpt:**
+
+> Vibranium's molecular structure
+
+**Page description:** Shifting to the second target, dramatic close-ups introduce the extraordinary dark-silver kinetic-absorbing alloy and its shimmering molecular mystery.
+
+**Panel 1:** Atmospheric night establishing shot of the iconic glass slab skyscraper of the United Nations Secretariat Building rising beside the dark East River beneath a quiet starry sky; styled title label reads "SECOND TARGET: RARE KINETIC-ABSORBING METAL".  
+**Panel 2:** Dramatic close-up of a faceted chunk of `[Rare Kinetic-Absorbing Metal]` gleaming with faint violet-blue crystalline veins against dark velvet; no dialogue.  
+**Panel 3:** Stylized dark-indigo molecular preview showing glowing silver-violet atoms pulsing gently in an uncanny, tightly woven lattice; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 302
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 302) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE NIGHTTIME — dark starry sky and cool waterfront reflections in Panel 1, deep dramatic rim light on the dark-silver metal in Panel 2, and luminous silver-violet atomic glow in Panel 3. Panel Locations (Locked): Panel 1: United Nations Headquarters Waterfront Exterior (night); Panel 2: Inside Diplomat's Briefcase (night); Panel 3: Abstract Molecular Preview (zero location bleed). Panel 1: Atmospheric night establishing shot of the iconic glass slab skyscraper of the United Nations headquarters rising beside the dark East River beneath a quiet starry sky; styled title label reads "SECOND TARGET: RARE KINETIC-ABSORBING METAL". Panel 2: Dramatic close-up of a dense, smooth dark-silver metallic ingot with subtle faint violet-blue crystalline veins gleaming against dark velvet; no dialogue. Panel 3: Stylized dark-indigo molecular preview showing glowing silver-violet atoms pulsing gently in a tightly woven crystalline lattice; no dialogue. Lettering rules: Include ONLY the exact quoted title label above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "302" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 303 — The Diplomat's Briefcase
+
+**Scene:** United Nations Headquarters — X-Ray Lock on the Hidden Sample  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (night); Remote Vision View -> UN Headquarters Diplomatic Suite (night)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, telescopic X-ray focus)  
+**Panels on this page:** 3  
+**Story part:** Part 303  
+**Exact source excerpt:**
+
+> His gaze turned to the United Nations headquarters, where a small sample of vibranium was hidden in the suitcase of a Wakandan diplomat.
+
+**Page description:** Shifting his telescopic gaze toward the United Nations headquarters, the young man sees right through a foreign diplomat's locked titanium briefcase to the rare metal sample hidden inside.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan inside the moonlit `[Dilapidated Chemical Plant Interior]` turning his eyes slightly southward as his telescopic gaze redirects; narrator box reads "His gaze shifted toward the United Nations headquarters...".  
+**Panel 2:** Quiet interior view of a dimly lit diplomatic suite inside the UN building where a sleek matte-black `[Diplomat's Metallic Briefcase]` sits locked beside a tailored suit jacket on a mahogany table; no dialogue.  
+**Panel 3:** Translucent X-ray cutaway view piercing cleanly through the reinforced lid of the `[Diplomat's Metallic Briefcase]`, revealing the cushioned velvet interior cradling a small fist-sized sample of `[Rare Kinetic-Absorbing Metal]`; narrator box reads "...where a small sample of the rare metal lay hidden inside a foreign diplomat's locked briefcase."
+
+# FINAL IMAGE PROMPT — PAGE 303
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 303) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE NIGHTTIME — cool silver moonlight in the abandoned chemical plant in Panel 1, quiet warm-dim hallway light inside the UN diplomatic suite in Panel 2, and crisp pale-blue X-ray penetration glow in Panel 3. Panel Locations (Locked): Panel 1: Dilapidated Chemical Plant Interior (night); Panel 2: UN Headquarters Diplomatic Suite (night); Panel 3: X-Ray View Inside Diplomat's Metallic Briefcase (night) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the young man from CHAR-YoungMan inside a cavernous abandoned industrial warehouse with rusted steel pipes in the shadows, turning his eyes slightly as his telescopic gaze redirects; narrator box reads "His gaze shifted toward the United Nations headquarters...". Panel 2: Quiet interior view of a dimly lit diplomatic suite inside the United Nations building where a sleek matte-black reinforced titanium attaché case with biometric silver latches sits locked on a mahogany table; no dialogue. Panel 3: Translucent pale-blue X-ray cutaway view piercing cleanly through the reinforced lid of the matte-black titanium attaché case, revealing its cushioned velvet interior cradling a dense, smooth dark-silver metallic ingot with subtle violet-blue crystalline veins; narrator box reads "...where a small sample of the rare metal lay hidden inside a foreign diplomat's locked briefcase." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "303" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 304 — Atomic-Level Lattice Resolution
+
+**Scene:** Microscopic Atomic View — Zooming to the Lattice  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (night); Remote Vision View -> Atomic lattice of the rare metal  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, ultra-fine microscopic focus)  
+**Panels on this page:** 3  
+**Story part:** Part 304  
+**Exact source excerpt:**
+
+> His super vision was adjusted to atomic-level resolution, and the unique lattice structure of vibranium was clearly visible in his eyes.
+
+**Page description:** Dialing his super vision all the way down to atomic-level resolution, the young man sees the extraordinary crystalline lattice of the rare metal as clearly as if holding a model in his hand.
+
+**Panel 1:** Extreme close-up on the eye of the young man from CHAR-YoungMan inside the `[Dilapidated Chemical Plant Interior]` as nested microscopic silver-violet optical rings tighten to pinpoint precision; narrator box reads "He tuned his super vision down to atomic-level resolution...".  
+**Panel 2:** Dramatic deep-zoom sequence plunging past the metallic surface grain of `[Rare Kinetic-Absorbing Metal]` straight into an endless, breathtaking three-dimensional matrix of shimmering silver-violet atomic nodes linked by harmonic resonance springs; narrator box reads "...revealing the metal's extraordinary atomic lattice in crystal clarity."  
+**Panel 3:** Close-up on the awe-struck, sharply focused eyes of the young man from CHAR-YoungMan reflecting the glowing hexagonal silver-violet lattice; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 304
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 304) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE NIGHTTIME — cool silver moonlight in the abandoned warehouse in Panels 1 and 3, contrasted with radiant silver-violet microscopic atomic luminescence in Panel 2. Panel Locations (Locked): Panel 1: Dilapidated Chemical Plant Interior (night); Panel 2: Microscopic Atomic Lattice View; Panel 3: Dilapidated Chemical Plant Interior (night) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with subtle silver-violet lattice reflections in his eyes. Panel 1: Extreme close-up on the eye of the young man from CHAR-YoungMan inside a cavernous abandoned industrial warehouse as nested microscopic silver-violet optical rings tighten to pinpoint precision; narrator box reads "He tuned his super vision down to atomic-level resolution...". Panel 2: Dramatic deep-zoom microscopic view plunging past the metallic surface grain into a breathtaking three-dimensional matrix of shimmering silver-violet atomic nodes linked by harmonic resonance bonds; narrator box reads "...revealing the metal's extraordinary atomic lattice in crystal clarity." Panel 3: Close-up on the sharply focused eyes of the young man from CHAR-YoungMan reflecting the glowing hexagonal silver-violet lattice; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "304" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 305 — Absorbing Kinetic Energy
+
+**Scene:** Dilapidated Chemical Plant — Decoding the Harmonic Vibration  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (night) & Mental Atomic Simulation  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, intrigued epiphany)  
+**Panels on this page:** 3  
+**Story part:** Part 305  
+**Exact source excerpt:**
+
+> "The vibration frequency of this metal can absorb kinetic energy?"
+
+**Page description:** Watching the atoms hum in unison, the young man realizes the secret behind the metal's legendary resilience: its natural resonant frequency cancels and stores incoming kinetic shockwaves.
+
+**Panel 1:** Stylized microscopic conceptual panel showing a bright amber shockwave vector striking the silver-violet atomic lattice, only for the harmonic bonds to ripple smoothly and absorb the entire impact into calm violet glow; no dialogue.  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan inside the moonlit `[Dilapidated Chemical Plant Interior]`, eyebrows lifted in genuine fascination as he softly murmurs his discovery; speech bubble reads "The vibration frequency of this metal can absorb kinetic energy?"  
+**Panel 3:** Close-up on his hand hovering open in front of him, fingers slightly curved as if feeling the invisible harmonic pulse in the air; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 305
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 305) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE NIGHTTIME — dark indigo microscopic conceptual glow in Panel 1 transitioning to cool silver moonlight inside the abandoned chemical plant in Panels 2–3. Panel Locations (Locked): Panel 1: Abstract Microscopic Atomic View; Panel 2: Dilapidated Chemical Plant Interior (night); Panel 3: Dilapidated Chemical Plant Interior (night) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Stylized microscopic conceptual panel showing a bright amber shockwave vector striking a silver-violet atomic lattice, the harmonic bonds rippling smoothly to absorb the entire impact into calm violet light; no dialogue. Panel 2: Medium close-up of the young man from CHAR-YoungMan inside a cavernous abandoned industrial warehouse with rusted steel pipes in the shadows, eyebrows lifted in genuine fascination; speech bubble reads "The vibration frequency of this metal can absorb kinetic energy?" Panel 3: Close-up on the young man from CHAR-YoungMan holding one hand open in the moonlight, fingers slightly curved as if sensing an invisible harmonic pulse; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "305" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 306 — Stress-Testing in the Mind
+
+**Scene:** Mental Virtual Laboratory — Simulating Extreme Conditions  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Mental Virtual Laboratory (bright geometric simulation space)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, conducting calm virtual stress tests)  
+**Panels on this page:** 3  
+**Story part:** Part 306  
+**Exact source excerpt:**
+
+> He tried to simulate the properties of vibranium in his mind and deduce how it would behave under different conditions.
+
+**Page description:** Back inside his mental virtual laboratory, the young man subjects a simulated plate of the rare metal to extreme heat, sonic blasts, and crushing pressure to map its exact physical limits.
+
+**Panel 1:** Medium shot inside the bright white-and-cyan mental virtual laboratory where the young man from CHAR-YoungMan observes a floating simulated plate of `[Rare Kinetic-Absorbing Metal]` enduring a focused simulated thermal beam without melting; narrator box reads "He simulated the metal's properties inside his mind...".  
+**Panel 2:** Dynamic split-frame conceptual test showing the simulated silver-violet plate absorbing a high-frequency sonic shockwave on the left and resisting an immense hydraulic pressure wave on the right while crisp telemetry curves stabilize; narrator box reads "...deducing how it behaved under every extreme condition."  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan nodding slowly as the full behavioral chart locks into clean golden data lines; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 306
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 306) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONCEPTUAL MENTAL SPACE — crisp luminous white-and-cyan grid illumination across all panels with vivid amber and violet simulation accents. Panel Locations (Locked): Panel 1: Mental Virtual Laboratory; Panel 2: Mental Virtual Laboratory; Panel 3: Mental Virtual Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium shot inside a pristine white-and-pale-cyan geometric grid virtual laboratory where the young man from CHAR-YoungMan observes a floating simulated dark-silver metallic plate with faint violet veins enduring a focused thermal beam without melting; narrator box reads "He simulated the metal's properties inside his mind...". Panel 2: Dynamic split-frame conceptual test showing the simulated silver-violet plate absorbing a high-frequency sonic shockwave on the left and resisting an immense pressure wave on the right while crisp telemetry curves stabilize; narrator box reads "...deducing how it behaved under every extreme condition." Panel 3: Close-up on the young man from CHAR-YoungMan nodding slowly as the full behavioral chart locks into clean golden data lines; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "306" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 307 — Conceiving an Artificial Alloy
+
+**Scene:** Dilapidated Chemical Plant — Synthetic Material Concept  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (night)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, sharp inventive smile)  
+**Panels on this page:** 3  
+**Story part:** Part 307  
+**Exact source excerpt:**
+
+> Soon, he understood how it worked and even began to think about how to synthesize similar materials artificially.
+
+**Page description:** Having fully cracked the metal's secret, the young man goes a step further—sketching out a way to synthesize a comparable kinetic-absorbing alloy artificially using earthbound elements.
+
+**Panel 1:** Stylized conceptual close-up of sleek black carbon-nanotube cylinders weaving cleanly around luminous rare-earth atomic cores to mimic the resonant lattice of the rare metal; narrator box reads "Before long, he completely understood how it worked...".  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan standing in the moonlit `[Dilapidated Chemical Plant Interior]`, tapping his fingers lightly against his thigh as a confident grin forms; narrator box reads "...and began planning how to synthesize a similar alloy artificially."  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan shifting his gaze toward the next target across the dark city; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 307
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 307) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE NIGHTTIME — dark indigo conceptual molecular lighting in Panel 1 transitioning to cool silver moonlight inside the abandoned chemical plant in Panels 2–3. Panel Locations (Locked): Panel 1: Abstract Molecular Visualization; Panel 2: Dilapidated Chemical Plant Interior (night); Panel 3: Dilapidated Chemical Plant Interior (night) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Stylized conceptual close-up of sleek carbon-nanotube cylinders weaving cleanly around luminous rare-earth atomic cores to mimic a harmonic kinetic-absorbing lattice; narrator box reads "Before long, he completely understood how it worked...". Panel 2: Medium shot of the young man from CHAR-YoungMan standing inside a cavernous abandoned industrial warehouse with rusted steel pipes and cracked concrete floors, a confident inventive grin forming on his face; narrator box reads "...and began planning how to synthesize a similar alloy artificially." Panel 3: Close-up on the young man from CHAR-YoungMan shifting his gaze steadily toward the next target across the night sky; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "307" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 308 — Quantum Size-Shifting Particles
+
+**Scene:** Conceptual Quantum Transition — Third Black-Tech Target  
+**Characters used:** None  
+**Active location(s):** Abstract Quantum Visualization & Distant Warehouse District (night)  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 308  
+**Exact source excerpt:**
+
+> Quantum effects of Pym particles
+
+**Page description:** Dramatic conceptual panels introduce the final scientific target of the night: the bizarre quantum effects of subatomic size-shifting particles.
+
+**Panel 1:** Stylized conceptual wide panel showing glowing crimson and azure subatomic particles swirling through nested concentric geometric rings that shrink into a dazzling microscopic vortex; styled title label reads "FINAL TARGET: QUANTUM SIZE-SHIFTING PARTICLES".  
+**Panel 2:** Macro conceptual shot of an atomic nucleus surrounded by shimmering crimson-blue field lines compressing the empty space between electron orbitals; no dialogue.  
+**Panel 3:** Quiet atmospheric establishing shot of an old waterfront brick warehouse district under a deep late-night starry sky with pale streetlights; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 308
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 308) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE NIGHTTIME — deep cosmic indigo quantum glow with crimson and azure highlights in Panels 1–2, transitioning to cool muted streetlight illumination over a quiet brick warehouse district in Panel 3. Panel Locations (Locked): Panel 1: Abstract Quantum Visualization; Panel 2: Abstract Subatomic Visualization; Panel 3: Old Waterfront Warehouse District Exterior (night) (zero location bleed). Panel 1: Stylized conceptual wide panel showing glowing crimson and azure subatomic particles swirling through nested concentric geometric rings that shrink into a dazzling microscopic vortex; styled title label reads "FINAL TARGET: QUANTUM SIZE-SHIFTING PARTICLES". Panel 2: Macro conceptual shot of an atomic nucleus surrounded by shimmering crimson-blue field lines compressing the empty space between electron orbitals; no dialogue. Panel 3: Quiet atmospheric establishing shot of an old waterfront brick warehouse district under a deep late-night starry sky with pale amber streetlights; no dialogue. Lettering rules: Include ONLY the exact quoted title label above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "308" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 309 — The Old Scientist's Warehouse
+
+**Scene:** Old Cluttered Warehouse — Telescopic Lock  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (night); Remote Vision View -> Old Cluttered Warehouse (night)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, keen telescopic lock)  
+**Panels on this page:** 3  
+**Story part:** Part 309  
+**Exact source excerpt:**
+
+> Finally, his sights settled on Hank Pym's old warehouse.
+
+**Page description:** Sweeping across the sleeping city one last time, the young man's gaze settles onto a forgotten brick warehouse packed with an elderly physicist's archived equipment.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan in the moonlit `[Dilapidated Chemical Plant Interior]`, narrowing his eyes toward the western horizon; narrator box reads "Finally, his sights settled on a retired physicist's old warehouse."  
+**Panel 2:** Exterior telescopic shot of an unassuming weathered red-brick warehouse with barred upper windows and a padlocked iron shutter under pale moonlight; no dialogue.  
+**Panel 3:** Interior telescopic view penetrating into the `[Old Cluttered Warehouse]`—dusty wooden crates, tarped vintage oscilloscopes, and cobwebbed worktables resting in silent pre-dawn gloom; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 309
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 309) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE NIGHTTIME — cool silver moonlight across the abandoned chemical plant in Panel 1, quiet moonlit brick exterior in Panel 2, and dim dusty interior shadows with faint moonlight shafts in Panel 3. Panel Locations (Locked): Panel 1: Dilapidated Chemical Plant Interior (night); Panel 2: Old Brick Warehouse Exterior (night); Panel 3: Old Cluttered Warehouse Interior (night) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium close-up of the young man from CHAR-YoungMan inside a cavernous abandoned industrial warehouse with rusted steel pipes in the shadows, narrowing his eyes toward the horizon; narrator box reads "Finally, his sights settled on a retired physicist's old warehouse." Panel 2: Exterior telescopic shot of an unassuming weathered red-brick warehouse with barred upper windows and a padlocked iron shutter under pale moonlight; no dialogue. Panel 3: Interior telescopic view penetrating into a dim, dust-filled brick-and-timber storage warehouse stacked with wooden crates, tarped vintage oscilloscopes, and cobwebbed worktables resting in silent night gloom; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "309" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 310 — Seeing Through the Steel Safe
+
+**Scene:** Old Cluttered Warehouse — X-Ray View of the Locked Logbook  
+**Characters used:** None  
+**Active location(s):** Remote Vision View -> Old Cluttered Warehouse & Interior of Steel Floor Safe (night)  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 310  
+**Exact source excerpt:**
+
+> The data record book of the Pym particle experiment was locked in a safe, but it did not hinder Xiao Han's ability of perspective.
+
+**Page description:** Heavy bolted steel poses zero obstacle to super vision as the safe door turns transparent, exposing the handwritten particle experiment logbook and sealed vials inside.
+
+**Panel 1:** Low-angle interior shot inside the `[Old Cluttered Warehouse]` focusing on a heavy charcoal-grey bolted `[Steel Floor Safe]` half-hidden beneath a dusty canvas tarp in a dark corner; narrator box reads "The quantum particle experiment logbook was locked inside a heavy steel safe...".  
+**Panel 2:** Crisp translucent blue X-ray cutaway peering effortlessly through the thick steel safe door and combination tumblers, revealing the leather-bound `[Quantum Particle Logbook]` beside small sealed red-and-blue glass vials on the shelf; narrator box reads "...yet thick steel could not hinder his X-ray perspective."  
+**Panel 3:** Close-up translucent page-by-page X-ray view reading straight through the closed cover of the `[Quantum Particle Logbook]`, illuminating crisp handwritten equations, dimensional curves, and subatomic charts; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 310
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 310) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE NIGHTTIME — dim dusty shadows inside the old brick warehouse in Panel 1 transitioning into crisp luminous pale-blue X-ray cutaway highlights in Panels 2–3. Panel Locations (Locked): Panel 1: Old Cluttered Warehouse Interior (night); Panel 2: X-Ray View Inside Steel Floor Safe (night); Panel 3: X-Ray View Inside Quantum Particle Logbook (night) (zero location bleed). Panel 1: Low-angle interior shot inside a dim, dust-filled brick-and-timber storage warehouse focusing on a heavy charcoal-grey bolted steel floor safe half-hidden beneath a dusty canvas tarp; narrator box reads "The quantum particle experiment logbook was locked inside a heavy steel safe...". Panel 2: Crisp translucent pale-blue X-ray cutaway peering effortlessly through the thick steel safe door and combination tumblers, revealing a thick leather-bound lab notebook beside small sealed red-and-blue glass vials on the interior shelf; narrator box reads "...yet thick steel could not hinder his X-ray perspective." Panel 3: Close-up translucent page-by-page X-ray view reading straight through the closed leather cover of the lab notebook, illuminating crisp handwritten quantum equations, dimensional-folding schematics, and neatly taped subatomic particle graphs; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "310" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 311 — Quantum Tunneling and Space Compression
+
+**Scene:** Subatomic Quantum View — Calculating Spatial Compression  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (night); Remote Vision View -> Subatomic particle vial interior  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, fascinated analytical intensity)  
+**Panels on this page:** 3  
+**Story part:** Part 311  
+**Exact source excerpt:**
+
+> He observed the quantum tunneling effect of particles, and his brain automatically calculated the mathematical laws of space compression.
+
+**Page description:** Peering straight into the shimmering vials inside the safe, the young man watches subatomic particles tunnel through quantum barriers while his mind computes the exact mathematics of spatial compression.
+
+**Panel 1:** Extreme microscopic view inside one of the glowing red-tinted glass vials in the safe, showing luminous crimson particles ghosting cleanly through a shimmering energy barrier via quantum tunneling; narrator box reads "He observed the quantum tunneling behavior of the particles directly...".  
+**Panel 2:** Stylized conceptual wide panel where shimmering crimson particle waves automatically unfold into glowing golden tensor equations and curved spacetime grid folds; narrator box reads "...while his brain automatically calculated the mathematical laws of space compression."  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan inside the `[Dilapidated Chemical Plant Interior]`, crimson-and-gold reflections gleaming brightly in his focused pupils; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 311
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 311) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE NIGHTTIME — deep indigo subatomic luminescence with crimson-and-gold energy waves in Panels 1–2, returning to cool pre-dawn moonlight inside the abandoned chemical plant in Panel 3. Panel Locations (Locked): Panel 1: Microscopic Quantum Particle View; Panel 2: Abstract Mathematical Spacetime Visualization; Panel 3: Dilapidated Chemical Plant Interior (night) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Extreme microscopic view inside a sealed glass vial showing luminous crimson subatomic particles ghosting cleanly through a shimmering energy barrier via quantum tunneling; narrator box reads "He observed the quantum tunneling behavior of the particles directly...". Panel 2: Stylized conceptual wide panel where shimmering crimson particle waves automatically unfold into glowing golden mathematical equations and curved spacetime grid folds; narrator box reads "...while his brain automatically calculated the mathematical laws of space compression." Panel 3: Close-up on the young man from CHAR-YoungMan inside a cavernous abandoned industrial warehouse with rusted steel pipes in the shadows, crimson-and-gold reflections gleaming brightly in his focused pupils; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "311" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 312 — Folding Dimensions, Not Mass
+
+**Scene:** Dilapidated Chemical Plant — The Dimensional Insight  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (pre-dawn)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, quiet awe and clarity)  
+**Panels on this page:** 3  
+**Story part:** Part 312  
+**Exact source excerpt:**
+
+> "It turns out that shrinking doesn't mean reducing mass, but folding dimensions..."
+
+**Page description:** A profound conceptual breakthrough hits the young man: shrinking does not erase mass at all—it folds excess physical dimensions cleanly into higher space.
+
+**Panel 1:** Stylized conceptual diagram of a glowing geometric cube compressing inward while its mass-density lines fold neatly upward into an iridescent translucent higher-dimensional plane; no dialogue.  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan standing in the quiet pre-dawn shadows of the `[Dilapidated Chemical Plant Interior]`, fingers lightly pinching the air as if folding an invisible sheet of space; speech bubble reads "It turns out shrinking doesn't reduce mass—it folds dimensions..."  
+**Panel 3:** Close-up on his eyes widening slightly in quiet appreciation of the universe's elegance as the first faint pale-blue pre-dawn tint touches the high broken windows behind him; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 312
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 312) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: PRE-DAWN TWILIGHT — luminous indigo-violet conceptual lighting in Panel 1 transitioning to cool pale-blue pre-dawn light filtering through high broken factory windows in Panels 2–3. Panel Locations (Locked): Panel 1: Abstract Dimensional Visualization; Panel 2: Dilapidated Chemical Plant Interior (pre-dawn); Panel 3: Dilapidated Chemical Plant Interior (pre-dawn) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Stylized conceptual diagram of a glowing geometric cube compressing inward while its mass-density lines fold neatly upward into an iridescent translucent higher-dimensional plane; no dialogue. Panel 2: Medium close-up of the young man from CHAR-YoungMan standing inside a cavernous abandoned industrial warehouse with rusted steel pipes and cracked concrete floors, fingers lightly pinching the air as if folding an invisible sheet of space; speech bubble reads "It turns out shrinking doesn't reduce mass—it folds dimensions..." Panel 3: Close-up on his eyes widening slightly in quiet appreciation as the first faint pale-blue pre-dawn light touches the high broken factory windows behind him; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "312" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 313 — Independent Deduction
+
+**Scene:** Dilapidated Chemical Plant — Synthesizing Original Theory  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (pre-dawn)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, eyes closed in deep independent deduction)  
+**Panels on this page:** 3  
+**Story part:** Part 313  
+**Exact source excerpt:**
+
+> He began to deduce independently.
+
+**Page description:** Stepping beyond mere observation, the young man closes his eyes in the quiet pre-dawn glow and begins weaving all four technologies together through pure independent deduction.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan closing his eyes calmly inside the `[Dilapidated Chemical Plant Interior]` as faint pre-dawn violet-blue light filters down from the broken skylight; narrator box reads "He began to deduce independently."  
+**Panel 2:** Stylized conceptual wide panel showing four luminous spheres of knowledge—the sapphire fusion core, silver-violet kinetic lattice, crimson dimensional fold, and emerald genetic helix—linking together in a single golden web of original theory; no dialogue.  
+**Panel 3:** Quiet wide shot of the young man from CHAR-YoungMan standing completely motionless amidst the rusted industrial pipes as the eastern sky beyond the broken glass begins to warm toward sunrise; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 313
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 313) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: PRE-DAWN TO EARLY SUNRISE — cool violet-blue pre-dawn skylight in Panel 1, vibrant jewel-toned conceptual lighting in Panel 2, and the first soft warm amber-rose glow on the eastern horizon in Panel 3. Panel Locations (Locked): Panel 1: Dilapidated Chemical Plant Interior (pre-dawn); Panel 2: Abstract Mental Synthesis Visualization; Panel 3: Dilapidated Chemical Plant Interior (pre-dawn) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium shot of the young man from CHAR-YoungMan closing his eyes calmly inside a cavernous abandoned industrial warehouse with rusted steel pipes as faint pre-dawn violet-blue light filters down from a broken skylight; narrator box reads "He began to deduce independently." Panel 2: Stylized conceptual wide panel showing four luminous spheres—a sapphire fusion core, a silver-violet crystalline lattice, a crimson dimensional fold, and an emerald DNA helix—linking together in a single golden web of original theory; no dialogue. Panel 3: Quiet wide shot of the young man from CHAR-YoungMan standing completely motionless amidst towering rusted industrial pipes as the eastern sky beyond the broken glass begins to warm toward sunrise; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "313" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 314 — Dawn Breaks Over the Factory
+
+**Scene:** Dilapidated Chemical Plant — Awakening at Sunrise  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (dawn)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, eyes opening with a radiant confident smile)  
+**Panels on this page:** 3  
+**Story part:** Part 314  
+**Exact source excerpt:**
+
+> When dawn came, Xiao Han opened his eyes and a confident smile appeared on the corner of his mouth.
+
+**Page description:** Warm golden rays of sunrise flood through the broken factory windows as the young man opens his eyes, a calm, confident smile curving the corner of his mouth.
+
+**Panel 1:** Wide atmospheric shot of warm golden-amber dawn sunbeams slicing diagonally through the high shattered windows of the `[Dilapidated Chemical Plant Interior]`, turning floating dust motes into sparkling gold; narrator box reads "When dawn arrived...".  
+**Panel 2:** Close-up on the face of the young man from CHAR-YoungMan bathed in warm morning sunlight as his eyelids lift cleanly, his eyes clear, rested, and shining with effortless brilliance; narrator box reads "...he opened his eyes...".  
+**Panel 3:** Tight medium close-up on the young man from CHAR-YoungMan as a subtle, confident smile curves the corner of his mouth in the golden dawn glow; narrator box reads "...and a confident smile curved the corner of his mouth."
+
+# FINAL IMAGE PROMPT — PAGE 314
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 314) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN DAWN SUNRISE — warm amber-gold morning sunbeams slanting dramatically through broken high windows across dusty industrial shadows across all panels. Panel Locations (Locked): Panel 1: Dilapidated Chemical Plant Interior (dawn); Panel 2: Dilapidated Chemical Plant Interior (dawn); Panel 3: Dilapidated Chemical Plant Interior (dawn) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Wide atmospheric shot of warm golden-amber dawn sunbeams slicing diagonally through the high shattered windows of a cavernous abandoned industrial warehouse with rusted steel pipes and corroded vats, illuminating floating golden dust motes; narrator box reads "When dawn arrived...". Panel 2: Close-up on the face of the young man from CHAR-YoungMan bathed in warm morning sunlight as his eyelids lift cleanly, his eyes clear and shining with effortless brilliance; narrator box reads "...he opened his eyes...". Panel 3: Tight medium close-up on the young man from CHAR-YoungMan as a subtle, confident smile curves the corner of his mouth in the golden dawn glow; narrator box reads "...and a confident smile curved the corner of his mouth." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "314" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 315 — Zero Traces Left Behind
+
+**Scene:** Citywide Montage — Untouched and Unnoticed  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (dawn); City Vignettes -> Library, UN Briefcase, Old Warehouse Safe (dawn)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, calm composed pride)  
+**Panels on this page:** 3  
+**Story part:** Part 315  
+**Exact source excerpt:**
+
+> He did not rely on the system and did not leave any traces of intrusion.
+
+**Page description:** A crisp morning montage confirms that every book, briefcase, and steel safe across the city remains completely undisturbed—he achieved everything through his own abilities without a single trace.
+
+**Panel 1:** Split quiet morning vignette showing three untouched scenes bathed in soft dawn light: pristine books lined neatly on the library shelf, the locked matte-black `[Diplomat's Metallic Briefcase]` undisturbed on the UN table, and the untouched charcoal-grey `[Steel Floor Safe]` beneath its tarp in the `[Old Cluttered Warehouse]`; narrator box reads "He didn't rely on any system shortcut...".  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan standing calmly in the sun-drenched `[Dilapidated Chemical Plant Interior]`, hands slipped casually into his pockets with zero digital screens or traces anywhere near him; narrator box reads "...and he left not a single trace of intrusion anywhere."  
+**Panel 3:** Close-up on his tranquil, self-assured expression bathed in crisp morning light; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 315
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 315) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: EARLY MORNING DAWN — soft golden sunrise light touching the untouched city locations in Panel 1 and pouring warmly into the abandoned chemical plant in Panels 2–3. Panel Locations (Locked): Panel 1: Split City Morning Vignette (Library Shelf / UN Diplomatic Table / Old Warehouse Safe, dawn); Panel 2: Dilapidated Chemical Plant Interior (dawn); Panel 3: Dilapidated Chemical Plant Interior (dawn) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Clean three-way vertical split vignette bathed in soft morning light showing neatly aligned hardcover library books, a locked matte-black titanium attaché case resting undisturbed on a mahogany table, and a heavy charcoal-grey bolted steel safe sitting untouched beneath a canvas tarp; narrator box reads "He didn't rely on any system shortcut...". Panel 2: Medium shot of the young man from CHAR-YoungMan standing calmly inside a cavernous abandoned industrial warehouse with rusted steel pipes and golden dawn sunbeams, hands slipped casually into his pockets; narrator box reads "...and he left not a single trace of intrusion anywhere." Panel 3: Close-up on his tranquil, self-assured expression bathed in crisp morning light; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "315" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 316 — All-Round Mastery Achieved
+
+**Scene:** Dilapidated Chemical Plant — Triumph of Mind and Sight  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (dawn)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, poised serene mastery)  
+**Panels on this page:** 3  
+**Story part:** Part 316  
+**Exact source excerpt:**
+
+> He completed all-round learning from basic science to cutting-edge technology with only his super brain and super vision.
+
+**Page description:** In a single night, using nothing more than his super brain and super vision, the young man has bridged the gap from foundational textbooks to the pinnacle of frontier technology.
+
+**Panel 1:** Dynamic low-angle medium shot of the young man from CHAR-YoungMan standing tall in a bright golden sunbeam inside the `[Dilapidated Chemical Plant Interior]`, subtle translucent echoes of textbooks, quantum circuits, and reactor rings fading gracefully behind him; narrator box reads "In a single night, he completed an all-round mastery from basic science to cutting-edge technology...".  
+**Panel 2:** Close-up on the side profile of the young man from CHAR-YoungMan, golden sunlight illuminating his sharp eyes and calm brow; narrator box reads "...using nothing but his super brain and super vision."  
+**Panel 3:** Wide shot of him taking a relaxed step forward over the sun-striped cracked concrete floor; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 316
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 316) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN DAWN SUNRISE — brilliant warm morning sunbeams streaming through broken industrial skylights across all panels. Panel Locations (Locked): Panel 1: Dilapidated Chemical Plant Interior (dawn); Panel 2: Dilapidated Chemical Plant Interior (dawn); Panel 3: Dilapidated Chemical Plant Interior (dawn) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Dynamic low-angle medium shot of the young man from CHAR-YoungMan standing tall in a bright golden sunbeam inside a cavernous abandoned industrial warehouse with rusted steel pipes, subtle translucent echoes of equations, circuits, and glowing rings fading gracefully behind him; narrator box reads "In a single night, he completed an all-round mastery from basic science to cutting-edge technology...". Panel 2: Close-up on the side profile of the young man from CHAR-YoungMan, golden sunlight illuminating his sharp eyes and calm brow; narrator box reads "...using nothing but his super brain and super vision." Panel 3: Wide shot of the young man from CHAR-YoungMan taking a relaxed step forward across the sun-striped cracked concrete floor amidst corroded metal vats; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "316" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 317 — Power and World-Changing Knowledge
+
+**Scene:** Dilapidated Chemical Plant — The Complete Force  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (dawn)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, heroic calm presence)  
+**Panels on this page:** 3  
+**Story part:** Part 317  
+**Exact source excerpt:**
+
+> Now, he possesses not only the power of the Man of Steel, but also world-changing knowledge.
+
+**Page description:** Standing bathed in golden sunrise light, the young man embodies an unstoppable combination: invincible physical might paired with world-changing scientific genius.
+
+**Panel 1:** Heroic low-angle full shot of the young man from CHAR-YoungMan framed squarely in a towering column of golden dawn sunlight inside the `[Dilapidated Chemical Plant Interior]`; narrator box reads "Now, he possessed not only the invincible power of a body of steel...".  
+**Panel 2:** Tight close-up on his clenched right hand glowing faintly with crisp morning rim light beside his calm, razor-sharp eyes reflected in a shard of broken glass; narrator box reads "...but also knowledge capable of reshaping the entire world."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan walking calmly toward the wide open rusted doorway facing the sunlit horizon; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 317
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 317) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN DAWN SUNRISE — warm luminous golden-amber morning light and crisp rim highlights across all panels. Panel Locations (Locked): Panel 1: Dilapidated Chemical Plant Interior (dawn); Panel 2: Dilapidated Chemical Plant Interior (dawn); Panel 3: Dilapidated Chemical Plant Interior (dawn) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Heroic low-angle full shot of the young man from CHAR-YoungMan framed squarely in a towering column of golden dawn sunlight inside a cavernous abandoned industrial warehouse with rusted steel pipes and cracked concrete floors; narrator box reads "Now, he possessed not only the invincible power of a body of steel...". Panel 2: Tight artistic close-up of his steady clenched hand catching golden rim light in the foreground while his sharp, composed eyes reflect in a clean shard of window glass nearby; narrator box reads "...but also knowledge capable of reshaping the entire world." Panel 3: Medium shot of the young man from CHAR-YoungMan walking calmly toward a wide open rusted factory bay facing the sunlit horizon; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "317" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 318 — "Next."
+
+**Scene:** Dilapidated Chemical Plant Bay — Stepping Into the Morning  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Open Bay (dawn)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, crisp energetic anticipation)  
+**Panels on this page:** 3  
+**Story part:** Part 318  
+**Exact source excerpt:**
+
+> "Next."
+
+**Page description:** Stepping out to the edge of the open factory bay, the young man lets the cool morning air wash over him and speaks a single decisive word.
+
+**Panel 1:** Medium shot from behind the young man from CHAR-YoungMan as he steps up to the threshold of the wide rusted bay opening of the `[Dilapidated Chemical Plant Interior]`, bright morning gold flooding around his silhouette; no dialogue.  
+**Panel 2:** Medium close-up from the front as warm sunrise light hits his face and crisp morning wind lifts his hair slightly; speech bubble reads "Next."  
+**Panel 3:** Close-up on his eyes gleaming brightly as he gazes outward across the waking suburbs; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 318
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 318) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN DAWN SUNRISE — radiant warm golden morning sunlight flooding the open industrial bay threshold across all panels. Panel Locations (Locked): Panel 1: Dilapidated Chemical Plant Open Bay (dawn); Panel 2: Dilapidated Chemical Plant Open Bay (dawn); Panel 3: Dilapidated Chemical Plant Open Bay (dawn) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium shot from behind the young man from CHAR-YoungMan as he steps up to the threshold of a wide rusted bay opening in the abandoned chemical plant, bright golden sunrise light flooding around his silhouette; no dialogue. Panel 2: Medium close-up from the front as warm sunrise light hits the face of the young man from CHAR-YoungMan and crisp morning wind lifts his hair slightly; speech bubble reads "Next." Panel 3: Close-up on his bright, determined eyes gazing outward across the waking horizon; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "318" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 319 — Time for Some Experiments
+
+**Scene:** Dilapidated Chemical Plant Open Bay — Overlooking the Distant Skyline  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Open Bay overlooking distant New York skyline (dawn)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, eager confident grin)  
+**Panels on this page:** 3  
+**Story part:** Part 319  
+**Exact source excerpt:**
+
+> He looked toward the distant skyline, "time to do some experiments."
+
+**Page description:** Looking out across the sunlit mist toward the gleaming distant New York skyline, the young man smiles and announces it is time to put his theories to the test.
+
+**Panel 1:** Sweeping wide shot from the open bay of the `[Dilapidated Chemical Plant Interior]` looking past the young man from CHAR-YoungMan toward the distant Manhattan skyline glittering in rosy-gold dawn light across the river; narrator box reads "He looked out toward the distant skyline."  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan turning his head slightly back toward the cluttered scrap-filled factory floor with an eager, confident grin; speech bubble reads "Time to do some experiments."  
+**Panel 3:** Dynamic low-angle detail shot of rusted steel beams and scrap plates resting on the sunlit concrete floor, waiting to be reshaped; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 319
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 319) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN DAWN SUNRISE — warm rosy-gold morning sunlight across the distant city skyline and the scrap-strewn abandoned factory floor across all panels. Panel Locations (Locked): Panel 1: Dilapidated Chemical Plant Open Bay Overlooking Distant Skyline (dawn); Panel 2: Dilapidated Chemical Plant Open Bay (dawn); Panel 3: Dilapidated Chemical Plant Floor (dawn) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Sweeping wide shot from the open rusted bay of an abandoned suburban chemical plant looking past the young man from CHAR-YoungMan toward the distant city skyline glittering in rosy-gold dawn light across the river; narrator box reads "He looked out toward the distant skyline." Panel 2: Medium close-up of the young man from CHAR-YoungMan turning his head slightly back toward the scrap-filled factory floor with an eager, confident grin; speech bubble reads "Time to do some experiments." Panel 3: Dynamic low-angle detail shot of rusted steel beams and scrap metal plates resting on the sun-striped cracked concrete floor; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "319" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 320 — Chapter 4 Opening
+
+**Scene:** Chapter 4 Title Page — Homemade Reactor  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Dilapidated Chemical Plant Interior (dawn)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, eyes faintly glinting with crimson-gold energy preview)  
+**Panels on this page:** 3  
+**Story part:** Part 320  
+**Exact source excerpt:**
+
+> Chapter 4 Homemade Reactor
+
+**Page description:** Bold Chapter 4 title page showcasing the young man preparing to forge his own miniature fusion reactor by hand inside the sun-drenched abandoned factory.
+
+**Panel 1:** Striking wide title-splash panel of a glowing pale-blue circular homemade fusion reactor schematic overlaid cleanly against dramatic golden dawn shafts inside the ruined industrial factory; bold styled title banner reads "CHAPTER 4: HOMEMADE REACTOR".  
+**Panel 2:** Dynamic medium shot of the young man from CHAR-YoungMan rolling up his sleeves slightly in the sunlit `[Dilapidated Chemical Plant Interior]`, surrounded by raw rusted steel scrap; no dialogue.  
+**Panel 3:** Tight heroic close-up of the young man from CHAR-YoungMan looking downward with fierce creative focus as warm morning light glints across his eyes; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 320
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 320) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN DAWN SUNRISE — dramatic warm amber morning sunbeams cutting through the dusty abandoned factory interior, accented by a stylized pale-blue glowing reactor motif in Panel 1. Panel Locations (Locked): Panel 1: Dilapidated Chemical Plant Interior Title Backdrop (dawn); Panel 2: Dilapidated Chemical Plant Interior (dawn); Panel 3: Dilapidated Chemical Plant Interior (dawn) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Striking wide title-splash panel of a glowing pale-blue circular miniature reactor emblem overlaid cleanly against dramatic golden dawn sunbeams inside a cavernous abandoned industrial warehouse; bold styled title banner reads "CHAPTER 4: HOMEMADE REACTOR". Panel 2: Dynamic medium shot of the young man from CHAR-YoungMan rolling up his sleeves slightly inside the sunlit abandoned factory surrounded by raw rusted steel scrap; no dialogue. Panel 3: Tight heroic close-up of the young man from CHAR-YoungMan looking downward with fierce creative focus as warm morning light glints across his eyes; no dialogue. Lettering rules: Include ONLY the exact quoted chapter title banner above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "320" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

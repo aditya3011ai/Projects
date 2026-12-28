@@ -1,0 +1,535 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 34/49: Pages 661–680 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 661–680).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Armor Display Vault]` — Sleek circular armor bay inside the laboratory complex featuring dark carbon-slate floors, recessed cool-white ring ceiling lights, illuminated glass suit alcoves along the perimeter, and a towering reflective floor-to-ceiling observation window overlooking the dark sky.
+  - `[Red-and-Gold Exo-Armor Alcove]` — Tall illuminated glass containment niche along the vault wall housing an empty, gleaming crimson-and-gold mechanized exo-armor suit standing ready for deployment.
+  - `[Queens Third Bank Plaza]` — Wide stone-columned city bank facade and paved plaza in Queens strewn with cracked concrete slabs, overturned white-and-blue patrol cars, crumpled barriers, and drifting dust under bright clear daylight.
+  - `[Three-Meter Serum-Mutated Brute]` — Towering three-meter-tall monstrous humanoid brute with grotesquely swollen musculature tearing through ragged dark trousers, exposed striated crimson-red muscle fibers rippling beneath stretched cracked skin, feverish amber eyes, and massive fists.
+  - `[Bent Steel I-Beam]` — Heavy four-meter dark-grey structural steel construction I-beam ripped from nearby scaffolding, scarred with rust and concrete dust.
+
+---
+
+# PAGE 661 — Suits Your Temperament
+
+**Scene:** Armor Display Vault — The Third Reason  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan, CHAR-ManInDarkArmor -> Armor Display Vault  
+**Active character states:** CHAR-BeardedMan -> Base sheet (sly grin); CHAR-ManInDarkArmor -> Base sheet (standing tall in matte-black armor)  
+**Panels on this page:** 3  
+**Story part:** Part 661  
+**Exact source excerpt:**
+
+> Third..."
+> He gave a sly smile: "This suits your temperament better.
+
+**Page description:** Raising a third finger with a sly grin, the bearded inventor adds that the dark armor matches his guest's commanding temperament best of all.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan inside the [Armor Display Vault] raising a third finger with a playful, knowing smirk; speech bubble reads "Third..."  
+**Panel 2:** Medium two-shot showing the bearded man from CHAR-BeardedMan gesturing smoothly toward the imposing matte-black silhouette of the man in dark armor from CHAR-ManInDarkArmor; speech bubble reads "This suits your temperament better."  
+**Panel 3:** Tight three-quarter angle on the man in dark armor from CHAR-ManInDarkArmor, his faint golden eyes glinting calmly beneath the cool overhead vault lights.
+
+# FINAL IMAGE PROMPT — PAGE 661
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 661) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — crisp cool-white circular ceiling lights and pale-cyan floor accents against the dark twilight glass backdrop across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Close-up on the bearded man from CHAR-BeardedMan inside the circular armor vault raising a third finger with a sly, knowing smirk; speech bubble reads "Third..." Panel 2: Medium two-shot showing the bearded man from CHAR-BeardedMan gesturing smoothly toward the imposing matte-black silhouette of the man in dark armor from CHAR-ManInDarkArmor; speech bubble reads "This suits your temperament better." Panel 3: Tight three-quarter angle on the man in dark armor from CHAR-ManInDarkArmor, his faint golden eyes glinting calmly beneath the cool overhead vault lights. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "661" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 662 — Powerful, Mysterious, Unstoppable
+
+**Scene:** Armor Display Vault — Glancing at His Own Armor  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan, CHAR-ManInDarkArmor -> Armor Display Vault  
+**Active character states:** CHAR-BeardedMan -> Base sheet (looking toward his armor alcove); CHAR-ManInDarkArmor -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 662  
+**Exact source excerpt:**
+
+> Powerful, mysterious, and unstoppable."
+> Tony looked back at his armor: "I'm still used to wearing the armor when I go out.
+
+**Page description:** Describing the dark suit as powerful, mysterious, and unstoppable, the bearded inventor turns back toward his own gleaming red-and-gold armor alcove to suit up as well.
+
+**Panel 1:** Low-angle dramatic medium shot of the man in dark armor from CHAR-ManInDarkArmor standing motionless in the [Armor Display Vault], subtle molten-gold lines gleaming along his matte-black frame; off-panel speech bubble reads "Powerful, mysterious, and unstoppable."  
+**Panel 2:** Wide shot showing the bearded man from CHAR-BeardedMan turning back toward the [Red-and-Gold Exo-Armor Alcove] (tall illuminated glass containment niche along the vault wall housing an empty, gleaming crimson-and-gold mechanized exo-armor suit standing ready for deployment).  
+**Panel 3:** Medium close-up on the bearded man from CHAR-BeardedMan gesturing with his thumb toward the [Red-and-Gold Exo-Armor Alcove] behind him; speech bubble reads "I'm still used to wearing my own armor when I go out."
+
+# FINAL IMAGE PROMPT — PAGE 662
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 662) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — crisp cool-white ceiling lights and bright alcove spotlights reflecting off the red-and-gold metal armor across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Low-angle dramatic medium shot of the man in dark armor from CHAR-ManInDarkArmor standing motionless in the circular armor vault, subtle molten-gold lines gleaming along his matte-black frame; speech bubble reads "Powerful, mysterious, and unstoppable." Panel 2: Wide shot showing the bearded man from CHAR-BeardedMan turning back toward a tall illuminated glass containment niche along the vault wall housing an empty, gleaming crimson-and-gold mechanized exo-armor suit standing ready for deployment. Panel 3: Medium close-up on the bearded man from CHAR-BeardedMan gesturing with his thumb toward the illuminated crimson-and-gold exo-armor alcove behind him; speech bubble reads "I'm still used to wearing my own armor when I go out." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "662" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 663 — Go First
+
+**Scene:** Armor Display Vault — Splitting Up for Takeoff  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan, CHAR-ManInDarkArmor -> Armor Display Vault  
+**Active character states:** CHAR-BeardedMan -> Base sheet (waving him ahead); CHAR-ManInDarkArmor -> Base sheet (ready to launch)  
+**Panels on this page:** 3  
+**Story part:** Part 663  
+**Exact source excerpt:**
+
+> You go first, I'll be here soon."
+
+**Page description:** Waving his guest on ahead, the bearded inventor promises to catch up right behind him as soon as his own suit deploys.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan stepping toward the opening glass doors of the [Red-and-Gold Exo-Armor Alcove] inside the [Armor Display Vault], waving casually toward the tall observation window; speech bubble reads "You go first—I'll be right behind you."  
+**Panel 2:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor giving a crisp, confident nod before turning smoothly back toward the towering floor-to-ceiling glass window.  
+**Panel 3:** Low-angle shot from behind the man in dark armor from CHAR-ManInDarkArmor as his boots lift subtly off the carbon-slate floor, golden energy faintly humming along his heels.
+
+# FINAL IMAGE PROMPT — PAGE 663
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 663) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — cool-white overhead spotlights and deep pre-dawn dark sky beyond the floor-to-ceiling glass across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan stepping toward the opening glass doors of the illuminated crimson-and-gold exo-armor alcove inside the circular armor vault, waving casually toward the tall observation window; speech bubble reads "You go first—I'll be right behind you." Panel 2: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor giving a crisp nod before turning toward the towering floor-to-ceiling glass window. Panel 3: Low-angle shot from behind the man in dark armor from CHAR-ManInDarkArmor as his boots hover just above the dark carbon-slate floor. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "663" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 664 — Through the Glass Into the Sky
+
+**Scene:** Armor Display Vault to Night Sky — Effortless Launch  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Armor Display Vault glass wall to High-Altitude Night Sky  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (mid-flight, effortlessly gliding through glass)  
+**Panels on this page:** 3  
+**Story part:** Part 664  
+**Exact source excerpt:**
+
+> Xiao Han nodded, then jumped lightly and flew through the glass window into the night sky.
+
+**Page description:** With a single effortless leap, the man in dark armor glides straight through the solid observation window and rockets out into the dark sky above New York.
+
+**Panel 1:** Dynamic side-angle shot inside the [Armor Display Vault] as the man in dark armor from CHAR-ManInDarkArmor springs lightly forward in a graceful diagonal arc straight toward the solid floor-to-ceiling glass wall.  
+**Panel 2:** High-impact mid-passage shot showing the man in dark armor from CHAR-ManInDarkArmor gliding seamlessly right through the intact glass pane with a faint luminous aura wrapping his body; SFX reads "VWOOSH!".  
+**Panel 3:** Wide exterior aerial shot of the man in dark armor from CHAR-ManInDarkArmor streaking effortlessly out into the dark indigo night sky above the glittering skyscrapers, leaving a crisp golden-white slipstream behind him.
+
+# FINAL IMAGE PROMPT — PAGE 664
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 664) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ARMOR VAULT TO NIGHT SKY — cool-white interior vault lighting in Panels 1–2 transitioning seamlessly into deep indigo night sky with sparkling city lights below in Panel 3. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault Glass Wall; Panel 3: High-Altitude New York Night Sky (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Dynamic side-angle shot inside the circular armor vault as the man in dark armor from CHAR-ManInDarkArmor springs lightly forward in a graceful diagonal arc toward the solid floor-to-ceiling glass wall. Panel 2: High-impact mid-passage shot showing the man in dark armor from CHAR-ManInDarkArmor gliding seamlessly straight through the intact glass pane with a faint golden aura wrapping his body; SFX reads "VWOOSH!". Panel 3: Wide exterior aerial shot of the man in dark armor from CHAR-ManInDarkArmor streaking effortlessly out into the dark indigo night sky above glittering skyscrapers, trailing a crisp slipstream. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "664" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 665 — Rippling Like Water
+
+**Scene:** Armor Display Vault — Unbroken Glass  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Armor Display Vault  
+**Active character states:** CHAR-BeardedMan -> Base sheet (watching the impossible glass ripple in amazement)  
+**Panels on this page:** 3  
+**Story part:** Part 665  
+**Exact source excerpt:**
+
+> The glass rippled like water as he passed through it, but it didn't shatter at all.
+
+**Page description:** Behind him, the solid glass pane undulates in concentric liquid-like rings before settling completely intact without a single crack.
+
+**Panel 1:** Close-up on the towering floor-to-ceiling observation glass of the [Armor Display Vault] undulating in shimmering concentric liquid-like ripples where the flyer passed through, bending the distant city lights smoothly; SFX reads "SHIMMER—"; narrator box reads "The solid glass rippled like water as he passed through..."  
+**Panel 2:** Medium shot showing the ripples subsiding completely across the pristine, crystal-clear glass pane with not even a hairline fracture left behind; narrator box reads "...without shattering at all."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan staring at the unbroken glass with wide, fascinated scientist's eyes, shaking his head in quiet disbelief.
+
+# FINAL IMAGE PROMPT — PAGE 665
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 665) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — cool-white interior lights catching bright refractive rings on the dark night-sky observation glass across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Close-up on the towering floor-to-ceiling observation glass of the circular armor vault undulating in shimmering concentric liquid-like ripples that smoothly distort the distant city lights; SFX reads "SHIMMER—"; narrator box reads "The solid glass rippled like water as he passed through..." Panel 2: Medium shot showing the ripples subsiding completely across the pristine, unbroken glass pane with zero cracks; narrator box reads "...without shattering at all." Panel 3: Close-up on the bearded man from CHAR-BeardedMan staring at the intact glass with fascinated eyes. Lettering rules: Include ONLY the exact quoted SFX and narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "665" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 666 — Log Everything
+
+**Scene:** Armor Display Vault — Secret Telemetry Order  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> Armor Display Vault  
+**Active character states:** CHAR-BeardedMan -> Base sheet (watching the sky, whispering quietly)  
+**Panels on this page:** 3  
+**Story part:** Part 666  
+**Exact source excerpt:**
+
+> Tony watched Xiao Han leave and whispered to Jarvis, "Record the data, energy readings, flight patterns, bio-field performance, write them all down."
+
+**Page description:** Watching the dark streak vanish into the skyline, the bearded inventor quietly instructs his AI assistant to log every energy reading, flight pattern, and bio-field signature.
+
+**Panel 1:** Medium back-angle shot of the bearded man from CHAR-BeardedMan standing before the intact observation glass of the [Armor Display Vault], watching a fading speck vanish across the dark skyline.  
+**Panel 2:** Close-up on the bearded man from CHAR-BeardedMan speaking softly under his breath as translucent cyan telemetry waves automatically flicker to life across the glass pane in front of him; speech bubble reads "Record the data—energy readings, flight patterns, bio-field performance. Log it all."  
+**Panel 3:** Tight shot of the glowing cyan data overlay scrolling rapidly across the vault's glass display—energy waveforms, molecular phase-shift curves, and velocity spikes.
+
+# FINAL IMAGE PROMPT — PAGE 666
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 666) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — dim cool-white vault illumination accented by glowing cyan telemetry projections across the dark night-sky glass across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault Glass Telemetry Overlay (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Medium back-angle shot of the bearded man from CHAR-BeardedMan standing before the intact floor-to-ceiling observation glass of the circular armor vault, watching a tiny fading streak vanish across the dark skyline. Panel 2: Close-up on the bearded man from CHAR-BeardedMan whispering quietly as translucent cyan telemetry waves flicker across the glass pane in front of him; speech bubble reads "Record the data—energy readings, flight patterns, bio-field performance. Log it all." Panel 3: Tight shot of glowing cyan telemetry data scrolling rapidly across the glass display, showing energy waveforms, phase-shift curves, and velocity spikes. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "666" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 667 — Less Than 0.0001%
+
+**Scene:** Armor Display Vault — Grim Statistical Analysis  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> Armor Display Vault  
+**Active character states:** CHAR-BeardedMan -> Base sheet (studying glowing red-and-cyan probability readout)  
+**Panels on this page:** 3  
+**Story part:** Part 667  
+**Exact source excerpt:**
+
+> "It has been recorded, sir," Jarvis replied, "but I must remind you that based on the analysis of existing data, the success rate of any defensive measures against Mr. Xiao Han is less than 0.0001%."
+
+**Page description:** The AI assistant confirms the telemetry is logged—while calmly warning that any defensive countermeasure currently has less than a 0.0001% chance of success.
+
+**Panel 1:** Close-up on a floating translucent cyan waveform sphere pulsing softly beside the glass rail inside the [Armor Display Vault]; crisp electronic voice box reads "Recorded, sir."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan framed behind a translucent red-and-cyan holographic probability matrix displaying a stark crimson bar labeled `< 0.0001%`; electronic voice box reads "However, based on existing data, the success rate of any defensive measures against him is less than 0.0001%."  
+**Panel 3:** Tight close-up on the eyes of the bearded man from CHAR-BeardedMan absorbing the daunting number without a trace of fear, his jaw setting stubbornly.
+
+# FINAL IMAGE PROMPT — PAGE 667
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 667) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — cool cyan and warning-crimson holographic data light illuminating the bearded man from CHAR-BeardedMan inside the dark vault across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Close-up on a floating translucent cyan AI waveform sphere pulsing softly beside the glass rail inside the circular armor vault; crisp electronic voice box reads "Recorded, sir." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan framed behind a translucent red-and-cyan holographic probability matrix showing a bold crimson readout "< 0.0001%"; electronic voice box reads "However, based on existing data, the success rate of any defensive measures against him is less than 0.0001%." Panel 3: Tight close-up on the eyes of the bearded man from CHAR-BeardedMan absorbing the number with stubborn, fearless focus. Lettering rules: Include ONLY the exact quoted electronic voice boxes and numeric readout above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "667" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 668 — Move the Decimal Point
+
+**Scene:** Armor Display Vault — Determined Smirk  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Armor Display Vault  
+**Active character states:** CHAR-BeardedMan -> Base sheet (determined smile, stepping into armor gantry)  
+**Panels on this page:** 3  
+**Story part:** Part 668  
+**Exact source excerpt:**
+
+> Tony gave a determined smile: "Then move the decimal point a few places."
+
+**Page description:** Flashing an unshakeable inventor's grin, the bearded man tells his AI to shift the decimal point a few places and steps smoothly into his red-and-gold suit gantry.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan flashing a sharp, determined smile inside the [Armor Display Vault], cyan hologram light gleaming in his eyes; speech bubble reads "Then move the decimal point a few places."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan turning crisply on his heel and stepping into the glowing floor ring before the [Red-and-Gold Exo-Armor Alcove] (tall illuminated glass containment niche housing his gleaming crimson-and-gold mechanized exo-armor suit) as robotic assembly arms unfold.  
+**Panel 3:** Dramatic low-angle shot of the crimson-and-gold armored plates beginning to clamp smoothly around his shoulders and chest as bright white light flares from his chest core; SFX reads "KRA-KLAK!".
+
+# FINAL IMAGE PROMPT — PAGE 668
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 668) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — cool-white overhead spotlights energized by bright blue-white core flare from the activating armor gantry across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in Panels 1–2, with crimson-and-gold mechanical armor plates clamping over his shoulders and torso in Panel 3. Panel 1: Close-up on the bearded man from CHAR-BeardedMan flashing a sharp, determined smile inside the circular armor vault; speech bubble reads "Then move the decimal point a few places." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan stepping into the glowing floor ring before the illuminated glass niche housing his gleaming crimson-and-gold mechanized exo-armor suit as robotic arms unfold. Panel 3: Dramatic low-angle shot of the crimson-and-gold armor plates clamping smoothly around his shoulders and chest with bright blue-white core light; SFX reads "KRA-KLAK!". Lettering rules: Include ONLY the exact quoted speech bubble and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "668" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 669 — Chaos at Queens Third Bank
+
+**Scene:** Queens Third Bank Plaza — Wrecked Streetscape  
+**Characters used:** None  
+**Active location(s):** Environment only -> Queens Third Bank Plaza  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 669  
+**Exact source excerpt:**
+
+> The area in front of the Queens Third Bank was a mess.
+
+**Page description:** Scene cuts to Queens Third Bank under bright crisp daylight, where the plaza lies devastated with smashed pavement, overturned police cars, and swirling dust.
+
+**Panel 1:** Wide establishing shot of [Queens Third Bank Plaza] (wide stone-columned city bank facade and paved plaza in Queens strewn with cracked concrete slabs, overturned white-and-blue patrol cars, crumpled barriers, and drifting dust under bright clear daylight); styled location label reads "QUEENS THIRD BANK"; narrator box reads "The plaza in front of the bank was a total wreck."  
+**Panel 2:** Low-angle ground shot across shattered granite steps, snapped streetlights, and an overturned white-and-blue patrol cruiser resting on its roof with spinning wheels and faint wisps of engine smoke.  
+**Panel 3:** Medium shot of uniformed police officers crouched behind distant concrete barricades, staring nervously toward the swirling dust cloud at the center of the plaza.
+
+# FINAL IMAGE PROMPT — PAGE 669
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 669) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight casting sharp urban shadows across the dusty Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Panel 1: Wide establishing shot of a stone-columned city bank facade and paved plaza in Queens strewn with cracked concrete slabs, overturned white-and-blue patrol cars, crumpled barriers, and drifting dust under bright clear daylight; styled location label reads "QUEENS THIRD BANK"; narrator box reads "The plaza in front of the bank was a total wreck." Panel 2: Low-angle ground shot across shattered granite steps, snapped streetlights, and an overturned patrol cruiser resting on its roof with faint wisps of smoke. Panel 3: Medium shot of uniformed police officers crouched behind distant concrete barricades, staring nervously toward the swirling dust at the center of the plaza. Lettering rules: Include ONLY the exact quoted location label and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "669" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 670 — Torn Homemade Suit
+
+**Scene:** Queens Third Bank Plaza — The Young Vigilante  
+**Characters used:** CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-TeenageBoy -> Queens Third Bank Plaza  
+**Active character states:** CHAR-TeenageBoy -> State Override: Wearing a homemade red-and-blue vigilante suit with sewn web-pattern fabric, full red-and-white goggle mask, and multiple battle tears and dust scuffs across the shoulders and ribs  
+**Panels on this page:** 3  
+**Story part:** Part 670  
+**Exact source excerpt:**
+
+> Peter Parker frowned slightly, his homemade spider suit was damaged in many places.
+
+**Page description:** Crouched atop a fractured concrete slab amid the wreckage, the teenage vigilante frowns behind his goggle mask as he takes stock of his badly scuffed, torn homemade red-and-blue suit.
+
+**Panel 1:** Dynamic medium shot of the teenage boy from CHAR-TeenageBoy wearing his battle-damaged homemade red-and-blue vigilante suit with sewn web-pattern fabric and white-rimmed goggle mask, crouched athletically atop a cracked concrete slab in [Queens Third Bank Plaza] under bright daylight.  
+**Panel 2:** Close-up on the torn fabric and dusty scuffs across the left shoulder and side of his homemade red-and-blue suit as he brushes off plaster grit; narrator box reads "His homemade red-and-blue suit was already torn in several places."  
+**Panel 3:** Tight close-up on the white-rimmed goggle lenses of his red mask narrowing into a determined frown as a massive shadow falls across him.
+
+# FINAL IMAGE PROMPT — PAGE 670
+
+Use - sheet reference CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 670) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight with a looming heavy shadow falling across the plaza in Panel 3. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-TeenageBoy (the teenage boy) wears a homemade red-and-blue vigilante suit with sewn web-pattern fabric, full red-and-white goggle mask, and multiple battle tears and dust scuffs across the shoulders and ribs. Panel 1: Dynamic medium shot of the teenage boy from CHAR-TeenageBoy in his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask, crouched athletically atop a cracked concrete slab in the wrecked stone-columned bank plaza. Panel 2: Close-up on the torn fabric and dusty scuffs across the left shoulder and ribs of his homemade suit; narrator box reads "His homemade red-and-blue suit was already torn in several places." Panel 3: Tight close-up on the white-rimmed goggle lenses of his mask narrowing into a frown as a massive shadow falls over him. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "670" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 671 — The Three-Meter Monster
+
+**Scene:** Queens Third Bank Plaza — Hulking Threat  
+**Characters used:** CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-TeenageBoy, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask  
+**Panels on this page:** 3  
+**Story part:** Part 671  
+**Exact source excerpt:**
+
+> The monster in front of him had expanded to three meters tall, its muscle tissue bursting through its skin, revealing blood-red fibers.
+
+**Page description:** Towering three meters tall before the young vigilante stands a monstrous serum-mutated brute, its swollen crimson muscle fibers bulging grotesquely beneath stretched cracked skin.
+
+**Panel 1:** Dramatic low-angle wide reveal of the [Three-Meter Serum-Mutated Brute] (towering three-meter-tall monstrous humanoid brute with grotesquely swollen musculature tearing through ragged dark trousers, exposed striated crimson-red muscle fibers rippling beneath stretched cracked skin, feverish amber eyes, and massive fists) stomping forward across [Queens Third Bank Plaza] under bright daylight; narrator box reads "Towering three meters tall, the monster's swollen crimson muscle fibers strained violently beneath its cracked skin."  
+**Panel 2:** Tight detail shot of the brute's colossal clenched forearm and shoulder bulging even larger as its feverish amber eyes lock onto its agile opponent; SFX reads "GRRROOOAAAR!".  
+**Panel 3:** Wide scale-contrast shot showing the lean teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue suit dwarfed by the hulking [Three-Meter Serum-Mutated Brute] looming over him.
+
+# FINAL IMAGE PROMPT — PAGE 671
+
+Use - sheet reference CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 671) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight casting dramatic shadows across the wrecked Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Dramatic low-angle wide reveal of a towering three-meter-tall monstrous humanoid brute with grotesquely swollen musculature tearing through ragged dark trousers, exposed striated crimson-red muscle fibers rippling beneath stretched cracked skin, feverish amber eyes, and massive fists stomping across the wrecked bank plaza; narrator box reads "Towering three meters tall, the monster's swollen crimson muscle fibers strained violently beneath its cracked skin." Panel 2: Tight detail shot of the brute's colossal clenched forearm and roaring face with feverish amber eyes; SFX reads "GRRROOOAAAR!". Panel 3: Wide scale-contrast shot showing the lean teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue suit crouched defensively opposite the towering three-meter mutated brute. Lettering rules: Include ONLY the exact quoted narrator box and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "671" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 672 — Webbing to the Eyes
+
+**Scene:** Queens Third Bank Plaza — Quick Countermove  
+**Characters used:** CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-TeenageBoy, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (firing twin web-lines)  
+**Panels on this page:** 3  
+**Story part:** Part 672  
+**Exact source excerpt:**
+
+> "Dude, you really need to calm down," Peter shot out spider silk and stuck it into the other man's eyes.
+
+**Page description:** Quipping nervously, the masked teenage vigilante flicks his wrists and fires twin blasts of white adhesive webbing straight over the roaring monster's eyes.
+
+**Panel 1:** Dynamic action shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit springing sideways across [Queens Third Bank Plaza] and firing two crisp white web strands from his wrist shooters; SFX reads "THWIP! THWIP!"; speech bubble reads "Dude, you really need to calm down!"  
+**Panel 2:** Tight impact close-up as thick white adhesive webbing splats cleanly across the feverish amber eyes and brow of the [Three-Meter Serum-Mutated Brute] (towering three-meter monstrous humanoid with exposed striated crimson muscle fibers); SFX reads "SPLAT!".  
+**Panel 3:** Medium shot of the blinded [Three-Meter Serum-Mutated Brute] stumbling back half a step, clawing angrily at the sticky white strands covering its face.
+
+# FINAL IMAGE PROMPT — PAGE 672
+
+Use - sheet reference CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 672) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight over the wrecked Queens bank plaza across all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Dynamic action shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit springing sideways across the wrecked bank plaza and firing two crisp white web strands from his wrists; SFX reads "THWIP! THWIP!"; speech bubble reads "Dude, you really need to calm down!" Panel 2: Tight impact close-up as thick white adhesive webbing splats cleanly across the eyes and brow of the towering three-meter mutated brute with exposed striated crimson muscle fibers; SFX reads "SPLAT!". Panel 3: Medium shot of the blinded three-meter mutated brute stumbling back half a step, clawing angrily at the white webbing over its face. Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "672" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 673 — We Can Talk About This
+
+**Scene:** Queens Third Bank Plaza — Optimistic Banter  
+**Characters used:** CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-TeenageBoy, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (holding up pacifying hands)  
+**Panels on this page:** 3  
+**Story part:** Part 673  
+**Exact source excerpt:**
+
+> "We can talk about this."
+
+**Page description:** Landing nimbly atop a crumbled marble railing, the masked teen holds up both hands in an optimistic attempt to negotiate while the monster seethes.
+
+**Panel 1:** Medium shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue suit landing lightly on a broken marble bank balustrade in [Queens Third Bank Plaza], holding both palms up in a conciliatory gesture; speech bubble reads "We can talk about this!"  
+**Panel 2:** Medium-wide shot showing the [Three-Meter Serum-Mutated Brute] (towering three-meter monstrous humanoid with exposed striated crimson muscle fibers and ragged dark trousers) digging huge fingers fiercely into the white webbing plastered over its eyes.  
+**Panel 3:** Close-up on the teenage boy from CHAR-TeenageBoy tilting his masked head nervously as the brute's muscles bulge with frightening tension.
+
+# FINAL IMAGE PROMPT — PAGE 673
+
+Use - sheet reference CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 673) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight over the wrecked Queens bank plaza across all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Medium shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit perched on a broken marble balustrade in the wrecked bank plaza, holding both palms up conciliatorily; speech bubble reads "We can talk about this!" Panel 2: Medium-wide shot showing the towering three-meter mutated brute with exposed striated crimson muscle fibers digging huge fingers fiercely into the white webbing plastered over its eyes. Panel 3: Close-up on the masked teenage boy from CHAR-TeenageBoy tilting his head nervously as the brute tenses. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "673" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 674 — Ripping Free and Swinging
+
+**Scene:** Queens Third Bank Plaza — Brute Counterattack  
+**Characters used:** CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-TeenageBoy, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (reacting to incoming punch)  
+**Panels on this page:** 3  
+**Story part:** Part 674  
+**Exact source excerpt:**
+
+> The mutant roared, ripped off the spider silk, and punched Peter.
+
+**Page description:** With a deafening roar, the monster shreds the sticky webbing right off its face and hurls a devastating haymaker straight at the young vigilante.
+
+**Panel 1:** Close-up on the furious face of the [Three-Meter Serum-Mutated Brute] (towering three-meter monstrous humanoid with exposed striated crimson muscle fibers and feverish amber eyes) in [Queens Third Bank Plaza] tearing the shredded white webbing off its brow with both hands; SFX reads "RRRIP! ROOOAAR!".  
+**Panel 2:** Dynamic wide action panel of the [Three-Meter Serum-Mutated Brute] lunging forward and launching a massive, air-splitting haymaker punch straight toward the crouched teenage boy from CHAR-TeenageBoy; SFX reads "WHOOOSH!".  
+**Panel 3:** Tight reaction shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue suit dropping instantly into a razor-fast dodge as the gigantic fist fills the foreground.
+
+# FINAL IMAGE PROMPT — PAGE 674
+
+Use - sheet reference CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 674) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight with dynamic speed lines and dust clouds across the Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Close-up on the furious face of the towering three-meter mutated brute with exposed striated crimson muscle fibers and feverish amber eyes tearing shredded white webbing off its brow; SFX reads "RRRIP! ROOOAAR!". Panel 2: Dynamic wide action panel of the three-meter mutated brute lunging forward and throwing a colossal haymaker punch straight toward the crouched teenage boy from CHAR-TeenageBoy; SFX reads "WHOOOSH!". Panel 3: Tight reaction shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue suit dropping instantly into a razor-fast dodge as the giant fist sweeps past. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "674" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 675 — Collapsing Concrete
+
+**Scene:** Queens Third Bank Plaza — Shattered Wall  
+**Characters used:** CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-TeenageBoy, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (acrobatic mid-air evasion)  
+**Panels on this page:** 3  
+**Story part:** Part 675  
+**Exact source excerpt:**
+
+> Peter quickly ducked, and the concrete wall collapsed under the blow.
+
+**Page description:** Ducking cleanly under the colossal blow, the agile teenager flips away as the brute's fist obliterates a thick concrete bank wall in a thunderous cascade of rubble.
+
+**Panel 1:** High-energy action panel in [Queens Third Bank Plaza] as the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue suit ducks low and springs backward while the giant fist of the [Three-Meter Serum-Mutated Brute] slams squarely into the reinforced concrete bank wall right where he stood; SFX reads "KRA-BOOOOM!".  
+**Panel 2:** Wide dramatic shot of the heavy concrete wall spider-webbing and collapsing inward in a billowing cloud of pale dust and tumbling masonry chunks.  
+**Panel 3:** Dynamic mid-air shot of the teenage boy from CHAR-TeenageBoy flipping gracefully above the flying debris to land clear of the rubble.
+
+# FINAL IMAGE PROMPT — PAGE 675
+
+Use - sheet reference CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 675) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — bright morning sunlight cutting through billowing plumes of concrete dust across the Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: High-energy action panel in the wrecked bank plaza as the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue suit ducks low and springs backward while the giant fist of the towering three-meter mutated brute with exposed striated crimson muscle fibers slams squarely into the thick concrete bank wall; SFX reads "KRA-BOOOOM!". Panel 2: Wide dramatic shot of the heavy concrete wall collapsing in a billowing cloud of pale dust and tumbling masonry chunks. Panel 3: Dynamic mid-air shot of the teenage boy from CHAR-TeenageBoy flipping gracefully above the flying debris to land safely. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "675" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 676 — Negotiations Broke Down
+
+**Scene:** Queens Third Bank Plaza — Dry Quip  
+**Characters used:** CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-TeenageBoy, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (crouched on upturned car hood)  
+**Panels on this page:** 3  
+**Story part:** Part 676  
+**Exact source excerpt:**
+
+> "Well, it looks like the negotiations broke down."
+
+**Page description:** Perching atop an overturned patrol car amid settling dust, the masked teen quips wryly that peaceful negotiations have clearly collapsed.
+
+**Panel 1:** Medium shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit crouching nimbly atop the buckled hood of an overturned patrol cruiser in [Queens Third Bank Plaza], one hand resting on his hip as he gazes at the collapsed concrete wall; speech bubble reads "Well, it looks like the negotiations broke down."  
+**Panel 2:** Medium shot through settling dust as the [Three-Meter Serum-Mutated Brute] (towering three-meter monstrous humanoid with exposed striated crimson muscle fibers) wrenches its massive arm free from the rubble, snorting furiously.  
+**Panel 3:** Close-up on the teenage boy from CHAR-TeenageBoy hopping backward off the car hood to put more ground between them.
+
+# FINAL IMAGE PROMPT — PAGE 676
+
+Use - sheet reference CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 676) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp morning sunlight illuminating drifting concrete dust across the Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Medium shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit crouching atop the buckled hood of an overturned patrol car in the wrecked bank plaza, gazing at the collapsed concrete wall; speech bubble reads "Well, it looks like the negotiations broke down." Panel 2: Medium shot through settling dust as the towering three-meter mutated brute with exposed striated crimson muscle fibers wrenches its massive arm free from the rubble. Panel 3: Close-up on the masked teenage boy from CHAR-TeenageBoy hopping backward off the car hood to widen his distance. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "676" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 677 — Inspecting the Damage
+
+**Scene:** Queens Third Bank Plaza — Tactical Retreat  
+**Characters used:** CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-TeenageBoy -> Queens Third Bank Plaza  
+**Active character states:** CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (backpedaling and inspecting torn fabric)  
+**Panels on this page:** 3  
+**Story part:** Part 677  
+**Exact source excerpt:**
+
+> Peter quickly retreated and checked his suit.
+
+**Page description:** Skipping briskly back across the fractured pavement, the teenage vigilante tugs dismayedly at a fresh rip along his sleeve and chest.
+
+**Panel 1:** Dynamic medium wide shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit vaulting swiftly backward over a crumbled concrete planter in [Queens Third Bank Plaza] to keep clear of the brute.  
+**Panel 2:** Medium close-up as he lands on both feet and tugs dismayedly at a fresh jagged tear across his forearm and ribs, checking the stitched red-and-blue fabric; narrator box reads "Retreating quickly, he checked the fresh tears in his suit."  
+**Panel 3:** Close-up on his expressive white-rimmed goggle lenses widening in comic exasperation at the tattered stitching.
+
+# FINAL IMAGE PROMPT — PAGE 677
+
+Use - sheet reference CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 677) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight across the dusty Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Dynamic medium wide shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit vaulting swiftly backward over a crumbled concrete planter in the wrecked bank plaza. Panel 2: Medium close-up as he lands and tugs dismayedly at a fresh jagged tear across his forearm and ribs; narrator box reads "Retreating quickly, he checked the fresh tears in his suit." Panel 3: Close-up on his white-rimmed goggle lenses widening in exasperation at the tattered fabric. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "677" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 678 — Three Days Old
+
+**Scene:** Queens Third Bank Plaza — Indignant Complaint  
+**Characters used:** CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-TeenageBoy, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (pointing indignantly)  
+**Panels on this page:** 3  
+**Story part:** Part 678  
+**Exact source excerpt:**
+
+> "I've only worn this uniform for three days.
+> You have to compensate me."
+
+**Page description:** Pointing indignantly at the hulking monster, the masked teen protests that his suit is only three days old and demands reimbursement.
+
+**Panel 1:** Medium close-up of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit holding up three fingers indignantly in [Queens Third Bank Plaza]; speech bubble reads "I've only worn this uniform for three days!"  
+**Panel 2:** Medium shot of the teenage boy from CHAR-TeenageBoy pointing an accusing finger straight across the debris toward the advancing brute; speech bubble reads "You have to compensate me!"  
+**Panel 3:** Low-angle shot of the [Three-Meter Serum-Mutated Brute] (towering three-meter monstrous humanoid with exposed striated crimson muscle fibers) ignoring the complaint entirely as its gaze locks onto a collapsed sidewalk scaffolding frame nearby.
+
+# FINAL IMAGE PROMPT — PAGE 678
+
+Use - sheet reference CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 678) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight over the wrecked Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Medium close-up of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit holding up three fingers indignantly in the wrecked bank plaza; speech bubble reads "I've only worn this uniform for three days!" Panel 2: Medium shot of the teenage boy from CHAR-TeenageBoy pointing an accusing finger across the debris; speech bubble reads "You have to compensate me!" Panel 3: Low-angle shot of the towering three-meter mutated brute with exposed striated crimson muscle fibers glancing fiercely toward a collapsed sidewalk scaffolding frame nearby. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "678" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 679 — The Steel I-Beam
+
+**Scene:** Queens Third Bank Plaza — Incoming Weapon  
+**Characters used:** CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-TeenageBoy, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (bracing for impact)  
+**Panels on this page:** 3  
+**Story part:** Part 679  
+**Exact source excerpt:**
+
+> The mutant grabbed a steel beam and was about to throw it at Peter when suddenly.
+
+**Page description:** Ripping a massive steel I-beam out of the fallen scaffolding, the monster hefts it high overhead to hurl straight at the young vigilante—until a sudden shadow streaks down from above.
+
+**Panel 1:** Dynamic medium shot in [Queens Third Bank Plaza] as the [Three-Meter Serum-Mutated Brute] (towering three-meter monstrous humanoid with exposed striated crimson muscle fibers) wrenches the [Bent Steel I-Beam] (heavy four-meter dark-grey structural steel construction I-beam scarred with rust and concrete dust) out of the wreckage with screeching metal sparks; SFX reads "SKREEECH!".  
+**Panel 2:** Dramatic low-angle shot of the [Three-Meter Serum-Mutated Brute] hoisting the massive [Bent Steel I-Beam] high above its head and cocking its arms back to hurl it straight at the teenage boy from CHAR-TeenageBoy, who braces tensely in the foreground.  
+**Panel 3:** Sudden vertical upward cut to the bright sunlit sky above the plaza as a razor-sharp black comet-like figure plummets straight downward at blinding speed; narrator box reads "When suddenly—".
+
+# FINAL IMAGE PROMPT — PAGE 679
+
+Use - sheet reference CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 679) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp morning sunlight with bright sky glare framing the plummeting silhouette in Panel 3 across all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Bright Morning Sky Over Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Dynamic medium shot in the wrecked bank plaza as the towering three-meter mutated brute with exposed striated crimson muscle fibers wrenches a heavy four-meter dark-grey steel construction I-beam out of collapsed scaffolding; SFX reads "SKREEECH!". Panel 2: Dramatic low-angle shot of the three-meter mutated brute hoisting the heavy steel I-beam high overhead to hurl it at the teenage boy from CHAR-TeenageBoy, who braces tensely in the foreground. Panel 3: Sudden vertical upward shot of the bright sunlit sky as a dark streaking figure plummets straight downward at blinding speed; narrator box reads "When suddenly—". Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "679" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 680 — Pulverized in Mid-Air
+
+**Scene:** Queens Third Bank Plaza — Skyfall Intervention  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TeenageBoy, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (descending at supersonic speed, effortlessly obliterating the steel beam); CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (shocked)  
+**Panels on this page:** 3  
+**Story part:** Part 680  
+**Exact source excerpt:**
+
+> A black figure fell from the sky, and the steel beam turned into powder in mid-air.
+
+**Page description:** Descending like a thunderbolt from the heavens, the man in dark armor intercepts the hurled steel I-beam and shatters it instantly into a swirling cloud of metallic dust.
+
+**Panel 1:** Explosive full-width impact panel in [Queens Third Bank Plaza] as the man in dark armor from CHAR-ManInDarkArmor drops straight down from the sunlit sky directly onto the hurled [Bent Steel I-Beam] (heavy four-meter dark-grey structural steel construction I-beam), a crisp golden-white shockwave ring bursting outward at contact; SFX reads "KRA-SHOOOOM!".  
+**Panel 2:** Dramatic mid-air detail shot showing the entire massive [Bent Steel I-Beam] disintegrating instantaneously into a dense billowing cloud of shimmering metallic grey powder swept outward by the shockwave; narrator box reads "A black figure dropped from the sky, turning the steel beam into fine powder in mid-air."  
+**Panel 3:** Reaction shot of both the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue suit and the stunned [Three-Meter Serum-Mutated Brute] shielding their eyes against the metallic dust cloud as a tall dark silhouette hovers calmly within it.
+
+# FINAL IMAGE PROMPT — PAGE 680
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 680) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — dazzling morning sunlight cutting through swirling clouds of metallic grey dust across the Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Explosive impact panel in the wrecked bank plaza as the man in dark armor from CHAR-ManInDarkArmor drops straight down from the sunlit sky onto the hurled four-meter steel I-beam, a crisp shockwave ring bursting outward on contact; SFX reads "KRA-SHOOOOM!". Panel 2: Dramatic mid-air detail shot showing the entire steel I-beam disintegrating instantaneously into a dense billowing cloud of shimmering metallic grey powder; narrator box reads "A black figure dropped from the sky, turning the steel beam into fine powder in mid-air." Panel 3: Reaction shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue suit and the stunned three-meter mutated brute with exposed crimson muscle fibers shielding their eyes against the metallic dust cloud as a tall dark silhouette hovers calmly within it. Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "680" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

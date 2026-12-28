@@ -1,0 +1,539 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 26/49: Pages 501–520 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 501–520).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Glowing Chest Reactor]` — Circular brushed-titanium miniature energy core recessed into the center of the bearded man's chest, featuring a concentric ring of pale cyan-blue light pulsing softly beneath his dark fitted shirt neckline.
+  - `[Oceanfront Mansion Lounge]` — Sleek modern cliffside luxury living room with floor-to-ceiling glass walls overlooking a moonlit ocean, dark walnut paneling, low charcoal leather sofa, glass coffee table, and sheer floor-length white curtains fluttering softly beside an open balcony door.
+  - `[Holographic Archive Display]` — Translucent amber-and-cyan three-dimensional floating projections of vintage 1974 architectural blueprints, exhibition pavilion scale models, and archival reels hovering in midair inside the dimly lit lounge.
+  - `[Command Center Satellite Screen]` — Massive wall-mounted dark-glass tactical monitor array displaying high-altitude orbital infrared satellite feeds, atmospheric telemetry arcs, and a glowing streaking silhouette ascending through clouds.
+  - `[Shadowed Executive Conference Room]` — Windowless dark mahogany-and-slate boardroom lit by a single recessed overhead table spotlight and a glowing curved wall screen replaying the same orbital atmospheric breach footage.
+  - `[Encrypted Desk Phone]` — Matte-black heavy tactical handset with a small glowing amber secure-line indicator LED.
+
+---
+
+# PAGE 501 — A Test of Sincerity
+
+**Scene:** Oceanfront Mansion Lounge — Late-Night Negotiation  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Oceanfront Mansion Lounge (nighttime)  
+**Active character states:** CHAR-BeardedMan -> Base sheet (casual dark shirt with glowing chest reactor faintly visible at collar, guarded analytical expression); CHAR-YoungMan -> Base sheet (fitted matte-black tactical combat uniform, calm composed posture)  
+**Panels on this page:** 3  
+**Story part:** Part 501  
+**Exact source excerpt:**
+
+> "How about this?
+> First, you help me solve a small problem to prove your sincerity?"
+
+**Page description:** Inside the moonlit mansion lounge, the bearded man counters the young man's bold proposal with a shrewd test of sincerity.
+
+**Panel 1:** Medium shot across the glass coffee table in the Oceanfront Mansion Lounge: the bearded man from CHAR-BeardedMan leans forward on the charcoal leather sofa, elbows resting on his knees and fingers steepled, eyes sharp and calculating beneath cool moonlight and warm recessed lamps; speech bubble reads "How about this?"  
+**Panel 2:** Over-the-shoulder shot past the bearded man from CHAR-BeardedMan toward the young man from CHAR-YoungMan seated calmly opposite him in a fitted matte-black tactical combat uniform, completely unfazed as sheer white curtains drift gently behind the open balcony glass; speech bubble from the bearded man reads "First, you help me solve a small problem..."  
+**Panel 3:** Tight close-up on the bearded man from CHAR-BeardedMan tilting his head with a shrewd, testing half-smirk, a subtle cyan glow from his Glowing Chest Reactor visible through his dark shirt collar; speech bubble reads "...to prove your sincerity?"
+
+# FINAL IMAGE PROMPT — PAGE 501
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 501) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT LUXURY INTERIOR — deep midnight-blue moonlight streaming through tall oceanfront glass walls blended with warm amber recessed ceiling lamps and a faint cyan-blue glow at the bearded man's chest across all panels. Panel Locations (Locked): Panel 1: Oceanfront Mansion Lounge; Panel 2: Oceanfront Mansion Lounge; Panel 3: Oceanfront Mansion Lounge (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark fitted shirt with a circular brushed-titanium miniature energy core glowing pale cyan-blue recessed at his chest neckline; CHAR-YoungMan (the young man) wears a sleek fitted matte-black tactical combat uniform over his Base sheet identity. Panel 1: Medium shot across a glass coffee table in a sleek modern cliffside living room with dark walnut paneling and floor-to-ceiling glass walls overlooking a moonlit ocean: the bearded man from CHAR-BeardedMan leans forward on a low charcoal leather sofa, elbows on knees and fingers steepled, eyes sharp and calculating; speech bubble reads "How about this?" Panel 2: Over-the-shoulder shot past the bearded man from CHAR-BeardedMan toward the young man from CHAR-YoungMan seated calmly opposite him in his fitted matte-black tactical combat uniform, composed and unfazed as sheer floor-length white curtains flutter gently beside an open balcony door; speech bubble from the bearded man reads "First, you help me solve a small problem..." Panel 3: Tight close-up on the bearded man from CHAR-BeardedMan tilting his head with a shrewd, testing half-smirk as the faint pale cyan-blue glow of the circular chest energy core shines softly at his collar; speech bubble reads "...to prove your sincerity?" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "501" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 502 — The Poison in His Chest
+
+**Scene:** Oceanfront Mansion Lounge — Seeing Right Through Him  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Oceanfront Mansion Lounge (nighttime)  
+**Active character states:** CHAR-YoungMan -> Fitted matte-black tactical combat uniform, calm knowing gaze; CHAR-BeardedMan -> Base sheet with glowing chest reactor, startled stillness  
+**Panels on this page:** 3  
+**Story part:** Part 502  
+**Exact source excerpt:**
+
+> Xiao Han had anticipated this, but he wasn't going to do it himself: "The reactor in your chest is poisoning you."
+
+**Page description:** Having already anticipated the test, the young man calmly exposes the bearded man's closely guarded secret—the glowing reactor in his chest is slowly poisoning him.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan resting his chin lightly on one hand, eyes calm and unreadable in the dim Oceanfront Mansion Lounge; narrator box reads "He had already anticipated this—yet he had no intention of doing the work himself."  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan lowering his hand and gazing directly at the bearded man's chest with steady precision; speech bubble reads "The reactor in your chest is poisoning you."  
+**Panel 3:** Tight reaction close-up on the bearded man from CHAR-BeardedMan freezing mid-breath, his confident smirk vanishing instantly into tense, guarded shock as the pale cyan-blue light of the Glowing Chest Reactor casts cool reflections under his jawline; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 502
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 502) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT LUXURY INTERIOR — cool moonlight through tall oceanfront windows balanced with soft warm recessed ceiling lamps and pale cyan glow from the chest core across all panels. Panel Locations (Locked): Panel 1: Oceanfront Mansion Lounge; Panel 2: Oceanfront Mansion Lounge; Panel 3: Oceanfront Mansion Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a sleek fitted matte-black tactical combat uniform over his Base sheet identity; CHAR-BeardedMan (the bearded man) uses Base sheet in a dark fitted shirt with a circular brushed-titanium miniature energy core glowing pale cyan-blue recessed at his chest. Panel 1: Close-up on the young man from CHAR-YoungMan resting his chin lightly on one hand, eyes calm and knowing inside the sleek moonlit cliffside living room; narrator box reads "He had already anticipated this—yet he had no intention of doing the work himself." Panel 2: Medium shot of the young man from CHAR-YoungMan lowering his hand and gazing directly across the table with quiet precision; speech bubble reads "The reactor in your chest is poisoning you." Panel 3: Tight reaction close-up on the bearded man from CHAR-BeardedMan freezing mid-breath, his confident expression vanishing into tense guarded shock as pale cyan-blue light from his recessed chest energy core reflects softly beneath his jawline; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "502" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 503 — An Unconscious Admission
+
+**Scene:** Oceanfront Mansion Lounge — Touching the Reactor  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Oceanfront Mansion Lounge (nighttime)  
+**Active character states:** CHAR-BeardedMan -> Base sheet with glowing chest reactor, weary guarded expression  
+**Panels on this page:** 3  
+**Story part:** Part 503  
+**Exact source excerpt:**
+
+> Tony subconsciously touched the Arc Reactor on his chest: "Yes.
+
+**Page description:** Caught off guard by the stranger's precision, the bearded man instinctively presses his hand over the glowing core in his chest and admits the truth.
+
+**Panel 1:** Close-up on the bearded man's hand pressing subconsciously over the Glowing Chest Reactor recessed into his chest, pale cyan-blue light glowing cleanly between his fingers against the dark shirt fabric; no dialogue.  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan sitting back against the charcoal leather sofa in the Oceanfront Mansion Lounge, shoulders dropping slightly as the pretense of lighthearted bravado fades; no dialogue.  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan exhaling quietly with a wry, weary nod, dark shadows pooling under his eyes in the dim lounge light; speech bubble reads "Yes."
+
+# FINAL IMAGE PROMPT — PAGE 503
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 503) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT LUXURY INTERIOR — dim midnight moonlight through glass walls, subtle warm lounge lamps, and focused pale cyan-blue illumination radiating from the chest core across all panels. Panel Locations (Locked): Panel 1: Oceanfront Mansion Lounge; Panel 2: Oceanfront Mansion Lounge; Panel 3: Oceanfront Mansion Lounge (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark fitted shirt with a circular brushed-titanium miniature energy core glowing pale cyan-blue recessed at his chest. Panel 1: Close-up on the hand of the bearded man from CHAR-BeardedMan pressing subconsciously over the glowing circular chest energy core beneath his dark shirt, pale cyan-blue light shining cleanly between his fingers; no dialogue. Panel 2: Medium shot of the bearded man from CHAR-BeardedMan leaning back against the low charcoal leather sofa in the moonlit oceanfront living room, his shoulders dropping slightly as his bravado fades; no dialogue. Panel 3: Close-up on the bearded man from CHAR-BeardedMan exhaling quietly with a weary, guarded nod, subtle fatigue visible around his eyes in the dim interior light; speech bubble reads "Yes." Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "503" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 504 — Every Known Element Failed
+
+**Scene:** Oceanfront Mansion Lounge — Exhausted Options  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Oceanfront Mansion Lounge (nighttime)  
+**Active character states:** CHAR-BeardedMan -> Base sheet with glowing chest reactor, frustrated resignation; CHAR-YoungMan -> Fitted matte-black tactical combat uniform, attentive stillness  
+**Panels on this page:** 3  
+**Story part:** Part 504  
+**Exact source excerpt:**
+
+> But I tried the entire periodic table."
+
+**Page description:** The bearded man gestures in quiet frustration, explaining that he has already tested every known element on the periodic table without finding a safe replacement.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan spreading one hand in frustration on the charcoal sofa inside the Oceanfront Mansion Lounge, moonlight catching the glass wall behind him; speech bubble reads "But I tried the entire periodic table."  
+**Panel 2:** Stylized visual insert panel hovering cleanly within the dim lounge: a faint translucent mental-recall graphic of a glowing blue periodic table grid flashing red warning Xs across every element tile; no dialogue.  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan seated quietly across the table, listening with an unhurried, knowing gaze, the faintest trace of an amused smile at the corner of his mouth; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 504
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 504) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT LUXURY INTERIOR — deep moonlit oceanfront living room with warm amber recessed lighting and cool cyan technical highlights across all panels. Panel Locations (Locked): Panel 1: Oceanfront Mansion Lounge; Panel 2: Oceanfront Mansion Lounge (stylized translucent periodic-table graphic overlay); Panel 3: Oceanfront Mansion Lounge (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark fitted shirt with glowing pale cyan-blue circular chest core; CHAR-YoungMan (the young man) wears a sleek fitted matte-black tactical combat uniform over his Base sheet identity. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan gesturing with one open hand in quiet frustration from the charcoal leather sofa in the moonlit oceanfront living room; speech bubble reads "But I tried the entire periodic table." Panel 2: Stylized visual insert panel against the dark lounge backdrop showing a glowing translucent cyan periodic table grid marked with crisp red rejection symbols across every square; no dialogue. Panel 3: Medium close-up of the young man from CHAR-YoungMan seated calmly across the glass coffee table in his matte-black tactical uniform, listening with a steady, knowing expression and the faintest hint of a smile; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "504" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 505 — The Legacy Model
+
+**Scene:** Oceanfront Mansion Lounge — A Clue from the Past  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Oceanfront Mansion Lounge (nighttime)  
+**Active character states:** CHAR-YoungMan -> Fitted matte-black tactical combat uniform, serene composure; CHAR-BeardedMan -> Base sheet with glowing chest reactor, stunned realization  
+**Panels on this page:** 3  
+**Story part:** Part 505  
+**Exact source excerpt:**
+
+> "The expo model your father left behind," Xiao Han said softly, "holds the answer."
+
+**Page description:** Speaking softly, the young man points the bearded man toward the vintage expo model left behind by his father—the hidden key to synthesizing a new element.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan leaning slightly forward in the dim Oceanfront Mansion Lounge, his voice calm and measured, moonlight edging his dark hair and black uniform collar; speech bubble reads "The expo model your father left behind..."  
+**Panel 2:** Medium two-shot framed across the glass coffee table as the young man from CHAR-YoungMan finishes his sentence calmly while the bearded man from CHAR-BeardedMan goes rigid on the opposite sofa; speech bubble from the young man reads "...holds the answer."  
+**Panel 3:** Extreme close-up on the widened eyes of the bearded man from CHAR-BeardedMan as a sudden flash of realization strikes him in the cool blue moonlight; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 505
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 505) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT LUXURY INTERIOR — cool midnight moonlight from floor-to-ceiling oceanfront windows combined with soft warm ambient lamps across all panels. Panel Locations (Locked): Panel 1: Oceanfront Mansion Lounge; Panel 2: Oceanfront Mansion Lounge; Panel 3: Oceanfront Mansion Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a sleek fitted matte-black tactical combat uniform over his Base sheet identity; CHAR-BeardedMan (the bearded man) uses Base sheet in a dark fitted shirt with glowing pale cyan-blue circular chest core. Panel 1: Close-up on the young man from CHAR-YoungMan leaning slightly forward in the dimly lit oceanfront living room, speaking softly with calm certainty as silver moonlight edges his profile; speech bubble reads "The expo model your father left behind..." Panel 2: Medium two-shot across the glass coffee table as the young man from CHAR-YoungMan finishes calmly while the bearded man from CHAR-BeardedMan goes completely rigid on the charcoal leather sofa opposite him; speech bubble from the young man reads "...holds the answer." Panel 3: Extreme close-up on the widened, stunned eyes of the bearded man from CHAR-BeardedMan caught in cool midnight light as realization hits him; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "505" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 506 — Shock and Quiet Assurance
+
+**Scene:** Oceanfront Mansion Lounge — Unexplained Knowledge  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Oceanfront Mansion Lounge (nighttime)  
+**Active character states:** CHAR-BeardedMan -> Base sheet with glowing chest reactor, shocked urgency; CHAR-YoungMan -> Fitted matte-black tactical combat uniform, enigmatic smile  
+**Panels on this page:** 3  
+**Story part:** Part 506  
+**Exact source excerpt:**
+
+> Tony looked up suddenly, with shock in his eyes: "How do you know..."
+> "Trust me, go check the model."
+
+**Page description:** The bearded man snaps his head up in disbelief, demanding to know how this stranger could possibly know about his father's old expo diorama, only to receive a calm assurance to go see for himself.
+
+**Panel 1:** Dynamic low-angle medium close-up of the bearded man from CHAR-BeardedMan snapping his head up abruptly from the sofa in the Oceanfront Mansion Lounge, eyes wide with genuine shock; speech bubble reads "How do you know..."  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan offering a serene, enigmatic half-smile without explaining a word, cool moonlight illuminating one side of his face; speech bubble reads "Trust me, go check the model."  
+**Panel 3:** Over-the-shoulder shot from behind the young man from CHAR-YoungMan showing the bearded man from CHAR-BeardedMan staring back across the glass table, torn between disbelief and sudden hope; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 506
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 506) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT LUXURY INTERIOR — dramatic contrast of cool blue midnight moonlight from the oceanfront glass walls and warm amber lounge lamps across all panels. Panel Locations (Locked): Panel 1: Oceanfront Mansion Lounge; Panel 2: Oceanfront Mansion Lounge; Panel 3: Oceanfront Mansion Lounge (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark fitted shirt with glowing pale cyan-blue circular chest core; CHAR-YoungMan (the young man) wears a sleek fitted matte-black tactical combat uniform over his Base sheet identity. Panel 1: Dynamic low-angle medium close-up of the bearded man from CHAR-BeardedMan snapping his head up abruptly from the charcoal leather sofa in the moonlit living room, eyes wide with genuine shock; speech bubble reads "How do you know..." Panel 2: Medium close-up of the young man from CHAR-YoungMan offering a serene, enigmatic half-smile with calm assurance, moonlight catching one side of his face; speech bubble reads "Trust me, go check the model." Panel 3: Over-the-shoulder shot from behind the young man from CHAR-YoungMan showing the bearded man from CHAR-BeardedMan staring across the glass coffee table, caught between disbelief and sudden hope; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "506" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 507 — Tomorrow Night's Deal
+
+**Scene:** Oceanfront Mansion Lounge — Rising to Depart  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Oceanfront Mansion Lounge (nighttime)  
+**Active character states:** CHAR-YoungMan -> Fitted matte-black tactical combat uniform, poised confident departure; CHAR-BeardedMan -> Base sheet with glowing chest reactor, seated looking up  
+**Panels on this page:** 3  
+**Story part:** Part 507  
+**Exact source excerpt:**
+
+> Xiao Han stood up.
+> "I'll come back at this time tomorrow.
+> We'll discuss the shares in detail then."
+
+**Page description:** Having delivered the crucial clue, the young man rises effortlessly to leave, promising to return at the same hour tomorrow to finalize their equity deal.
+
+**Panel 1:** Full-length medium-wide shot inside the Oceanfront Mansion Lounge as the young man from CHAR-YoungMan rises smoothly to his feet in his fitted matte-black tactical combat uniform, framed against the tall open balcony doorway and moonlit ocean horizon; no dialogue.  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan glancing back down at the bearded man with relaxed confidence as the sea breeze gently shifts the sheer white curtains behind him; speech bubble reads "I'll come back at this time tomorrow."  
+**Panel 3:** Low-angle shot looking up past the seated bearded man from CHAR-BeardedMan toward the young man from CHAR-YoungMan stepping toward the open balcony threshold; speech bubble from the young man reads "We'll discuss the shares in detail then."
+
+# FINAL IMAGE PROMPT — PAGE 507
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 507) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT LUXURY INTERIOR — deep midnight moonlight pouring through the open oceanfront balcony doorway balanced with warm recessed lounge lamps across all panels. Panel Locations (Locked): Panel 1: Oceanfront Mansion Lounge; Panel 2: Oceanfront Mansion Lounge; Panel 3: Oceanfront Mansion Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a sleek fitted matte-black tactical combat uniform over his Base sheet identity; CHAR-BeardedMan (the bearded man) uses Base sheet in a dark fitted shirt with glowing pale cyan-blue circular chest core. Panel 1: Medium-wide shot inside the modern cliffside living room as the young man from CHAR-YoungMan rises smoothly to his feet in his fitted matte-black tactical uniform, framed against the tall open balcony doorway and moonlit dark ocean; no dialogue. Panel 2: Medium close-up of the young man from CHAR-YoungMan glancing back with relaxed confidence as sheer floor-length white curtains billow gently behind him; speech bubble reads "I'll come back at this time tomorrow." Panel 3: Low-angle shot looking past the seated bearded man from CHAR-BeardedMan up toward the young man from CHAR-YoungMan stepping toward the open balcony threshold; speech bubble from the young man reads "We'll discuss the shares in detail then." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "507" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 508 — Gone Into the Night Sky
+
+**Scene:** Oceanfront Mansion Lounge — Vanishing in a Breeze  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan -> Oceanfront Mansion Lounge (nighttime); CHAR-YoungMan -> Night sky outside balcony (Panel 2)  
+**Active character states:** CHAR-BeardedMan -> Base sheet with glowing chest reactor, stunned; CHAR-YoungMan -> Fitted matte-black tactical combat uniform, distant ascending silhouette  
+**Panels on this page:** 3  
+**Story part:** Part 508  
+**Exact source excerpt:**
+
+> Before Tony could respond, Xiao Han's figure had disappeared into the night sky, leaving only the gently swaying curtains.
+
+**Page description:** Before the bearded man can utter a reply, the young man launches effortlessly into the starry night sky, leaving only the rippling white curtains behind.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan rising hastily from the sofa with one hand half-raised to speak, eyes snapping toward the open balcony doorway; narrator box reads "Before he could even respond..."  
+**Panel 2:** Wide exterior-facing shot through the open glass balcony doorway showing the young man from CHAR-YoungMan already a sleek dark silhouette streaking effortlessly upward into the deep starry night sky above the moonlit sea, a subtle wake of air rippling the curtains; crisp subtle SFX reads "WHOOSH".  
+**Panel 3:** Quiet wide shot inside the suddenly empty Oceanfront Mansion Lounge: only the sheer floor-length white curtains sway gently in the cool ocean breeze while the bearded man from CHAR-BeardedMan stands motionless facing the open night; narrator box reads "...only the gently swaying curtains remained."
+
+# FINAL IMAGE PROMPT — PAGE 508
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 508) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT LUXURY INTERIOR & MOONLIT SKY — cool midnight moonlight over the ocean and stars contrasting with warm dimmed interior lounge lamps across all panels. Panel Locations (Locked): Panel 1: Oceanfront Mansion Lounge; Panel 2: Open Balcony Doorway into Night Sky; Panel 3: Oceanfront Mansion Lounge (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark fitted shirt with glowing pale cyan-blue circular chest core; CHAR-YoungMan (the young man) wears a sleek fitted matte-black tactical combat uniform over his Base sheet identity. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan rising hastily from the charcoal leather sofa with one hand half-raised to speak, eyes snapping toward the open balcony; narrator box reads "Before he could even respond..." Panel 2: Wide shot looking out through the open balcony glass doorway as the young man from CHAR-YoungMan in his matte-black uniform is already a sleek streaking silhouette shooting effortlessly upward into the deep starry night sky above the moonlit ocean, air ripples trailing behind him; subtle crisp SFX reads "WHOOSH". Panel 3: Quiet wide shot inside the empty modern cliffside living room where only the sheer floor-length white curtains sway gently in the ocean breeze while the bearded man from CHAR-BeardedMan stands motionless facing the open night; narrator box reads "...only the gently swaying curtains remained." Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "508" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 509 — Summoning the 1974 Archives
+
+**Scene:** Oceanfront Mansion Lounge — Calling the AI Assistant  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Oceanfront Mansion Lounge (nighttime)  
+**Active character states:** CHAR-BeardedMan -> Base sheet with glowing chest reactor, contemplative then decisive  
+**Panels on this page:** 3  
+**Story part:** Part 509  
+**Exact source excerpt:**
+
+> Tony stood there for a long time, then suddenly said to the empty room, "Jarvis, retrieve all the information about the 1974 Stark Expo."
+
+**Page description:** After standing in stunned silence for a long moment, the bearded man breaks the quiet by ordering his AI assistant to pull every archived file on the 1974 Expo.
+
+**Panel 1:** Wide atmospheric shot of the bearded man from CHAR-BeardedMan standing alone in the quiet Oceanfront Mansion Lounge, silhouetted partially against the vast moonlit glass wall as time stretches in silence; narrator box reads "He stood there in silence for a long time..."  
+**Panel 2:** Medium close-up of the bearded man from CHAR-BeardedMan turning sharply back toward the center of the empty room, a spark of intense focus reigniting in his eyes; no dialogue.  
+**Panel 3:** Dynamic medium shot of the bearded man from CHAR-BeardedMan speaking decisively to the open air as subtle ceiling projector nodes flicker to life with soft amber light; speech bubble reads "Retrieve all files on the 1974 Expo."
+
+# FINAL IMAGE PROMPT — PAGE 509
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 509) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT LUXURY INTERIOR — deep midnight moonlight through oceanfront glass walls shifting toward warm amber-cyan holographic activation glow in Panel 3. Panel Locations (Locked): Panel 1: Oceanfront Mansion Lounge; Panel 2: Oceanfront Mansion Lounge; Panel 3: Oceanfront Mansion Lounge (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark fitted shirt with glowing pale cyan-blue circular chest core. Panel 1: Wide atmospheric shot of the bearded man from CHAR-BeardedMan standing alone in the quiet modern cliffside living room, gazing out through the vast moonlit glass wall while the sheer white curtains hang still; narrator box reads "He stood there in silence for a long time..." Panel 2: Medium close-up of the bearded man from CHAR-BeardedMan turning sharply back toward the center of the empty room, a spark of intense focus reigniting in his eyes; no dialogue. Panel 3: Dynamic medium shot of the bearded man from CHAR-BeardedMan speaking decisively to the open air as recessed ceiling hologram emitters flicker on with warm golden-cyan light; speech bubble reads "Retrieve all files on the 1974 Expo." Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "509" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 510 — The Archives Appear
+
+**Scene:** Oceanfront Mansion Lounge — Holographic 1974 Expo Files  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> Oceanfront Mansion Lounge (nighttime)  
+**Active character states:** CHAR-BeardedMan -> Base sheet with glowing chest reactor, intently studying holograms  
+**Panels on this page:** 3  
+**Story part:** Part 510  
+**Exact source excerpt:**
+
+> "It's ready, sir," the AI responded.
+
+**Page description:** The AI assistant promptly projects shimmering holographic archives of the 1974 exhibition across the darkened living room as the bearded man steps into the glow.
+
+**Panel 1:** Wide shot inside the Oceanfront Mansion Lounge as a sweeping Holographic Archive Display blooms in midair—translucent amber-and-cyan three-dimensional projections of vintage 1974 architectural blueprints, domed exhibition pavilions, and archival reels illuminating the dark room; sleek electronic voice box reads "It's ready, sir."  
+**Panel 2:** Medium close-up of the bearded man from CHAR-BeardedMan stepping into the glowing holographic projections, warm amber and cool cyan blueprint lines reflecting sharply across his face and dark shirt; no dialogue.  
+**Panel 3:** Close-up on the bearded man's hand swiping smoothly through a floating translucent holographic diagram of a circular exhibition plaza and pavilion towers; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 510
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 510) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT HOLOGRAPHIC INTERIOR — darkened moonlit oceanfront living room illuminated vividly by floating amber-and-cyan holographic projections across all panels. Panel Locations (Locked): Panel 1: Oceanfront Mansion Lounge; Panel 2: Oceanfront Mansion Lounge; Panel 3: Oceanfront Mansion Lounge (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark fitted shirt with glowing pale cyan-blue circular chest core. Panel 1: Wide shot inside the dark modern cliffside living room as translucent amber-and-cyan three-dimensional floating projections of vintage 1974 architectural blueprints, exhibition pavilion scale models, and archival reels bloom across the center of the room; sleek electronic AI voice caption reads "It's ready, sir." Panel 2: Medium close-up of the bearded man from CHAR-BeardedMan stepping into the glowing holographic light, amber and cyan schematic lines reflecting across his intent face; no dialogue. Panel 3: Close-up on the hand of the bearded man from CHAR-BeardedMan swiping smoothly through a floating translucent holographic diagram of a circular exhibition plaza and architectural pavilions; no dialogue. Lettering rules: Include ONLY the exact quoted AI voice caption above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "510" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 511 — A Prompt from the AI
+
+**Scene:** Oceanfront Mansion Lounge — Checking the Schedule  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> Oceanfront Mansion Lounge (nighttime)  
+**Active character states:** CHAR-BeardedMan -> Base sheet with glowing chest reactor, distracted by discovery  
+**Panels on this page:** 3  
+**Story part:** Part 511  
+**Exact source excerpt:**
+
+> "Shall I contact Miss Pepper now?"
+
+**Page description:** As the bearded man inspects the floating 1974 exhibition schematics, his AI assistant politely asks whether to place a call to his executive assistant right away.
+
+**Panel 1:** Close-up on a glowing amber-and-cyan AI waveform ring pulsing beside the floating Holographic Archive Display in the Oceanfront Mansion Lounge, with a small translucent communication call-prompt icon hovering beside it; electronic voice box reads "Shall I contact her now?"  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan pausing briefly with his fingers suspended near a rotating miniature holographic dome of the 1974 exhibition layout, eyebrows raised in thought; no dialogue.  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan glancing toward the pulsing call-prompt icon with a quick, dismissive glint in his eye, his mind already racing ahead to the warehouse; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 511
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 511) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT HOLOGRAPHIC INTERIOR — dark moonlit oceanfront living room bathed in warm amber and pale cyan holographic light across all panels. Panel Locations (Locked): Panel 1: Oceanfront Mansion Lounge; Panel 2: Oceanfront Mansion Lounge; Panel 3: Oceanfront Mansion Lounge (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark fitted shirt with glowing pale cyan-blue circular chest core. Panel 1: Close-up on a glowing amber-and-cyan geometric AI audio waveform ring pulsing beside floating translucent 1974 exhibition blueprint holograms and a small glowing call-prompt icon; sleek electronic AI voice caption reads "Shall I contact her now?" Panel 2: Medium shot of the bearded man from CHAR-BeardedMan pausing with his fingers suspended near a rotating holographic scale model of the circular exhibition grounds, eyebrows raised in sharp thought; no dialogue. Panel 3: Close-up on the bearded man from CHAR-BeardedMan glancing toward the glowing call-prompt icon with a quick dismissive glint in his eyes, his mind already racing ahead; no dialogue. Lettering rules: Include ONLY the exact quoted AI voice caption above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "511" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 512 — A Spark of Long-Lost Excitement
+
+**Scene:** Oceanfront Mansion Lounge — Renewed Hope  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Oceanfront Mansion Lounge (nighttime)  
+**Active character states:** CHAR-BeardedMan -> Base sheet with glowing chest reactor, bright energized grin  
+**Panels on this page:** 3  
+**Story part:** Part 512  
+**Exact source excerpt:**
+
+> Tony shook his head, revealing an excited expression he hadn't seen in a long time.
+
+**Page description:** Shaking his head at the call prompt, the bearded man breaks into a genuine, thrilled grin—the first real spark of excitement he has felt since the poisoning began.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan shaking his head briskly and waving away the floating call-prompt hologram with a flick of his wrist inside the Oceanfront Mansion Lounge; narrator box reads "He shook his head..."  
+**Panel 2:** Close-up on the face of the bearded man from CHAR-BeardedMan as the heavy shadow of exhaustion lifts completely, his eyes lighting up with fierce, brilliant inventor's excitement as golden hologram light dances across his features; narrator box reads "...revealing an excited expression he hadn't worn in a long time."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan striding purposefully away from the fading holographic blueprints toward the hallway exit, energy returning to every step; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 512
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 512) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT HOLOGRAPHIC INTERIOR — dark moonlit oceanfront living room glowing with warm amber-gold and cyan holographic highlights fading softly as he walks toward the lit corridor. Panel Locations (Locked): Panel 1: Oceanfront Mansion Lounge; Panel 2: Oceanfront Mansion Lounge; Panel 3: Oceanfront Mansion Lounge (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark fitted shirt with glowing pale cyan-blue circular chest core. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan shaking his head briskly and waving away a small glowing call-prompt icon with a flick of his wrist in the moonlit living room; narrator box reads "He shook his head..." Panel 2: Close-up on the face of the bearded man from CHAR-BeardedMan as exhaustion lifts into a genuine, thrilled, energized grin, golden-cyan hologram light reflecting brilliantly in his eyes; narrator box reads "...revealing an excited expression he hadn't worn in a long time." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan striding briskly away from the dissipating translucent blueprints toward the hallway doorway, energized and purposeful; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "512" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 513 — Headed to the Warehouse
+
+**Scene:** Oceanfront Mansion Garage — Preparing to Roll Out  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Oceanfront Mansion Lounge corridor to subterranean luxury garage (nighttime)  
+**Active character states:** CHAR-BeardedMan -> Base sheet with glowing chest reactor, grabbing a sleek dark jacket  
+**Panels on this page:** 3  
+**Story part:** Part 513  
+**Exact source excerpt:**
+
+> "No, get the car ready for me first.
+> I need to go to the warehouse."
+
+**Page description:** Calling out for his car to be prepped, the bearded man heads down to his sleek garage, determined to inspect the archived expo model in person tonight.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan shrugging on a tailored dark jacket as he descends sleek glass-and-steel stairs from the lounge toward his brightly lit private garage; speech bubble reads "No, get the car ready for me first."  
+**Panel 2:** Wide shot inside the sleek concrete-and-glass private garage as the headlights of a low silver-grey sports coupe flare to life automatically beneath cool overhead strip lighting; speech bubble from the bearded man reads "I need to go to the warehouse."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan sliding into the driver's seat with a focused grin as the dashboard instruments illuminate in crisp cyan and white light; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 513
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 513) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PRIVATE GARAGE — transition from dim moonlit interior stairs into crisp cool-white overhead LED garage lighting and bright car headlights across Panels 2–3. Panel Locations (Locked): Panel 1: Mansion Interior Stairway; Panel 2: Private Luxury Garage; Panel 3: Sports Coupe Interior inside Private Garage (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet wearing a tailored dark jacket over his dark shirt with glowing pale cyan-blue circular chest core. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan pulling on a tailored dark jacket as he descends modern glass-and-steel stairs toward a brightly lit subterranean garage; speech bubble reads "No, get the car ready for me first." Panel 2: Wide shot inside the sleek concrete-and-glass private garage as the headlights of a low silver-grey sports coupe flare on automatically beneath crisp overhead LED strips; speech bubble from the bearded man reads "I need to go to the warehouse." Panel 3: Close-up on the bearded man from CHAR-BeardedMan sliding behind the steering wheel with a focused, determined grin as the dashboard glows with crisp cyan-and-white telemetry; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "513" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 514 — Red Alert at Command Headquarters
+
+**Scene:** Coastal Highway to Strategic Command Headquarters — Sirens Blaring  
+**Characters used:** CHAR-BeardedMan (the bearded man — Panel 1 distant car only)  
+**Active location(s):** Panel 1: Moonlit coastal highway; Panels 2–3: Strategic Command Headquarters operations bridge (nighttime)  
+**Active character states:** CHAR-BeardedMan -> Driving inside silver-grey sports coupe (Panel 1)  
+**Panels on this page:** 3  
+**Story part:** Part 514  
+**Exact source excerpt:**
+
+> Just as Tony drove to the warehouse, the alarm was sounded at SHIELD headquarters.
+
+**Page description:** While the silver sports coupe speeds down the moonlit coastal road toward the warehouse, crimson emergency alarms erupt across the operations bridge of strategic command headquarters.
+
+**Panel 1:** Wide nighttime exterior shot of the sleek silver-grey sports coupe speeding along a winding coastal highway lined with dark cliffs and moonlit ocean surf, taillights leaving crisp crimson streaks; narrator box reads "Just as he drove toward the warehouse..."  
+**Panel 2:** Dramatic wide exterior shot of a monumental glass-and-steel intelligence headquarters tower rising beside a dark river under a midnight sky, subtle crimson alert beacons pulsing along its upper operations deck; styled location label reads "STRATEGIC COMMAND HEADQUARTERS".  
+**Panel 3:** Dynamic wide interior shot of the tiered high-tech operations bridge bathed in flashing crimson warning strobes as uniformed analysts scramble to their consoles and massive overhead monitors flash "ORBITAL BREACH DETECTED"; narrator box reads "...the emergency alarm sounded across command headquarters."; sharp SFX reads "WEE-OOO!".
+
+# FINAL IMAGE PROMPT — PAGE 514
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 514) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE NIGHT — cool moonlit coastal highway in Panel 1 cutting cleanly to a midnight riverfront tower in Panel 2 and a crimson-strobe emergency operations bridge in Panel 3. Panel Locations (Locked): Panel 1: Moonlit Coastal Highway; Panel 2: Strategic Command Headquarters Exterior; Panel 3: Strategic Command Headquarters Operations Bridge (zero location bleed). Active Character State Overrides: Unnamed uniformed bridge analysts only in Panel 3 (no sheeted characters visible). Panel 1: Wide nighttime shot of a sleek silver-grey sports coupe speeding down a winding cliffside coastal road above moonlit surf, twin headlights cutting the dark; narrator box reads "Just as he drove toward the warehouse..." Panel 2: Dramatic wide exterior shot of a towering glass-and-steel intelligence headquarters building beside a dark river under a starry midnight sky, crimson alert beacons pulsing near its upper bridge; styled location label reads "STRATEGIC COMMAND HEADQUARTERS". Panel 3: Dynamic wide interior shot of the tiered high-tech command operations bridge bathed in flashing crimson warning lights as uniformed analysts rush to glowing consoles and massive wall screens flash red atmospheric trajectory alerts; narrator box reads "...the emergency alarm sounded across command headquarters."; crisp SFX reads "WEE-OOO!". Lettering rules: Include ONLY the exact quoted narrator boxes, location label, and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "514" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 515 — Watching the Atmospheric Breach
+
+**Scene:** Strategic Command Headquarters — Satellite Feed Analysis  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-OneEyedMan -> Strategic Command Headquarters operations bridge (nighttime)  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (long dark trench coat, eyepatch, intense dangerous glare)  
+**Panels on this page:** 3  
+**Story part:** Part 515  
+**Exact source excerpt:**
+
+> Nick Fury stared at the figure breaking through the atmosphere in the satellite footage, a dangerous light flashing in his one eye.
+
+**Page description:** Standing before the massive Command Center Satellite Screen, the one-eyed director stares intently at orbital footage of a lone human figure punching straight through Earth's upper atmosphere.
+
+**Panel 1:** Wide shot from behind the one-eyed man from CHAR-OneEyedMan standing motionless in his long dark trench coat before the massive Command Center Satellite Screen, which displays strictly inside its dark-glass frame an orbital infrared satellite feed of a glowing human silhouette streaking upward through upper-atmosphere cloud layers with velocity telemetry arcs; no dialogue.  
+**Panel 2:** Medium close-up from the front of the one-eyed man from CHAR-OneEyedMan, cool blue-and-red screen light illuminating his stern face and eyepatch as he studies the ascending anomaly without blinking; narrator box reads "He stared at the figure breaking through the atmosphere in the satellite footage..."  
+**Panel 3:** Extreme close-up on the single sharp eye of the one-eyed man from CHAR-OneEyedMan, a cold, dangerous glint flashing across his iris as the streaking orbital silhouette reflects faintly in his pupil; narrator box reads "...a dangerous light flashing in his eye."
+
+# FINAL IMAGE PROMPT — PAGE 515
+
+Use - sheet reference CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 515) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DARK COMMAND BRIDGE AT NIGHT — cool blue tactical monitor glow and muted crimson alert highlights illuminating the one-eyed man from CHAR-OneEyedMan across all panels. Panel Locations (Locked): Panel 1: Strategic Command Headquarters Operations Bridge (satellite footage strictly inside the monitor frame); Panel 2: Strategic Command Headquarters Operations Bridge; Panel 3: Strategic Command Headquarters Operations Bridge (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance in his long dark coat and eyepatch. Panel 1: Wide shot from behind the one-eyed man from CHAR-OneEyedMan standing motionless before a massive wall-mounted dark-glass tactical monitor array displaying strictly inside its screen frame high-altitude orbital infrared satellite footage of a glowing streaking silhouette ascending through Earth's upper atmosphere with telemetry arcs; no dialogue. Panel 2: Medium close-up of the one-eyed man from CHAR-OneEyedMan from the front, cool blue monitor light and muted red alert reflections sculpting his stern weathered face and eyepatch; narrator box reads "He stared at the figure breaking through the atmosphere in the satellite footage..." Panel 3: Extreme close-up on the single sharp eye of the one-eyed man from CHAR-OneEyedMan, a cold dangerous glint flashing in his gaze as the faint streaking light from the monitor reflects in his pupil; narrator box reads "...a dangerous light flashing in his eye." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "515" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 516 — Orders to the Top Operative
+
+**Scene:** Strategic Command Headquarters — Live Comms Link  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-RedHairedWoman (the red-haired woman — on comm screen)  
+**Active location(s):** CHAR-OneEyedMan -> Strategic Command Headquarters operations bridge; CHAR-RedHairedWoman -> Strictly inside encrypted video-comm screen frame  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (commanding grim expression); CHAR-RedHairedWoman -> Base sheet (sleek dark tactical jumpsuit, focused professional expression on video link)  
+**Panels on this page:** 3  
+**Story part:** Part 516  
+**Exact source excerpt:**
+
+> "Find him," Fury said to Black Widow on the other side of the screen.
+
+**Page description:** Opening a secure video channel on the command console, the one-eyed man issues a terse, high-priority directive to his top red-haired operative.
+
+**Panel 1:** Medium shot of the one-eyed man from CHAR-OneEyedMan stepping up to a glowing angled console inside the darkened operations bridge and tapping an encrypted video-link control; no dialogue.  
+**Panel 2:** Medium close-up framed on the dark-glass tactical monitor screen: strictly inside the screen's glowing cyan border, the red-haired woman from CHAR-RedHairedWoman appears in her sleek dark tactical suit against a dimly lit safehouse backdrop, listening with sharp poise; no dialogue.  
+**Panel 3:** Over-the-shoulder shot past the one-eyed man from CHAR-OneEyedMan facing the live video feed of the red-haired woman from CHAR-RedHairedWoman strictly inside the monitor frame; speech bubble from the one-eyed man reads "Find him."
+
+# FINAL IMAGE PROMPT — PAGE 516
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-RedHairedWoman
+Create a full-colour 3:4 vertical comic page (Page 516) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DARK COMMAND BRIDGE AT NIGHT — cool cyan monitor glow and subdued slate ambient light across all panels, with the remote video feed contained strictly within its glowing display border. Panel Locations (Locked): Panel 1: Strategic Command Headquarters Operations Bridge; Panel 2: Strategic Command Headquarters Operations Bridge (video-comm display showing CHAR-RedHairedWoman strictly inside the screen frame); Panel 3: Strategic Command Headquarters Operations Bridge (video-comm display showing CHAR-RedHairedWoman strictly inside the screen frame) (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet; CHAR-RedHairedWoman (the red-haired woman) uses Base sheet in a sleek dark tactical jumpsuit, appearing strictly as a live video transmission inside the monitor screen. Panel 1: Medium shot of the one-eyed man from CHAR-OneEyedMan stepping up to a glowing angled tactical console in the darkened command bridge and activating an encrypted video link; no dialogue. Panel 2: Close-up framed cleanly on the dark-glass monitor screen displaying strictly inside its glowing cyan frame the red-haired woman from CHAR-RedHairedWoman in a dark tactical suit against a dim remote safehouse wall, alert and listening; no dialogue. Panel 3: Over-the-shoulder shot past the one-eyed man from CHAR-OneEyedMan facing the live video feed of the red-haired woman from CHAR-RedHairedWoman inside the monitor frame; speech bubble from the one-eyed man reads "Find him." Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "516" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 517 — Another Pair of Eyes Watching
+
+**Scene:** Command Bridge Cut to Shadowed Executive Conference Room  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-GreyHairedOfficial (the grey-haired official)  
+**Active location(s):** Panel 1: CHAR-OneEyedMan -> Strategic Command Headquarters operations bridge; Panels 2–3: CHAR-GreyHairedOfficial -> Shadowed Executive Conference Room (nighttime)  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (grave intensity); CHAR-GreyHairedOfficial -> Base sheet (tailored dark charcoal suit, cold calculating composure)  
+**Panels on this page:** 3  
+**Story part:** Part 517  
+**Exact source excerpt:**
+
+> "Before anyone else does."
+> And in a dark conference room, Alexander Pierce was watching the same scene.
+
+**Page description:** As the one-eyed director emphasizes the urgency of finding the flyer first, the scene cuts to a shadowed executive boardroom where a high-ranking grey-haired official watches the exact same orbital breach footage.
+
+**Panel 1:** Close-up on the one-eyed man from CHAR-OneEyedMan inside the cool blue glow of the command bridge, jaw set tightly as he delivers his final warning; speech bubble reads "Before anyone else does."  
+**Panel 2:** Wide establishing shot of the Shadowed Executive Conference Room: a windowless dark mahogany-and-slate boardroom lit only by a single recessed overhead table spotlight and a curved wall screen displaying strictly inside its frame the same orbital footage of the streaking silhouette breaking through Earth's atmosphere; narrator box reads "Meanwhile, in a dark conference room, another powerful figure watched the exact same footage."  
+**Panel 3:** Medium close-up of the grey-haired official from CHAR-GreyHairedOfficial seated calmly at the head of the long dark conference table in a crisp charcoal suit, hands folded smoothly as pale blue screen light reflects off his calculating eyes; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 517
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-GreyHairedOfficial
+Create a full-colour 3:4 vertical comic page (Page 517) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT INTERIORS — cool blue tactical bridge glow in Panel 1 cutting cleanly to crisp overhead spotlighting and dim blue screen light inside the shadowed boardroom in Panels 2–3. Panel Locations (Locked): Panel 1: Strategic Command Headquarters Operations Bridge; Panel 2: Shadowed Executive Conference Room (orbital footage strictly inside wall screen frame); Panel 3: Shadowed Executive Conference Room (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet; CHAR-GreyHairedOfficial (the grey-haired official) uses Base sheet in a tailored dark charcoal suit and tie. Panel 1: Close-up on the one-eyed man from CHAR-OneEyedMan in the cool blue light of the command bridge, jaw set grimly; speech bubble reads "Before anyone else does." Panel 2: Wide establishing shot of a windowless dark mahogany-and-slate executive boardroom lit by a single recessed overhead table spotlight and a curved wall screen showing strictly inside its frame the same orbital satellite footage of the streaking figure breaching Earth's atmosphere; narrator box reads "Meanwhile, in a dark conference room, another powerful figure watched the exact same footage." Panel 3: Medium close-up of the grey-haired official from CHAR-GreyHairedOfficial seated calmly at the head of the dark conference table in a charcoal suit, hands folded as pale blue monitor light glints in his cold calculating eyes; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "517" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 518 — Suspending the Covert Asset
+
+**Scene:** Shadowed Executive Conference Room — Encrypted Call  
+**Characters used:** CHAR-GreyHairedOfficial (the grey-haired official)  
+**Active location(s):** CHAR-GreyHairedOfficial -> Shadowed Executive Conference Room (nighttime)  
+**Active character states:** CHAR-GreyHairedOfficial -> Base sheet (tailored dark charcoal suit, cold authoritative demeanor)  
+**Panels on this page:** 3  
+**Story part:** Part 518  
+**Exact source excerpt:**
+
+> "Project Winter Soldier is temporarily suspended," he ordered into the phone.
+
+**Page description:** Reaching calmly for the Encrypted Desk Phone, the grey-haired official issues an immediate directive to suspend his covert operative program.
+
+**Panel 1:** Close-up on the hand of the grey-haired official from CHAR-GreyHairedOfficial lifting the matte-black Encrypted Desk Phone from its cradle on the polished mahogany conference table, its small amber secure-line LED glowing cleanly; no dialogue.  
+**Panel 2:** Medium shot of the grey-haired official from CHAR-GreyHairedOfficial holding the Encrypted Desk Phone to his ear while gazing steadily toward the glowing orbital breach screen off-panel in the Shadowed Executive Conference Room; speech bubble reads "Suspend the covert asset project for now."  
+**Panel 3:** Tight close-up on the composed, icy profile of the grey-haired official from CHAR-GreyHairedOfficial, deep shadows carving sharp lines across his face under the single overhead boardroom spotlight; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 518
+
+Use - sheet reference CHAR-GreyHairedOfficial
+Create a full-colour 3:4 vertical comic page (Page 518) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DARK SHADOWED BOARDROOM AT NIGHT — sharp single overhead conference spotlight with cool faint blue reflections from the wall display across all panels. Panel Locations (Locked): Panel 1: Shadowed Executive Conference Room; Panel 2: Shadowed Executive Conference Room; Panel 3: Shadowed Executive Conference Room (zero location bleed). Active Character State Overrides: CHAR-GreyHairedOfficial (the grey-haired official) uses Base sheet in a tailored dark charcoal suit and tie. Panel 1: Close-up on the hand of the grey-haired official from CHAR-GreyHairedOfficial lifting a matte-black heavy tactical desk phone with a glowing amber secure-line LED from its cradle on the dark mahogany table; no dialogue. Panel 2: Medium shot of the grey-haired official from CHAR-GreyHairedOfficial holding the matte-black desk phone to his ear while looking coolly toward the glowing wall screen in the shadowed mahogany-and-slate boardroom; speech bubble reads "Suspend the covert asset project for now." Panel 3: Tight close-up on the icy, composed profile of the grey-haired official from CHAR-GreyHairedOfficial carved in sharp overhead spotlight and deep shadow; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "518" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 519 — Reassessing the Threat
+
+**Scene:** Shadowed Executive Conference Room — Calculating the Unknown  
+**Characters used:** CHAR-GreyHairedOfficial (the grey-haired official)  
+**Active location(s):** CHAR-GreyHairedOfficial -> Shadowed Executive Conference Room (nighttime)  
+**Active character states:** CHAR-GreyHairedOfficial -> Base sheet (tailored dark charcoal suit, grimly calculating)  
+**Panels on this page:** 3  
+**Story part:** Part 519  
+**Exact source excerpt:**
+
+> "We need to reassess this guy's threat level."
+
+**Page description:** Lowering the phone, the grey-haired official insists that this mysterious flyer's threat classification must be completely re-evaluated before making another move.
+
+**Panel 1:** Medium close-up of the grey-haired official from CHAR-GreyHairedOfficial speaking firmly into the Encrypted Desk Phone inside the Shadowed Executive Conference Room, brow furrowed slightly in deep calculation; speech bubble reads "We need to reassess this guy's threat level."  
+**Panel 2:** Close-up on the curved dark-glass boardroom screen showing strictly inside its frame a frozen, zoomed-in infrared still of the flying silhouette piercing the stratosphere with a flashing amber "THREAT LEVEL: UNCLASSIFIED" readout; no dialogue.  
+**Panel 3:** Medium-wide shot from across the long dark mahogany table as the grey-haired official from CHAR-GreyHairedOfficial sets the Encrypted Desk Phone back into its cradle with quiet finality, isolated beneath the lone cone of light; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 519
+
+Use - sheet reference CHAR-GreyHairedOfficial
+Create a full-colour 3:4 vertical comic page (Page 519) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DARK SHADOWED BOARDROOM AT NIGHT — sharp single overhead conference spotlight and cool blue-amber monitor glow across all panels. Panel Locations (Locked): Panel 1: Shadowed Executive Conference Room; Panel 2: Shadowed Executive Conference Room (infrared still strictly inside the wall screen frame); Panel 3: Shadowed Executive Conference Room (zero location bleed). Active Character State Overrides: CHAR-GreyHairedOfficial (the grey-haired official) uses Base sheet in a tailored dark charcoal suit and tie. Panel 1: Medium close-up of the grey-haired official from CHAR-GreyHairedOfficial speaking firmly into the matte-black desk phone inside the shadowed boardroom, eyes narrowed in cold calculation; speech bubble reads "We need to reassess this guy's threat level." Panel 2: Close-up framed on the curved dark-glass boardroom screen displaying strictly inside its frame a frozen, zoomed-in infrared image of the ascending flying silhouette with a clean amber "THREAT LEVEL: UNCLASSIFIED" HUD readout; no dialogue. Panel 3: Medium-wide shot across the dark mahogany conference table as the grey-haired official from CHAR-GreyHairedOfficial sets the matte-black handset back down with quiet finality beneath the lone overhead spotlight; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and screen readout above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "519" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 520 — Listening Above the Clouds
+
+**Scene:** High Stratosphere Above the Cloud Sea — Super Hearing  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> High night sky above moonlit clouds  
+**Active character states:** CHAR-YoungMan -> Fitted matte-black tactical combat uniform, calm floating posture, eyes closed listening  
+**Panels on this page:** 3  
+**Story part:** Part 520  
+**Exact source excerpt:**
+
+> In the night sky, Xiao Han was suspended above the clouds, his super hearing capturing every conversation related to him on Earth.
+
+**Page description:** Far above the glowing city grids and moonlit cloud deck, the young man hovers effortlessly in the crisp night sky, his enhanced hearing picking up every whispered conversation about him down on Earth.
+
+**Panel 1:** Sweeping wide high-altitude shot of the young man from CHAR-YoungMan hovering effortlessly upright in his fitted matte-black tactical combat uniform above an endless silver-lit sea of clouds, the curved horizon of Earth glowing faintly with city constellations beneath a deep starry sky; narrator box reads "High in the night sky, he hung suspended above the clouds..."  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan floating with his eyes peacefully closed and head tilted slightly downward as delicate translucent golden-cyan concentric acoustic ripples rise softly from the cloud layer below toward his ear; narrator box reads "...his super hearing capturing every conversation about him on Earth."  
+**Panel 3:** Close-up on the serene face of the young man from CHAR-YoungMan as his eyes open slowly with cool, amused clarity, starlight gleaming softly across his dark irises; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 520
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 520) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: HIGH-ALTITUDE STARLIT NIGHT — deep indigo-black starry sky above a bright silver-moonlit cloud sea with crisp silver rim lighting along the silhouette of the young man from CHAR-YoungMan across all panels. Panel Locations (Locked): Panel 1: High Night Sky Above Clouds; Panel 2: High Night Sky Above Clouds; Panel 3: High Night Sky Above Clouds (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a sleek fitted matte-black tactical combat uniform over his Base sheet identity. Panel 1: Sweeping wide high-altitude shot of the young man from CHAR-YoungMan hovering effortlessly upright in his matte-black tactical uniform above an endless moonlit sea of silver clouds, distant golden city lights twinkling faintly along Earth's curved horizon under a starry sky; narrator box reads "High in the night sky, he hung suspended above the clouds..." Panel 2: Medium close-up of the young man from CHAR-YoungMan floating with eyes peacefully closed and head tilted slightly downward as delicate translucent golden-cyan concentric sound-wave ripples rise softly from the clouds below toward him; narrator box reads "...his super hearing capturing every conversation about him on Earth." Panel 3: Close-up on the serene face of the young man from CHAR-YoungMan as his eyes open slowly with cool amused clarity, crisp starlight gleaming in his irises; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "520" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

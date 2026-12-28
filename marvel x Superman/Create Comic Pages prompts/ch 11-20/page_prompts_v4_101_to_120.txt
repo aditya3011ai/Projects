@@ -1,0 +1,536 @@
+# PAGE PLAN
+
+- **Selected page count:** 120 (Worker 1, Batch 6/6: Pages 101–120 — freshly generated under Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `ch 11-20` (Pages 101–120 covered verbatim from the page manifest).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Golden Throne Hall]` — Vast, cavernous gilded palace hall with towering fluted golden columns, polished mirror-like amber-gold stone floors, stepped golden dais leading up to a sculpted high throne at the far end, and warm celestial sunlight streaming through tall arched windows.
+  - `[Golden Palace Guards]` — Unnamed royal realm soldiers wearing full-body gleaming burnished-gold fluted plate armor, tall crested golden helms with open faceplates, crimson waist sashes, and carrying long golden polearm spears.
+  - `[Enchanted War Hammer]` — Heavy rectangular matte-silver forged-metal war hammer with beveled edges, subtle geometric runic engravings along its faces, a short leather-wrapped handle, and a braided leather wrist loop.
+  - `[Golden Royal Spear]` — Tall, ornate forged-gold ceremonial war spear with a twin-pronged blazing energy tip, intricately fluted metallic shaft, and glowing golden runes near the spearhead.
+
+---
+
+# PAGE 101 — Dividing the Battlefield
+
+**Scene:** Golden Throne Hall — Expanding the Bio-Force Field  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior -> Center floor of the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (gently raising his right hand as a translucent energy barrier ripples outward); CHAR-TallBeardedWarrior -> Base sheet (nodding eagerly with lightning-charged hammer)  
+**Panels on this page:** 3  
+**Story part:** Part 101  
+**Exact source excerpt:**
+
+> He gently raised his right hand, and the bio-force field instantly expanded, forming an invisible barrier.
+> "Thor, I'll leave your brother to you.
+
+**Page description:** Gently raising his right hand to expand a shimmering invisible barrier that deflects the first wave of spear tips, the man in dark armor tells the tall bearded warrior to handle his brother.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor lifting his black-gauntleted right hand smoothly as a crisp, shimmering translucent air dome snaps outward around him; resonant SFX reads "SHWMMM!"  
+**Panel 2:** Dynamic wide action shot inside the `[Golden Throne Hall]` as the leading `[Golden Palace Guards]` thrust their golden spears straight into the expanding invisible barrier, sparks flaring harmlessly across the curved shimmer of warped air; metallic SFX reads "CLANG—TING!"  
+**Panel 3:** Medium two-shot of the man in dark armor from CHAR-ManInDarkArmor glancing calmly over his shoulder toward the lightning-wreathed tall bearded warrior from CHAR-TallBeardedWarrior; speech bubble reads "I'll leave your brother to you."
+
+# FINAL IMAGE PROMPT — PAGE 101
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 101) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — luminous celestial sunbeams refracting sharply through translucent bio-force field ripples across all panels. Panel Locations (Locked): Panel 1: Center Floor of Golden Throne Hall; Panel 2: Center Floor of Golden Throne Hall; Panel 3: Center Floor of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor lifting his black-gauntleted right hand smoothly as a shimmering translucent air barrier snaps outward around him; SFX reads "SHWMMM!" Panel 2: Dynamic wide action shot inside the golden throne hall as leading golden-armored palace guards thrust long golden spears into the expanding invisible barrier, sparks flaring harmlessly across the curved shimmer; SFX reads "CLANG—TING!" Panel 3: Medium two-shot of the man in dark armor from CHAR-ManInDarkArmor glancing calmly over his shoulder toward the lightning-wreathed tall bearded warrior from CHAR-TallBeardedWarrior; speech bubble reads "I'll leave your brother to you." Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "101" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 102 — Handling the Guards
+
+**Scene:** Golden Throne Hall — Casual Confidence  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior -> Center floor of the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (poised to launch into the guard ranks); CHAR-TallBeardedWarrior -> Base sheet (stepping clear toward the throne dais)  
+**Panels on this page:** 3  
+**Story part:** Part 102  
+**Exact source excerpt:**
+
+> I'll take care of these miscellaneous soldiers."
+
+**Page description:** Lowering his stance slightly as the golden palace guards regroup around his barrier, the man in dark armor casually claims the rest of the soldiers for himself.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor turning back toward the encircling `[Golden Palace Guards]` with cool, effortless confidence; speech bubble reads "I'll take care of these miscellaneous soldiers."  
+**Panel 2:** Medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior giving a single fierce nod, spinning the `[Enchanted War Hammer]` by its leather wrist strap as he clears a path toward the throne dais; no dialogue.  
+**Panel 3:** Low-angle close-up on the black armored boots of the man in dark armor from CHAR-ManInDarkArmor shifting slightly on the polished amber-gold stone floor, hairline shock ripples radiating beneath his soles as he prepares to burst forward; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 102
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 102) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — bright sunlit gold reflections across polished floors and gleaming armor in all panels. Panel Locations (Locked): Panel 1: Center Floor of Golden Throne Hall; Panel 2: Center Floor of Golden Throne Hall; Panel 3: Center Floor of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor turning back toward the encircling golden-armored palace guards with effortless confidence; speech bubble reads "I'll take care of these miscellaneous soldiers." Panel 2: Medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior giving a fierce nod, spinning his matte-silver war hammer as he turns toward the throne dais; no dialogue. Panel 3: Low-angle close-up on the black armored boots of the man in dark armor from CHAR-ManInDarkArmor shifting on the polished golden floor, tiny shock ripples radiating beneath his soles; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "102" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 103 — Vanishing Into the Phalanx
+
+**Scene:** Golden Throne Hall — Supersonic Dash  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Bursting straight into the formation of Golden Palace Guards in the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (blinding supersonic dash trailing crisp air-compression rings)  
+**Panels on this page:** 3  
+**Story part:** Part 103  
+**Exact source excerpt:**
+
+> As soon as he finished speaking, Xiao Han's figure suddenly disappeared, and the next second, he had rushed into the array of the Asgardian guards.
+
+**Page description:** Vanishing from his spot in a blink, the man in dark armor tears straight into the dense golden formation of palace guards before a single spear can react.
+
+**Panel 1:** Dynamic medium shot showing only a crisp translucent sonic ripple and vanishing dark afterimage on the polished floor of the `[Golden Throne Hall]` where the man in dark armor from CHAR-ManInDarkArmor stood a heartbeat ago; sharp SFX reads "FSHHH—ZIP!"  
+**Panel 2:** High-speed kinetic wide shot of a black-and-gold blur rocketing straight into the middle of the tightly packed phalanx of `[Golden Palace Guards]`, blowing back their crimson waist sashes with a rushing slipstream; narrator box reads "In the next heartbeat, he tore straight into their formation!"  
+**Panel 3:** Intense close-up inside the startled formation as the man in dark armor from CHAR-ManInDarkArmor materializes inches from a wide-eyed golden-helmed guard, black fist poised mid-strike; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 103
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 103) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — bright sunbeams streaking across kinetic white air-compression trails and gleaming gold armor across all panels. Panel Locations (Locked): Panel 1: Center Floor of Golden Throne Hall; Panel 2: Guard Formation Inside Golden Throne Hall; Panel 3: Guard Formation Inside Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Dynamic medium shot showing only a crisp translucent sonic ripple and vanishing dark afterimage on the polished golden floor where the man in dark armor from CHAR-ManInDarkArmor stood; SFX reads "FSHHH—ZIP!" Panel 2: High-speed kinetic wide shot of the man in dark armor from CHAR-ManInDarkArmor streaking as a dark blur straight into the tightly packed formation of golden-armored palace guards, blowing back their crimson sashes; narrator box reads "In the next heartbeat, he tore straight into their formation!" Panel 3: Intense close-up inside the formation as the man in dark armor from CHAR-ManInDarkArmor materializes inches from a startled golden-helmed palace guard, black fist poised mid-strike; no dialogue. Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "103" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 104 — Rapid Shockwave Impacts
+
+**Scene:** Golden Throne Hall — Three-Beat Blitz  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Weaving through the Golden Palace Guards in the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (fluid, blurring martial arts strikes creating crisp air shockwaves)  
+**Panels on this page:** 3  
+**Story part:** Part 104  
+**Exact source excerpt:**
+
+> boom! boom! boom!
+
+**Page description:** Three rapid, thunderous kinetic impacts erupt across the gilded hall as the man in dark armor ricochets cleanly from one cluster of golden guards to the next.
+
+**Panel 1:** Dynamic action shot of the man in dark armor from CHAR-ManInDarkArmor driving a controlled open-palm strike into the golden breastplate of a palace guard, unleashing a crisp white circular air-shockwave that sends three guards tumbling backward; bold SFX reads "BOOM!"  
+**Panel 2:** High-speed diagonal action shot as the man in dark armor from CHAR-ManInDarkArmor pivots instantly into a sweeping shoulder-check against a second group of `[Golden Palace Guards]`, sending golden helmets and spears flying harmlessly upward; bold SFX reads "BOOM!"  
+**Panel 3:** Explosive wide-angle shot of a third radial shockwave bursting across the sunlit `[Golden Throne Hall]` as another cluster of gleaming golden guards is launched cleanly off their feet; bold SFX reads "BOOM!"
+
+# FINAL IMAGE PROMPT — PAGE 104
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 104) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — bright warm celestial sunlight catching crisp white kinetic shockwave rings and flying golden armor reflections across all panels. Panel Locations (Locked): Panel 1: Center Floor of Golden Throne Hall; Panel 2: Center Floor of Golden Throne Hall; Panel 3: Wide Floor of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Clean PG-13 comic action. Panel 1: Dynamic action shot of the man in dark armor from CHAR-ManInDarkArmor driving a controlled open-palm strike into the breastplate of a golden-armored palace guard, unleashing a crisp circular shockwave that sends three guards tumbling back; bold SFX reads "BOOM!" Panel 2: High-speed diagonal action shot as the man in dark armor from CHAR-ManInDarkArmor pivots into a sweeping strike against a second group of golden-armored palace guards, launching them off balance; bold SFX reads "BOOM!" Panel 3: Wide action shot of a third radial shockwave bursting across the sunlit golden throne hall as another cluster of golden-armored palace guards is launched cleanly off their feet; bold SFX reads "BOOM!" Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "104" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 105 — Too Fast to React
+
+**Scene:** Golden Throne Hall — Unmatched Speed  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Sweeping across the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (moving like dark lightning through slow-motion guards)  
+**Panels on this page:** 3  
+**Story part:** Part 105  
+**Exact source excerpt:**
+
+> He was so fast that the Asgardian guards didn't even have time to react before they were blown away by the force.
+
+**Page description:** Moving faster than the trained palace soldiers can even register, the man in dark armor leaves stunned guards spinning through the air in his wake.
+
+**Panel 1:** Dynamic split-motion panel showing two `[Golden Palace Guards]` still frozen mid-swing with wide, bewildered eyes while a razor-sharp dark motion streak of the man in dark armor from CHAR-ManInDarkArmor zips cleanly past them; narrator box reads "He moved far too fast for them to react."  
+**Panel 2:** Sweeping wide action panel of half a dozen `[Golden Palace Guards]` lifted clean off the polished golden floor by the trailing shockwave of his passing, tumbling harmlessly across the sunlit hall; rushing wind SFX reads "WHOOOOSH!"  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor halting effortlessly for a fraction of a second between fluted golden columns, completely unruffled as golden spears clatter down behind him; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 105
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 105) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — bright sunbeams streaking through flying dust motes and gleaming golden armor across all panels. Panel Locations (Locked): Panel 1: Center Floor of Golden Throne Hall; Panel 2: Center Floor of Golden Throne Hall; Panel 3: Between Golden Columns in Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Clean PG-13 comic action. Panel 1: Dynamic action shot showing two golden-armored palace guards frozen mid-swing with bewildered eyes while a razor-sharp dark motion streak of the man in dark armor from CHAR-ManInDarkArmor zips past them; narrator box reads "He moved far too fast for them to react." Panel 2: Sweeping wide action panel of half a dozen golden-armored palace guards lifted clean off the polished golden floor by the trailing shockwave of his passing, tumbling across the sunlit hall; SFX reads "WHOOOOSH!" Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor halting effortlessly between fluted golden columns as dropped golden spears clatter down behind him; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "105" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 106 — Controlled Non-Lethal Force
+
+**Scene:** Golden Throne Hall — Precision Takedowns  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Center floor of the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (composed, sheathing his fists in a soft translucent bio-force cushion)  
+**Panels on this page:** 3  
+**Story part:** Part 106  
+**Exact source excerpt:**
+
+> Xiao Han did not kill them, but just used the biological force field to control the force and knock them unconscious.
+
+**Page description:** Holding back lethal strength, the man in dark armor channels his translucent bio-force field around his hands to deliver cushioned, non-lethal impacts that knock the guards cleanly unconscious.
+
+**Panel 1:** Tight close-up on the black-gauntleted palm of the man in dark armor from CHAR-ManInDarkArmor coated in a faint, controlled translucent blue-white bio-force shimmer as it taps lightly against a charging guard's golden chest plate; crisp concussive SFX reads "THUMP!"  
+**Panel 2:** Medium action shot showing the struck `[Golden Palace Guard]`'s eyes rolling shut instantly as he slumps cleanly unconscious onto the polished golden floor without a scratch on his armor; narrator box reads "He held back, using his force field to knock them out cleanly."  
+**Panel 3:** Medium close-up on the calm, disciplined face of the man in dark armor from CHAR-ManInDarkArmor stepping smoothly past two unconscious guards without breaking a sweat; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 106
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 106) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — warm celestial sunlight balanced by subtle pale-cyan bio-force field shimmer around the gauntlets across all panels. Panel Locations (Locked): Panel 1: Center Floor of Golden Throne Hall; Panel 2: Center Floor of Golden Throne Hall; Panel 3: Center Floor of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Clean PG-13 comic action with zero blood or gore. Panel 1: Tight close-up on the black-gauntleted palm of the man in dark armor from CHAR-ManInDarkArmor coated in a faint translucent pale-cyan force shimmer tapping against a charging golden-armored palace guard's chest plate; SFX reads "THUMP!" Panel 2: Medium action shot showing the struck golden-armored palace guard slumping cleanly unconscious onto the polished golden floor without injury; narrator box reads "He held back, using his force field to knock them out cleanly." Panel 3: Medium close-up on the calm, disciplined face of the man in dark armor from CHAR-ManInDarkArmor stepping smoothly past two unconscious guards; no dialogue. Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "106" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 107 — Surgical Martial Precision
+
+**Scene:** Golden Throne Hall — Fluid Strikes  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Center floor of the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (executing crisp, textbook punches and sweeping kicks)  
+**Panels on this page:** 3  
+**Story part:** Part 107  
+**Exact source excerpt:**
+
+> Every punch and kick he made was extremely precise.
+
+**Page description:** Flowing smoothly between lunging polearms, the man in dark armor lands razor-precise punches and sweeping kicks with effortless martial elegance.
+
+**Panel 1:** Dynamic medium action shot of the man in dark armor from CHAR-ManInDarkArmor ducking smoothly beneath a horizontal golden spear sweep and planting a crisp, controlled jab straight into a guard's midsection; clean SFX reads "POW!"  
+**Panel 2:** High-angle kinetic shot of the man in dark armor from CHAR-ManInDarkArmor pivoting effortlessly into a high crescent kick that sweeps two flanking `[Golden Palace Guards]` cleanly off balance; swift SFX reads "WHACK!"  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor landing in a balanced, poised stance amid the gilded hall as his latest opponents slide harmlessly across the mirror-like floor; narrator box reads "Every punch and kick landed with surgical precision."
+
+# FINAL IMAGE PROMPT — PAGE 107
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 107) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — bright sunlit golden columns and reflective amber-gold floors highlighting sharp martial-arts motion across all panels. Panel Locations (Locked): Panel 1: Center Floor of Golden Throne Hall; Panel 2: Center Floor of Golden Throne Hall; Panel 3: Center Floor of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Clean PG-13 comic action. Panel 1: Dynamic medium action shot of the man in dark armor from CHAR-ManInDarkArmor ducking smoothly beneath a horizontal golden spear sweep and planting a crisp jab into a golden-armored guard's midsection; SFX reads "POW!" Panel 2: High-angle kinetic shot of the man in dark armor from CHAR-ManInDarkArmor pivoting into a high crescent kick that sweeps two flanking golden-armored palace guards cleanly off balance; SFX reads "WHACK!" Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor landing in a poised stance as his opponents slide harmlessly across the polished golden floor; narrator box reads "Every punch and kick landed with surgical precision." Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "107" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 108 — Weapons Like Toys
+
+**Scene:** Golden Throne Hall — Shattered Spears  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Center floor of the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (casually snapping and deflecting golden spears bare-handed)  
+**Panels on this page:** 3  
+**Story part:** Part 108  
+**Exact source excerpt:**
+
+> The weapons of the Asgardian guards were like toys in front of him, being easily broken or bounced away.
+
+**Page description:** Forged royal polearms prove no better than brittle toys against his dark exoskeleton armor, snapping effortlessly in his grip or ricocheting harmlessly off his forearm.
+
+**Panel 1:** Tight action close-up of the man in dark armor from CHAR-ManInDarkArmor catching a lunging golden polearm mid-thrust with one black-gauntleted hand and snapping the gilded shaft cleanly in two with a shower of sparks; sharp SFX reads "KRAAK!"  
+**Panel 2:** Dynamic medium shot as another `[Golden Palace Guard]` swings his spear down onto the forearm of the man in dark armor from CHAR-ManInDarkArmor, only for the golden weapon to bounce violently backward out of the guard's stunned hands; metallic SFX reads "CLANG—BOING!"  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor casually tossing the broken golden spear halves aside as the last few guards hesitate in disbelief; narrator box reads "Their forged weapons shattered like fragile toys before him."
+
+# FINAL IMAGE PROMPT — PAGE 108
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 108) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — bright sunbeams flashing off snapping golden polearms and matte-black exoskeleton plating across all panels. Panel Locations (Locked): Panel 1: Center Floor of Golden Throne Hall; Panel 2: Center Floor of Golden Throne Hall; Panel 3: Center Floor of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Clean PG-13 comic action. Panel 1: Tight action close-up of the man in dark armor from CHAR-ManInDarkArmor catching a lunging golden polearm with one black-gauntleted hand and snapping the gilded shaft cleanly in two; SFX reads "KRAAK!" Panel 2: Dynamic medium shot as another golden-armored palace guard swings his spear onto the forearm of the man in dark armor from CHAR-ManInDarkArmor, the golden weapon bouncing violently out of the guard's hands; SFX reads "CLANG—BOING!" Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor casually tossing the broken spear halves aside; narrator box reads "Their forged weapons shattered like fragile toys before him." Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "108" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 109 — Charging the Throne
+
+**Scene:** Golden Throne Hall — Brother Against Brother  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-DarkHairedManInGreen (the dark-haired man in green)  
+**Active location(s):** CHAR-TallBeardedWarrior -> Charging up the central aisle toward the stepped golden throne dais; CHAR-DarkHairedManInGreen -> Standing atop the stepped golden throne dais  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (roaring in righteous fury, crimson cloak streaming, lightning-charged hammer raised); CHAR-DarkHairedManInGreen -> Base sheet (bracing calmly with the Golden Royal Spear)  
+**Panels on this page:** 3  
+**Story part:** Part 109  
+**Exact source excerpt:**
+
+> Thor roared, waving Mjolnir and rushing towards Loki on the throne: "Brother, you must pay for your lies!"
+
+**Page description:** Leaving the guards behind, the tall bearded warrior roars in righteous fury, whirling his lightning-charged war hammer as he charges straight up the grand aisle toward his brother on the throne dais.
+
+**Panel 1:** Dynamic low-angle action shot of the tall bearded warrior from CHAR-TallBeardedWarrior sprinting powerfully down the sunlit center aisle of the `[Golden Throne Hall]`, crimson cloak flying straight back and blue-white lightning trailing off the `[Enchanted War Hammer]`; thunderous SFX reads "KRA-KOOOM!"  
+**Panel 2:** Intense close-up on the furious face of the tall bearded warrior from CHAR-TallBeardedWarrior glaring directly up the steps toward the throne; jagged speech bubble reads "Brother, you must pay for your lies!"  
+**Panel 3:** Dramatic wide perspective shot showing the tall bearded warrior from CHAR-TallBeardedWarrior leaping up the first golden stairs toward the dark-haired man in green from CHAR-DarkHairedManInGreen waiting coolly before the throne with the `[Golden Royal Spear]`; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 109
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-DarkHairedManInGreen
+Create a full-colour 3:4 vertical comic page (Page 109) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT & BLUE LIGHTNING — warm celestial sunbeams colliding with vivid cyan-white lightning trails across all panels. Panel Locations (Locked): Panel 1: Central Aisle of Golden Throne Hall; Panel 2: Central Aisle of Golden Throne Hall; Panel 3: Stepped Golden Throne Dais Inside Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) uses Base sheet appearance holding his lightning-charged matte-silver war hammer; CHAR-DarkHairedManInGreen (the dark-haired man in green) uses Base sheet appearance holding the ornate golden royal spear. Panel 1: Dynamic low-angle action shot of the tall bearded warrior from CHAR-TallBeardedWarrior sprinting powerfully down the sunlit center aisle of the golden throne hall, crimson cloak flying back and blue-white lightning trailing off his matte-silver war hammer; SFX reads "KRA-KOOOM!" Panel 2: Intense close-up on the furious face of the tall bearded warrior from CHAR-TallBeardedWarrior glaring up toward the throne; jagged speech bubble reads "Brother, you must pay for your lies!" Panel 3: Dramatic wide shot showing the tall bearded warrior from CHAR-TallBeardedWarrior leaping up the golden stairs toward the dark-haired man in green from CHAR-DarkHairedManInGreen waiting coolly before the throne with the golden royal spear; no dialogue. Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "109" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 110 — Wave of Golden Energy
+
+**Scene:** Golden Throne Hall — Counterstrike With the Royal Spear  
+**Characters used:** CHAR-DarkHairedManInGreen (the dark-haired man in green)  
+**Active location(s):** CHAR-DarkHairedManInGreen -> Top of the stepped golden throne dais inside the Golden Throne Hall  
+**Active character states:** CHAR-DarkHairedManInGreen -> Base sheet (sneering darkly, sweeping the Golden Royal Spear in a blazing arc)  
+**Panels on this page:** 3  
+**Story part:** Part 110  
+**Exact source excerpt:**
+
+> Loki sneered, swung the Gungnir in his hand, and a golden energy wave swept out.
+
+**Page description:** With a cold sneer, the dark-haired man in green whips the golden royal spear in a wide horizontal arc, unleashing a blinding crescent wave of golden energy down the throne steps.
+
+**Panel 1:** Sharp close-up on the dark-haired man in green from CHAR-DarkHairedManInGreen curling his lip into a cold, arrogant sneer as golden light flares across his face; no dialogue.  
+**Panel 2:** Dynamic action shot atop the stepped dais of the `[Golden Throne Hall]` as the dark-haired man in green from CHAR-DarkHairedManInGreen sweeps the `[Golden Royal Spear]` forcefully across his body, its twin-pronged tip igniting like a miniature sun; blazing SFX reads "SHWOOOOOM!!"  
+**Panel 3:** Wide dramatic shot of a colossal, razor-bright crescent wave of golden-amber energy roaring downward across the gilded steps straight toward the charging warrior; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 110
+
+Use - sheet reference CHAR-DarkHairedManInGreen
+Create a full-colour 3:4 vertical comic page (Page 110) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT & BLAZING GOLDEN ENERGY — warm sunlit palace hall intensified by a blinding golden-amber energy arc sweeping across all panels. Panel Locations (Locked): Panel 1: Stepped Golden Throne Dais Inside Golden Throne Hall; Panel 2: Stepped Golden Throne Dais Inside Golden Throne Hall; Panel 3: Stepped Golden Throne Dais Inside Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-DarkHairedManInGreen (the dark-haired man in green) uses Base sheet appearance swinging the ornate golden royal spear. Panel 1: Sharp close-up on the dark-haired man in green from CHAR-DarkHairedManInGreen curling his lip into a cold sneer as golden light flares across his face; no dialogue. Panel 2: Dynamic action shot atop the stepped dais of the golden throne hall as the dark-haired man in green from CHAR-DarkHairedManInGreen sweeps the golden royal spear forcefully across his body, its twin-pronged tip igniting brightly; SFX reads "SHWOOOOOM!!" Panel 3: Wide dramatic shot of a colossal, razor-bright crescent wave of golden-amber energy roaring downward across the gilded steps; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "110" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 111 — Taunt of the Usurper
+
+**Scene:** Golden Throne Hall — Mocking His Brother's Power  
+**Characters used:** CHAR-DarkHairedManInGreen (the dark-haired man in green), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-DarkHairedManInGreen -> Top of the stepped golden throne dais; CHAR-TallBeardedWarrior -> Mid-stairs of the Golden Throne Hall  
+**Active character states:** CHAR-DarkHairedManInGreen -> Base sheet (holding the glowing Golden Royal Spear aloft, mocking); CHAR-TallBeardedWarrior -> Base sheet (planting his boots against the incoming golden wave)  
+**Panels on this page:** 3  
+**Story part:** Part 111  
+**Exact source excerpt:**
+
+> "Do you think you can defeat me by regaining your divine power?"
+
+**Page description:** Standing tall amid the golden afterglow of his spear blast, the dark-haired man in green mocks his brother for thinking his restored divine power is enough to beat him.
+
+**Panel 1:** Low-angle medium shot of the dark-haired man in green from CHAR-DarkHairedManInGreen holding the blazing `[Golden Royal Spear]` angled forward atop the throne dais, green cloak billowing dramatically in the energy backdraft; speech bubble reads "Do you think you can defeat me..."  
+**Panel 2:** Tight close-up on the arrogant, glittering eyes of the dark-haired man in green from CHAR-DarkHairedManInGreen framed by golden light; speech bubble reads "...just by regaining your divine power?"  
+**Panel 3:** Dynamic medium shot on the golden steps as the tall bearded warrior from CHAR-TallBeardedWarrior plants his armored boots firmly and draws his lightning-charged `[Enchanted War Hammer]` back to meet the rushing golden energy wave head-on; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 111
+
+Use - sheet reference CHAR-DarkHairedManInGreen, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 111) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT & GOLDEN-BLUE ENERGY — dazzling golden energy glow contrasting sharply with fierce cyan-white lightning on the steps across all panels. Panel Locations (Locked): Panel 1: Stepped Golden Throne Dais Inside Golden Throne Hall; Panel 2: Stepped Golden Throne Dais Inside Golden Throne Hall; Panel 3: Mid-Stairs of Stepped Golden Dais Inside Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-DarkHairedManInGreen (the dark-haired man in green) uses Base sheet appearance holding the glowing golden royal spear; CHAR-TallBeardedWarrior (the tall bearded warrior) uses Base sheet appearance holding his lightning-charged matte-silver war hammer. Panel 1: Low-angle medium shot of the dark-haired man in green from CHAR-DarkHairedManInGreen holding the blazing golden royal spear atop the throne dais, green cloak billowing; speech bubble reads "Do you think you can defeat me..." Panel 2: Tight close-up on the arrogant, glittering eyes of the dark-haired man in green from CHAR-DarkHairedManInGreen framed by golden light; speech bubble reads "...just by regaining your divine power?" Panel 3: Dynamic medium shot on the golden steps as the tall bearded warrior from CHAR-TallBeardedWarrior plants his armored boots firmly and draws back his lightning-charged matte-silver war hammer to meet the incoming golden energy wave; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "111" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 112 — Thunder Blocks the Golden Wave
+
+**Scene:** Golden Throne Hall — Lightning Counter-Swing  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-TallBeardedWarrior -> Mid-stairs of the stepped golden dais inside the Golden Throne Hall  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (swinging his Enchanted War Hammer in a furious arc of blue-white thunder)  
+**Panels on this page:** 3  
+**Story part:** Part 112  
+**Exact source excerpt:**
+
+> Thor swung his hammer, and the power of thunder burst out, blocking the attack.
+
+**Page description:** Swinging his war hammer in a mighty upward arc, the tall bearded warrior unleashes a torrent of crackling blue-white thunder that slams squarely into the golden energy wave.
+
+**Panel 1:** Explosive medium action shot of the tall bearded warrior from CHAR-TallBeardedWarrior swinging the `[Enchanted War Hammer]` forward with both shoulders driving behind the blow, unleashing a blinding wall of jagged cyan-white lightning; thunderous SFX reads "KRA-KAAA!!"  
+**Panel 2:** High-impact close-up where the surging blue-white thunderbolt slams head-on against the blinding golden crescent energy wave on the gilded stairs, showering incandescent blue and gold sparks outward; booming SFX reads "BZZZZ-BOOM!!"  
+**Panel 3:** Medium low-angle shot of the tall bearded warrior from CHAR-TallBeardedWarrior holding his ground unshaken behind the crackling blue-white energy shield as the golden blast splits harmlessly around his crimson cloak; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 112
+
+Use - sheet reference CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 112) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN PALACE DAYLIGHT & ELECTRIC-GOLD CLASH — blazing cyan-white lightning colliding violently with radiant amber-gold energy across all panels. Panel Locations (Locked): Panel 1: Mid-Stairs of Stepped Golden Dais Inside Golden Throne Hall; Panel 2: Mid-Stairs of Stepped Golden Dais Inside Golden Throne Hall; Panel 3: Mid-Stairs of Stepped Golden Dais Inside Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) uses Base sheet appearance wielding his lightning-charged matte-silver war hammer. Panel 1: Explosive medium action shot of the tall bearded warrior from CHAR-TallBeardedWarrior swinging his matte-silver war hammer forward, unleashing a blinding wall of jagged cyan-white lightning; SFX reads "KRA-KAAA!!" Panel 2: High-impact close-up where surging blue-white lightning slams head-on against a blinding golden crescent energy wave on the gilded stairs, showering blue and gold sparks; SFX reads "BZZZZ-BOOM!!" Panel 3: Medium low-angle shot of the tall bearded warrior from CHAR-TallBeardedWarrior holding his ground unshaken as the golden blast splits harmlessly around his crimson cloak; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "112" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 113 — Shaking the Immortal Palace
+
+**Scene:** Golden Throne Hall — Tremor of Clashing Powers  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-DarkHairedManInGreen (the dark-haired man in green)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-DarkHairedManInGreen -> Stepped golden dais inside the Golden Throne Hall  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (pushing through the shockwave, roaring accusations); CHAR-DarkHairedManInGreen -> Base sheet (bracing slightly on the upper dais)  
+**Panels on this page:** 3  
+**Story part:** Part 113  
+**Exact source excerpt:**
+
+> The two energies collided, and the entire Immortal Palace Hall was shaking.
+> "You betrayed your father!
+
+**Page description:** The cataclysmic collision of thunder and royal spear energy shakes the entire Golden Throne Hall to its pillars as the tall bearded warrior roars out his brother's betrayal of their father.
+
+**Panel 1:** Epic wide architectural shot of the entire `[Golden Throne Hall]` shuddering violently from a massive expanding dome of golden-and-blue energy at the throne steps, dust sifting down from the towering fluted golden columns and arched windows; massive SFX reads "RUMBLLLLE—BOOOOM!!"  
+**Panel 2:** Medium shot of the dark-haired man in green from CHAR-DarkHairedManInGreen raising one forearm against the gust of golden-blue sparks atop the dais while his green cloak whips wildly; narrator box reads "The colliding powers shook the entire golden palace hall."  
+**Panel 3:** Fierce medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior striding straight through the dispersing energy mist with lightning blazing in his eyes; jagged speech bubble reads "You betrayed our father!"
+
+# FINAL IMAGE PROMPT — PAGE 113
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-DarkHairedManInGreen
+Create a full-colour 3:4 vertical comic page (Page 113) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN PALACE DAYLIGHT & COLLIDING ENERGY FLASH — blinding amber-gold and cyan-white shockwave radiance illuminating the shaking gilded hall across all panels. Panel Locations (Locked): Panel 1: Wide Interior of Golden Throne Hall; Panel 2: Stepped Golden Throne Dais Inside Golden Throne Hall; Panel 3: Stepped Golden Throne Dais Inside Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) and CHAR-DarkHairedManInGreen (the dark-haired man in green) use Base sheet appearances. Panel 1: Epic wide architectural shot of the entire golden throne hall shuddering violently from a massive expanding dome of golden-and-blue energy at the throne steps, dust sifting down from towering golden columns; SFX reads "RUMBLLLLE—BOOOOM!!" Panel 2: Medium shot of the dark-haired man in green from CHAR-DarkHairedManInGreen raising one forearm against the gust of golden-blue sparks atop the dais while gripping the golden royal spear; narrator box reads "The colliding powers shook the entire golden palace hall." Panel 3: Fierce medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior striding straight through the dispersing energy mist with lightning blazing in his eyes; jagged speech bubble reads "You betrayed our father!" Lettering rules: Include ONLY the exact quoted SFX, narrator box, and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "113" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 114 — Second Relentless Charge
+
+**Scene:** Golden Throne Hall — Lunging Toward the Dais  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-DarkHairedManInGreen (the dark-haired man in green)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-DarkHairedManInGreen -> Top of the stepped golden dais inside the Golden Throne Hall  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (charging furiously with hammer swinging overhead); CHAR-DarkHairedManInGreen -> Base sheet (smiling slyly as emerald mist coils around his boots)  
+**Panels on this page:** 3  
+**Story part:** Part 114  
+**Exact source excerpt:**
+
+> You betrayed Asgard!"
+> Thor roared and rushed forward again.
+
+**Page description:** Denouncing his brother's betrayal of the entire golden realm, the tall bearded warrior launches himself forward once more with a thunderous battle cry.
+
+**Panel 1:** Intense close-up of the tall bearded warrior from CHAR-TallBeardedWarrior bellowing in righteous wrath, blue lightning flashing across his bearded jawline; jagged speech bubble reads "You betrayed our realm!"  
+**Panel 2:** Dynamic wide action shot of the tall bearded warrior from CHAR-TallBeardedWarrior propelling himself forward across the top golden steps with the `[Enchanted War Hammer]` cocked high for a crushing downward blow, shattering the stone beneath his push-off boot; booming SFX reads "KRA-THOOM!"  
+**Panel 3:** Medium shot of the dark-haired man in green from CHAR-DarkHairedManInGreen standing completely unperturbed before the throne as eerie emerald light suddenly coils up around his ankles and cloak; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 114
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-DarkHairedManInGreen
+Create a full-colour 3:4 vertical comic page (Page 114) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN PALACE DAYLIGHT & ELECTRIC-EMERALD CONTRAST — sunlit golden hall lit by blue-white lightning around the charging warrior and rising emerald magic around the throne dais across all panels. Panel Locations (Locked): Panel 1: Stepped Golden Throne Dais Inside Golden Throne Hall; Panel 2: Stepped Golden Throne Dais Inside Golden Throne Hall; Panel 3: Stepped Golden Throne Dais Inside Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) uses Base sheet appearance wielding his lightning-charged matte-silver war hammer; CHAR-DarkHairedManInGreen (the dark-haired man in green) uses Base sheet appearance holding the golden royal spear with emerald mist coiling around his boots. Panel 1: Intense close-up of the tall bearded warrior from CHAR-TallBeardedWarrior bellowing in righteous wrath, blue lightning flashing across his face; jagged speech bubble reads "You betrayed our realm!" Panel 2: Dynamic wide action shot of the tall bearded warrior from CHAR-TallBeardedWarrior propelling himself forward across the top golden steps with his matte-silver war hammer cocked high for a downward blow; SFX reads "KRA-THOOM!" Panel 3: Medium shot of the dark-haired man in green from CHAR-DarkHairedManInGreen standing completely unperturbed before the throne as eerie emerald light coils up around his ankles and green cloak; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "114" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 115 — Hall of Dozens of Illusions
+
+**Scene:** Golden Throne Hall — Multiplying Copies  
+**Characters used:** CHAR-DarkHairedManInGreen (the dark-haired man in green), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-DarkHairedManInGreen, CHAR-TallBeardedWarrior -> Upper dais and surrounding floor of the Golden Throne Hall  
+**Active character states:** CHAR-DarkHairedManInGreen -> State Override: Splitting into dozens of identical emerald-shimmering illusionary copies encircling the warrior; CHAR-TallBeardedWarrior -> Base sheet (hammer swinging straight through an empty mirage)  
+**Panels on this page:** 3  
+**Story part:** Part 115  
+**Exact source excerpt:**
+
+> Loki's figure suddenly became illusory, instantly splitting into dozens of illusions, surrounding Thor: "Betrayal?
+
+**Page description:** Just as the war hammer strikes home, the dark-haired man in green dissolves into emerald mist and splits instantaneously into dozens of identical illusions encircling his brother.
+
+**Panel 1:** Dynamic impact shot as the `[Enchanted War Hammer]` of the tall bearded warrior from CHAR-TallBeardedWarrior swings straight through the torso of the dark-haired man in green from CHAR-DarkHairedManInGreen, bursting him cleanly into shimmering emerald smoke; mystical SFX reads "SHWFF—POOF!"  
+**Panel 2:** Sweeping high-angle wide shot of the upper `[Golden Throne Hall]` as dozens of identical, gleaming illusions of the dark-haired man in green from CHAR-DarkHairedManInGreen—each clutching a glowing `[Golden Royal Spear]`—materialize in a full circle surrounding the tall bearded warrior from CHAR-TallBeardedWarrior; narrator box reads "In an instant, his figure split into dozens of illusions surrounding him."  
+**Panel 3:** Close-up on three identical smirking faces of the dark-haired man in green from CHAR-DarkHairedManInGreen speaking simultaneously from different angles; overlapping speech bubble reads "Betrayal?"
+
+# FINAL IMAGE PROMPT — PAGE 115
+
+Use - sheet reference CHAR-DarkHairedManInGreen, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 115) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN PALACE DAYLIGHT & EMERALD MIRAGE GLOW — warm sunlit gold hall filled with dozens of shimmering green-edged magical duplicates across all panels. Panel Locations (Locked): Panel 1: Stepped Golden Throne Dais Inside Golden Throne Hall; Panel 2: Upper Dais & Floor of Golden Throne Hall; Panel 3: Upper Dais Inside Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-DarkHairedManInGreen (the dark-haired man in green) splits into dozens of identical emerald-shimmering illusionary copies holding the golden royal spear; CHAR-TallBeardedWarrior (the tall bearded warrior) uses Base sheet appearance. Panel 1: Dynamic action shot as the matte-silver war hammer of the tall bearded warrior from CHAR-TallBeardedWarrior swings straight through the dark-haired man in green from CHAR-DarkHairedManInGreen, bursting him into shimmering emerald smoke; SFX reads "SHWFF—POOF!" Panel 2: Sweeping high-angle wide shot of the upper golden throne hall as dozens of identical illusions of the dark-haired man in green from CHAR-DarkHairedManInGreen—each holding a golden royal spear—materialize in a full circle surrounding the tall bearded warrior from CHAR-TallBeardedWarrior; narrator box reads "In an instant, his figure split into dozens of illusions surrounding him." Panel 3: Close-up on three identical smirking faces of the dark-haired man in green from CHAR-DarkHairedManInGreen speaking from different angles; speech bubble reads "Betrayal?" Lettering rules: Include ONLY the exact quoted SFX, narrator box, and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "115" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 116 — Chorus of Justification
+
+**Scene:** Golden Throne Hall — Echoing Accusations  
+**Characters used:** CHAR-DarkHairedManInGreen (the dark-haired man in green), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-DarkHairedManInGreen, CHAR-TallBeardedWarrior -> Upper dais of the Golden Throne Hall  
+**Active character states:** CHAR-DarkHairedManInGreen -> State Override: Dozens of identical illusions pacing smoothly in a ring; CHAR-TallBeardedWarrior -> Base sheet (standing tense at the center of the circle)  
+**Panels on this page:** 3  
+**Story part:** Part 116  
+**Exact source excerpt:**
+
+> I'm only protecting the Nine Realms!
+> And you, on the other hand, will only bring war!"
+
+**Page description:** Pacing smoothly in a synchronized circle around the tall bearded warrior, the chorus of illusions insists he is only protecting the realms while his brother brings nothing but war.
+
+**Panel 1:** Medium wide shot of a semicircle of identical copies of the dark-haired man in green from CHAR-DarkHairedManInGreen gliding smoothly around the tall bearded warrior from CHAR-TallBeardedWarrior, each raising his `[Golden Royal Spear]` in unison; speech bubble reads "I'm only protecting the realms!"  
+**Panel 2:** Dramatic tight shot from behind the tall bearded warrior from CHAR-TallBeardedWarrior looking out at five identical glaring copies of the dark-haired man in green from CHAR-DarkHairedManInGreen pointing accusingly forward; speech bubble reads "And you, on the other hand, will only bring war!"  
+**Panel 3:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior clenching his teeth, glancing sharply left and right as voices echo seamlessly from every direction; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 116
+
+Use - sheet reference CHAR-DarkHairedManInGreen, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 116) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN PALACE DAYLIGHT & EMERALD MIRAGE GLOW — warm sunlit golden hall laced with subtle green mystical shimmers across all panels. Panel Locations (Locked): Panel 1: Upper Dais of Golden Throne Hall; Panel 2: Upper Dais of Golden Throne Hall; Panel 3: Upper Dais of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-DarkHairedManInGreen (the dark-haired man in green) appears as multiple identical illusionary duplicates holding the golden royal spear; CHAR-TallBeardedWarrior (the tall bearded warrior) uses Base sheet appearance. Panel 1: Medium wide shot of a semicircle of identical copies of the dark-haired man in green from CHAR-DarkHairedManInGreen gliding smoothly around the tall bearded warrior from CHAR-TallBeardedWarrior, each raising a golden royal spear in unison; speech bubble reads "I'm only protecting the realms!" Panel 2: Dramatic shot from behind the tall bearded warrior from CHAR-TallBeardedWarrior looking out at five identical glaring copies of the dark-haired man in green from CHAR-DarkHairedManInGreen pointing accusingly; speech bubble reads "And you, on the other hand, will only bring war!" Panel 3: Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior clenching his teeth, glancing sharply left and right as voices echo from every direction; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "116" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 117 — Trapped in a Ring of Mirages
+
+**Scene:** Golden Throne Hall — Vigilant Stance  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-DarkHairedManInGreen (the dark-haired man in green)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-DarkHairedManInGreen -> Upper dais of the Golden Throne Hall  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (spinning warily with hammer raised, unable to distinguish real from fake); CHAR-DarkHairedManInGreen -> State Override: Ring of identical shifting illusions  
+**Panels on this page:** 3  
+**Story part:** Part 117  
+**Exact source excerpt:**
+
+> Thor couldn't tell what was true or false for a moment and could only look around vigilantly.
+
+**Page description:** Unable to tell which smiling duplicate is real and which is mere smoke, the tall bearded warrior pivots vigilantly with his war hammer raised, guarding every side.
+
+**Panel 1:** High-angle circular composition looking down on the tall bearded warrior from CHAR-TallBeardedWarrior pivoting warily at the center of the golden dais while dozens of identical copies of the dark-haired man in green from CHAR-DarkHairedManInGreen circle tightly around him; narrator box reads "Unable to tell truth from illusion..."  
+**Panel 2:** Medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior holding the crackling `[Enchanted War Hammer]` across his chest in a guarded stance, scanning the indistinguishable green-cloaked figures intently; no dialogue.  
+**Panel 3:** Close-up on the narrowed, vigilant eyes of the tall bearded warrior from CHAR-TallBeardedWarrior as multiple reflections of identical smirking figures mirror across his polished silver armor; narrator box reads "...he could only guard every side vigilantly."
+
+# FINAL IMAGE PROMPT — PAGE 117
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-DarkHairedManInGreen
+Create a full-colour 3:4 vertical comic page (Page 117) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN PALACE DAYLIGHT & EMERALD MIRAGE GLOW — warm sunlit golden palace light mingling with subtle green illusion highlights across all panels. Panel Locations (Locked): Panel 1: Upper Dais of Golden Throne Hall; Panel 2: Upper Dais of Golden Throne Hall; Panel 3: Upper Dais of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) uses Base sheet appearance; CHAR-DarkHairedManInGreen (the dark-haired man in green) appears as dozens of identical illusionary duplicates holding golden royal spears. Panel 1: High-angle circular composition looking down on the tall bearded warrior from CHAR-TallBeardedWarrior pivoting warily at the center of the golden dais while dozens of identical copies of the dark-haired man in green from CHAR-DarkHairedManInGreen circle tightly around him; narrator box reads "Unable to tell truth from illusion..." Panel 2: Medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior holding his crackling matte-silver war hammer across his chest in a guarded stance, scanning the indistinguishable figures; no dialogue. Panel 3: Close-up on the narrowed, vigilant eyes of the tall bearded warrior from CHAR-TallBeardedWarrior as reflections of identical figures gleam across his silver armor; narrator box reads "...he could only guard every side vigilantly." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "117" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 118 — The Other Side of the Hall
+
+**Scene:** Golden Throne Hall — Effortless Victory Over the Guards  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Center floor of the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (standing completely untouched amid a field of unconscious golden guards)  
+**Panels on this page:** 3  
+**Story part:** Part 118  
+**Exact source excerpt:**
+
+> On the other side, Xiao Han had already dealt with all the Asgardian guards.
+
+**Page description:** Meanwhile, on the far side of the gilded hall, the man in dark armor stands completely unscathed amid dozens of cleanly knocked-out golden palace guards, his work already finished.
+
+**Panel 1:** Wide panoramic shot across the lower floor of the `[Golden Throne Hall]` showing dozens of `[Golden Palace Guards]` sprawled peacefully unconscious across the sunlit amber-gold tiles amid scattered golden spears, with the man in dark armor from CHAR-ManInDarkArmor standing effortlessly alone at the center; narrator box reads "On the other side of the hall, he had already dealt with every guard."  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor brushing a faint speck of dust off his black forearm plating, not a single scratch on his sleek armor; no dialogue.  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor lifting smoothly off the polished stone floor into the sunlit air as he turns his gaze toward the distant throne dais; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 118
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 118) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — calm warm celestial sunbeams illuminating the quiet, sunlit hall across all panels. Panel Locations (Locked): Panel 1: Lower Floor of Golden Throne Hall; Panel 2: Lower Floor of Golden Throne Hall; Panel 3: Lower Floor of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Clean PG-13 comic action with zero blood or gore. Panel 1: Wide panoramic shot across the lower floor of the golden throne hall showing dozens of golden-armored palace guards sprawled peacefully unconscious across the sunlit amber-gold tiles amid scattered spears, with the man in dark armor from CHAR-ManInDarkArmor standing effortlessly alone at the center; narrator box reads "On the other side of the hall, he had already dealt with every guard." Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor brushing a faint speck of dust off his black forearm plating, completely unscathed; no dialogue. Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor lifting smoothly off the polished stone floor into the sunlit air, turning toward the throne dais; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "118" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 119 — Piercing Golden Vision
+
+**Scene:** Golden Throne Hall — Seeing Through the Illusions  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-DarkHairedManInGreen (the dark-haired man in green), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-ManInDarkArmor -> Hovering high in midair inside the Golden Throne Hall; CHAR-DarkHairedManInGreen, CHAR-TallBeardedWarrior -> Upper dais far below  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (hovering arms-crossed in midair, eyes flashing intensely with golden X-ray/piercing vision); CHAR-DarkHairedManInGreen -> State Override: Ring of illusions with only ONE showing a solid glowing biological/heat signature; CHAR-TallBeardedWarrior -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 119  
+**Exact source excerpt:**
+
+> He was suspended in the air, looking at Loki's illusion, with golden light flashing in his eyes.
+
+**Page description:** Hovering calmly high beneath the gilded arches of the hall, the man in dark armor flashes bright golden light in his eyes, seeing straight through every hollow mirage to pinpoint the one real body.
+
+**Panel 1:** Majestic wide low-angle shot of the man in dark armor from CHAR-ManInDarkArmor hovering effortlessly suspended in midair high between the sunlit fluted golden columns of the `[Golden Throne Hall]`, arms folded calmly as he looks down toward the throne dais; narrator box reads "Suspended high in the air, he gazed down at the illusions."  
+**Panel 2:** Extreme close-up on the sharp eyes of the man in dark armor from CHAR-ManInDarkArmor flashing brilliantly with piercing golden light; subtle optic SFX reads "SHING—"  
+**Panel 3:** Stylized golden-tinted vision POV shot looking down at the circle of duplicates around the tall bearded warrior from CHAR-TallBeardedWarrior: every illusion appears hollow and translucent except ONE figure of the dark-haired man in green from CHAR-DarkHairedManInGreen standing three meters behind the warrior's left shoulder, glowing solidly with a unmistakable real heartbeat/heat signature; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 119
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-DarkHairedManInGreen, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 119) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT & GOLDEN OPTIC VISION — warm celestial sunbeams in Panels 1–2 transitioning cleanly into a golden-tinted piercing vision POV in Panel 3. Panel Locations (Locked): Panel 1: High Mid-Air Inside Golden Throne Hall; Panel 2: High Mid-Air Inside Golden Throne Hall; Panel 3: Golden-Tinted Vision POV Looking Down at Upper Dais Inside Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) hovers in midair with bright golden light flashing in his eyes; CHAR-TallBeardedWarrior (the tall bearded warrior) uses Base sheet appearance; CHAR-DarkHairedManInGreen (the dark-haired man in green) appears as hollow translucent mirages except for one solid glowing real figure behind CHAR-TallBeardedWarrior's left side. Panel 1: Majestic low-angle shot of the man in dark armor from CHAR-ManInDarkArmor hovering effortlessly suspended in midair high between sunlit golden columns, arms folded calmly; narrator box reads "Suspended high in the air, he gazed down at the illusions." Panel 2: Extreme close-up on the sharp eyes of the man in dark armor from CHAR-ManInDarkArmor flashing brilliantly with piercing golden light; SFX reads "SHING—" Panel 3: Stylized golden-tinted vision POV looking down at the circle of duplicates around the tall bearded warrior from CHAR-TallBeardedWarrior, showing every mirage hollow and faint except for one solid, unmistakably glowing real figure of the dark-haired man in green from CHAR-DarkHairedManInGreen standing behind the warrior's left shoulder; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "119" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 120 — Pinpointing the True Target
+
+**Scene:** Golden Throne Hall — Calm Callout From Above  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-DarkHairedManInGreen (the dark-haired man in green)  
+**Active location(s):** CHAR-ManInDarkArmor -> Hovering high in midair; CHAR-TallBeardedWarrior, CHAR-DarkHairedManInGreen -> Upper dais of the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (calmly calling out the exact coordinates); CHAR-TallBeardedWarrior -> Base sheet (snapping his eyes sharply to his back-left); CHAR-DarkHairedManInGreen -> Base sheet (real body flinching in sudden shock three meters behind the warrior's left)  
+**Panels on this page:** 3  
+**Story part:** Part 120  
+**Exact source excerpt:**
+
+> "Thor, he is three meters behind you on the left."
+> Xiao Han's voice clearly reached Thor's ears.
+
+**Page description:** Calling down effortlessly from midair, the man in dark armor pinpoints the exact spot of the real brother—making the tall bearded warrior snap his gaze back-left as the true usurper flinches in shock.
+
+**Panel 1:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor hovering effortlessly in the sunlit upper air of the `[Golden Throne Hall]`, speaking calmly downward with a slight knowing smile; speech bubble reads "He is three meters behind you on the left."  
+**Panel 2:** Tight dramatic close-up on the tall bearded warrior from CHAR-TallBeardedWarrior as the clear voice reaches his ears—his eyes snap sharply toward his back-left and a fierce battle grin breaks across his face; narrator box reads "The voice reached his ears with crystal clarity."  
+**Panel 3:** Dynamic over-the-shoulder shot past the tall bearded warrior from CHAR-TallBeardedWarrior pivoting with his lightning-charged `[Enchanted War Hammer]` aimed squarely toward the single exposed real dark-haired man in green from CHAR-DarkHairedManInGreen three meters behind his left, whose eyes widen in sudden, horrified shock; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 120
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior, CHAR-DarkHairedManInGreen
+Create a full-colour 3:4 vertical comic page (Page 120) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — bright celestial sunbeams streaming across the golden throne hall with sharp blue lightning highlights on the warrior's hammer across all panels. Panel Locations (Locked): Panel 1: High Mid-Air Inside Golden Throne Hall; Panel 2: Upper Dais of Golden Throne Hall; Panel 3: Upper Dais of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior), and CHAR-DarkHairedManInGreen (the dark-haired man in green) use Base sheet appearances. Panel 1: Medium shot of the man in dark armor from CHAR-ManInDarkArmor hovering effortlessly in the sunlit upper air of the golden throne hall, speaking calmly downward with a slight knowing smile; speech bubble reads "He is three meters behind you on the left." Panel 2: Tight dramatic close-up on the tall bearded warrior from CHAR-TallBeardedWarrior as his eyes snap sharply toward his back-left and a fierce grin breaks across his face; narrator box reads "The voice reached his ears with crystal clarity." Panel 3: Dynamic over-the-shoulder shot past the tall bearded warrior from CHAR-TallBeardedWarrior pivoting with his lightning-charged matte-silver war hammer aimed squarely toward the single exposed real dark-haired man in green from CHAR-DarkHairedManInGreen three meters behind his left, whose eyes widen in sudden shock; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "120" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

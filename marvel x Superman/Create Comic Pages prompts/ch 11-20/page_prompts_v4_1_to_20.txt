@@ -1,0 +1,544 @@
+# PAGE PLAN
+
+- **Selected page count:** 120 (Worker 1, Batch 1/6: Pages 1–20 — freshly generated under Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `ch 11-20` (Pages 1–20 covered verbatim from the page manifest).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Dilapidated Desert Motel]` — Single-story weathered stucco roadside motel in a sun-baked desert town, faded turquoise-and-ochre trim, rusted corrugated awning, dusty gravel parking lot, cracked asphalt road, and distant red-rock mesas under a blood-red sunset sky.
+  - `[Makeshift Motel Lab]` — Cramped, cluttered roadside motel room converted into an improvised astrophysics workshop with folding tables covered in tangled cables, laptops, oscilloscopes, taped star charts and chalkboards on peeling beige walls, warm tungsten desk lamps, and a grimy curtained window glowing red from the desert sunset outside.
+  - `[Mortal Exile Attire]` — Rugged casual earthbound clothing worn by the banished warrior: faded charcoal-grey Henley shirt, worn dark denim jeans, heavy scuffed brown leather work boots, no armor, no cape, and no weapon.
+
+---
+
+# PAGE 1 — Chapter 11 Opening: New Mexico
+
+**Scene:** New Mexico — Desert Town Exterior Establishing Shot  
+**Characters used:** None  
+**Active location(s):** Environment only -> Arid New Mexico desert highway and dusty roadside town  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 1  
+**Exact source excerpt:**
+
+> Chapter 11 New Mexico
+> New Mexico
+> Desert Town
+
+**Page description:** Chapter 11 opens with a cinematic three-panel establishing sequence sweeping across sun-baked red-rock mesas, a lonely desert highway, and a weathered frontier town at dusk.
+
+**Panel 1:** Extreme wide panoramic aerial shot of vast red-rock mesas and arid desert flats stretching to the horizon beneath a towering crimson-orange late-afternoon sky; top styled chapter banner reads "CHAPTER 11: NEW MEXICO".  
+**Panel 2:** Wide low-angle shot along a cracked two-lane desert highway lined with sagging wooden power poles and dry scrub brush, heat shimmer rising off the asphalt toward distant rocky buttes; styled location label reads "NEW MEXICO".  
+**Panel 3:** Wide establishing shot of a quiet, sun-bleached desert town main street with weathered storefronts, a dusty gas station sign, and a single-story roadside motel at the edge of town; styled location label reads "DESERT TOWN".
+
+# FINAL IMAGE PROMPT — PAGE 1
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 1) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE AFTERNOON DESERT SUNSET — blazing blood-orange and crimson low-angle sun casting long dramatic shadows across arid terracotta terrain in all panels. Panel Locations (Locked): Panel 1: Arid Desert Mesas Aerial; Panel 2: Cracked Desert Highway; Panel 3: Sun-Bleached Desert Town Main Street (zero location bleed). Panel 1: Extreme wide panoramic aerial shot of vast red-rock mesas and arid desert flats stretching to the horizon beneath a towering crimson-orange late-afternoon sky; top styled chapter banner reads "CHAPTER 11: NEW MEXICO". Panel 2: Wide low-angle shot along a cracked two-lane desert highway lined with sagging wooden power poles and dry scrub brush, heat shimmer rising off the asphalt toward distant rocky buttes; styled location label reads "NEW MEXICO". Panel 3: Wide establishing shot of a quiet, sun-bleached desert town main street with weathered storefronts, a dusty gas station sign, and a single-story roadside motel at the edge of town; styled location label reads "DESERT TOWN". Lettering rules: Include ONLY the exact quoted chapter banner and location labels above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "1" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 2 — Blood-Red Dusk at the Motel
+
+**Scene:** Desert Town — Exterior of the Dilapidated Motel at Sunset  
+**Characters used:** None  
+**Active location(s):** Environment only -> Exterior of the Dilapidated Desert Motel  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 2  
+**Exact source excerpt:**
+
+> The setting sun dyed the sky blood red, and the dry wind blew up sand and dust, beating against the dilapidated motel.
+
+**Page description:** The blood-red sunset deepens as howling dry wind whips sand and grit against the weathered exterior and glowing window of the rundown roadside motel.
+
+**Panel 1:** Wide upward-tilted sky shot of a massive burning crimson sun sinking behind jagged desert cliffs, dyeing streaking storm-wisped clouds deep blood red; narrator box reads "The setting sun dyed the sky blood red...".  
+**Panel 2:** Medium-wide shot of the `[Dilapidated Desert Motel]` (single-story weathered stucco roadside motel, faded turquoise-and-ochre trim, rusted corrugated awning, dusty gravel parking lot) as fierce dry gusts whip swirling clouds of sand and tumbleweeds across the lot; narrator box reads "...and the dry wind blew up sand and dust...".  
+**Panel 3:** Tight exterior close-up on a dusty motel window vibrating under pelting grains of sand, warm amber interior light leaking through crooked venetian blinds while muffled silhouettes argue inside; narrator box reads "...beating against the dilapidated motel."
+
+# FINAL IMAGE PROMPT — PAGE 2
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 2) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BLOOD-RED DESERT SUNSET — intense deep crimson sky glow and dusty amber rim lighting outdoors with warm tungsten light peeking through the motel window in Panel 3. Panel Locations (Locked): Panel 1: Desert Horizon Sky; Panel 2: Exterior of Dilapidated Desert Motel; Panel 3: Exterior Motel Window Close-Up (zero location bleed). Panel 1: Wide upward-tilted sky shot of a massive burning crimson sun sinking behind jagged desert cliffs, dyeing streaking clouds deep blood red; narrator box reads "The setting sun dyed the sky blood red...". Panel 2: Medium-wide shot of a single-story weathered stucco roadside motel with faded turquoise-and-ochre trim, rusted corrugated awning, and dusty gravel parking lot as fierce dry gusts whip swirling clouds of sand across the lot; narrator box reads "...and the dry wind blew up sand and dust...". Panel 3: Tight exterior close-up on a dusty motel window vibrating under pelting grains of sand, warm amber interior light leaking through crooked venetian blinds while indistinct silhouettes argue inside; narrator box reads "...beating against the dilapidated motel." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "2" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 3 — Quarrel in the Makeshift Lab
+
+**Scene:** Makeshift Motel Lab — Heated Argument Begins  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-YoungBrunetteWoman (the young brunette woman), CHAR-CheerfulYoungWoman (the cheerful young woman)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]` (faded charcoal-grey Henley shirt, worn dark denim jeans, heavy brown leather work boots, no armor, no cape, no weapon), indignant and proud; CHAR-YoungBrunetteWoman -> Base sheet (exasperated, holding a clipboard); CHAR-CheerfulYoungWoman -> Base sheet (peeking from behind a laptop desk with wide curious eyes)  
+**Panels on this page:** 3  
+**Story part:** Part 3  
+**Exact source excerpt:**
+
+> There was constant quarreling in Jane Foster's makeshift laboratory.
+> "I said, I'm Thor Odinson!
+
+**Page description:** Inside the cramped motel-room laboratory, the tall bearded warrior insists on his divine identity while the young brunette scientist argues back and her assistant watches intently.
+
+**Panel 1:** Wide interior establishing shot of the `[Makeshift Motel Lab]` (cramped roadside motel room converted into an astrophysics workshop with folding tables covered in tangled cables, laptops, oscilloscopes, taped star charts on peeling beige walls, warm tungsten desk lamps, and red sunset light filtering through the curtained window), showing the tall bearded warrior from CHAR-TallBeardedWarrior in `[Mortal Exile Attire]` towering across a cluttered table from the young brunette woman from CHAR-YoungBrunetteWoman while the cheerful young woman from CHAR-CheerfulYoungWoman watches from a side desk; narrator box reads "Inside the cramped makeshift laboratory, the argument only grew louder."  
+**Panel 2:** Medium over-the-shoulder shot past the young brunette woman from CHAR-YoungBrunetteWoman toward the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt, gesturing proudly toward his own chest with fierce intensity; no dialogue.  
+**Panel 3:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior leaning forward with furrowed brows and flashing blue eyes, shouting over the hum of lab monitors; speech bubble reads "I said, I'm the son of the All-Father!"
+
+# FINAL IMAGE PROMPT — PAGE 3
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman
+Create a full-colour 3:4 vertical comic page (Page 3) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & CRIMSON SUNSET RIM — cramped motel room lit by warm amber desk lamps, cool blue-green oscilloscope glow, and deep red dusk light leaking through the curtained window across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, heavy brown leather work boots, no armor, no cape, no hammer); CHAR-YoungBrunetteWoman (the young brunette woman) and CHAR-CheerfulYoungWoman (the cheerful young woman) use Base sheet appearances. Panel 1: Wide interior establishing shot of a cramped roadside motel room converted into an astrophysics workshop with folding tables covered in tangled cables, laptops, oscilloscopes, and taped star charts on peeling beige walls, showing the tall bearded warrior from CHAR-TallBeardedWarrior arguing across a cluttered table with the young brunette woman from CHAR-YoungBrunetteWoman while the cheerful young woman from CHAR-CheerfulYoungWoman watches from a side desk; narrator box reads "Inside the cramped makeshift laboratory, the argument only grew louder." Panel 2: Medium over-the-shoulder shot past the young brunette woman from CHAR-YoungBrunetteWoman toward the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt, gesturing proudly toward his own chest with fierce intensity; no dialogue. Panel 3: Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior leaning forward with furrowed brows and flashing eyes, shouting over the hum of lab monitors; speech bubble reads "I said, I'm the son of the All-Father!" Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "3" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 4 — Slamming the Table
+
+**Scene:** Makeshift Motel Lab — The Warrior's Outburst  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-YoungBrunetteWoman (the young brunette woman)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-YoungBrunetteWoman -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]` (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape), furious and proud; CHAR-YoungBrunetteWoman -> Base sheet (flinching slightly as equipment rattles)  
+**Panels on this page:** 3  
+**Story part:** Part 4  
+**Exact source excerpt:**
+
+> The God of Thunder from Asgard!"
+> The blond burly man slammed the table, anger and unwillingness burning in his eyes.
+
+**Page description:** The tall bearded warrior slams both hands onto the cluttered lab table, rattling coffee mugs and instruments as pride and frustration burn in his eyes.
+
+**Panel 1:** Dynamic medium action shot of the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt slamming his broad palms down onto the folding lab table, rattling a coffee mug, scattered notes, and cables; bold SFX reads "BANG!" and speech bubble reads "The God of Thunder from the golden realm!"  
+**Panel 2:** Medium reaction shot of the young brunette woman from CHAR-YoungBrunetteWoman steadying a wobbling oscilloscope with both hands, glaring back at him with tightened lips; no dialogue.  
+**Panel 3:** Tight dramatic close-up on the face of the tall bearded warrior from CHAR-TallBeardedWarrior leaning over the table, jaw clenched, anger and stubborn unwillingness burning intensely in his eyes under warm lamp light; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 4
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-YoungBrunetteWoman
+Create a full-colour 3:4 vertical comic page (Page 4) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & CRIMSON SUNSET RIM — warm overhead motel lamp lighting mixed with cool equipment glow and deep red sunset edge light through the window across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon); CHAR-YoungBrunetteWoman (the young brunette woman) uses Base sheet appearance. Panel 1: Dynamic medium action shot of the tall bearded warrior from CHAR-TallBeardedWarrior slamming his broad palms down onto the cluttered folding lab table inside the makeshift motel lab, rattling a coffee mug, scattered papers, and tangled cables; bold SFX reads "BANG!" and speech bubble reads "The God of Thunder from the golden realm!" Panel 2: Medium reaction shot of the young brunette woman from CHAR-YoungBrunetteWoman steadying a wobbling oscilloscope with both hands, glaring back with tightened lips; no dialogue. Panel 3: Tight dramatic close-up on the face of the tall bearded warrior from CHAR-TallBeardedWarrior leaning over the table, jaw clenched, anger and stubborn unwillingness burning intensely in his eyes; no dialogue. Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "4" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 5 — Vow of Returning Power
+
+**Scene:** Makeshift Motel Lab — Banished Pride  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-TallBeardedWarrior -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]` (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape), resolute despite his exile  
+**Panels on this page:** 3  
+**Story part:** Part 5  
+**Exact source excerpt:**
+
+> "I have been banished here, but my power will return!"
+
+**Page description:** Straightening to his full height inside the cramped motel room, the banished warrior vows fiercely that his lost power will return.
+
+**Panel 1:** Low-angle medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt pulling back from the cluttered table and standing tall near the red-lit motel window, chin raised; speech bubble reads "I have been banished here..."  
+**Panel 2:** Tight close-up on the warrior's bare clenched right fist raised against the backdrop of taped star charts on the motel wall, knuckles white with tension; no dialogue.  
+**Panel 3:** Dramatic medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior bathed in blood-red sunset rim light from the window, eyes blazing with fierce conviction; speech bubble reads "...but my power will return!"
+
+# FINAL IMAGE PROMPT — PAGE 5
+
+Use - sheet reference CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 5) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & CRIMSON SUNSET RIM — deep blood-red dusk light streaming through the motel window across the warrior's profile, balanced with warm interior lamp glow across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon). Panel 1: Low-angle medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior pulling back from the cluttered lab table and standing tall near the red-lit motel window, chin raised; speech bubble reads "I have been banished here..." Panel 2: Tight close-up on the bare clenched right fist of the tall bearded warrior from CHAR-TallBeardedWarrior raised against taped star charts on the peeling beige motel wall, knuckles white with tension; no dialogue. Panel 3: Dramatic medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior bathed in blood-red sunset rim light from the window, eyes blazing with fierce conviction; speech bubble reads "...but my power will return!" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "5" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 6 — Exhausted Patience
+
+**Scene:** Makeshift Motel Lab — The Scientist Cuts Him Off  
+**Characters used:** CHAR-YoungBrunetteWoman (the young brunette woman), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-YoungBrunetteWoman, CHAR-TallBeardedWarrior -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-YoungBrunetteWoman -> Base sheet (exhausted, rubbing her temples); CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, momentarily halted  
+**Panels on this page:** 3  
+**Story part:** Part 6  
+**Exact source excerpt:**
+
+> "Enough!"
+> Jane rubbed her temples, looking tired.
+
+**Page description:** Losing patience, the young brunette scientist snaps for silence and rubs her aching temples amid her cluttered workstation.
+
+**Panel 1:** Sharp medium close-up of the young brunette woman from CHAR-YoungBrunetteWoman raising one hand in a firm stop gesture, brows knitted in exhaustion inside the cluttered motel lab; bold speech bubble reads "Enough!"  
+**Panel 2:** Medium two-shot across the equipment-laden table showing the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt pausing mid-rant while the young brunette woman from CHAR-YoungBrunetteWoman exhales heavily and lowers her shoulders; no dialogue.  
+**Panel 3:** Close-up on the tired face of the young brunette woman from CHAR-YoungBrunetteWoman with eyes squeezed shut, pressing her fingertips against both temples beneath the warm desk lamp glow; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 6
+
+Use - sheet reference CHAR-YoungBrunetteWoman, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 6) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & CRIMSON SUNSET RIM — warm amber desk lamp illumination with cool monitor reflections and faint red dusk light from the window across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-YoungBrunetteWoman (the young brunette woman) uses Base sheet appearance; CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon). Panel 1: Sharp medium close-up of the young brunette woman from CHAR-YoungBrunetteWoman raising one hand in a firm stop gesture, brows knitted in exhaustion inside the cluttered motel lab; bold speech bubble reads "Enough!" Panel 2: Medium two-shot across the equipment-laden table showing the tall bearded warrior from CHAR-TallBeardedWarrior pausing mid-rant while the young brunette woman from CHAR-YoungBrunetteWoman exhales heavily and lowers her shoulders; no dialogue. Panel 3: Close-up on the tired face of the young brunette woman from CHAR-YoungBrunetteWoman with eyes squeezed shut, pressing her fingertips against both temples beneath the warm desk lamp glow; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "6" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 7 — Ultimatum to Call the Police
+
+**Scene:** Makeshift Motel Lab — Delivering an Ultimatum  
+**Characters used:** CHAR-YoungBrunetteWoman (the young brunette woman), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-YoungBrunetteWoman, CHAR-TallBeardedWarrior -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-YoungBrunetteWoman -> Base sheet (firm, warning expression, reaching near her desk phone); CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, frowning stubbornly  
+**Panels on this page:** 3  
+**Story part:** Part 7  
+**Exact source excerpt:**
+
+> "I don't know if you're on drugs or have a mental problem, but if you keep talking nonsense like this, I'll have to call the police!"
+
+**Page description:** The young brunette scientist warns the tall bearded warrior sternly that if he keeps spouting delusions, she will call the police.
+
+**Panel 1:** Medium shot of the young brunette woman from CHAR-YoungBrunetteWoman pointing an admonishing finger across the cluttered lab desk with a skeptical, worn-out expression; speech bubble reads "I don't know if you're on drugs or have a mental problem..."  
+**Panel 2:** Medium close-up of the young brunette woman from CHAR-YoungBrunetteWoman resting her hand purposefully beside a corded motel telephone on the table edge, staring him down; speech bubble reads "...but if you keep talking nonsense like this, I'll have to call the police!"  
+**Panel 3:** Medium reaction shot of the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt crossing his heavy arms and scowling downward in frustrated disbelief; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 7
+
+Use - sheet reference CHAR-YoungBrunetteWoman, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 7) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & CRIMSON SUNSET RIM — warm desk lamp lighting and subtle blue laptop glow with deep dusk shadows across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-YoungBrunetteWoman (the young brunette woman) uses Base sheet appearance; CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon). Panel 1: Medium shot of the young brunette woman from CHAR-YoungBrunetteWoman pointing an admonishing finger across the cluttered lab desk inside the makeshift motel lab with a skeptical, worn-out expression; speech bubble reads "I don't know if you're on drugs or have a mental problem..." Panel 2: Medium close-up of the young brunette woman from CHAR-YoungBrunetteWoman resting her hand purposefully beside a corded motel telephone on the table edge, staring him down; speech bubble reads "...but if you keep talking nonsense like this, I'll have to call the police!" Panel 3: Medium reaction shot of the tall bearded warrior from CHAR-TallBeardedWarrior crossing his heavy arms and scowling downward in frustrated disbelief; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "7" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 8 — Excited Curiosity
+
+**Scene:** Makeshift Motel Lab — The Assistant Steps Forward  
+**Characters used:** CHAR-CheerfulYoungWoman (the cheerful young woman), CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-YoungBrunetteWoman (the young brunette woman)  
+**Active location(s):** CHAR-CheerfulYoungWoman, CHAR-TallBeardedWarrior, CHAR-YoungBrunetteWoman -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-CheerfulYoungWoman -> Base sheet (eyes sparkling with excitement); CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, glancing down curiously; CHAR-YoungBrunetteWoman -> Base sheet (rolling her eyes in the background)  
+**Panels on this page:** 3  
+**Story part:** Part 8  
+**Exact source excerpt:**
+
+> Daisy Louise's eyes lit up, and she approached Thor excitedly: "You said you are the God of Thunder?
+
+**Page description:** Breaking the tension, the cheerful young assistant lights up with excitement and hurries over to question the tall bearded warrior about being the God of Thunder.
+
+**Panel 1:** Close-up on the cheerful young woman from CHAR-CheerfulYoungWoman as her eyes widen and sparkle behind her glasses, a thrilled grin spreading across her face inside the cluttered motel lab; no dialogue.  
+**Panel 2:** Medium-wide shot of the cheerful young woman from CHAR-CheerfulYoungWoman eagerly stepping around a folding table toward the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt while the young brunette woman from CHAR-YoungBrunetteWoman rubs her forehead in the background; no dialogue.  
+**Panel 3:** Medium two-shot of the cheerful young woman from CHAR-CheerfulYoungWoman looking up enthusiastically at the tall bearded warrior from CHAR-TallBeardedWarrior with hands clasped near her chin; speech bubble reads "You said you are the God of Thunder?"
+
+# FINAL IMAGE PROMPT — PAGE 8
+
+Use - sheet reference CHAR-CheerfulYoungWoman, CHAR-TallBeardedWarrior, CHAR-YoungBrunetteWoman
+Create a full-colour 3:4 vertical comic page (Page 8) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & CRIMSON SUNSET RIM — cozy amber desk lamp lighting balanced with red dusk light through the curtains across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-CheerfulYoungWoman (the cheerful young woman) and CHAR-YoungBrunetteWoman (the young brunette woman) use Base sheet appearances; CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon). Panel 1: Close-up on the cheerful young woman from CHAR-CheerfulYoungWoman as her eyes widen and sparkle with thrilled excitement inside the cluttered motel lab; no dialogue. Panel 2: Medium-wide shot of the cheerful young woman from CHAR-CheerfulYoungWoman eagerly stepping around a folding table toward the tall bearded warrior from CHAR-TallBeardedWarrior while the young brunette woman from CHAR-YoungBrunetteWoman rubs her forehead in the background; no dialogue. Panel 3: Medium two-shot of the cheerful young woman from CHAR-CheerfulYoungWoman looking up enthusiastically at the tall bearded warrior from CHAR-TallBeardedWarrior with hands clasped near her chin; speech bubble reads "You said you are the God of Thunder?" Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "8" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 9 — Norse Mythology Fan
+
+**Scene:** Makeshift Motel Lab — Enthusiastic Follow-Up  
+**Characters used:** CHAR-CheerfulYoungWoman (the cheerful young woman), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-CheerfulYoungWoman, CHAR-TallBeardedWarrior -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-CheerfulYoungWoman -> Base sheet (animated and playful); CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, mildly flattered then uneasy  
+**Panels on this page:** 3  
+**Story part:** Part 9  
+**Exact source excerpt:**
+
+> The one in Norse mythology?
+> How about..."
+
+**Page description:** The cheerful young assistant excitedly asks if he is the legendary figure from Norse mythology and starts to ask him for a demonstration.
+
+**Panel 1:** Medium close-up of the cheerful young woman from CHAR-CheerfulYoungWoman gesturing animatedly with both hands, grinning wide against the star-chart wall of the motel lab; speech bubble reads "The one in Norse mythology?"  
+**Panel 2:** Medium shot of the cheerful young woman from CHAR-CheerfulYoungWoman leaning in mischievously and wiggling her fingers like tiny sparks of lightning; speech bubble reads "How about..."  
+**Panel 3:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior looking down at her with a proud flicker that quickly turns into a tight, anxious frown as he realizes he has no power to show; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 9
+
+Use - sheet reference CHAR-CheerfulYoungWoman, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 9) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & CRIMSON SUNSET RIM — warm amber motel lamp light with cool monitor reflections across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-CheerfulYoungWoman (the cheerful young woman) uses Base sheet appearance; CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon). Panel 1: Medium close-up of the cheerful young woman from CHAR-CheerfulYoungWoman gesturing animatedly with both hands, grinning wide against the star-chart wall of the makeshift motel lab; speech bubble reads "The one in Norse mythology?" Panel 2: Medium shot of the cheerful young woman from CHAR-CheerfulYoungWoman leaning in mischievously and wiggling her fingers as if mimicking tiny sparks; speech bubble reads "How about..." Panel 3: Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior looking down with a brief proud flicker that turns into a tight, anxious frown; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "9" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 10 — Interrupted by a Shockwave
+
+**Scene:** Makeshift Motel Lab — Sudden Thunderous Impact Outside  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-YoungBrunetteWoman (the young brunette woman), CHAR-CheerfulYoungWoman (the cheerful young woman)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, clenching fists anxiously then snapping alert; CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman -> Base sheet (startled by the violent tremor)  
+**Panels on this page:** 3  
+**Story part:** Part 10  
+**Exact source excerpt:**
+
+> Thor clenched his fists, looking anxious: "If Mjolnir were here..."
+> at this time boom!
+
+**Page description:** The banished warrior mutters anxiously about his missing hammer just as a deafening shockwave shakes the entire motel room.
+
+**Panel 1:** Medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt clenching both fists tightly at his sides, eyes shadowed with anxious longing; speech bubble reads "If my hammer were here..."  
+**Panel 2:** Dynamic wide interior impact panel inside the `[Makeshift Motel Lab]` as a violent tremor rattles the walls, ceiling dust shakes loose, the curtained window bows inward with a flash of dusk dust outside, and the tall bearded warrior from CHAR-TallBeardedWarrior, the young brunette woman from CHAR-YoungBrunetteWoman, and the cheerful young woman from CHAR-CheerfulYoungWoman all brace themselves; massive jagged SFX across the frame reads "BOOM!"  
+**Panel 3:** Close-up on the startled faces of the young brunette woman from CHAR-YoungBrunetteWoman and the cheerful young woman from CHAR-CheerfulYoungWoman whipping their heads toward the rattling motel door while papers flutter through the air; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 10
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman
+Create a full-colour 3:4 vertical comic page (Page 10) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & CRIMSON SUNSET RIM — flickering warm motel lamps and bright red-orange dusk dust flash through the trembling window across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon); CHAR-YoungBrunetteWoman (the young brunette woman) and CHAR-CheerfulYoungWoman (the cheerful young woman) use Base sheet appearances. Panel 1: Medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior clenching both fists tightly at his sides, eyes shadowed with anxious longing inside the makeshift motel lab; speech bubble reads "If my hammer were here..." Panel 2: Dynamic wide interior impact panel inside the makeshift motel lab as a violent shockwave rattles the walls, ceiling dust shakes loose, the curtained window bows inward, and the tall bearded warrior from CHAR-TallBeardedWarrior, the young brunette woman from CHAR-YoungBrunetteWoman, and the cheerful young woman from CHAR-CheerfulYoungWoman brace themselves; massive jagged SFX reads "BOOM!" Panel 3: Close-up on the startled faces of the young brunette woman from CHAR-YoungBrunetteWoman and the cheerful young woman from CHAR-CheerfulYoungWoman whipping their heads toward the rattling motel door while papers flutter through the air; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "10" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 11 — Descent from the Crimson Sky
+
+**Scene:** Exterior of the Dilapidated Motel — Armored Landing  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Gravel parking lot outside the Dilapidated Desert Motel  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (sleek black exoskeleton armor, crouching in impact crater, uninjured)  
+**Panels on this page:** 3  
+**Story part:** Part 11  
+**Exact source excerpt:**
+
+> Suddenly, gravel flew outside the house!
+> A dark figure fell from the sky and landed heavily on the ground.
+
+**Page description:** Outside the motel, a dark armored figure plummets like a comet from the crimson sky and slams heavily into the gravel parking lot, blasting pebbles and dust outward.
+
+**Panel 1:** Dynamic high-angle exterior shot looking up at the blood-red sunset sky above the `[Dilapidated Desert Motel]` as a dark streamlined silhouette streaks downward at tremendous speed, trailing a crisp sonic vapor cone; narrator box reads "Suddenly, gravel flew outside!"  
+**Panel 2:** Explosive wide low-angle impact shot in the gravel parking lot outside the `[Dilapidated Desert Motel]` as the man in dark armor from CHAR-ManInDarkArmor slams heavily onto one knee and one fist, shattering the packed earth and blasting a dense ring of gravel, pebbles, and billowing ochre dust outward; sharp SFX reads "CRACK-BOOM!"  
+**Panel 3:** Medium shot through swirling dust clouds showing the dark armored silhouette of the man in dark armor from CHAR-ManInDarkArmor slowly rising from the shallow crater in front of the motel awning; narrator box reads "A dark figure fell from the sky and landed heavily on the ground."
+
+# FINAL IMAGE PROMPT — PAGE 11
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 11) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BLOOD-RED DESERT SUNSET — intense crimson-orange dusk backlight catching swirling dust plumes and metallic black armor edges across all panels. Panel Locations (Locked): Panel 1: Sky Above Dilapidated Desert Motel; Panel 2: Gravel Parking Lot Outside Dilapidated Desert Motel; Panel 3: Gravel Parking Lot Outside Dilapidated Desert Motel (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Dynamic high-angle exterior shot looking up at the blood-red sunset sky above the single-story weathered stucco roadside motel as a dark streamlined figure streaks downward at tremendous speed, trailing a sonic vapor cone; narrator box reads "Suddenly, gravel flew outside!" Panel 2: Explosive wide low-angle impact shot in the gravel parking lot outside the dilapidated desert motel as the man in dark armor from CHAR-ManInDarkArmor slams heavily onto one knee and one fist, shattering the ground and blasting a dense ring of gravel and billowing dust outward; sharp SFX reads "CRACK-BOOM!" Panel 3: Medium shot through swirling dust clouds showing the dark armored silhouette of the man in dark armor from CHAR-ManInDarkArmor slowly rising from the shallow crater in front of the motel awning; narrator box reads "A dark figure fell from the sky and landed heavily on the ground." Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "11" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 12 — Rushing to the Door
+
+**Scene:** Makeshift Motel Lab Doorway — Confronting the Dust Cloud  
+**Characters used:** CHAR-YoungBrunetteWoman (the young brunette woman), CHAR-CheerfulYoungWoman (the cheerful young woman)  
+**Active location(s):** CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman -> Inside the Makeshift Motel Lab moving to the open doorway  
+**Active character states:** CHAR-YoungBrunetteWoman -> Base sheet (alarmed, hurrying forward); CHAR-CheerfulYoungWoman -> Base sheet (wide-eyed, clutching her tablet or coat as she follows)  
+**Panels on this page:** 3  
+**Story part:** Part 12  
+**Exact source excerpt:**
+
+> The dust cleared and Jane and Daisy hurried towards the door.
+
+**Page description:** As the cloud of gravel dust begins to settle outside, the young brunette scientist and her assistant hurry to the motel door and pull it open.
+
+**Panel 1:** Wide exterior-facing shot across the gravel lot of the `[Dilapidated Desert Motel]` as the thick amber-red dust veil slowly thins and drifts away on the dry dusk wind; no dialogue.  
+**Panel 2:** Medium tracking shot inside the `[Makeshift Motel Lab]` of the young brunette woman from CHAR-YoungBrunetteWoman rushing swiftly past cluttered folding tables toward the front door, with the cheerful young woman from CHAR-CheerfulYoungWoman hurrying right behind her; narrator box reads "As the dust began to clear, they hurried toward the door."  
+**Panel 3:** Medium shot from just outside the threshold as the young brunette woman from CHAR-YoungBrunetteWoman pulls the weathered motel door open, both her and the cheerful young woman from CHAR-CheerfulYoungWoman squinting into the blazing crimson dusk light; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 12
+
+Use - sheet reference CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman
+Create a full-colour 3:4 vertical comic page (Page 12) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BLOOD-RED DESERT SUNSET & WARM INTERIOR TRANSITION — crimson dusk light outdoors in Panel 1, warm motel lamp interior in Panel 2, and dramatic crimson sunset backlighting flooding the open doorway in Panel 3. Panel Locations (Locked): Panel 1: Gravel Parking Lot Outside Dilapidated Desert Motel; Panel 2: Inside Makeshift Motel Lab; Panel 3: Open Doorway of Dilapidated Desert Motel (zero location bleed). Active Character State Overrides: CHAR-YoungBrunetteWoman (the young brunette woman) and CHAR-CheerfulYoungWoman (the cheerful young woman) use Base sheet appearances. Panel 1: Wide shot across the gravel parking lot outside the single-story weathered stucco roadside motel as a thick cloud of dust slowly thins and drifts away on the dry dusk wind; no dialogue. Panel 2: Medium tracking shot inside the cramped makeshift motel lab of the young brunette woman from CHAR-YoungBrunetteWoman rushing swiftly past cluttered folding tables toward the front door, with the cheerful young woman from CHAR-CheerfulYoungWoman hurrying right behind her; narrator box reads "As the dust began to clear, they hurried toward the door." Panel 3: Medium shot from just outside the threshold as the young brunette woman from CHAR-YoungBrunetteWoman pulls the weathered motel door open, both her and the cheerful young woman from CHAR-CheerfulYoungWoman squinting into the blazing crimson dusk light; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "12" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 13 — The Man in Black Exoskeleton Armor
+
+**Scene:** Exterior of the Dilapidated Motel — Full Reveal of the Newcomer  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Gravel parking lot outside the Dilapidated Desert Motel  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (standing tall in black exoskeleton nano-armor with glowing golden chest emblem)  
+**Panels on this page:** 3  
+**Story part:** Part 13  
+**Exact source excerpt:**
+
+> He was a man wearing a black exoskeleton armor with sharp lines.
+> The golden "S"-shaped emblem on his chest glowed coldly under the dim light.
+
+**Page description:** Emerging cleanly from the settling dust, the newcomer is revealed in sharp-lined black exoskeleton armor, the golden geometric emblem on his chest gleaming coldly in the fading dusk light.
+
+**Panel 1:** Heroic low-angle full-body reveal shot of the man in dark armor from CHAR-ManInDarkArmor standing calmly in the shallow impact crater in the gravel lot outside the `[Dilapidated Desert Motel]`, sleek matte-black exoskeleton armor with crisp angular plating catching the deep twilight rim light; narrator box reads "He wore black exoskeleton armor forged with razor-sharp lines."  
+**Panel 2:** Medium shot tracking steadily forward as the man in dark armor from CHAR-ManInDarkArmor steps smoothly out of the cracked gravel toward the motel walkway, dust curling off his dark armored boots; no dialogue.  
+**Panel 3:** Tight dramatic close-up on the armored chest plate of the man in dark armor from CHAR-ManInDarkArmor, highlighting the sculpted golden geometric crest emblem glowing coldly against the dark metallic paneling in the dim twilight; narrator box reads "The golden crest on his chest glowed coldly in the dim light."
+
+# FINAL IMAGE PROMPT — PAGE 13
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 13) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DIM DUSK TWILIGHT — deep fading crimson-violet desert twilight with cool metallic sheen on black armor and cold golden luminescence from his chest crest across all panels. Panel Locations (Locked): Panel 1: Gravel Parking Lot Outside Dilapidated Desert Motel; Panel 2: Gravel Parking Lot Outside Dilapidated Desert Motel; Panel 3: Close-Up on Armored Chest Outside Dilapidated Desert Motel (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Heroic low-angle full-body reveal shot of the man in dark armor from CHAR-ManInDarkArmor standing calmly in a shallow cracked crater in the gravel parking lot outside the dilapidated desert motel, sleek matte-black exoskeleton armor with crisp angular plating catching the twilight rim light; narrator box reads "He wore black exoskeleton armor forged with razor-sharp lines." Panel 2: Medium shot as the man in dark armor from CHAR-ManInDarkArmor steps smoothly out of the crater toward the motel walkway, dust curling off his dark armored boots; no dialogue. Panel 3: Tight dramatic close-up on the armored chest plate of the man in dark armor from CHAR-ManInDarkArmor, highlighting the sculpted golden geometric crest emblem glowing coldly against the dark metallic paneling in the dim twilight; narrator box reads "The golden crest on his chest glowed coldly in the dim light." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "13" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 14 — Stern Gaze of Golden Light
+
+**Scene:** Exterior Walkway of the Dilapidated Motel — The Newcomer's Eyes  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-YoungBrunetteWoman (the young brunette woman), CHAR-CheerfulYoungWoman (the cheerful young woman)  
+**Active location(s):** CHAR-ManInDarkArmor -> Motel walkway outside the open door; CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman -> Open doorway of the Dilapidated Desert Motel  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (stern composed face, faint golden radiance glimmering in his eyes); CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman -> Base sheet (frozen in awe)  
+**Panels on this page:** 3  
+**Story part:** Part 14  
+**Exact source excerpt:**
+
+> His face was stern and there was a faint golden light in his eyes.
+
+**Page description:** Stepping into the threshold light, the man in dark armor displays a stern, unyielding expression with a subtle golden gleam shining deep within his eyes.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor pausing on the weathered walkway outside the `[Dilapidated Desert Motel]`, face stern and composed beneath the fading twilight sky; narrator box reads "His face was stern..."  
+**Panel 2:** Extreme close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor, capturing a faint, otherworldly golden luminescence glowing calmly within his pupils; narrator box reads "...and a faint golden light shimmered in his eyes."  
+**Panel 3:** Medium reaction shot of the young brunette woman from CHAR-YoungBrunetteWoman and the cheerful young woman from CHAR-CheerfulYoungWoman stepping back slightly in the open motel doorway, speechless before his overwhelming presence; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 14
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman
+Create a full-colour 3:4 vertical comic page (Page 14) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DIM DUSK TWILIGHT — fading crimson-indigo dusk light outside balanced with warm amber light spilling from the open motel doorway across all panels. Panel Locations (Locked): Panel 1: Walkway Outside Dilapidated Desert Motel; Panel 2: Walkway Outside Dilapidated Desert Motel; Panel 3: Open Doorway of Dilapidated Desert Motel (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor), CHAR-YoungBrunetteWoman (the young brunette woman), and CHAR-CheerfulYoungWoman (the cheerful young woman) use Base sheet appearances, with a faint golden glow shining inside CHAR-ManInDarkArmor's eyes. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor pausing on the weathered walkway outside the dilapidated desert motel, face stern and composed; narrator box reads "His face was stern..." Panel 2: Extreme close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor, capturing a faint, otherworldly golden luminescence glowing calmly within his pupils; narrator box reads "...and a faint golden light shimmered in his eyes." Panel 3: Medium reaction shot of the young brunette woman from CHAR-YoungBrunetteWoman and the cheerful young woman from CHAR-CheerfulYoungWoman stepping back slightly in the open motel doorway, speechless before his overwhelming presence; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "14" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 15 — Wary Confrontation
+
+**Scene:** Makeshift Motel Lab Doorway — Warrior Challenges the Stranger  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-ManInDarkArmor (the man in dark armor), CHAR-YoungBrunetteWoman (the young brunette woman), CHAR-CheerfulYoungWoman (the cheerful young woman)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman -> Inside the Makeshift Motel Lab near the open doorway; CHAR-ManInDarkArmor -> Standing in the open motel doorway  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, straightening into a defensive warrior stance; CHAR-ManInDarkArmor -> Base sheet (calm, imposing); CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman -> Base sheet (stepping aside warily)  
+**Panels on this page:** 3  
+**Story part:** Part 15  
+**Exact source excerpt:**
+
+> Thor stood up straight suddenly and stared at the newcomer warily: "Who are you?"
+
+**Page description:** Sensing formidable power from the armored newcomer, the banished warrior snaps upright into a wary stance and demands to know who he is.
+
+**Panel 1:** Medium action shot inside the `[Makeshift Motel Lab]` of the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt suddenly snapping upright, broad shoulders squared and muscles tensed as he steps past the young brunette woman from CHAR-YoungBrunetteWoman and the cheerful young woman from CHAR-CheerfulYoungWoman; no dialogue.  
+**Panel 2:** Tense wide standoff shot framing the tall bearded warrior from CHAR-TallBeardedWarrior inside the cluttered motel lab facing the man in dark armor from CHAR-ManInDarkArmor standing motionless in the dusk-lit doorway; no dialogue.  
+**Panel 3:** Close-up on the wary, sharp-eyed face of the tall bearded warrior from CHAR-TallBeardedWarrior studying the armored stranger intently; speech bubble reads "Who are you?"
+
+# FINAL IMAGE PROMPT — PAGE 15
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor, CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman
+Create a full-colour 3:4 vertical comic page (Page 15) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & DIM DUSK BACKLIGHT — warm indoor motel lamp light contrasting against the deep crimson-violet twilight behind the open doorway across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab Facing Open Doorway; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon); CHAR-ManInDarkArmor (the man in dark armor), CHAR-YoungBrunetteWoman (the young brunette woman), and CHAR-CheerfulYoungWoman (the cheerful young woman) use Base sheet appearances. Panel 1: Medium action shot inside the makeshift motel lab of the tall bearded warrior from CHAR-TallBeardedWarrior suddenly snapping upright, broad shoulders squared and muscles tensed as he steps past the young brunette woman from CHAR-YoungBrunetteWoman and the cheerful young woman from CHAR-CheerfulYoungWoman; no dialogue. Panel 2: Tense wide standoff shot framing the tall bearded warrior from CHAR-TallBeardedWarrior inside the cluttered motel lab facing the man in dark armor from CHAR-ManInDarkArmor standing motionless in the dusk-lit open doorway; no dialogue. Panel 3: Close-up on the wary, sharp-eyed face of the tall bearded warrior from CHAR-TallBeardedWarrior studying the armored stranger intently; speech bubble reads "Who are you?" Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "15" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 16 — "I Believe You."
+
+**Scene:** Makeshift Motel Lab — Calm Recognition  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-YoungBrunetteWoman (the young brunette woman), CHAR-CheerfulYoungWoman (the cheerful young woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior, CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (calm, authoritative); CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, caught off guard; CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman -> Base sheet (watching silently)  
+**Panels on this page:** 3  
+**Story part:** Part 16  
+**Exact source excerpt:**
+
+> Xiao Han's gaze swept across everyone and finally landed on Thor.
+> "I believe you."
+
+**Page description:** Sweeping his calm gaze over the two startled women before locking onto the banished warrior, the man in dark armor simply states that he believes him.
+
+**Panel 1:** Medium-wide shot from behind the man in dark armor from CHAR-ManInDarkArmor as he steps smoothly across the threshold into the `[Makeshift Motel Lab]`, his calm gaze sweeping past the young brunette woman from CHAR-YoungBrunetteWoman and the cheerful young woman from CHAR-CheerfulYoungWoman; no dialogue.  
+**Panel 2:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor locking his steady, faintly golden-lit eyes directly onto the tall bearded warrior from CHAR-TallBeardedWarrior; speech bubble reads "I believe you."  
+**Panel 3:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior blinking in genuine surprise, his tense guard softening slightly at the unexpected words; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 16
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior, CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman
+Create a full-colour 3:4 vertical comic page (Page 16) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & DIM DUSK BACKLIGHT — warm amber lab lighting with deep twilight shadows at the open doorway across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor), CHAR-YoungBrunetteWoman (the young brunette woman), and CHAR-CheerfulYoungWoman (the cheerful young woman) use Base sheet appearances; CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon). Panel 1: Medium-wide shot from behind the man in dark armor from CHAR-ManInDarkArmor as he steps smoothly into the makeshift motel lab, his calm gaze sweeping past the young brunette woman from CHAR-YoungBrunetteWoman and the cheerful young woman from CHAR-CheerfulYoungWoman; no dialogue. Panel 2: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor locking his steady, faintly golden-lit eyes directly onto the tall bearded warrior from CHAR-TallBeardedWarrior; speech bubble reads "I believe you." Panel 3: Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior blinking in genuine surprise, his tense guard softening slightly; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "16" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 17 — Naming the God of Thunder
+
+**Scene:** Makeshift Motel Lab — Acknowledging His Lineage  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (composed, low-voiced certainty); CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, stunned motionless  
+**Panels on this page:** 3  
+**Story part:** Part 17  
+**Exact source excerpt:**
+
+> His voice was low.
+> "You are Thor, the god of thunder, son of Odin."
+
+**Page description:** In a low, steady voice, the man in dark armor affirms the banished warrior's true heritage as the God of Thunder and son of the All-Father.
+
+**Panel 1:** Tight low-angle close-up on the composed face of the man in dark armor from CHAR-ManInDarkArmor speaking softly, the golden crest on his black chest armor glowing faintly beneath his chin; narrator box reads "His voice was low and steady."  
+**Panel 2:** Medium two-shot across the cluttered motel room showing the man in dark armor from CHAR-ManInDarkArmor addressing the tall bearded warrior from CHAR-TallBeardedWarrior with calm certainty; speech bubble reads "You are the God of Thunder, son of the All-Father."  
+**Panel 3:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior frozen in astonishment, his eyes wide and breath caught as someone finally acknowledges his true identity; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 17
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 17) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & DIM DUSK BACKLIGHT — warm amber desk lamps illuminating the motel lab with cool metallic highlights on the dark armor across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon). Panel 1: Tight low-angle close-up on the composed face of the man in dark armor from CHAR-ManInDarkArmor speaking softly, the golden crest on his dark chest armor glowing faintly beneath his chin; narrator box reads "His voice was low and steady." Panel 2: Medium two-shot inside the makeshift motel lab showing the man in dark armor from CHAR-ManInDarkArmor addressing the tall bearded warrior from CHAR-TallBeardedWarrior with calm certainty; speech bubble reads "You are the God of Thunder, son of the All-Father." Panel 3: Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior frozen in astonishment, eyes wide as someone finally acknowledges his true identity; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "17" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 18 — Ecstatic Vindication
+
+**Scene:** Makeshift Motel Lab — The Warrior Rejoices  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, shifting from stunned silence to booming joy; CHAR-ManInDarkArmor -> Base sheet (unmoved and stoic)  
+**Panels on this page:** 3  
+**Story part:** Part 18  
+**Exact source excerpt:**
+
+> Thor was stunned for a moment, then ecstatic: "Finally!
+> Finally, there's someone in the Midgard who understands!"
+
+**Page description:** After a stunned beat, the banished warrior erupts in ecstatic relief, throwing his arms wide in vindication that someone on Earth finally understands who he is.
+
+**Panel 1:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior breaking from shock into a huge, booming grin, his eyes shining with relief; speech bubble reads "Finally!"  
+**Panel 2:** Dynamic medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt throwing both muscular arms wide in joyous vindication inside the cramped `[Makeshift Motel Lab]`; speech bubble reads "Finally, someone on this mortal world understands!"  
+**Panel 3:** Medium reaction shot of the man in dark armor from CHAR-ManInDarkArmor standing completely still and unreadable, watching the warrior's celebration without even a flicker of a smile; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 18
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 18) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & DIM DUSK BACKLIGHT — warm amber motel lamps lighting the cluttered room against the twilight doorway across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon); CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior breaking from shock into a huge, booming grin, eyes shining with relief; speech bubble reads "Finally!" Panel 2: Dynamic medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior throwing both muscular arms wide in joyous vindication inside the cramped makeshift motel lab; speech bubble reads "Finally, someone on this mortal world understands!" Panel 3: Medium reaction shot of the man in dark armor from CHAR-ManInDarkArmor standing completely still and unreadable, watching without a flicker of a smile; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "18" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 19 — Disbelief in the Lab
+
+**Scene:** Makeshift Motel Lab — The Scientist Protests  
+**Characters used:** CHAR-YoungBrunetteWoman (the young brunette woman), CHAR-CheerfulYoungWoman (the cheerful young woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman, CHAR-ManInDarkArmor -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-YoungBrunetteWoman -> Base sheet (wide-eyed, bewildered); CHAR-CheerfulYoungWoman -> Base sheet (gobsmacked in the background); CHAR-ManInDarkArmor -> Base sheet (ignoring her completely)  
+**Panels on this page:** 3  
+**Story part:** Part 19  
+**Exact source excerpt:**
+
+> Jane's eyes widened.
+> "Wait, are you crazy?
+> How could he possibly…"
+
+**Page description:** Utterly baffled, the young brunette scientist stares wide-eyed at the armored newcomer and protests that he must be crazy too.
+
+**Panel 1:** Close-up on the young brunette woman from CHAR-YoungBrunetteWoman with her eyes snapping wide open in sheer disbelief, lips parted as she looks between the two men; no dialogue.  
+**Panel 2:** Medium shot of the young brunette woman from CHAR-YoungBrunetteWoman raising both hands in exasperated protest inside the `[Makeshift Motel Lab]`, with the cheerful young woman from CHAR-CheerfulYoungWoman staring slack-jawed beside a laptop behind her; speech bubble reads "Wait, are you crazy?"  
+**Panel 3:** Medium over-the-shoulder shot past the dark armored shoulder of the man in dark armor from CHAR-ManInDarkArmor toward the young brunette woman from CHAR-YoungBrunetteWoman as her voice trails off under his icy indifference; speech bubble reads "How could he possibly..."
+
+# FINAL IMAGE PROMPT — PAGE 19
+
+Use - sheet reference CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 19) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & DIM DUSK BACKLIGHT — warm amber motel lamp light with cool laptop screen reflections across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-YoungBrunetteWoman (the young brunette woman), CHAR-CheerfulYoungWoman (the cheerful young woman), and CHAR-ManInDarkArmor (the man in dark armor) use Base sheet appearances. Panel 1: Close-up on the young brunette woman from CHAR-YoungBrunetteWoman with her eyes snapping wide open in sheer disbelief inside the makeshift motel lab; no dialogue. Panel 2: Medium shot of the young brunette woman from CHAR-YoungBrunetteWoman raising both hands in exasperated protest, with the cheerful young woman from CHAR-CheerfulYoungWoman staring slack-jawed beside a laptop behind her; speech bubble reads "Wait, are you crazy?" Panel 3: Medium over-the-shoulder shot past the dark armored shoulder of the man in dark armor from CHAR-ManInDarkArmor toward the young brunette woman from CHAR-YoungBrunetteWoman as her voice trails off; speech bubble reads "How could he possibly..." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "19" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 20 — A Demand for Passage
+
+**Scene:** Makeshift Motel Lab — State of Purpose  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-YoungBrunetteWoman (the young brunette woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior, CHAR-YoungBrunetteWoman -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (coldly focused, striding straight past the scientist); CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, sobering quickly; CHAR-YoungBrunetteWoman -> Base sheet (brushed past in shock)  
+**Panels on this page:** 3  
+**Story part:** Part 20  
+**Exact source excerpt:**
+
+> Xiao Han ignored her and walked straight towards Thor: "I need you to take me to Asgard."
+
+**Page description:** Ignoring the scientist's protests completely, the man in dark armor strides straight up to the banished warrior and states his true demand: passage to the golden realm.
+
+**Panel 1:** Medium tracking shot inside the `[Makeshift Motel Lab]` as the man in dark armor from CHAR-ManInDarkArmor walks straight past the young brunette woman from CHAR-YoungBrunetteWoman without even glancing her way, his heavy dark armor dominating the cramped aisle; no dialogue.  
+**Panel 2:** Tense eye-level medium two-shot of the man in dark armor from CHAR-ManInDarkArmor halting directly in front of the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt, standing eye to eye; speech bubble reads "I need you to take me to the golden realm."  
+**Panel 3:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior as his joyful grin fades into a serious, guarded stare; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 20
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior, CHAR-YoungBrunetteWoman
+Create a full-colour 3:4 vertical comic page (Page 20) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & DIM DUSK BACKLIGHT — warm amber desk lamps illuminating the cramped room with metallic highlights across the dark armor in all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) and CHAR-YoungBrunetteWoman (the young brunette woman) use Base sheet appearances; CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon). Panel 1: Medium tracking shot inside the makeshift motel lab as the man in dark armor from CHAR-ManInDarkArmor walks straight past the young brunette woman from CHAR-YoungBrunetteWoman without glancing her way; no dialogue. Panel 2: Tense eye-level medium two-shot of the man in dark armor from CHAR-ManInDarkArmor halting directly in front of the tall bearded warrior from CHAR-TallBeardedWarrior, standing eye to eye; speech bubble reads "I need you to take me to the golden realm." Panel 3: Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior as his grin fades into a serious, guarded stare; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "20" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

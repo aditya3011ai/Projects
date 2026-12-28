@@ -1,0 +1,533 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 18/49: Pages 341–360 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 341–360 covering excavating and refining pure thorium-232 in the desert, assembling and igniting the homemade reactor back at the abandoned factory, and synthesizing plus impact-testing a dark-silver kinetic-absorbing alloy plate).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Barren Sunlit Desert]` — Vast, empty arid red-ochre and sand-colored desert expanse with cracked dry earth, sparse jagged rocks, distant flat-topped mesas, and a crisp pale-blue morning sky.
+  - `[Pure Thorium-232 Crystals]` — Small handful of dense, gleaming silver-white metallic mineral crystals radiating a faint, steady pale-blue mineral sheen.
+  - `[Abandoned Factory Interior]` — Vast dilapidated suburban factory hall with cracked concrete floors, scattered rusted iron beams and scrap steel plates, towering broken steel girders, and high shattered windows streaming with crisp bright morning sunlight.
+  - `[Makeshift Forged Steel Workbench]` — Heavy, mirror-smooth pure brushed-steel laboratory table (~2.2 m long, ~1 m wide) with a faint lingering frost sheen along its surface, accompanied by seamless steel clamping brackets, precision tongs, and minimalist caliper tools.
+  - `[Homemade Thorium Reactor]` — Compact circular brushed-steel and copper-coil energy core (~14 cm diameter) with symmetrical hexagonal confinement struts cradling a radiant pale-blue plasma ring at its heart.
+  - `[Dark-Silver Synthetic Alloy Plate]` — Palm-sized (~12 cm × 12 cm, ~8 mm thick) matte dark-silver metallic sheet with subtle fine crystalline sheen and crisp beveled edges.
+
+---
+
+# PAGE 341 — Tearing Open the Desert Crust
+
+**Scene:** Barren Sunlit Desert — Pulling Up Deep Ore  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Barren Sunlit Desert (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, pulling raw ore effortlessly from a deep chasm)  
+**Panels on this page:** 3  
+**Story part:** Part 341  
+**Exact source excerpt:**
+
+> The earth's crust was torn apart, and he grabbed a piece of unrefined ore directly from the stratum hundreds of meters deep.
+
+**Page description:** As the desert dust clears around the freshly cracked earth, the young man pulls a jagged chunk of raw metallic ore effortlessly from the deep subterranean stratum.
+
+**Panel 1:** Wide high-angle shot of the `[Barren Sunlit Desert]` showing a clean, jagged fissure split open across the red-ochre ground as billowing dust clouds settle in bright morning sunlight; narrator box reads "The earth's crust tore open cleanly...".  
+**Panel 2:** Dynamic medium shot of the young man from CHAR-YoungMan rising effortlessly from the dusty rim of the fissure, clutching a fist-sized chunk of rough, dark-veined unrefined mineral ore in one bare hand; narrator box reads "...and he pulled a chunk of raw ore straight from strata hundreds of meters deep."  
+**Panel 3:** Close-up on the rough reddish-grey unrefined ore rock held steady in his palm, glinting with faint metallic silver streaks; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 341
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 341) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MORNING DESERT DAYLIGHT — crisp natural morning sun under a clear pale-blue desert sky casting sharp shadows across red-ochre earth across all panels. Panel Locations (Locked): Panel 1: Barren Sunlit Desert (morning); Panel 2: Barren Sunlit Desert (morning); Panel 3: Barren Sunlit Desert (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Wide high-angle shot of a vast arid red-ochre desert expanse with cracked dry earth and distant flat-topped mesas showing a jagged fissure split open across the ground as dust clouds settle in bright morning sunlight; narrator box reads "The earth's crust tore open cleanly...". Panel 2: Dynamic medium shot of the young man from CHAR-YoungMan standing beside the dusty rim of the desert fissure, holding a fist-sized chunk of rough, dark-veined unrefined mineral ore effortlessly in one bare hand; narrator box reads "...and he pulled a chunk of raw ore straight from strata hundreds of meters deep." Panel 3: Close-up on the rough reddish-grey unrefined ore rock held steady in his palm, glinting with faint metallic silver streaks; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "341" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 342 — Refining Pure Thorium-232
+
+**Scene:** Barren Sunlit Desert — Plasma Beam Purification  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Barren Sunlit Desert (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, eyes glowing crimson-white firing precision plasma beams)  
+**Panels on this page:** 3  
+**Story part:** Part 342  
+**Exact source excerpt:**
+
+> His eyes lit up again, and the high-temperature plasma beam accurately stripped away the impurities, leaving only a few grams of pure thorium-232.
+
+**Page description:** Holding the raw ore in his bare palm, the young man fires ultra-precise plasma heat beams from his eyes, vaporizing rock and impurities to leave gleaming pure thorium-232 crystals.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan standing in the `[Barren Sunlit Desert]`, eyes lighting up brilliant crimson-white as two razor-fine plasma beams converge precisely onto the raw ore resting unharmed in his open palm; narrator box reads "His eyes lit up once more, firing a pinpoint high-temperature plasma beam...".  
+**Panel 2:** Dramatic macro close-up of the glowing crimson-white beams slicing and vaporizing dark slag, sandstone, and impurities into bright swirling sparks and white smoke while his bare skin stays completely unscathed; no dialogue.  
+**Panel 3:** Clean close-up of his open palm resting in morning desert light, now cradling only a few grams of gleaming `[Pure Thorium-232 Crystals]` shining like refined silver diamonds; narrator box reads "...stripping away every impurity to leave only a few grams of pure thorium-232."
+
+# FINAL IMAGE PROMPT — PAGE 342
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 342) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MORNING DESERT DAYLIGHT — clear morning desert sunlight locally accented by blazing crimson-white plasma heat beams and golden sparks in Panels 1–2. Panel Locations (Locked): Panel 1: Barren Sunlit Desert (morning); Panel 2: Barren Sunlit Desert (morning); Panel 3: Barren Sunlit Desert (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with glowing crimson-white eyes firing precision plasma beams in Panels 1–2. Panel 1: Medium close-up of the young man from CHAR-YoungMan standing in the barren red-ochre sunlit desert, eyes lighting up brilliant crimson-white as two razor-fine plasma beams converge precisely onto the raw ore resting unharmed in his open palm; narrator box reads "His eyes lit up once more, firing a pinpoint high-temperature plasma beam...". Panel 2: Dramatic macro close-up of the glowing crimson-white beams vaporizing dark rock slag and impurities into bright sparks and white vapor while his bare hand remains completely unscathed; no dialogue. Panel 3: Clean close-up of his open palm resting in morning desert sunlight, now cradling a small handful of dense, gleaming silver-white metallic crystals radiating a faint pale-blue sheen; narrator box reads "...stripping away every impurity to leave only a few grams of pure thorium-232." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "342" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 343 — Superior Stability and Output
+
+**Scene:** Barren Sunlit Desert — Examining the Thorium Crystals  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Barren Sunlit Desert (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, pleased scientific appraisal)  
+**Panels on this page:** 3  
+**Story part:** Part 343  
+**Exact source excerpt:**
+
+> "It's more stable than plutonium, has a longer half-life, and a higher energy output."
+
+**Page description:** Appraising the gleaming silver-white thorium crystals in the crisp desert sun, the young man notes their decisive advantages over plutonium before preparing to return.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan holding the `[Pure Thorium-232 Crystals]` up slightly against the clear blue sky of the `[Barren Sunlit Desert]`, studying their clean crystalline facets; speech bubble reads "More stable than plutonium, with a far longer half-life...".  
+**Panel 2:** Stylized macro shimmer over the `[Pure Thorium-232 Crystals]` showing a faint, balanced atomic stability ring glowing cool cyan around the silver mineral; speech bubble reads "...and a much higher energy output."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan closing his fingers securely over the crystals and crouching slightly to launch back toward New York; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 343
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 343) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MORNING DESERT DAYLIGHT — crisp natural morning sun under a clear pale-blue desert sky across all panels. Panel Locations (Locked): Panel 1: Barren Sunlit Desert (morning); Panel 2: Barren Sunlit Desert (morning); Panel 3: Barren Sunlit Desert (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the young man from CHAR-YoungMan holding a small handful of gleaming silver-white metallic mineral crystals up against the clear pale-blue desert sky, studying their clean facets; speech bubble reads "More stable than plutonium, with a far longer half-life...". Panel 2: Macro close-up on the gleaming silver-white metallic crystals in his palm with a faint, subtle conceptual pale-cyan stability shimmer; speech bubble reads "...and a much higher energy output." Panel 3: Medium shot of the young man from CHAR-YoungMan closing his fingers securely over the crystals and shifting into a relaxed launch stance amidst the arid red-ochre desert; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "343" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 344 — Embedding the Thorium Core
+
+**Scene:** Abandoned Factory — Assembling the Homemade Reactor  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, focused craftsman precision at workbench)  
+**Panels on this page:** 3  
+**Story part:** Part 344  
+**Exact source excerpt:**
+
+> Back at the abandoned factory, he embedded thorium crystals into the frame of a homemade reactor.
+
+**Page description:** Back at his frost-glazed steel workbench in the sunlit abandoned factory, the young man carefully seats the gleaming thorium crystals inside the heart of his homemade circular reactor frame.
+
+**Panel 1:** Medium wide shot inside the sunlit `[Abandoned Factory Interior]` showing the young man from CHAR-YoungMan leaning steadily over the `[Makeshift Forged Steel Workbench]`, where the open brushed-steel-and-copper housing of the `[Homemade Thorium Reactor]` rests locked inside steel brackets; narrator box reads "Back inside the abandoned factory...".  
+**Panel 2:** Tight close-up on his steady fingers using forged steel precision tongs to seat the gleaming `[Pure Thorium-232 Crystals]` cleanly into the central hexagonal core socket of the `[Homemade Thorium Reactor]`; narrator box reads "...he embedded the pure thorium crystals into the frame of his homemade reactor."  
+**Panel 3:** Close-up on the circular reactor housing snapping shut neatly around the nestled silver crystals with crisp mechanical precision; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 344
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 344) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — bright natural morning sunbeams slanting through high broken factory windows onto the frost-rimmed brushed-steel workbench across all panels. Panel Locations (Locked): Panel 1: Abandoned Factory Interior (morning); Panel 2: Makeshift Forged Steel Workbench (morning); Panel 3: Makeshift Forged Steel Workbench (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium wide shot inside a vast dilapidated suburban factory hall bathed in morning sunlight showing the young man from CHAR-YoungMan leaning steadily over a heavy, mirror-smooth pure brushed-steel laboratory table with faint lingering frost sheen, where an open circular brushed-steel and copper-coil reactor housing sits clamped in steel brackets; narrator box reads "Back inside the abandoned factory...". Panel 2: Tight close-up on his steady hands using minimalist forged steel tongs to seat gleaming silver-white mineral crystals cleanly into the central hexagonal core socket of the circular reactor housing; narrator box reads "...he embedded the pure thorium crystals into the frame of his homemade reactor." Panel 3: Close-up on the circular brushed-steel and copper-coil reactor housing snapping shut neatly around the nestled crystals; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "344" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 345 — Aligning the Magnetic Confinement
+
+**Scene:** Abandoned Factory — Microscopic Coil Calibration  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, microscopic optical focus adjusting fine coils)  
+**Panels on this page:** 3  
+**Story part:** Part 345  
+**Exact source excerpt:**
+
+> Super vision adjusts the magnetic field confinement structure to ensure stable operation of the plasma.
+
+**Page description:** Using his microscopic super vision to check tolerances down to the micron, the young man fine-tunes the reactor's magnetic confinement coils so the plasma will burn in flawless equilibrium.
+
+**Panel 1:** Close-up on the focused eyes of the young man from CHAR-YoungMan leaning close to the `[Homemade Thorium Reactor]` on the `[Makeshift Forged Steel Workbench]`, subtle pale-blue microscopic measurement rings gleaming in his irises; narrator box reads "Using his super vision, he tuned the magnetic confinement structure...".  
+**Panel 2:** Extreme microscopic cutaway view inside the `[Homemade Thorium Reactor]` showing precision copper coil windings shifting a fraction of a millimeter into perfect symmetrical alignment around the central thorium crystal; narrator box reads "...aligning every coil down to the micron to guarantee stable plasma flow."  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan touching two tiny steel contact leads cleanly onto the rim of the reactor housing to trigger ignition; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 345
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 345) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — bright morning sunlight inside the abandoned factory in Panels 1 and 3, with crisp translucent pale-blue microscopic alignment highlights in Panel 2. Panel Locations (Locked): Panel 1: Makeshift Forged Steel Workbench (morning); Panel 2: Microscopic Interior of Homemade Thorium Reactor; Panel 3: Makeshift Forged Steel Workbench (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with subtle pale-blue microscopic shimmer in his eyes in Panel 1. Panel 1: Close-up on the focused eyes of the young man from CHAR-YoungMan leaning close to the compact circular brushed-steel and copper-coil reactor on the brushed-steel workbench, subtle pale-blue microscopic rings gleaming in his irises; narrator box reads "Using his super vision, he tuned the magnetic confinement structure...". Panel 2: Extreme microscopic cutaway view inside the reactor showing precision copper coil windings shifting into perfect symmetrical alignment around the gleaming silver thorium crystal with crisp pale-blue magnetic field lines; narrator box reads "...aligning every coil down to the micron to guarantee stable plasma flow." Panel 3: Close-up on the young man from CHAR-YoungMan touching two slender forged steel contact leads cleanly onto the rim of the circular reactor housing; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "345" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 346 — Ignition Hum!
+
+**Scene:** Abandoned Factory — First Pulse of Resonance  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, watching the core spark to life)  
+**Panels on this page:** 3  
+**Story part:** Part 346  
+**Exact source excerpt:**
+
+> hum!
+
+**Page description:** A deep, clean harmonic hum vibrates through the frost-glazed steel workbench as the homemade reactor awakens for the very first time.
+
+**Panel 1:** Tight close-up on the center of the `[Homemade Thorium Reactor]` as a crisp spark of sapphire-white energy leaps cleanly across the central hexagonal struts; no dialogue.  
+**Panel 2:** Dynamic medium shot of the `[Makeshift Forged Steel Workbench]` vibrating gently with concentric translucent acoustic ripples as a rich, steady harmonic resonance fills the sunlit `[Abandoned Factory Interior]`; bold stylized SFX reads "HUMMMM!".  
+**Panel 3:** Close-up on the face of the young man from CHAR-YoungMan as a sudden wash of bright pale-blue light illuminates his sharp, expectant gaze; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 346
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 346) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — bright morning factory sunbeams vividly accented by a sudden surging sapphire-blue glow radiating upward from the reactor across all panels. Panel Locations (Locked): Panel 1: Makeshift Forged Steel Workbench (morning); Panel 2: Abandoned Factory Interior (morning); Panel 3: Abandoned Factory Interior (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Tight close-up on the center of the compact circular brushed-steel and copper-coil reactor as a crisp spark of sapphire-white energy leaps cleanly across the central hexagonal struts; no dialogue. Panel 2: Dynamic medium shot of the brushed-steel workbench vibrating gently with delicate frost mist lifting upward as a rich, steady harmonic resonance fills the sunlit abandoned factory hall; bold stylized SFX reads "HUMMMM!". Panel 3: Close-up on the face of the young man from CHAR-YoungMan as a wash of bright pale-blue light illuminates his sharp, expectant gaze; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "346" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 347 — Pale Blue Light Soars
+
+**Scene:** Abandoned Factory — Full Plasma Activation  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, bathed in brilliant pale-blue reactor light)  
+**Panels on this page:** 3  
+**Story part:** Part 347  
+**Exact source excerpt:**
+
+> A pale blue light lit up in the reactor core, and the energy readings soared.
+
+**Page description:** A dazzling, steady ring of pale-blue light blazes to life inside the homemade reactor core, casting cool sapphire radiance across the ruined factory as its power output skyrockets.
+
+**Panel 1:** Dramatic low-angle close-up on the `[Homemade Thorium Reactor]` resting on the `[Makeshift Forged Steel Workbench]` as a brilliant, rock-steady ring of pale-blue plasma blazes cleanly inside its hexagonal brushed-steel frame; narrator box reads "A brilliant pale-blue light ignited inside the reactor core...".  
+**Panel 2:** Stylized visual-telemetry shot combining the glowing reactor with crisp, skyrocketing cyan energy-output curves surging upward in the young man's analytical mind; narrator box reads "...and its energy output soared off the charts."  
+**Panel 3:** Medium wide shot of the young man from CHAR-YoungMan standing calmly before the blazing blue `[Homemade Thorium Reactor]` in the sunlit `[Abandoned Factory Interior]`, cool sapphire radiance mixing dramatically with warm golden sunbeams; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 347
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 347) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — warm morning sunlight streaming through high broken factory windows dramatically contrasted with brilliant pale-blue plasma radiance from the glowing reactor across all panels. Panel Locations (Locked): Panel 1: Makeshift Forged Steel Workbench (morning); Panel 2: Makeshift Forged Steel Workbench with Conceptual Telemetry Overlay (morning); Panel 3: Abandoned Factory Interior (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Dramatic low-angle close-up on the compact circular brushed-steel and copper-coil reactor resting on the brushed-steel workbench as a brilliant, rock-steady ring of pale-blue plasma blazes cleanly inside its hexagonal struts; narrator box reads "A brilliant pale-blue light ignited inside the reactor core...". Panel 2: Stylized visual-telemetry panel showing the glowing blue reactor accompanied by crisp translucent cyan energy-output curves surging sharply upward; narrator box reads "...and its energy output soared off the charts." Panel 3: Medium wide shot of the young man from CHAR-YoungMan standing calmly before the blazing blue circular reactor on the steel workbench inside the sunlit dilapidated factory hall, cool sapphire light mixing with warm morning sunbeams; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "347" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 348 — "Success."
+
+**Scene:** Abandoned Factory — Quiet Triumph  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, holding the glowing reactor calmly in one palm)  
+**Panels on this page:** 3  
+**Story part:** Part 348  
+**Exact source excerpt:**
+
+> "Success."
+
+**Page description:** Lifting the humming, sapphire-glowing homemade reactor effortlessly into his open palm, the young man pronounces a single calm word of triumph.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan lifting the gleaming `[Homemade Thorium Reactor]` smoothly off the `[Makeshift Forged Steel Workbench]` with one bare hand, its cool pale-blue plasma ring humming steadily without overheating; no dialogue.  
+**Panel 2:** Heroic medium close-up of the young man from CHAR-YoungMan holding the radiant pale-blue `[Homemade Thorium Reactor]` slightly above chest height in the sunlit `[Abandoned Factory Interior]`, blue glow illuminating his composed face; speech bubble reads "Success."  
+**Panel 3:** Tight detail shot of the glowing blue circular core pulsing evenly in his palm like a captured miniature star; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 348
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 348) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — bright morning sunbeams inside the abandoned factory paired with steady, luminous pale-blue glow from the handheld reactor across all panels. Panel Locations (Locked): Panel 1: Makeshift Forged Steel Workbench (morning); Panel 2: Abandoned Factory Interior (morning); Panel 3: Abandoned Factory Interior (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the young man from CHAR-YoungMan lifting the compact circular brushed-steel and copper-coil reactor smoothly off the brushed-steel workbench with one bare hand, its cool pale-blue plasma ring humming steadily; no dialogue. Panel 2: Heroic medium close-up of the young man from CHAR-YoungMan holding the radiant pale-blue circular reactor in his open palm inside the sunlit dilapidated factory hall, cool blue light illuminating his composed face; speech bubble reads "Success." Panel 3: Tight detail shot of the glowing pale-blue circular core pulsing evenly in his palm like a miniature star; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "348" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 349 — 2.7 Times the Efficiency
+
+**Scene:** Abandoned Factory — Measuring Superior Output  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, subtle proud smirk)  
+**Panels on this page:** 3  
+**Story part:** Part 349  
+**Exact source excerpt:**
+
+> Xiao Han raised the corner of his mouth slightly, "The output efficiency is 2.7 times that of the Stark version."
+
+**Page description:** With a subtle, satisfied smirk, the young man confirms that his scrap-forged thorium core delivers nearly triple the energy efficiency of the billionaire's penthouse version.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan raising the corner of his mouth in a subtle, confident smirk as pale-blue light from the `[Homemade Thorium Reactor]` gleams across his cheek; speech bubble reads "Output efficiency is 2.7 times that of the tower's version."  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan setting the steadily glowing `[Homemade Thorium Reactor]` neatly onto one corner of the `[Makeshift Forged Steel Workbench]`, its blue ring casting clean reflections across the brushed steel; no dialogue.  
+**Panel 3:** Medium-wide shot of the young man from CHAR-YoungMan turning toward the clear center of the workbench, ready for his second creation; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 349
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 349) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — bright morning sunbeams inside the abandoned factory accented by the steady pale-blue glow of the homemade reactor on the workbench across all panels. Panel Locations (Locked): Panel 1: Abandoned Factory Interior (morning); Panel 2: Makeshift Forged Steel Workbench (morning); Panel 3: Abandoned Factory Interior (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the young man from CHAR-YoungMan raising the corner of his mouth in a subtle, confident smirk as pale-blue light from the handheld circular reactor gleams across his cheek; speech bubble reads "Output efficiency is 2.7 times that of the tower's version." Panel 2: Medium shot of the young man from CHAR-YoungMan setting the steadily glowing circular brushed-steel thorium reactor neatly onto one corner of the brushed-steel laboratory workbench; no dialogue. Panel 3: Medium-wide shot of the young man from CHAR-YoungMan turning toward the clear center of the workbench inside the sunlit dilapidated factory hall, ready for his next experiment; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "349" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 350 — Seeking a Scalable Alternative
+
+**Scene:** Abandoned Factory — Next Material Challenge  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, pragmatic analytical focus)  
+**Panels on this page:** 3  
+**Story part:** Part 350  
+**Exact source excerpt:**
+
+> Wakanda's vibranium is too rare on the market, and he needs a quantifiable alternative material.
+
+**Page description:** Turning his attention to materials science, the young man considers the scarcity of the rare kinetic-absorbing metal and sets out to craft a mass-producible alternative.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan standing beside the `[Makeshift Forged Steel Workbench]` in the sunlit `[Abandoned Factory Interior]`, resting one hand near a small pile of dark industrial carbon-rich scrap and metallic filings; narrator box reads "That rare kinetic-absorbing metal was far too scarce on the open market...".  
+**Panel 2:** Stylized conceptual inset hovering faintly beside him showing a single rare silver-violet ingot fading away to be replaced by rows of sleek, stackable dark-silver alloy plates; narrator box reads "...so he needed a scalable, quantifiable alternative."  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan narrowing his eyes in crisp inventive concentration; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 350
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 350) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — bright morning sunbeams inside the abandoned factory with soft pale-blue ambient bounce from the reactor on the corner of the workbench across all panels. Panel Locations (Locked): Panel 1: Abandoned Factory Interior (morning); Panel 2: Abandoned Factory Interior with Conceptual Overlay (morning); Panel 3: Abandoned Factory Interior (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium close-up of the young man from CHAR-YoungMan standing beside the brushed-steel laboratory workbench inside the sunlit dilapidated factory hall, resting one hand near a small pile of dark carbon-rich scrap and metallic dust; narrator box reads "That rare kinetic-absorbing metal was far too scarce on the open market...". Panel 2: Stylized translucent conceptual overlay in the sunlit air showing a single rare silver-violet ingot fading away into neat rows of scalable dark-silver metallic plates; narrator box reads "...so he needed a scalable, quantifiable alternative." Panel 3: Close-up on the young man from CHAR-YoungMan narrowing his eyes in crisp inventive concentration; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "350" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 351 — Replicating the Atomic Lattice
+
+**Scene:** Abandoned Factory — Recalling the Harmonic Structure  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning) & Mental Atomic Blueprint  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, recalling exact atomic geometry)  
+**Panels on this page:** 3  
+**Story part:** Part 351  
+**Exact source excerpt:**
+
+> He recalled the atomic structure of vibranium and tried to replicate its energy-absorbing properties using existing elements.
+
+**Page description:** Calling up the exact harmonic atomic structure he scanned hours ago, the young man maps out how ordinary earthbound elements can reproduce its kinetic-absorbing behavior.
+
+**Panel 1:** Close-up on the calm face of the young man from CHAR-YoungMan inside the sunlit `[Abandoned Factory Interior]`, eyes slightly narrowed as he recalls the silver-violet atomic lattice; narrator box reads "He recalled the rare metal's exact atomic structure...".  
+**Panel 2:** Stylized microscopic conceptual panel showing common carbon hexagons and luminous rare-earth atomic spheres locking cleanly into a matching resonance pattern; narrator box reads "...and set out to replicate its energy-absorbing properties using existing elements."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan gathering a handful of fine carbon powder, steel filings, and trace rare-earth dust scraped from old factory electronics onto the `[Makeshift Forged Steel Workbench]`; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 351
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 351) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — bright morning sunbeams inside the abandoned factory in Panels 1 and 3, contrasted with deep indigo conceptual atomic lighting in Panel 2. Panel Locations (Locked): Panel 1: Abandoned Factory Interior (morning); Panel 2: Abstract Microscopic Atomic Blueprint; Panel 3: Makeshift Forged Steel Workbench (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the calm face of the young man from CHAR-YoungMan inside the sunlit dilapidated factory hall, eyes slightly narrowed as he recalls the atomic blueprint; narrator box reads "He recalled the rare metal's exact atomic structure...". Panel 2: Stylized microscopic conceptual panel showing dark-silver carbon hexagons and luminous rare-earth atomic spheres locking cleanly into a matching kinetic-absorbing resonance pattern; narrator box reads "...and set out to replicate its energy-absorbing properties using existing elements." Panel 3: Medium shot of the young man from CHAR-YoungMan gathering a small heap of fine carbon powder, steel filings, and trace rare-earth metallic dust onto the brushed-steel laboratory workbench; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "351" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 352 — Carbon Nanotubes and High-Frequency Vibration
+
+**Scene:** Abandoned Factory — Designing the Synthetic Process  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, hands poised above raw materials)  
+**Panels on this page:** 3  
+**Story part:** Part 352  
+**Exact source excerpt:**
+
+> "The carbon nanotube skeleton is doped with rare earth elements, and then the crystal lattice is rearranged by high-frequency vibration..."
+
+**Page description:** Outlining his ingenious synthesis formula aloud, the young man prepares to weave a doped carbon-nanotube framework and lock its crystal lattice into place with high-frequency vibration.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan hovering both open palms smoothly above the pile of carbon and rare-earth dust on the `[Makeshift Forged Steel Workbench]`; speech bubble reads "A carbon-nanotube skeleton doped with rare-earth elements...".  
+**Panel 2:** Stylized microscopic diagram showing intricate hexagonal carbon tubes absorbing bright silver-gold rare-earth atoms while crisp high-frequency harmonic ripples align every row cleanly; speech bubble reads "...then rearrange the crystal lattice with high-frequency vibration..."  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan as a subtle golden-white shimmer gathers between his palms; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 352
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 352) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — bright morning sunbeams inside the abandoned factory in Panels 1 and 3, paired with deep-indigo conceptual molecular lighting in Panel 2. Panel Locations (Locked): Panel 1: Makeshift Forged Steel Workbench (morning); Panel 2: Abstract Microscopic Synthesis Diagram; Panel 3: Makeshift Forged Steel Workbench (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with a faint pale-gold bio-force shimmer gathering between his palms in Panel 3. Panel 1: Medium close-up of the young man from CHAR-YoungMan hovering both open palms smoothly above the small heap of carbon and rare-earth metallic dust on the brushed-steel laboratory workbench; speech bubble reads "A carbon-nanotube skeleton doped with rare-earth elements...". Panel 2: Stylized microscopic diagram showing intricate hexagonal carbon-nanotube skeletons absorbing bright silver-gold rare-earth atoms while crisp high-frequency harmonic ripples align every crystal row cleanly; speech bubble reads "...then rearrange the crystal lattice with high-frequency vibration..." Panel 3: Close-up on the young man from CHAR-YoungMan as a subtle pale-gold shimmer gathers cleanly between his palms above the raw powder; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "352" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 353 — Microscopic Bio-Force Synthesis
+
+**Scene:** Abandoned Factory — Pressing Materials at Atomic Scale  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, hands pressing lightly inside a glowing pale-gold bio-force field)  
+**Panels on this page:** 3  
+**Story part:** Part 353  
+**Exact source excerpt:**
+
+> He pressed his hands lightly, and the bio-force field precisely controlled the combination of microscopic materials.
+
+**Page description:** Pressing his hands gently together, the young man uses his bio-force field like a microscopic forge to compress, vibrate, and fuse the raw elements atom by atom.
+
+**Panel 1:** Dynamic medium close-up of the young man from CHAR-YoungMan pressing his palms gently toward each other above the `[Makeshift Forged Steel Workbench]`, a luminous pale-gold spherical bio-force field enveloping the floating dark powder and vibrating with crisp concentric rings; narrator box reads "He pressed his hands lightly together...".  
+**Panel 2:** Tight close-up between his palms where the swirling carbon and rare-earth dust glows bright silver-gold, fusing smoothly under intense micro-vibrational compression; narrator box reads "...his bio-force field guiding the fusion of microscopic materials with pinpoint precision."  
+**Panel 3:** Close-up on the steady, focused eyes of the young man from CHAR-YoungMan as golden light from the bio-force field reflects across his brow; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 353
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 353) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — bright morning sunbeams inside the abandoned factory accented by luminous pale-gold bio-force field radiance between the young man's palms across all panels. Panel Locations (Locked): Panel 1: Abandoned Factory Interior (morning); Panel 2: Makeshift Forged Steel Workbench (morning); Panel 3: Abandoned Factory Interior (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with a glowing pale-gold bio-force field shimmering between his palms. Panel 1: Dynamic medium close-up of the young man from CHAR-YoungMan pressing his palms gently toward each other above the brushed-steel workbench inside the sunlit dilapidated factory hall, a luminous pale-gold spherical bio-force field enveloping floating dark powder and vibrating with crisp concentric rings; narrator box reads "He pressed his hands lightly together...". Panel 2: Tight close-up between his palms where the swirling carbon and rare-earth dust glows bright silver-gold, fusing smoothly under micro-vibrational compression; narrator box reads "...his bio-force field guiding the fusion of microscopic materials with pinpoint precision." Panel 3: Close-up on the steady, focused eyes of the young man from CHAR-YoungMan as warm golden light from the bio-force field reflects across his brow; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "353" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 354 — The Dark-Silver Alloy Sheet
+
+**Scene:** Abandoned Factory — Unveiling the Synthetic Metal  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, holding the newly synthesized dark-silver alloy sheet)  
+**Panels on this page:** 3  
+**Story part:** Part 354  
+**Exact source excerpt:**
+
+> Soon, a piece of dark silver metal sheet took shape in his palm.
+
+**Page description:** As the golden bio-force field fades cleanly away, a sleek, palm-sized sheet of matte dark-silver synthetic alloy rests gleaming in his open hand.
+
+**Panel 1:** Close-up on his hands parting slowly above the `[Makeshift Forged Steel Workbench]` as the shimmering pale-gold bio-force field dissolves into tiny fading sparks; narrator box reads "Moments later...".  
+**Panel 2:** Crisp hero close-up of the palm-sized `[Dark-Silver Synthetic Alloy Plate]` resting cleanly in the open palm of the young man from CHAR-YoungMan, catching the bright morning sunlight with a fine crystalline sheen along its crisp beveled edges; narrator box reads "...a sleek dark-silver metal sheet took shape right in his palm."  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan tilting the `[Dark-Silver Synthetic Alloy Plate]` slightly to inspect its flawless matte finish; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 354
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 354) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — clean bright morning sunlight inside the abandoned factory catching the matte crystalline luster of the dark-silver metal plate across all panels. Panel Locations (Locked): Panel 1: Makeshift Forged Steel Workbench (morning); Panel 2: Abandoned Factory Interior (morning); Panel 3: Abandoned Factory Interior (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the hands of the young man from CHAR-YoungMan parting slowly above the brushed-steel workbench as a shimmering pale-gold bio-force field dissolves into tiny fading sparks; narrator box reads "Moments later...". Panel 2: Crisp hero close-up of a palm-sized matte dark-silver metallic sheet with subtle fine crystalline sheen and crisp beveled edges resting cleanly in the open palm of the young man from CHAR-YoungMan, catching bright morning sunlight; narrator box reads "...a sleek dark-silver metal sheet took shape right in his palm." Panel 3: Medium close-up of the young man from CHAR-YoungMan tilting the dark-silver metallic plate slightly to inspect its flawless finish; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "354" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 355 — Impact Test Windup
+
+**Scene:** Abandoned Factory — Preparing the Kinetic Stress Test  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, swinging a heavy scrap steel plate toward the alloy sheet)  
+**Panels on this page:** 3  
+**Story part:** Part 355  
+**Exact source excerpt:**
+
+> He picked up a piece of discarded steel and smashed it against the new material.
+
+**Page description:** Clamping the dark-silver plate cleanly onto the workbench, the young man grabs a thick discarded steel slab and swings it down with tremendous force to test its kinetic absorption.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan setting the `[Dark-Silver Synthetic Alloy Plate]` flat on the `[Makeshift Forged Steel Workbench]` and picking up a thick, heavy discarded industrial steel plate in his right hand; narrator box reads "He picked up a heavy slab of discarded steel...".  
+**Panel 2:** Dynamic low-angle action shot as the young man from CHAR-YoungMan raises the thick steel plate high overhead, muscles coiled cleanly for a powerful downward strike; no dialogue.  
+**Panel 3:** High-speed motion-blur action panel of the heavy steel slab slashing downward like a guillotine straight toward the motionless `[Dark-Silver Synthetic Alloy Plate]`; narrator box reads "...and smashed it straight into the new material!"
+
+# FINAL IMAGE PROMPT — PAGE 355
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 355) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — bright morning sunbeams slicing across the abandoned factory floor and brushed-steel workbench across all panels. Panel Locations (Locked): Panel 1: Abandoned Factory Interior (morning); Panel 2: Abandoned Factory Interior (morning); Panel 3: Makeshift Forged Steel Workbench (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium shot of the young man from CHAR-YoungMan setting the palm-sized matte dark-silver metallic sheet onto the brushed-steel laboratory workbench and picking up a thick, heavy discarded industrial steel plate in his right hand; narrator box reads "He picked up a heavy slab of discarded steel...". Panel 2: Dynamic low-angle action shot as the young man from CHAR-YoungMan raises the thick steel plate high overhead inside the sunlit dilapidated factory hall, ready to strike; no dialogue. Panel 3: High-speed motion-blur action panel of the heavy steel slab slashing violently downward straight toward the motionless dark-silver metallic sheet; narrator box reads "...and smashed it straight into the new material!" Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "355" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 356 — CLANG!
+
+**Scene:** Abandoned Factory — Moment of Kinetic Impact  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, driving the steel plate into the alloy sheet)  
+**Panels on this page:** 3  
+**Story part:** Part 356  
+**Exact source excerpt:**
+
+> clang!
+
+**Page description:** A deafening metallic impact echoes across the abandoned factory as the heavy steel slab slams into the dark-silver alloy plate and kinetic ripples flash across its surface.
+
+**Panel 1:** Explosive macro impact shot at the exact millisecond the heavy steel slab collides with the `[Dark-Silver Synthetic Alloy Plate]`, sending a crisp burst of white-gold sparks and concentric kinetic-absorption shimmer across the dark-silver surface; bold metallic comic SFX reads "CLANG!".  
+**Panel 2:** Wide shockwave shot inside the `[Abandoned Factory Interior]` showing a burst of dust shaking loose from the overhead rusted beams as the young man from CHAR-YoungMan completes the strike effortlessly at the `[Makeshift Forged Steel Workbench]`; no dialogue.  
+**Panel 3:** Tight close-up on the point of contact as the heavy steel slab instantly begins buckling sideways while the `[Dark-Silver Synthetic Alloy Plate]` absorbs the shock without budging a millimeter; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 356
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 356) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — bright morning sunlight inside the abandoned factory pierced by bright white-gold impact sparks and a crisp kinetic flash in Panel 1. Panel Locations (Locked): Panel 1: Makeshift Forged Steel Workbench (morning); Panel 2: Abandoned Factory Interior (morning); Panel 3: Makeshift Forged Steel Workbench (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Explosive macro impact shot at the exact moment the heavy industrial steel slab collides with the matte dark-silver metallic sheet on the brushed-steel workbench, sending out crisp white-gold sparks and a subtle violet-silver kinetic-absorption ripple; bold metallic comic SFX reads "CLANG!". Panel 2: Wide shockwave shot inside the sunlit dilapidated factory hall showing dust shaking loose from overhead rusted girders as the young man from CHAR-YoungMan completes the strike effortlessly; no dialogue. Panel 3: Tight close-up on the point of contact as the heavy discarded steel slab buckles sideways while the matte dark-silver metallic sheet absorbs the shock completely motionless; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "356" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 357 — Twisted Steel, Unscratched Alloy
+
+**Scene:** Abandoned Factory — Inspecting the Impact Result  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, inspecting the undamaged alloy plate)  
+**Panels on this page:** 3  
+**Story part:** Part 357  
+**Exact source excerpt:**
+
+> The steel plate twisted and deformed, but the silver sheet remained motionless, without even a scratch.
+
+**Page description:** Lifting the mangled, folded steel slab aside reveals the dark-silver alloy plate sitting completely unmoved and spotless, without even a hairline scratch.
+
+**Panel 1:** Close-up on the heavy discarded steel slab held by the young man from CHAR-YoungMan, its thick metal edge deeply crumpled, bent, and warped from the impact; narrator box reads "The heavy steel plate twisted and crumpled on impact...".  
+**Panel 2:** Crisp close-up on the `[Dark-Silver Synthetic Alloy Plate]` sitting completely still on the `[Makeshift Forged Steel Workbench]`, its matte dark-silver surface pristine and unmarked without a single scratch; narrator box reads "...yet the dark-silver sheet stayed completely motionless, without even a scratch."  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan tossing the bent scrap steel aside and picking up the pristine `[Dark-Silver Synthetic Alloy Plate]` with bright approval; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 357
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 357) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — bright natural morning sunlight across the abandoned factory workbench across all panels. Panel Locations (Locked): Panel 1: Abandoned Factory Interior (morning); Panel 2: Makeshift Forged Steel Workbench (morning); Panel 3: Abandoned Factory Interior (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the heavy discarded steel slab held by the young man from CHAR-YoungMan, its thick metal edge deeply crumpled, bent, and warped from the impact; narrator box reads "The heavy steel plate twisted and crumpled on impact...". Panel 2: Crisp close-up on the palm-sized matte dark-silver metallic sheet sitting completely still on the brushed-steel workbench, its surface pristine and unmarked without a single scratch; narrator box reads "...yet the dark-silver sheet stayed completely motionless, without even a scratch." Panel 3: Medium close-up of the young man from CHAR-YoungMan setting the warped scrap aside and picking up the pristine dark-silver metallic plate with bright approval; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "357" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 358 — 80% Performance, Fraction of the Cost
+
+**Scene:** Abandoned Factory — Cost-Performance Verdict  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, evaluating the alloy plate)  
+**Panels on this page:** 3  
+**Story part:** Part 358  
+**Exact source excerpt:**
+
+> "Its kinetic energy absorption is close to 80% of that of vibranium, but the cost is several orders of magnitude lower."
+
+**Page description:** Tapping the flawless dark-silver sheet lightly with a knuckle, the young man calculates its remarkable performance: nearly 80% of the rare metal's kinetic absorption at a tiny fraction of the cost.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan tapping one knuckle cleanly against the `[Dark-Silver Synthetic Alloy Plate]` in his hand, noticing the deadened, vibration-free thud; speech bubble reads "Its kinetic energy absorption is close to 80% of that rare metal...".  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan glancing toward the abundant piles of ordinary industrial scrap scattered around the sunlit `[Abandoned Factory Interior]`; speech bubble reads "...yet the production cost is several orders of magnitude lower."  
+**Panel 3:** Clean detail shot of the `[Dark-Silver Synthetic Alloy Plate]` placed neatly on the `[Makeshift Forged Steel Workbench]` right beside the softly glowing `[Homemade Thorium Reactor]`; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 358
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 358) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — bright morning sunbeams inside the abandoned factory with soft pale-blue light from the homemade reactor resting on the workbench in Panel 3. Panel Locations (Locked): Panel 1: Abandoned Factory Interior (morning); Panel 2: Abandoned Factory Interior (morning); Panel 3: Makeshift Forged Steel Workbench (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the young man from CHAR-YoungMan tapping one knuckle cleanly against the palm-sized matte dark-silver metallic sheet in his hand; speech bubble reads "Its kinetic energy absorption is close to 80% of that rare metal...". Panel 2: Medium close-up of the young man from CHAR-YoungMan glancing toward the abundant piles of ordinary industrial scrap scattered around the sunlit dilapidated factory hall; speech bubble reads "...yet the production cost is several orders of magnitude lower." Panel 3: Clean detail shot of the matte dark-silver metallic sheet placed neatly on the brushed-steel workbench right beside the glowing pale-blue circular thorium reactor; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "358" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 359 — Satisfied Nod
+
+**Scene:** Abandoned Factory — Taking Stock of Progress  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, calm approving nod)  
+**Panels on this page:** 3  
+**Story part:** Part 359  
+**Exact source excerpt:**
+
+> He nodded.
+
+**Page description:** Stepping back for a brief moment, the young man looks over both breakthroughs gleaming side by side on his steel workbench and gives a calm, satisfied nod.
+
+**Panel 1:** Over-the-shoulder medium shot past the young man from CHAR-YoungMan looking down at the `[Homemade Thorium Reactor]` and `[Dark-Silver Synthetic Alloy Plate]` resting cleanly together on the `[Makeshift Forged Steel Workbench]`; no dialogue.  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan giving a single composed, approving nod in the warm morning light; narrator box reads "He nodded."  
+**Panel 3:** Wide shot of the sunlit `[Abandoned Factory Interior]` as two down and two to go sit quietly ahead of him; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 359
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 359) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — clear bright morning sunbeams pouring through broken high windows into the abandoned factory across all panels. Panel Locations (Locked): Panel 1: Makeshift Forged Steel Workbench (morning); Panel 2: Abandoned Factory Interior (morning); Panel 3: Abandoned Factory Interior (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Over-the-shoulder medium shot past the young man from CHAR-YoungMan looking down at the glowing pale-blue circular thorium reactor and the matte dark-silver metallic sheet resting cleanly together on the brushed-steel laboratory workbench; no dialogue. Panel 2: Medium close-up of the young man from CHAR-YoungMan giving a single composed, approving nod in the bright morning light; narrator box reads "He nodded." Panel 3: Wide shot of the young man from CHAR-YoungMan standing calmly beside his forged steel workbench inside the vast sunlit dilapidated factory hall; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "359" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 360 — "It's Enough for Now."
+
+**Scene:** Abandoned Factory — Closing Out the Alloy Phase  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Abandoned Factory Interior (morning)  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, pragmatic satisfaction)  
+**Panels on this page:** 3  
+**Story part:** Part 360  
+**Exact source excerpt:**
+
+> "It's enough for now."
+
+**Page description:** Content with his rapid progress on clean energy and synthetic armor alloy, the young man declares it enough for now and prepares to tackle the third breakthrough: bio-enhancement serum.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan brushing a speck of metal dust cleanly off his sleeve beside the `[Makeshift Forged Steel Workbench]` in the sunlit `[Abandoned Factory Interior]`; speech bubble reads "It's enough for now."  
+**Panel 2:** Close-up on his eyes shifting cleanly from the glowing reactor and dark-silver plate toward the empty right side of the steel workbench; no dialogue.  
+**Panel 3:** Quiet atmospheric detail shot of the clean brushed-steel tabletop waiting for the next experiment as bright morning sunlight gleams across its surface; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 360
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 360) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP MORNING DAYLIGHT — clear bright morning sunbeams illuminating the abandoned factory and brushed-steel workbench across all panels. Panel Locations (Locked): Panel 1: Abandoned Factory Interior (morning); Panel 2: Abandoned Factory Interior (morning); Panel 3: Makeshift Forged Steel Workbench (morning) (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium close-up of the young man from CHAR-YoungMan brushing a speck of metal dust cleanly off his sleeve beside the brushed-steel laboratory workbench inside the sunlit dilapidated factory hall; speech bubble reads "It's enough for now." Panel 2: Close-up on his eyes shifting cleanly toward the empty side of the steel workbench with fresh analytical focus; no dialogue. Panel 3: Quiet atmospheric detail shot of the clean brushed-steel tabletop catching bright morning sunlight beside the glowing pale-blue circular reactor and dark-silver metallic plate; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "360" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

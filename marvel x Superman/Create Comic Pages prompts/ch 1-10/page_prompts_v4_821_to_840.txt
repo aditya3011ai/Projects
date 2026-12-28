@@ -1,0 +1,544 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 42/49: Pages 821–840 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 821–840).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Clean Dark Recovery Shirt]` — Fresh dark-charcoal long-sleeve fitted cotton shirt (unwrinkled, unbranded) with a prominent bright triangular sapphire-blue glow shining cleanly through the center chest fabric, paired with dark-charcoal trousers.
+  - `[Portable Cryo-Cooler]` — Compact matte-silver brushed-aluminum cylindrical-cornered medical transport case (~22 cm wide) with a recessed pale-cyan digital temperature strip, reinforced black latches, and a cool metallic handle.
+  - `[Under-Bench Biometric Safe]` — Heavy recessed dark-slate reinforced alloy vault compartment built flush beneath the stainless-steel workbench, featuring a backlit emerald-green fingerprint scanner pad and silent motorized locking bolts.
+  - `[Tower Floor-to-Ceiling Windows]` — Expansive panoramic glass curtain wall along the high-altitude tower laboratory, with a motorized vertical glass balcony panel opening cleanly onto the New York City skyline bathed in red-gold sunrise light.
+
+---
+
+# PAGE 821 — Feeling the Cold Case
+
+**Scene:** High-Tech Laboratory — A Safety Precaution  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> High-tech laboratory workbench  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with prominent triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 821  
+**Exact source excerpt:**
+
+> It's just a safety precaution.
+> Besides, this is one of the surprises."
+> Tony picked up the cooler and felt the cold touch.
+
+**Page description:** Calling the serum a simple safety precaution—and just one of his surprises—the young man watches as the bearded man lifts the chilled silver case and feels its icy weight.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan speaking casually with a hint of playful mystery; speech bubble reads "Think of it as a safety precaution. Besides, it's only one of the surprises."  
+**Panel 2:** Close-up on the hands of the bearded man from CHAR-BeardedMan lifting the matte-silver [Portable Cryo-Cooler] (compact brushed-aluminum medical case with pale-cyan digital strip and black latches) off the steel workbench, faint wisps of chill condensation clinging to its cold metal shell.  
+**Panel 3:** Medium close-up of the bearded man from CHAR-BeardedMan cradling the chilled silver case against his palm, weighing its solid, frosty coolness thoughtfully; narrator box reads "He lifted the cooler, feeling the crisp chill against his palm."
+
+# FINAL IMAGE PROMPT — PAGE 821
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 821) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: EARLY DAWN LAB LIGHTING — sleek cool slate-blue laboratory light warmed subtly along the edges by the first crimson-amber glow of sunrise outside across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Workbench; Panel 2: High-Tech Laboratory Workbench (Close-Up); Panel 3: High-Tech Laboratory Workbench (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium close-up of the young man from CHAR-YoungMan speaking casually with a subtle mysterious smile; speech bubble reads "Think of it as a safety precaution. Besides, it's only one of the surprises." Panel 2: Close-up on the hands of the bearded man from CHAR-BeardedMan lifting the compact matte-silver portable cryo-cooler with its glowing cyan temperature strip and faint chill condensation off the steel workbench. Panel 3: Medium close-up of the bearded man from CHAR-BeardedMan feeling the icy weight of the silver case thoughtfully; narrator box reads "He lifted the cooler, feeling the crisp chill against his palm." Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "821" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 822 — Turning Overly Righteous?
+
+**Scene:** High-Tech Laboratory — Dry Humor  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Standing beside the workbench holding the portable cryo-cooler  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with prominent triangular sapphire-blue chest glow, wry smirk  
+**Panels on this page:** 3  
+**Story part:** Part 822  
+**Exact source excerpt:**
+
+> "Will I become as righteous as Rogers after the injection?"
+
+**Page description:** Tossing the silver cooler lightly in his hand, the bearded man shoots a dryly sarcastic question about whether injecting the serum will suddenly turn him into a stiff, overly righteous boy scout.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan holding the matte-silver [Portable Cryo-Cooler] comfortably at hip height, cocking his head with a classic sarcastic half-grin.  
+**Panel 2:** Tight close-up on the bearded man from CHAR-BeardedMan raising one amused eyebrow as he delivers the jab; speech bubble reads "Will I turn overly righteous after taking this?"  
+**Panel 3:** Medium shot showing the bearded man from CHAR-BeardedMan leaning casually against the stainless-steel workbench edge, waiting for the answer with playful skepticism.
+
+# FINAL IMAGE PROMPT — PAGE 822
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 822) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: EARLY DAWN LAB LIGHTING — sleek cool slate-blue laboratory lighting warmed gently by rising sunrise glow from the panoramic windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Workbench; Panel 2: High-Tech Laboratory Workbench; Panel 3: High-Tech Laboratory Workbench (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan holding the compact matte-silver portable cryo-cooler comfortably in one hand with a sarcastic half-grin. Panel 2: Tight close-up on the bearded man from CHAR-BeardedMan raising an amused eyebrow; speech bubble reads "Will I turn overly righteous after taking this?" Panel 3: Medium shot of the bearded man from CHAR-BeardedMan leaning casually back against the brushed stainless-steel workbench, awaiting the answer with playful skepticism. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "822" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 823 — Pure Physical Enhancement
+
+**Scene:** High-Tech Laboratory — Shaking His Head  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> High-tech laboratory workbench  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 823  
+**Exact source excerpt:**
+
+> "No." Xiao Han shook his head.
+> "It will only enhance your physical fitness.
+
+**Page description:** Shaking his head calmly, the young man assures him the serum alters only physical capability—not his mind or spirit.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan shaking his head gently with a faint amused smile; speech bubble reads "No."  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan resting hands loosely in his pockets as he clarifies plainly; speech bubble reads "It will only enhance your physical fitness."  
+**Panel 3:** Medium close-up of the bearded man from CHAR-BeardedMan nodding slowly in pleased approval, patting the cool matte-silver [Portable Cryo-Cooler].
+
+# FINAL IMAGE PROMPT — PAGE 823
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 823) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: EARLY DAWN LAB LIGHTING — cool slate-blue laboratory interior softened by warm amber-rose sunrise light growing across the far glass walls across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Workbench; Panel 2: High-Tech Laboratory Workbench; Panel 3: High-Tech Laboratory Workbench (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the young man from CHAR-YoungMan shaking his head gently with a faint amused smile; speech bubble reads "No." Panel 2: Medium shot of the young man from CHAR-YoungMan standing relaxed with hands in his pockets as he explains calmly; speech bubble reads "It will only enhance your physical fitness." Panel 3: Medium close-up of the bearded man from CHAR-BeardedMan nodding slowly in pleased relief while patting the compact matte-silver portable cryo-cooler. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "823" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 824 — Your Character Remains Yours
+
+**Scene:** High-Tech Laboratory — A Philosophical Point  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> High-tech laboratory workbench  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 824  
+**Exact source excerpt:**
+
+> Willpower, character, and moral values are all determined by you."
+
+**Page description:** Emphasizing the deeper truth, the young man states calmly that willpower, character, and morality are never bottled in a serum—they belong entirely to the person himself.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan speaking with quiet, grounded conviction as warm dawn light begins catching the edge of his shoulder; speech bubble reads "Willpower, character, and moral values..."  
+**Panel 2:** Tight close-up on the steady, sincere eyes of the young man from CHAR-YoungMan; speech bubble reads "...are all determined by you."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan crouching down smoothly beside the stainless-steel workbench to open the heavy safe underneath, wearing a quiet appreciative grin.
+
+# FINAL IMAGE PROMPT — PAGE 824
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 824) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: EARLY DAWN LAB LIGHTING — warm crimson-gold sunrise glow gradually edging across the sleek cool slate-blue laboratory floor across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Workbench; Panel 2: High-Tech Laboratory Workbench; Panel 3: High-Tech Laboratory Under-Bench Safe (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium close-up of the young man from CHAR-YoungMan speaking with quiet, grounded conviction as warm dawn light catches one shoulder; speech bubble reads "Willpower, character, and moral values..." Panel 2: Tight close-up on the steady, sincere gaze of the young man from CHAR-YoungMan; speech bubble reads "...are all determined by you." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan crouching smoothly beside the stainless-steel workbench with a subtle appreciative smile, reaching for the recessed dark-slate safe beneath the bench. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "824" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 825 — Locking the Serum Away
+
+**Scene:** High-Tech Laboratory — Biometric Safe  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Crouching at the under-bench biometric safe  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow  
+**Panels on this page:** 3  
+**Story part:** Part 825  
+**Exact source excerpt:**
+
+> Tony put the refrigerator into the safe under the workbench, and the fingerprint lock made a beeping confirmation sound.
+
+**Page description:** Placing the silver portable cooler neatly inside the reinforced safe beneath the workbench, the bearded man closes the heavy door and secures it with a crisp green biometric fingerprint beep.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan setting the matte-silver [Portable Cryo-Cooler] securely inside the open [Under-Bench Biometric Safe] (heavy recessed dark-slate reinforced alloy vault beneath the stainless-steel workbench); narrator box reads "He placed the cooler inside the safe beneath the workbench."  
+**Panel 2:** Close-up on the bearded man's thumb pressing smoothly onto the glowing biometric glass pad on the closed vault door as the scanner flashes bright emerald green; crisp clean SFX reads "BEEP!"  
+**Panel 3:** Close-up on the heavy alloy locking bolts sliding silently into place as the status LED shifts to solid green "LOCKED".
+
+# FINAL IMAGE PROMPT — PAGE 825
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 825) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: EARLY DAWN LAB LIGHTING — low-key slate-blue laboratory light under the stainless-steel bench accented by vivid emerald-green biometric scanner light across Panels 2–3. Panel Locations (Locked): Panel 1: High-Tech Laboratory Under-Bench Safe; Panel 2: High-Tech Laboratory Under-Bench Safe (Close-Up); Panel 3: High-Tech Laboratory Under-Bench Safe (Close-Up) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan placing the compact matte-silver portable cryo-cooler neatly inside the heavy recessed dark-slate alloy safe built beneath the stainless-steel workbench; narrator box reads "He placed the cooler inside the safe beneath the workbench." Panel 2: Tight close-up on the thumb of the bearded man from CHAR-BeardedMan pressing against the backlit fingerprint scanner pad on the closed alloy door as it flashes bright emerald green; crisp SFX reads "BEEP!" Panel 3: Close-up on the reinforced dark-slate safe door sealed tight with a crisp glowing green readout stating "LOCKED". Lettering rules: Include ONLY the exact quoted narrator box, SFX, and lock status readout above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "825" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 826 — Real Partners Now
+
+**Scene:** High-Tech Laboratory — The Cynical Smile Returns  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> High-tech laboratory workbench  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with prominent triangular sapphire-blue chest glow, confident trademark smirk; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 826  
+**Exact source excerpt:**
+
+> When he turned around, that cynical smile returned to his face.
+> "So, now we're real partners?"
+
+**Page description:** Standing smoothly back up and turning around, the bearded man flashes his signature wry, confident grin and asks if this makes them true partners.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan rising effortlessly from beside the locked safe and turning cleanly back toward the room; narrator box reads "When he turned around, that familiar wry smile had returned."  
+**Panel 2:** Close-up on the bearded man from CHAR-BeardedMan flashing his trademark sharp, slightly cynical smirk with bright sapphire glow shining below his collarbone; speech bubble reads "So—we're real partners now?"  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan standing poised a few paces away near the sweeping glass wall, looking back over his shoulder.
+
+# FINAL IMAGE PROMPT — PAGE 826
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 826) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: EARLY DAWN LAB LIGHTING — warm crimson-gold sunrise light streaming further into the cool slate-blue laboratory from the panoramic windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Workbench; Panel 2: High-Tech Laboratory Workbench; Panel 3: High-Tech Laboratory Window Side (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan rising smoothly from the under-bench safe and turning cleanly back toward the room; narrator box reads "When he turned around, that familiar wry smile had returned." Panel 2: Close-up on the bearded man from CHAR-BeardedMan flashing his sharp, slightly cynical trademark smirk; speech bubble reads "So—we're real partners now?" Panel 3: Medium shot of the young man from CHAR-YoungMan standing poised near the tall glass windows, glancing calmly back over his shoulder. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "826" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 827 — If You Like
+
+**Scene:** High-Tech Laboratory — Casual Agreement  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> High-tech laboratory near the panoramic windows  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 827  
+**Exact source excerpt:**
+
+> "If you like."
+
+**Page description:** With an easy, unhurried shrug, the young man grants the title—"If you like"—leaving an unspoken bond of mutual respect hanging in the bright morning air.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan giving a faint, effortless nod illuminated by warm red-gold dawn light coming from behind him; speech bubble reads "If you like."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan chuckling softly with hands tucked casually at his hips, clearly pleased with the understated answer.  
+**Panel 3:** Wide two-shot across the gleaming tower laboratory as the young man from CHAR-YoungMan turns smoothly toward the expansive panoramic glass windows overlooking the awakening city.
+
+# FINAL IMAGE PROMPT — PAGE 827
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 827) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SUNRISE DAWN LAB LIGHTING — warm crimson-gold morning light backlighting the young man from the panoramic glass windows and spilling long golden beams across the laboratory floor across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Window Side; Panel 2: High-Tech Laboratory Workbench; Panel 3: High-Tech Laboratory Wide Floor (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the young man from CHAR-YoungMan giving a calm, effortless nod rim-lit by warm sunrise light; speech bubble reads "If you like." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan chuckling lightly in satisfaction beside the workbench. Panel 3: Wide two-shot across the spacious tower laboratory as the young man from CHAR-YoungMan turns gracefully toward the towering floor-to-ceiling glass windows overlooking the waking city skyline. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "827" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 828 — Red Dawn Over New York
+
+**Scene:** High-Tech Laboratory — Walking to the Floor-to-Ceiling Window  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> At the panoramic floor-to-ceiling windows overlooking the New York skyline  
+**Active character states:** CHAR-YoungMan -> Base sheet (silhouetted and rim-lit by glowing red-gold sunrise)  
+**Panels on this page:** 3  
+**Story part:** Part 828  
+**Exact source excerpt:**
+
+> Xiao Han walked towards the floor-to-ceiling window, and the morning light of New York began to dye the skyline red.
+
+**Page description:** Walking calmly up to the towering glass wall, the young man gazes out over Manhattan as the rising sun dyes the entire skyline in radiant crimson and gold.
+
+**Panel 1:** Medium-wide shot from behind the young man from CHAR-YoungMan as he walks smoothly toward the [Tower Floor-to-Ceiling Windows] (expansive panoramic glass curtain wall overlooking skyscrapers); narrator box reads "He walked toward the floor-to-ceiling windows..."  
+**Panel 2:** Sweeping wide panoramic shot through the towering glass wall showing the iconic New York City skyline awash in blazing red-gold sunrise light, crimson clouds streaking above gleaming skyscraper spires; narrator box reads "...as New York's morning light began to dye the skyline crimson."  
+**Panel 3:** Side-profile medium close-up of the young man from CHAR-YoungMan pausing at the glass as warm red-gold sunlight illuminates his face and dark hair cleanly.
+
+# FINAL IMAGE PROMPT — PAGE 828
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 828) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRIMSON-GOLD SUNRISE — blazing red-orange and gold dawn sunlight flooding through the floor-to-ceiling glass windows across the entire tower laboratory across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Floor-to-Ceiling Windows; Panel 2: New York Skyline View Through Tower Windows; Panel 3: High-Tech Laboratory Floor-to-Ceiling Windows (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium-wide shot from behind the young man from CHAR-YoungMan strolling calmly toward the expansive panoramic floor-to-ceiling glass windows; narrator box reads "He walked toward the floor-to-ceiling windows..." Panel 2: Sweeping wide vista looking through the tower glass out over the New York City skyline drenched in blazing crimson-and-gold sunrise light beneath streaking dawn clouds; narrator box reads "...as New York's morning light began to dye the skyline crimson." Panel 3: Side-profile medium close-up of the young man from CHAR-YoungMan pausing beside the tall glass pane, his face bathed in warm golden-red morning sun. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "828" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 829 — Get a Physical First
+
+**Scene:** High-Tech Laboratory — Parting Medical Advice  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> High-tech laboratory near the panoramic windows  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 829  
+**Exact source excerpt:**
+
+> "But I recommend you get a comprehensive physical before the injection.
+
+**Page description:** Tapping the glass control switch so a tall balcony window glides silently open to the dawn breeze, the young man advises getting a full physical checkup before taking the serum.
+
+**Panel 1:** Close-up on the young man's fingers touching a sleek brushed-steel panel along the frame of the [Tower Floor-to-Ceiling Windows], sliding one tall glass door smoothly open to let crisp morning air sweep in.  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan glancing back over his shoulder from the open sunlit threshold, hair stirring gently in the high-altitude dawn breeze; speech bubble reads "I do recommend getting a comprehensive physical before the injection."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan standing by the workbench bathed in golden morning sunbeams, rolling his eyes lightly in good-natured amusement.
+
+# FINAL IMAGE PROMPT — PAGE 829
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 829) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRIMSON-GOLD SUNRISE — radiant golden-red sunrise light pouring cleanly through the newly opened panoramic glass panel across the tower laboratory across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Window Control Panel; Panel 2: High-Tech Laboratory Open Window Threshold; Panel 3: High-Tech Laboratory Workbench (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the hand of the young man from CHAR-YoungMan tapping a brushed-steel touch panel as a tall panoramic glass balcony panel glides smoothly open to the crimson sunrise sky. Panel 2: Medium shot of the young man from CHAR-YoungMan looking back over his shoulder from the open window frame as crisp morning breeze ruffles his hair slightly; speech bubble reads "I do recommend getting a comprehensive physical before the injection." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan standing by the workbench in warm golden sunrise beams, giving a good-natured half-smile. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "829" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 830 — Every Constitution Differs
+
+**Scene:** High-Tech Laboratory — Careful Precaution  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> High-tech laboratory open window and workbench  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 830  
+**Exact source excerpt:**
+
+> Although I've eliminated any side effects, everyone's constitution is different."
+> "I know, I know.
+
+**Page description:** Adding that every human constitution responds differently even with side effects removed, the young man earns an impatient, good-humored wave-off from the bearded man.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan framed against the glowing red-gold skyline beyond the open glass door; speech bubble reads "Even with side effects eliminated, everyone's constitution is different."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan raising both hands dismissively with an amused smirk; speech bubble reads "Yeah, yeah—I know, I know."  
+**Panel 3:** Medium wide shot linking both figures in warm golden sunrise light streaming across the sleek laboratory floor.
+
+# FINAL IMAGE PROMPT — PAGE 830
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 830) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRIMSON-GOLD SUNRISE — brilliant warm dawn light flooding through the open floor-to-ceiling glass window across the entire laboratory across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Open Window Threshold; Panel 2: High-Tech Laboratory Workbench; Panel 3: High-Tech Laboratory Wide Floor (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the young man from CHAR-YoungMan framed against the glowing red-gold New York skyline outside the open glass wall; speech bubble reads "Even with side effects eliminated, everyone's constitution is different." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan raising both hands in a good-natured wave-off with an amused grin; speech bubble reads "Yeah, yeah—I know, I know." Panel 3: Medium-wide shot across the sunlit laboratory floor linking the bearded man by the workbench and the young man standing at the open window edge. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "830" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 831 — As Talkative as My Dad
+
+**Scene:** High-Tech Laboratory — Sudden Realization  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Standing beside the workbench in the sunlit tower laboratory  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, shifting from joking to sudden alertness  
+**Panels on this page:** 3  
+**Story part:** Part 831  
+**Exact source excerpt:**
+
+> You're as talkative as my dad..." Tony waved his hands and suddenly remembered something.
+
+**Page description:** Teasing that the young man nags as much as his late father, the bearded man waves his hands—then freezes mid-motion as a crucial detail he just heard clicks in his mind.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan waving both hands playfully in the golden morning sunbeams; speech bubble reads "You're starting to sound as naggy as my dad..."  
+**Panel 2:** Tight close-up on the bearded man from CHAR-BeardedMan freezing abruptly mid-gesture as his eyes widen slightly with a sudden catch of memory; narrator box reads "Mid-wave, a detail suddenly clicked."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan pointing one sharp finger straight toward the open window threshold with renewed curiosity.
+
+# FINAL IMAGE PROMPT — PAGE 831
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 831) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRIMSON-GOLD SUNRISE — warm golden sunrise light illuminating the bearded man from the side against the sleek dark-slate laboratory background across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Workbench; Panel 2: High-Tech Laboratory Workbench; Panel 3: High-Tech Laboratory Workbench (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan waving both hands playfully in warm dawn sunbeams; speech bubble reads "You're starting to sound as naggy as my dad..." Panel 2: Tight close-up on the bearded man from CHAR-BeardedMan freezing abruptly mid-gesture as his eyes flash with sudden realization; narrator box reads "Mid-wave, a detail suddenly clicked." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan pointing one finger sharply toward the open window with instant curiosity. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "831" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 832 — Wait—Other Gifts?
+
+**Scene:** High-Tech Laboratory — Catching the Clue  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> High-tech laboratory workbench and open window threshold  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, eagerly curious; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 832  
+**Exact source excerpt:**
+
+> "Wait, you said this was one of the surprises?
+> There were other gifts?"
+
+**Page description:** Stepping swiftly toward the window, the bearded man calls him out on saying "one of the surprises," demanding to know what other gifts are waiting.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan taking two quick steps away from the workbench toward the open window; speech bubble reads "Wait—you said this was one of the surprises?"  
+**Panel 2:** Close-up on the eager, intrigued grin of the bearded man from CHAR-BeardedMan; speech bubble reads "There are other gifts?!"  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan standing right at the sunlit brink of the open panoramic window, backlit brilliantly by the golden-red morning sky as he turns halfway back.
+
+# FINAL IMAGE PROMPT — PAGE 832
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 832) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRIMSON-GOLD SUNRISE — bright warm golden-amber morning sun flooding through the open floor-to-ceiling window and rim-lighting both characters across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Floor; Panel 2: High-Tech Laboratory Floor; Panel 3: High-Tech Laboratory Open Window Threshold (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan taking two brisk steps from the workbench toward the open glass window; speech bubble reads "Wait—you said this was one of the surprises?" Panel 2: Close-up on the eager, brightly intrigued face of the bearded man from CHAR-BeardedMan; speech bubble reads "There are other gifts?!" Panel 3: Medium close-up of the young man from CHAR-YoungMan poised right at the open panoramic window brink, brilliantly backlit by the golden-red sunrise skyline as he turns halfway back. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "832" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 833 — A Mysterious Smile
+
+**Scene:** High-Tech Laboratory — Keeping the Secret  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> High-tech laboratory open window threshold  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, narrowing his eyes; CHAR-YoungMan -> Base sheet (enigmatic smile)  
+**Panels on this page:** 3  
+**Story part:** Part 833  
+**Exact source excerpt:**
+
+> Xiao Han raised a mysterious smile and said, "I can only show you that after you use the serum."
+> Tony narrowed his eyes.
+
+**Page description:** Flashing a playfully enigmatic smile against the crimson sunrise, the young man teases that he can only reveal the next gift after the serum is used—making the bearded man narrow his eyes in determination.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan curving his lips into a mysterious, teasing smile rim-lit by golden morning sun; speech bubble reads "I can only show you that after you use the serum."  
+**Panel 2:** Tight close-up on the bearded man from CHAR-BeardedMan narrowing his eyes sharply, clearly hating being left in suspense.  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan striding closer to the open window, refusing to let him leave without spilling the secret.
+
+# FINAL IMAGE PROMPT — PAGE 833
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 833) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRIMSON-GOLD SUNRISE — radiant golden-red sunrise light streaming cleanly through the open tower window across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Open Window Threshold; Panel 2: High-Tech Laboratory Floor; Panel 3: High-Tech Laboratory Window Side (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the young man from CHAR-YoungMan wearing a mysterious, playfully enigmatic smile backlit by the golden-red sunrise; speech bubble reads "I can only show you that after you use the serum." Panel 2: Tight close-up on the bearded man from CHAR-BeardedMan narrowing his eyes sharply in impatient curiosity. Panel 3: Medium shot of the bearded man from CHAR-BeardedMan striding briskly toward the open panoramic window to press him for answers. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "833" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 834 — Floating Out Into the Dawn
+
+**Scene:** High-Tech Laboratory — Effortless Liftoff  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan -> Inside the open window threshold; CHAR-YoungMan -> Floating smoothly out the open high-altitude window into the crimson sunrise sky  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet (levitating effortlessly in midair outside the window)  
+**Panels on this page:** 3  
+**Story part:** Part 834  
+**Exact source excerpt:**
+
+> "I want to know now."
+> "Patience is a virtue, Mr. Stark."
+> Xiao Han began to float and fly out of the window.
+
+**Page description:** Demanding to know right now, the bearded man gets a serene reminder that patience is a virtue as the young man effortlessly lifts off the floor and glides backward out the open window into the sunrise sky.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan stepping up near the open window frame with stubborn impatience; speech bubble reads "I want to know right now."  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan smoothly levitating a foot off the laboratory floor at the open window edge, smiling calmly as his clothes ripple lightly in the morning wind; speech bubble reads "Patience is a virtue."  
+**Panel 3:** Dynamic wide shot looking from inside the laboratory out through the [Tower Floor-to-Ceiling Windows] as the young man from CHAR-YoungMan glides effortlessly backward into the blazing crimson-gold New York morning sky high above the city.
+
+# FINAL IMAGE PROMPT — PAGE 834
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 834) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRIMSON-GOLD SUNRISE — dazzling golden-red morning light flooding through the open high-altitude window and wrapping around the levitating figure against the New York skyline across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Window Side; Panel 2: High-Tech Laboratory Open Window Threshold; Panel 3: High-Altitude Airspace Outside Tower Window (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance, floating weightlessly in midair. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan stepping up toward the open window with stubborn impatience; speech bubble reads "I want to know right now." Panel 2: Medium shot of the young man from CHAR-YoungMan lifting smoothly a foot off the laboratory floor right at the open window brink, smiling serenely as the breeze stirs his hair and clothes; speech bubble reads "Patience is a virtue." Panel 3: Dynamic wide shot looking outward from inside the sunlit lab through the open panoramic glass as the young man from CHAR-YoungMan glides effortlessly out into the blazing crimson-gold sky high above the Manhattan skyscrapers. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "834" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 835 — Seventy-Two-Hour Window
+
+**Scene:** High-Altitude Airspace Outside Tower — Final Reminder  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan -> Hovering outside the open tower window; CHAR-BeardedMan -> Standing at the open window threshold  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet (hovering smoothly in midair)  
+**Panels on this page:** 3  
+**Story part:** Part 835  
+**Exact source excerpt:**
+
+> "Remember to complete the injection within 72 hours, otherwise the active ingredient will degrade."
+
+**Page description:** Pausing briefly in midair outside the sunlit glass tower, the young man calls back one last crucial reminder: the serum must be injected within 72 hours before its active agents degrade.
+
+**Panel 1:** Dramatic exterior medium shot of the young man from CHAR-YoungMan hovering effortlessly against the radiant red-gold dawn sky outside the sleek glass facade of the tower, hair and jacket fluttering cleanly in the high wind; speech bubble reads "Remember to complete the injection within 72 hours..."  
+**Panel 2:** Close-up on the calm, clear gaze of the young man from CHAR-YoungMan hovering against drifting sunrise clouds; speech bubble reads "...otherwise the active compounds will begin to degrade."  
+**Panel 3:** Medium shot from the exterior looking back through the open window at the bearded man from CHAR-BeardedMan stepping up to the edge, blinking against the bright morning glare.
+
+# FINAL IMAGE PROMPT — PAGE 835
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 835) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRIMSON-GOLD SUNRISE — brilliant warm morning sunlight illuminating the skyscraper glass, sunlit clouds, and both characters across all panels. Panel Locations (Locked): Panel 1: High-Altitude Airspace Outside Tower Window; Panel 2: High-Altitude Airspace Outside Tower Window; Panel 3: High-Tech Laboratory Open Window Threshold (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance, hovering effortlessly in midair. Panel 1: Dramatic exterior medium shot of the young man from CHAR-YoungMan hovering calmly against the glowing red-gold morning sky beside the glass tower facade, wind ruffling his hair and clothes; speech bubble reads "Remember to complete the injection within 72 hours..." Panel 2: Close-up on the calm, clear gaze of the young man from CHAR-YoungMan suspended in midair against sunlit dawn clouds; speech bubble reads "...otherwise the active compounds will begin to degrade." Panel 3: Medium shot looking inward through the open panoramic window at the bearded man from CHAR-BeardedMan stepping up to the sill, squinting slightly in the bright sunrise glare. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "835" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 836 — Hey! Wait!
+
+**Scene:** High-Tech Laboratory — Calling After Him  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan -> Lunging to the open tower window; CHAR-YoungMan -> Accelerating away into the sunrise sky  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet (flying swiftly upward and away)  
+**Panels on this page:** 3  
+**Story part:** Part 836  
+**Exact source excerpt:**
+
+> "Hey!
+> Wait!"
+
+**Page description:** Realizing he's about to take off, the bearded man lunges toward the open window shouting after him to wait.
+
+**Panel 1:** Dynamic medium close-up of the bearded man from CHAR-BeardedMan darting forward toward the sunlit open window frame, mouth open in a sharp shout; bold speech bubble reads "Hey!"  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan bracing one hand against the brushed-steel window frame and leaning slightly forward against the rushing morning breeze; bold speech bubble reads "Wait!"  
+**Panel 3:** Dynamic wide sky shot as the young man from CHAR-YoungMan tilts effortlessly upward and shoots smoothly away into the golden sunrise with a crisp ring of disturbed morning air; clean light SFX reads "WHOOOSH!"
+
+# FINAL IMAGE PROMPT — PAGE 836
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 836) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRIMSON-GOLD SUNRISE — crisp golden morning sunlight blazing across the open window frame and vast sunrise skyline across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Open Window Threshold; Panel 2: High-Tech Laboratory Open Window Threshold; Panel 3: High-Altitude Sunrise Sky Above New York (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance, flying swiftly upward. Panel 1: Dynamic medium close-up of the bearded man from CHAR-BeardedMan lunging forward toward the sunlit open window; bold speech bubble reads "Hey!" Panel 2: Medium shot of the bearded man from CHAR-BeardedMan bracing one hand on the metal window frame and leaning toward the open morning air; bold speech bubble reads "Wait!" Panel 3: Dynamic wide sky shot as the young man from CHAR-YoungMan angles smoothly upward and accelerates away into the blazing golden-red sunrise above the skyscrapers with a crisp white slipstream trail; clean SFX reads "WHOOOSH!" Lettering rules: Include ONLY the exact quoted speech bubbles and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "836" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 837 — Gone Into the Sky
+
+**Scene:** High-Tech Laboratory — Reaching Into Empty Air  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Standing at the open panoramic window of the tower laboratory  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, hand outstretched into empty morning air  
+**Panels on this page:** 3  
+**Story part:** Part 837  
+**Exact source excerpt:**
+
+> Tony reached out to grab him, but Xiao Han had already flown away.
+> Xiao Han's last message echoed in the laboratory:
+
+**Page description:** Reaching instinctively out into the bright morning breeze, the bearded man grasps only empty air as a distant fading streak disappears into the clouds and a final parting voice echoes softly across the lab.
+
+**Panel 1:** Medium close-up from the side as the bearded man from CHAR-BeardedMan reaches his hand out past the open window frame into empty sunlit air; narrator box reads "He reached out to stop him, but the young visitor was already gone."  
+**Panel 2:** Wide sky view past his outstretched fingers showing only a faint, dissolving white vapor streak high across the glowing golden-orange dawn sky above Manhattan.  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan lowering his hand slowly as warm breeze blows past him into the quiet laboratory; narrator box reads "Only one last message lingered softly on the morning air..."
+
+# FINAL IMAGE PROMPT — PAGE 837
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 837) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRIMSON-GOLD SUNRISE — radiant golden morning sunlight pouring through the open panoramic tower window across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Open Window Threshold; Panel 2: Sunrise Sky Over New York (POV Past Hand); Panel 3: High-Tech Laboratory Open Window Threshold (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest. Panel 1: Medium close-up from the side as the bearded man from CHAR-BeardedMan stretches one hand out past the open glass frame into empty sunlit air; narrator box reads "He reached out to stop him, but the young visitor was already gone." Panel 2: Wide sky view past his outstretched fingers showing a faint dissolving white vapor trail streaking high across the golden-red morning sky above Manhattan. Panel 3: Medium shot of the bearded man from CHAR-BeardedMan slowly lowering his hand as warm dawn wind drifts into the quiet tower laboratory; narrator box reads "Only one last message lingered softly on the morning air..." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "837" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 838 — See You in Three Days
+
+**Scene:** High-Tech Laboratory — Echoing Parting Words  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Standing alone at the open tower window looking out over Manhattan  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, thoughtful half-smile  
+**Panels on this page:** 3  
+**Story part:** Part 838  
+**Exact source excerpt:**
+
+> "See you in three days.
+> I hope to see an upgraded version of you then."
+
+**Page description:** Carried faintly on the dawn wind, the departing voice promises to return in three days to see an upgraded version of him, leaving the bearded man staring thoughtfully into the bright morning sky.
+
+**Panel 1:** Sweeping high-altitude view of the gleaming golden clouds above the New York skyline where the distant streak has vanished completely; floating distant voice balloon reads "See you in three days."  
+**Panel 2:** Medium-wide shot from inside the quiet laboratory showing the bearded man from CHAR-BeardedMan standing alone silhouetted against the bright open panoramic window; floating distant voice balloon reads "I hope to see an upgraded version of you then."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan gazing out into the warm sunrise light as a subtle, intrigued smirk tugs at the corner of his mouth.
+
+# FINAL IMAGE PROMPT — PAGE 838
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 838) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN MORNING SUNRISE — bright warm golden-amber morning light illuminating the clouds, skyline, and quiet tower laboratory across all panels. Panel Locations (Locked): Panel 1: Sunrise Sky Over New York; Panel 2: High-Tech Laboratory Open Window Threshold; Panel 3: High-Tech Laboratory Open Window Threshold (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest. Panel 1: Sweeping wide vista of sunlit golden clouds and bright sunrise sky above the Manhattan skyline; distant echoing speech balloon reads "See you in three days." Panel 2: Medium-wide shot from inside the quiet tower laboratory showing the bearded man from CHAR-BeardedMan standing alone in silhouette at the open panoramic window; distant echoing speech balloon reads "I hope to see an upgraded version of you then." Panel 3: Close-up on the bearded man from CHAR-BeardedMan gazing into the warm golden sunrise as an intrigued half-smile forms on his lips. Lettering rules: Include ONLY the exact quoted echoing speech balloons above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "838" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 839 — Breaking the Quiet
+
+**Scene:** High-Tech Laboratory — Calling His AI Assistant  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> Turning from the panoramic window back into the empty laboratory  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, energized and focused  
+**Panels on this page:** 3  
+**Story part:** Part 839  
+**Exact source excerpt:**
+
+> Tony stood there for a long while before shouting to the empty laboratory: "Jarvis!
+
+**Page description:** After lingering quietly at the sunlit window for a long moment, the bearded man closes the glass door, turns back into the empty workshop, and calls out sharply to his AI assistant.
+
+**Panel 1:** Quiet wide shot of the bearded man from CHAR-BeardedMan standing motionless beside the tall window as the motorized glass panel glides smoothly shut; narrator box reads "He stood there in quiet thought for a long while..."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan spinning decisively back toward the gleaming stainless-steel workbench and dark holographic projectors.  
+**Panel 3:** Medium close-up of the bearded man from CHAR-BeardedMan raising his voice across the empty sunlit laboratory; speech bubble reads "Hey—wake up!"
+
+# FINAL IMAGE PROMPT — PAGE 839
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 839) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT GOLDEN MORNING SUNLIGHT — clean warm morning light streaming through the closed floor-to-ceiling windows across the sleek dark-slate tower laboratory across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Window Side; Panel 2: High-Tech Laboratory Floor; Panel 3: High-Tech Laboratory Workbench (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest. Panel 1: Quiet wide shot of the bearded man from CHAR-BeardedMan standing motionless beside the tall floor-to-ceiling windows as the glass balcony panel glides smoothly shut; narrator box reads "He stood there in quiet thought for a long while..." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan turning decisively back toward the brushed stainless-steel workbench and dormant holographic projectors. Panel 3: Medium close-up of the bearded man from CHAR-BeardedMan calling briskly out to the empty sunlit laboratory; speech bubble reads "Hey—wake up!" Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "839" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 840 — Prepare for Analysis
+
+**Scene:** High-Tech Laboratory — Waking the Holographic Suite  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> At the stainless-steel workbench in the high-tech laboratory  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, focused  
+**Panels on this page:** 3  
+**Story part:** Part 840  
+**Exact source excerpt:**
+
+> Prepare for analysis."
+> "Okay, sir."
+
+**Page description:** Ordering his AI to spin up full analytical protocols, the bearded man watches crisp golden-cyan holographic displays bloom smoothly to life above the workbench.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan striding up to the stainless-steel workbench and snapping his fingers crisply; speech bubble reads "Prepare for analysis."  
+**Panel 2:** Dynamic medium shot of translucent pale-cyan and soft-amber holographic rings blooming cleanly upward from the workbench emitters, illuminating the laboratory with orderly data grids.  
+**Panel 3:** Close-up on a sleek pulsing circular AI audio-waveform icon hovering cleanly inside the holographic display; sleek electronic speech box reads "Right away, sir."
+
+# FINAL IMAGE PROMPT — PAGE 840
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 840) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT GOLDEN MORNING SUNLIGHT WITH HOLOGRAPHIC GLOW — warm natural morning sunlight pouring through the panoramic tower windows balanced by crisp translucent pale-cyan holographic light blooming above the workbench across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Workbench; Panel 2: High-Tech Laboratory Workbench; Panel 3: High-Tech Laboratory Holographic Display (Close-Up) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow through the center chest. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan stepping briskly to the stainless-steel workbench and snapping his fingers; speech bubble reads "Prepare for analysis." Panel 2: Dynamic medium shot as translucent pale-cyan holographic data rings and analysis panels bloom cleanly upward above the steel workbench. Panel 3: Close-up on a sleek pulsing circular golden-cyan AI voice waveform hovering inside the holographic display; sleek electronic speech box reads "Right away, sir." Lettering rules: Include ONLY the exact quoted speech bubble and electronic speech box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "840" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

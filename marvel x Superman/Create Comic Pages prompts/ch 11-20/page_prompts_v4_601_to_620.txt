@@ -1,0 +1,535 @@
+# PAGE PLAN
+
+- **Selected page count:** 1,240+ (Batch ch 11-20 — Pages 601–620 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 11-20\ch 11-20.txt` (Pages 601–620 covered from manifest `ch11_20_w6.json`).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Mountain Sanctuary Terrace]` — High-altitude weathered grey-stone courtyard terrace bordered by carved low stone parapets, dark timber eaves with upturned temple roofs, and bronze braziers with dim embers, overlooking jagged snow-capped Himalayan peaks and rolling silver-blue mountain mist.
+  - `[Sanctuary Yellow Mystic Robes]` — Layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash, draped outer mantle, and simple dark-brown cloth boots worn by the bald robed woman from CHAR-BaldRobedWoman, fluttering crisply in the cold high-altitude mountain wind.
+  - `[Double-Finger Portal Ring]` — Small weathered antique-brass double-fingered mystical ring engraved with subtle geometric runes, worn across the index and middle fingers, capable of sparking golden-orange circular portal energy.
+  - `[Dark-Dimension Visionary Rift]` — Translucent violet-and-obsidian cosmic fracture shimmering briefly in misty silhouette with swirling amber-crimson embers and fractured geometric planes, symbolizing looming multidimensional threats without breaking terrace lighting continuity.
+
+---
+
+# PAGE 601 — The Offer Renewed
+
+**Scene:** Mountain Sanctuary Terrace — Renewing the Offer of Supreme Guardianship  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, solemn grave expression; CHAR-ManInDarkArmor -> Base sheet dark battle suit with subtle gold geometric trim, calm poised expression  
+**Panels on this page:** 3  
+**Story part:** Part 601  
+**Exact source excerpt:**
+
+> She finally spoke, her voice carrying an unprecedented gravity, "I again ask that you consider taking over the position of Sorcerer Supreme."
+
+**Page description:** After a long silence on the windswept mountain terrace, the bald robed woman speaks with unprecedented gravity, formally asking the man in dark armor once again to consider succeeding her as the supreme mystic guardian.
+
+**Panel 1:** Wide atmospheric shot of `[Mountain Sanctuary Terrace]` under a deep indigo pre-dawn sky and silver moonlight; the bald robed woman from CHAR-BaldRobedWoman in `[Sanctuary Yellow Mystic Robes]` stands beside the stone parapet facing the man in dark armor from CHAR-ManInDarkArmor as cold mountain mist drifts past the snow-capped peaks behind them; no dialogue.  
+**Panel 2:** Medium close-up on the bald robed woman from CHAR-BaldRobedWoman turning her head slightly toward the viewer's right, her eyes steady and heavy with solemn purpose as the mountain wind tugs at `[Sanctuary Yellow Mystic Robes]`; speech bubble reads "I again ask that you consider taking over the position of Supreme Sorcerer."  
+**Panel 3:** Over-the-shoulder reaction shot past the saffron-yellow sleeve of the bald robed woman from CHAR-BaldRobedWoman onto the man in dark armor from CHAR-ManInDarkArmor standing motionless against the starry mountain backdrop, his expression unreadable as he absorbs the weight of her request; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 601
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 601) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight illuminating the weathered stone terrace, snow-capped peaks, and subtle warm ember highlights from distant terrace braziers across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash, draped outer mantle, and dark-brown cloth boots fluttering in the cold wind; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Wide atmospheric shot of a high-altitude weathered grey-stone courtyard terrace bordered by carved low stone parapets, dark timber eaves with upturned temple roofs, and bronze braziers with dim embers, overlooking jagged snow-capped Himalayan peaks and rolling silver-blue mountain mist; the bald robed woman from CHAR-BaldRobedWoman stands beside the stone parapet facing the man in dark armor from CHAR-ManInDarkArmor; no dialogue. Panel 2: Medium close-up on the bald robed woman from CHAR-BaldRobedWoman turning her head slightly, her eyes steady and heavy with solemn purpose as the cold wind tugs at her layered saffron-yellow and muted ochre linen robes; speech bubble reads "I again ask that you consider taking over the position of Supreme Sorcerer." Panel 3: Over-the-shoulder reaction shot past the saffron-yellow sleeve of the bald robed woman from CHAR-BaldRobedWoman onto the man in dark armor from CHAR-ManInDarkArmor standing motionless against the starry snow-capped mountain backdrop, his expression calm and unreadable; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "601" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 602 — Already Discussed
+
+**Scene:** Mountain Sanctuary Terrace — Raising an Eyebrow  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, mildly surprised raised-eyebrow expression; CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, calm and unshaken  
+**Panels on this page:** 3  
+**Story part:** Part 602  
+**Exact source excerpt:**
+
+> Xiao Han raised his eyebrows: "I thought we had already discussed this issue."
+
+**Page description:** The man in dark armor raises his eyebrows in mild surprise, reminding the bald robed woman that they had already settled the question of succession.
+
+**Panel 1:** Close-up on the face of the man in dark armor from CHAR-ManInDarkArmor in cool silver pre-dawn moonlight, his eyebrows lifting in quiet surprise as wind brushes his dark hair; no dialogue.  
+**Panel 2:** Medium two-shot on `[Mountain Sanctuary Terrace]` showing the man in dark armor from CHAR-ManInDarkArmor folding his arms loosely as he faces the bald robed woman from CHAR-BaldRobedWoman in `[Sanctuary Yellow Mystic Robes]`; speech bubble from CHAR-ManInDarkArmor reads "I thought we had already discussed this issue."  
+**Panel 3:** Tight medium shot of the bald robed woman from CHAR-BaldRobedWoman holding her hands calmly inside her saffron-yellow sleeves against the snow-capped mountain mist, her gaze unwavering as she prepares to explain why her view has changed; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 602
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 602) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight and subtle warm brazier rim light across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance; CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle. Panel 1: Close-up on the face of the man in dark armor from CHAR-ManInDarkArmor in cool silver moonlight, his eyebrows lifting in quiet surprise as cold mountain air brushes his hair; no dialogue. Panel 2: Medium two-shot on a high-altitude weathered grey-stone courtyard terrace bordered by carved low stone parapets overlooking snow-capped peaks and silver-blue mist, showing the man in dark armor from CHAR-ManInDarkArmor folding his arms loosely as he faces the bald robed woman from CHAR-BaldRobedWoman in her saffron-yellow robes; speech bubble from the man in dark armor reads "I thought we had already discussed this issue." Panel 3: Tight medium shot of the bald robed woman from CHAR-BaldRobedWoman holding her hands calmly inside her layered saffron-yellow sleeves against the snowy mountain mist, her gaze unwavering; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "602" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 603 — Underestimating His Abilities
+
+**Scene:** Mountain Sanctuary Terrace — Admitting a Former Misjudgment  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, candid reflective expression; CHAR-ManInDarkArmor -> Base sheet dark battle suit, attentive expression  
+**Panels on this page:** 3  
+**Story part:** Part 603  
+**Exact source excerpt:**
+
+> "I didn't fully understand your abilities then."
+
+**Page description:** The bald robed woman candidly admits that when they first spoke about the role, she had not yet grasped the true depth of the man in dark armor's abilities.
+
+**Panel 1:** Medium side-profile shot of the bald robed woman from CHAR-BaldRobedWoman in `[Sanctuary Yellow Mystic Robes]` gazing out beyond the carved stone parapet of `[Mountain Sanctuary Terrace]` toward the vast silver-lit Himalayan ridge; speech bubble reads "I didn't fully understand your abilities then."  
+**Panel 2:** Close-up on the weathered stone balustrade and the slender hand of the bald robed woman from CHAR-BaldRobedWoman resting lightly on the frost-dusted stone as wisps of mountain fog drift across the terrace edge; no dialogue.  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor standing a few paces back on the stone terrace, tilting his head slightly in quiet acknowledgement beneath the starry pre-dawn sky; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 603
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 603) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight casting soft cool highlights across the stone terrace and robes in all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Medium side-profile shot of the bald robed woman from CHAR-BaldRobedWoman in layered saffron-yellow linen robes gazing out beyond the carved stone parapet of the high-altitude mountain sanctuary terrace toward vast silver-lit snow-capped peaks; speech bubble reads "I didn't fully understand your abilities then." Panel 2: Close-up on the frost-dusted grey stone balustrade and the slender hand of the bald robed woman from CHAR-BaldRobedWoman resting lightly on the stone as thin wisps of mountain fog drift past; no dialogue. Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor standing a few paces back on the weathered stone terrace, tilting his head slightly in quiet acknowledgement beneath the starry pre-dawn sky; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "603" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 604 — A Strange Light in Her Eyes
+
+**Scene:** Mountain Sanctuary Terrace — Turning Around  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, subtle mysterious luminous glint in her eyes; CHAR-ManInDarkArmor -> Base sheet dark battle suit, steady gaze  
+**Panels on this page:** 3  
+**Story part:** Part 604  
+**Exact source excerpt:**
+
+> Ancient One turned around, a strange light flashing in his eyes.
+
+**Page description:** The bald robed woman turns smoothly back toward the man in dark armor, an uncanny, knowing light flashing briefly across her eyes in the pre-dawn gloom.
+
+**Panel 1:** Medium full shot on `[Mountain Sanctuary Terrace]` as the bald robed woman from CHAR-BaldRobedWoman pivots gracefully away from the stone parapet, the hem of `[Sanctuary Yellow Mystic Robes]` sweeping cleanly across the moonlit flagstones; no dialogue.  
+**Panel 2:** Dramatic extreme close-up on the eyes of the bald robed woman from CHAR-BaldRobedWoman as a strange, faint golden-emerald glint flashes across her irises like a reflection of distant timelines; narrator box reads "She turned around, a strange light flashing in her eyes."  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor meeting her gaze directly across the chilly stone terrace, his posture composed and alert beneath the dark timber temple eaves; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 604
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 604) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight and a faint mystical golden-emerald eye glint in Panel 2 across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle, with a brief uncanny golden-emerald glint in her eyes; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Medium full shot on the weathered grey-stone mountain sanctuary terrace as the bald robed woman from CHAR-BaldRobedWoman pivots gracefully away from the carved stone parapet, the hem of her saffron-yellow linen robes sweeping across the moonlit flagstones; no dialogue. Panel 2: Dramatic extreme close-up on the eyes of the bald robed woman from CHAR-BaldRobedWoman as a strange, faint golden-emerald glint flashes across her irises; narrator box reads "She turned around, a strange light flashing in her eyes." Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor meeting her gaze directly across the chilly stone terrace, his posture composed and alert beneath dark timber temple eaves; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "604" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 605 — The Intended Successor
+
+**Scene:** Mountain Sanctuary Terrace — Quiet Listening  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, quiet patient expression; CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, pensive expression  
+**Panels on this page:** 3  
+**Story part:** Part 605  
+**Exact source excerpt:**
+
+> Xiao Han didn't respond and waited quietly for her to continue.
+> "I originally thought that Doctor Strange would be my successor."
+
+**Page description:** The man in dark armor remains silent and waits patiently for her to continue as the bald robed woman confides that she had originally envisioned a different successor.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor standing quietly on `[Mountain Sanctuary Terrace]`, hands relaxed at his sides and eyes calm as he listens without interrupting; narrator box reads "He didn't respond and waited quietly for her to continue."  
+**Panel 2:** Medium shot of the bald robed woman from CHAR-BaldRobedWoman in `[Sanctuary Yellow Mystic Robes]` standing against the misty silver-lit mountain peaks, her hands clasped gently before her; speech bubble reads "I originally thought another gifted mortal would be my successor."  
+**Panel 3:** High-angle wide two-shot of the bald robed woman from CHAR-BaldRobedWoman and the man in dark armor from CHAR-ManInDarkArmor standing opposite one another on the expansive moonlit flagstones of `[Mountain Sanctuary Terrace]`, framed by quiet mountain mist and bronze braziers; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 605
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 605) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight and dim glowing brazier embers across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance; CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor standing quietly on the weathered grey-stone mountain sanctuary terrace, hands relaxed at his sides and eyes calm as he listens; narrator box reads "He didn't respond and waited quietly for her to continue." Panel 2: Medium shot of the bald robed woman from CHAR-BaldRobedWoman in her saffron-yellow linen robes standing against misty silver-lit snow-capped peaks, her hands clasped gently before her; speech bubble reads "I originally thought another gifted mortal would be my successor." Panel 3: High-angle wide two-shot of the bald robed woman from CHAR-BaldRobedWoman and the man in dark armor from CHAR-ManInDarkArmor standing opposite one another on the expansive moonlit flagstones of the mountain sanctuary terrace, framed by drifting mountain mist and bronze braziers; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "605" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 606 — A Bitter Smile
+
+**Scene:** Mountain Sanctuary Terrace — Fate Altered  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, faint bitter wry smile; CHAR-ManInDarkArmor -> Base sheet dark battle suit, calm listening posture  
+**Panels on this page:** 3  
+**Story part:** Part 606  
+**Exact source excerpt:**
+
+> Ancient One smiled bitterly, "But your appearance changed all that.
+
+**Page description:** The bald robed woman offers a faint, bittersweet smile, acknowledging that the arrival of the man in dark armor overturned centuries of foreseen destiny.
+
+**Panel 1:** Close-up on the face of the bald robed woman from CHAR-BaldRobedWoman in cool moonlight as a faint, bittersweet smile touches the corners of her mouth; no dialogue.  
+**Panel 2:** Medium shot of the bald robed woman from CHAR-BaldRobedWoman gesturing softly with one open palm from beneath `[Sanctuary Yellow Mystic Robes]` toward the man in dark armor from CHAR-ManInDarkArmor on `[Mountain Sanctuary Terrace]`; speech bubble reads "But your appearance changed all that."  
+**Panel 3:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor standing calmly against the dark temple archway, the subtle gold trim on his dark battle suit catching the pale silver moonlight as he listens; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 606
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 606) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Close-up on the face of the bald robed woman from CHAR-BaldRobedWoman in cool moonlight as a faint, bittersweet smile touches the corners of her mouth; no dialogue. Panel 2: Medium shot of the bald robed woman from CHAR-BaldRobedWoman gesturing softly with one open palm from beneath her saffron-yellow linen robes toward the man in dark armor from CHAR-ManInDarkArmor on the weathered grey-stone mountain sanctuary terrace; speech bubble reads "But your appearance changed all that." Panel 3: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor standing calmly against the dark timber sanctuary archway, the subtle gold trim on his dark battle suit catching pale silver moonlight; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "606" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 607 — Decades Mastered in Hours
+
+**Scene:** Mountain Sanctuary Terrace — Unprecedented Comprehension  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, quiet awe; CHAR-ManInDarkArmor -> Base sheet dark battle suit, modest composed posture  
+**Panels on this page:** 3  
+**Story part:** Part 607  
+**Exact source excerpt:**
+
+> In just a few hours, you mastered magical knowledge that would take ordinary mages decades to understand."
+
+**Page description:** The bald robed woman recounts with quiet awe how the man in dark armor mastered decades of arcane study in mere hours.
+
+**Panel 1:** Medium shot of the bald robed woman from CHAR-BaldRobedWoman walking slowly along the carved parapet of `[Mountain Sanctuary Terrace]`, her saffron-yellow sleeves folded as faint golden geometric rune motes linger briefly in the chilly air near her fingertips; speech bubble reads "In just a few hours, you mastered magical knowledge..."  
+**Panel 2:** Stylized translucent memory-tint visual inset floating softly in the misty mountain air above the terrace stone (keeping terrace lighting intact): glowing golden circular mandalas and ancient open leather-bound spell tomes unfolding in crisp geometric harmony; speech bubble continuation reads "...that would take ordinary mages decades to understand."  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor lowering his eyes briefly with a faint, understated half-smile on `[Mountain Sanctuary Terrace]`, unbothered by the praise; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 607
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 607) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight and warm golden geometric rune motes across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace (mystic rune air projection); Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Medium shot of the bald robed woman from CHAR-BaldRobedWoman walking slowly along the carved stone parapet of the high-altitude mountain sanctuary terrace, faint golden geometric rune motes hovering briefly near her fingertips; speech bubble reads "In just a few hours, you mastered magical knowledge..." Panel 2: Close-up on intricate glowing golden circular mandalas and translucent arcane sigil diagrams hovering in the misty night air above the weathered grey-stone terrace against snow-capped peaks; speech bubble continuation reads "...that would take ordinary mages decades to understand." Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor lowering his eyes briefly with an understated, composed half-smile on the stone terrace; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "607" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 608 — Flaws in the Defenses
+
+**Scene:** Mountain Sanctuary Terrace — Unnoticed Vulnerabilities  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, admiring serious expression; CHAR-ManInDarkArmor -> Base sheet dark battle suit, steady expression  
+**Panels on this page:** 3  
+**Story part:** Part 608  
+**Exact source excerpt:**
+
+> You found holes in our defenses that I hadn't noticed; you even..."
+
+**Page description:** The bald robed woman marvels that he even discovered structural flaws in the sanctuaries' ancient defensive wards that she herself had overlooked.
+
+**Panel 1:** Medium close-up of the bald robed woman from CHAR-BaldRobedWoman raising one hand slightly on `[Mountain Sanctuary Terrace]`, tracing a small shimmering golden-amber protective ward grid in the cold night air; speech bubble reads "You found holes in our defenses that I hadn't noticed..."  
+**Panel 2:** Close-up on the translucent golden ward lattice hovering above the stone terrace, showing a delicate glowing seam where a faint fracture has been seamlessly mended with crisp geometric light; speech bubble continuation reads "...you even..."  
+**Panel 3:** Medium shot of the bald robed woman from CHAR-BaldRobedWoman pausing mid-sentence as she glances intently at the man in dark armor from CHAR-ManInDarkArmor standing quietly beside the temple pillar; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 608
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 608) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight and warm golden geometric ward glow across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Medium close-up of the bald robed woman from CHAR-BaldRobedWoman raising one hand on the high-altitude stone mountain sanctuary terrace, tracing a small shimmering golden-amber protective ward grid in the cold night air; speech bubble reads "You found holes in our defenses that I hadn't noticed..." Panel 2: Close-up on the translucent golden ward lattice hovering above the grey stone terrace against distant snowy peaks, showing a delicate glowing seam freshly mended with crisp geometric light; speech bubble continuation reads "...you even..." Panel 3: Medium shot of the bald robed woman from CHAR-BaldRobedWoman pausing mid-sentence as she looks intently at the man in dark armor from CHAR-ManInDarkArmor standing quietly beside a dark timber temple pillar; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "608" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 609 — Beyond the Portal Ring
+
+**Scene:** Mountain Sanctuary Terrace — Wisdom of a Supreme Sorcerer  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]` and `[Double-Finger Portal Ring]`; CHAR-ManInDarkArmor -> Base sheet dark battle suit  
+**Panels on this page:** 3  
+**Story part:** Part 609  
+**Exact source excerpt:**
+
+> She paused, "Your wisdom is at the level of a Supreme Sorcerer, and perhaps in time you won't need the Ring to open a portal."
+
+**Page description:** After a meaningful pause, the bald robed woman declares that his wisdom already rivals a Supreme Sorcerer's—and that in time he may open portals without even needing a portal ring.
+
+**Panel 1:** Close-up on the hand of the bald robed woman from CHAR-BaldRobedWoman holding up `[Double-Finger Portal Ring]` in the silver moonlight on `[Mountain Sanctuary Terrace]`, faint orange sparks curling lazily around the antique brass runes; narrator box reads "She paused."  
+**Panel 2:** Medium shot of the bald robed woman from CHAR-BaldRobedWoman in `[Sanctuary Yellow Mystic Robes]` lowering her hand as she speaks with quiet conviction to the man in dark armor from CHAR-ManInDarkArmor; speech bubble reads "Your wisdom is at the level of a Supreme Sorcerer, and perhaps in time you won't need the Ring to open a portal."  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor glancing down briefly at his own bare gloved fingers before looking back up toward the horizon, calm and thoughtful; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 609
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 609) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight and tiny warm golden-orange sparks around the brass ring in Panel 1 across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash, draped outer mantle, and a small weathered antique-brass double-fingered mystical ring engraved with geometric runes on her fingers; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Close-up on the hand of the bald robed woman from CHAR-BaldRobedWoman holding up her small weathered antique-brass double-fingered mystical ring engraved with subtle geometric runes on the moonlit mountain sanctuary terrace, tiny orange sparks curling around the metal; narrator box reads "She paused." Panel 2: Medium shot of the bald robed woman from CHAR-BaldRobedWoman in her saffron-yellow linen robes lowering her hand as she speaks with quiet conviction to the man in dark armor from CHAR-ManInDarkArmor; speech bubble reads "Your wisdom is at the level of a Supreme Sorcerer, and perhaps in time you won't need the Ring to open a portal." Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor glancing down briefly at his own dark-armored fingers before looking back up toward the horizon, calm and thoughtful; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "609" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 610 — More Than Strength
+
+**Scene:** Mountain Sanctuary Terrace — Looking Into the Distance  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, contemplative gaze into the distance; CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, attentive expression  
+**Panels on this page:** 3  
+**Story part:** Part 610  
+**Exact source excerpt:**
+
+> Xiao Han looked into the distance: "The Supreme Mage needs more than just strength."
+
+**Page description:** Stepping closer to the terrace parapet, the man in dark armor gazes out over the vast Himalayan peaks and points out that a Supreme Mage requires far more than raw strength.
+
+**Panel 1:** Medium wide shot of the man in dark armor from CHAR-ManInDarkArmor stepping up to the carved stone parapet of `[Mountain Sanctuary Terrace]`, gazing out across the sea of dark blue mountain ridges and low drifting clouds; no dialogue.  
+**Panel 2:** Side-profile medium close-up of the man in dark armor from CHAR-ManInDarkArmor framed against the starry indigo sky and distant snowy peaks, his expression measured and philosophical; speech bubble reads "The Supreme Mage needs more than just strength."  
+**Panel 3:** Medium shot of the bald robed woman from CHAR-BaldRobedWoman standing behind him in `[Sanctuary Yellow Mystic Robes]`, her eyes widening slightly with quiet intensity as his words strike the exact point she wanted to make; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 610
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 610) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight illuminating the terrace stone and distant snow-capped ridges across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance; CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle. Panel 1: Medium wide shot of the man in dark armor from CHAR-ManInDarkArmor stepping up to the carved stone parapet of the high-altitude mountain sanctuary terrace, gazing out across dark blue mountain ridges and low drifting clouds; no dialogue. Panel 2: Side-profile medium close-up of the man in dark armor from CHAR-ManInDarkArmor framed against the starry indigo sky and distant snowy peaks, his expression measured and philosophical; speech bubble reads "The Supreme Mage needs more than just strength." Panel 3: Medium shot of the bald robed woman from CHAR-BaldRobedWoman standing behind him in her saffron-yellow linen robes, her eyes brightening with quiet intensity as his words resonate; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "610" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 611 — Passionate Agreement
+
+**Scene:** Mountain Sanctuary Terrace — Rising Passion  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, rare passionate earnest intensity; CHAR-ManInDarkArmor -> Base sheet dark battle suit, slightly glancing back  
+**Panels on this page:** 3  
+**Story part:** Part 611  
+**Exact source excerpt:**
+
+> "exactly."
+> Ancient One's voice suddenly became passionate.
+
+**Page description:** Breaking her usual serene detachment, the bald robed woman steps forward with sudden passion, agreeing emphatically with his words.
+
+**Panel 1:** Dynamic medium close-up of the bald robed woman from CHAR-BaldRobedWoman stepping briskly forward on `[Mountain Sanctuary Terrace]`, her saffron-yellow mantle flaring slightly as rare passionate fervor lights up her face; speech bubble reads "Exactly."  
+**Panel 2:** Close-up on the earnest, luminous eyes and determined expression of the bald robed woman from CHAR-BaldRobedWoman against the dark indigo sky; narrator box reads "Her voice suddenly became passionate."  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor turning his head slightly over his shoulder by the stone parapet, noticing the rare display of emotion from the normally serene mystic; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 611
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 611) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight and warm faint ember light from terrace braziers across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle, showing rare passionate intensity; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Dynamic medium close-up of the bald robed woman from CHAR-BaldRobedWoman stepping briskly forward on the grey-stone mountain sanctuary terrace, her saffron-yellow mantle flaring slightly as rare passionate fervor lights up her face; speech bubble reads "Exactly." Panel 2: Close-up on the earnest, luminous eyes and determined expression of the bald robed woman from CHAR-BaldRobedWoman against the starry indigo sky; narrator box reads "Her voice suddenly became passionate." Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor turning his head slightly over his shoulder by the carved stone parapet, noticing her rare emotion; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "611" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 612 — Restraint and Repair
+
+**Scene:** Mountain Sanctuary Terrace — Character Over Power  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, earnest conviction; CHAR-ManInDarkArmor -> Base sheet dark battle suit, calm listening posture  
+**Panels on this page:** 3  
+**Story part:** Part 612  
+**Exact source excerpt:**
+
+> "You possess power, but you do not abuse it.
+> You discover loopholes and immediately fix them.
+
+**Page description:** The bald robed woman enumerates the qualities she saw in him: immense power held with restraint, and the instinct to mend flaws rather than exploit them.
+
+**Panel 1:** Medium two-shot on `[Mountain Sanctuary Terrace]` as the bald robed woman from CHAR-BaldRobedWoman stands beside the man in dark armor from CHAR-ManInDarkArmor near the stone parapet, gesturing gently with open palms; speech bubble reads "You possess power, but you do not abuse it."  
+**Panel 2:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor standing steady against the sweeping snow-capped Himalayan range, his dark armored shoulders framed by silver moonlight and quiet mountain mist; speech bubble from off-panel CHAR-BaldRobedWoman reads "You discover loopholes and immediately fix them."  
+**Panel 3:** Close-up on the sincere, admiring expression of the bald robed woman from CHAR-BaldRobedWoman watching his profile in the cold pre-dawn air; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 612
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 612) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Medium two-shot on the high-altitude grey-stone mountain sanctuary terrace as the bald robed woman from CHAR-BaldRobedWoman stands beside the man in dark armor from CHAR-ManInDarkArmor near the carved stone parapet, gesturing gently with open palms; speech bubble reads "You possess power, but you do not abuse it." Panel 2: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor standing steady against the sweeping snow-capped Himalayan peaks, his dark armored shoulders rim-lit by silver moonlight; speech bubble from off-panel reads "You discover loopholes and immediately fix them." Panel 3: Close-up on the sincere, admiring expression of the bald robed woman from CHAR-BaldRobedWoman watching his profile in the cold pre-dawn air; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "612" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 613 — Rejecting Authority, Embracing Duty
+
+**Scene:** Mountain Sanctuary Terrace — True Responsibility  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, resolute expression; CHAR-ManInDarkArmor -> Base sheet dark battle suit, quietly reflective  
+**Panels on this page:** 3  
+**Story part:** Part 613  
+**Exact source excerpt:**
+
+> You reject authority, but are willing to take responsibility.
+
+**Page description:** She highlights the rarest paradox of his character: he has no desire for authority, yet willingly shoulders responsibility when it matters.
+
+**Panel 1:** Low-angle medium shot of the bald robed woman from CHAR-BaldRobedWoman on `[Mountain Sanctuary Terrace]` with the dark timber temple roof and starry sky rising behind her, speaking with quiet emphasis; speech bubble reads "You reject authority, but are willing to take responsibility."  
+**Panel 2:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor resting one armored hand lightly on the frost-rimmed stone parapet, his eyes steady and thoughtful as he gazes over the valley below; no dialogue.  
+**Panel 3:** Wide quiet shot from behind both figures on `[Mountain Sanctuary Terrace]`, the bald robed woman from CHAR-BaldRobedWoman and the man in dark armor from CHAR-ManInDarkArmor silhouetted side by side against the vast moonlit mountain abyss; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 613
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 613) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight and soft mountain mist across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Low-angle medium shot of the bald robed woman from CHAR-BaldRobedWoman on the weathered grey-stone mountain sanctuary terrace with dark timber temple roofs and starry sky behind her, speaking with quiet emphasis; speech bubble reads "You reject authority, but are willing to take responsibility." Panel 2: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor resting one dark-armored hand lightly on the frost-rimmed stone parapet, his eyes steady and thoughtful; no dialogue. Panel 3: Wide quiet shot from behind both figures on the mountain sanctuary terrace, the bald robed woman from CHAR-BaldRobedWoman in saffron-yellow robes and the man in dark armor from CHAR-ManInDarkArmor standing side by side facing the vast moonlit Himalayan peaks; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "613" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 614 — More Precious Than Talent
+
+**Scene:** Mountain Sanctuary Terrace — The Highest Praise  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, heartfelt sincerity; CHAR-ManInDarkArmor -> Base sheet dark battle suit, quiet solemnity  
+**Panels on this page:** 3  
+**Story part:** Part 614  
+**Exact source excerpt:**
+
+> These qualities are more precious than any magical talent."
+
+**Page description:** The bald robed woman concludes her praise with quiet certainty: those moral qualities outweigh any arcane gift in existence.
+
+**Panel 1:** Close-up on the bald robed woman from CHAR-BaldRobedWoman looking directly at the man in dark armor from CHAR-ManInDarkArmor, her voice and expression filled with unshakable sincerity; speech bubble reads "These qualities are more precious than any magical talent."  
+**Panel 2:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor receiving her words in stillness, a faint breeze stirring the air around the stone terrace as the distant horizon remains deep indigo; no dialogue.  
+**Panel 3:** Quiet atmospheric shot across `[Mountain Sanctuary Terrace]` showing glowing dim embers in a carved bronze brazier drifting upward as thin sparks into the cold mountain night beside the two silent figures; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 614
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 614) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight and subtle warm orange sparks from a bronze terrace brazier across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Close-up on the bald robed woman from CHAR-BaldRobedWoman looking directly at the man in dark armor from CHAR-ManInDarkArmor with unshakable sincerity; speech bubble reads "These qualities are more precious than any magical talent." Panel 2: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor receiving her words in stillness on the high-altitude stone terrace against snow-capped peaks; no dialogue. Panel 3: Quiet atmospheric shot across the weathered grey-stone mountain sanctuary terrace showing dim embers in a carved bronze brazier drifting upward as tiny sparks into the cold night air beside the two silent figures; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "614" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 615 — An Ordinary Practitioner in the Wind
+
+**Scene:** Mountain Sanctuary Terrace — Vulnerable Mortality  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]` billowing sharply in cold wind, weary mortal vulnerability; CHAR-ManInDarkArmor -> Base sheet dark battle suit, observant gaze  
+**Panels on this page:** 3  
+**Story part:** Part 615  
+**Exact source excerpt:**
+
+> The cold wind blew up Ancient One's yellow robe, and she looked more like an ordinary practitioner than the guardian of the earth.
+
+**Page description:** A sharp gust of mountain wind whips the bald robed woman's saffron-yellow robes around her slender frame, making the centuries-old guardian suddenly appear fragile and human—like an ordinary practitioner.
+
+**Panel 1:** Wide poetic shot on `[Mountain Sanctuary Terrace]` as a sudden gust of cold mountain wind sweeps snow dust and mist across the flagstones, billowing `[Sanctuary Yellow Mystic Robes]` violently around the slender silhouette of the bald robed woman from CHAR-BaldRobedWoman; narrator box reads "The cold wind blew up her yellow robe..."  
+**Panel 2:** Medium close-up on the bald robed woman from CHAR-BaldRobedWoman holding the fluttering edge of her saffron-yellow mantle with one delicate hand, her shoulders looking slightly slight and weary beneath the vast starry sky; narrator box reads "...and she looked more like an ordinary practitioner than the guardian of the earth."  
+**Panel 3:** Close-up on the perceptive eyes of the man in dark armor from CHAR-ManInDarkArmor watching her quietly from across the terrace, recognizing the quiet exhaustion behind her centuries-long vigil; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 615
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 615) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight and windblown pale mountain mist across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle whipping dynamically in the cold mountain wind, showing quiet mortal fragility; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Wide poetic shot on the weathered grey-stone mountain sanctuary terrace as a sudden gust of cold wind sweeps snow dust and mist across the flagstones, billowing the layered saffron-yellow linen robes around the slender silhouette of the bald robed woman from CHAR-BaldRobedWoman; narrator box reads "The cold wind blew up her yellow robe..." Panel 2: Medium close-up on the bald robed woman from CHAR-BaldRobedWoman holding the fluttering edge of her saffron-yellow mantle with one delicate hand, her posture looking unexpectedly slight and human beneath the vast starry sky; narrator box reads "...and she looked more like an ordinary practitioner than the guardian of the earth." Panel 3: Close-up on the perceptive eyes of the man in dark armor from CHAR-ManInDarkArmor watching her quietly from across the terrace; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "615" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 616 — The Coming of Darkness
+
+**Scene:** Mountain Sanctuary Terrace — Foreseeing Looming Darkness  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, solemn prophetic dread; CHAR-ManInDarkArmor -> Base sheet dark battle suit, serious expression  
+**Panels on this page:** 3  
+**Story part:** Part 616  
+**Exact source excerpt:**
+
+> "I foresee the coming of darkness, Xiao.
+> Dormammu is just the beginning.
+
+**Page description:** Gazing into the night horizon, the bald robed woman warns of an approaching wave of cosmic darkness, revealing that the dark-dimension devourer is only the first storm.
+
+**Panel 1:** Medium close-up of the bald robed woman from CHAR-BaldRobedWoman on `[Mountain Sanctuary Terrace]`, her eyes shadowed with prophetic gravity as the wind whips `[Sanctuary Yellow Mystic Robes]` behind her; speech bubble reads "I foresee the coming of darkness."  
+**Panel 2:** Atmospheric symbolic panel over the dark snowy peaks beyond `[Mountain Sanctuary Terrace]` where `[Dark-Dimension Visionary Rift]` shimmers faintly like a ghostly mirage in the night clouds—swirling obsidian-violet shadows and embers hinting at a monstrous dimensional presence without breaking terrace continuity; speech bubble continuation reads "The dark-dimension devourer is just the beginning."  
+**Panel 3:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor listening intently on the stone terrace, his brow furrowing slightly as he considers the looming cosmic horizon; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 616
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 616) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight and a faint ominous violet-amber mirage tint in the distant night clouds of Panel 2 across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace (distant night sky mirage); Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Medium close-up of the bald robed woman from CHAR-BaldRobedWoman on the weathered grey-stone mountain sanctuary terrace, her eyes shadowed with prophetic gravity as cold wind whips her saffron-yellow linen robes; speech bubble reads "I foresee the coming of darkness." Panel 2: Atmospheric wide shot looking past the terrace stone parapet over dark snow-capped peaks where a translucent violet-and-obsidian cosmic fracture shimmers faintly in misty silhouette with swirling amber-crimson embers and fractured geometric planes in the night clouds; speech bubble continuation reads "The dark-dimension devourer is just the beginning." Panel 3: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor listening intently on the stone terrace, his brow furrowing slightly; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "616" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 617 — A Stronger Guardian Needed
+
+**Scene:** Mountain Sanctuary Terrace — Cosmic Cataclysms Ahead  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, urgent solemn plea; CHAR-ManInDarkArmor -> Base sheet dark battle suit, steady composure  
+**Panels on this page:** 3  
+**Story part:** Part 617  
+**Exact source excerpt:**
+
+> Thanos, the collapse of dimensions, the reorganization of the universe... This world needs a guardian more powerful than me."
+
+**Page description:** She names the catastrophic forces ahead—cosmic conquerors, collapsing dimensions, and the reshaping of the universe—insisting the world needs a guardian far more powerful than herself.
+
+**Panel 1:** Stylized misty reflection in the dark starry sky above `[Mountain Sanctuary Terrace]` showing `[Dark-Dimension Visionary Rift]` fracturing into shattered geometric star-planes and swirling violet cosmic dust; speech bubble reads "Cosmic conquerors, the collapse of dimensions, the reorganization of the universe..."  
+**Panel 2:** Medium close-up of the bald robed woman from CHAR-BaldRobedWoman turning fully toward the man in dark armor from CHAR-ManInDarkArmor on `[Mountain Sanctuary Terrace]`, her expression grave and unyielding; speech bubble reads "This world needs a guardian more powerful than me."  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor standing tall against the dark mountain sky, his posture unshaken as the weight of her words hangs between them; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 617
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 617) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight and subtle violet-amber visionary reflections in Panel 1 across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace (distant night sky mirage); Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Dramatic wide upward shot from the weathered grey-stone mountain sanctuary terrace into the starry night sky where a translucent violet-and-obsidian cosmic fracture shimmers in misty silhouette with shattered geometric star-planes and swirling amber-crimson embers; speech bubble reads "Cosmic conquerors, the collapse of dimensions, the reorganization of the universe..." Panel 2: Medium close-up of the bald robed woman from CHAR-BaldRobedWoman turning fully toward the man in dark armor from CHAR-ManInDarkArmor on the stone terrace, her expression grave and unyielding; speech bubble reads "This world needs a guardian more powerful than me." Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor standing tall against the dark snow-capped mountain sky, his posture calm and unshaken; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "617" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 618 — A Piercing Question
+
+**Scene:** Mountain Sanctuary Terrace — Asking About Her Death  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, piercing direct gaze; CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, caught off guard  
+**Panels on this page:** 3  
+**Story part:** Part 618  
+**Exact source excerpt:**
+
+> Xiao Han pondered for a moment, then suddenly asked, "In this universe, did you see how you died?"
+
+**Page description:** After a quiet moment of thought, the man in dark armor asks a startlingly direct question—whether she has foreseen how she dies in this universe.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor looking down briefly in quiet contemplation on `[Mountain Sanctuary Terrace]`, silver moonlight outlining his brow; narrator box reads "He pondered for a moment, then suddenly asked—"  
+**Panel 2:** Tight close-up on the man in dark armor from CHAR-ManInDarkArmor lifting his eyes sharply to lock onto the bald robed woman from CHAR-BaldRobedWoman with calm, piercing clarity; speech bubble reads "In this universe, did you see how you died?"  
+**Panel 3:** Medium shot of the bald robed woman from CHAR-BaldRobedWoman standing motionless in `[Sanctuary Yellow Mystic Robes]` beside the carved stone parapet, the sudden quiet question hanging heavily in the cold night air; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 618
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 618) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight casting sharp contemplative shadows across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance; CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor looking down briefly in quiet contemplation on the weathered grey-stone mountain sanctuary terrace; narrator box reads "He pondered for a moment, then suddenly asked—" Panel 2: Tight close-up on the man in dark armor from CHAR-ManInDarkArmor lifting his eyes sharply to lock onto the bald robed woman from CHAR-BaldRobedWoman with calm, piercing clarity; speech bubble reads "In this universe, did you see how you died?" Panel 3: Medium shot of the bald robed woman from CHAR-BaldRobedWoman standing motionless in her saffron-yellow linen robes beside the carved stone parapet in the chilly night air; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "618" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 619 — Many Possibilities
+
+**Scene:** Mountain Sanctuary Terrace — Frozen Expression  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, momentarily frozen then composed; CHAR-ManInDarkArmor -> Base sheet dark battle suit, steady observant expression  
+**Panels on this page:** 3  
+**Story part:** Part 619  
+**Exact source excerpt:**
+
+> Ancient One's expression froze for a moment: "I see… many possibilities.
+
+**Page description:** The bald robed woman freezes for a heartbeat at his uncanny question before softly admitting that she sees countless branching possibilities.
+
+**Panel 1:** Tight close-up on the face of the bald robed woman from CHAR-BaldRobedWoman as her serene expression freezes for a split second in genuine surprise, moonlight catching her widened eyes; narrator box reads "Her expression froze for a moment."  
+**Panel 2:** Medium close-up of the bald robed woman from CHAR-BaldRobedWoman slowly lowering her gaze toward the frost-dusted flagstones of `[Mountain Sanctuary Terrace]`, her composure returning with a quiet, wistful weight; speech bubble reads "I see... many possibilities."  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor watching her steadily from across the moonlit terrace, the silence between them charged with unspoken understanding; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 619
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 619) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Tight close-up on the face of the bald robed woman from CHAR-BaldRobedWoman as her serene expression freezes for a split second in genuine surprise, moonlight catching her widened eyes; narrator box reads "Her expression froze for a moment." Panel 2: Medium close-up of the bald robed woman from CHAR-BaldRobedWoman slowly lowering her gaze toward the frost-dusted flagstones of the mountain sanctuary terrace, her composure returning with quiet wistfulness; speech bubble reads "I see... many possibilities." Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor watching her steadily from across the moonlit terrace; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "619" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 620 — One Certainty
+
+**Scene:** Mountain Sanctuary Terrace — Eternal Darkness Warning  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Mountain Sanctuary Terrace  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet wearing `[Sanctuary Yellow Mystic Robes]`, solemn finality; CHAR-ManInDarkArmor -> Base sheet dark battle suit, quiet contemplation  
+**Panels on this page:** 3  
+**Story part:** Part 620  
+**Exact source excerpt:**
+
+> But one thing is certain, when I die, someone must take my place, or the Earth will be plunged into eternal darkness."
+
+**Page description:** Looking back up at him with solemn finality, the bald robed woman states the one certainty across all timelines: when she falls, someone must take her place or Earth will fall into eternal darkness.
+
+**Panel 1:** Medium close-up of the bald robed woman from CHAR-BaldRobedWoman raising her eyes once more to meet the man in dark armor from CHAR-ManInDarkArmor on `[Mountain Sanctuary Terrace]`, her saffron-yellow mantle stirring in the pre-dawn breeze; speech bubble reads "But one thing is certain—when I die, someone must take my place..."  
+**Panel 2:** Dramatic wide shot of `[Mountain Sanctuary Terrace]` and the towering dark snow-capped peaks beneath an immense brooding indigo sky, shadows stretching long across the stone courtyard; speech bubble continuation reads "...or the Earth will be plunged into eternal darkness."  
+**Panel 3:** Close-up on the calm, thoughtful face of the man in dark armor from CHAR-ManInDarkArmor as he absorbs her final warning, his eyes reflecting the faint silver starlight before he prepares to give his answer; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 620
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 620) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COLD PRE-DAWN MOUNTAIN TWILIGHT — deep indigo starry sky with crisp silver-blue moonlight and deep brooding mountain shadows across all panels. Panel Locations (Locked): Panel 1: Mountain Sanctuary Terrace; Panel 2: Mountain Sanctuary Terrace; Panel 3: Mountain Sanctuary Terrace (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) wears layered saffron-yellow and muted ochre linen robes with a wide wrapped waist sash and draped outer mantle; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Medium close-up of the bald robed woman from CHAR-BaldRobedWoman raising her eyes once more to meet the man in dark armor from CHAR-ManInDarkArmor on the weathered grey-stone mountain sanctuary terrace, her saffron-yellow mantle stirring in the breeze; speech bubble reads "But one thing is certain—when I die, someone must take my place..." Panel 2: Dramatic wide shot of the mountain sanctuary terrace and towering dark snow-capped peaks beneath an immense brooding indigo sky, long shadows stretching across the flagstones; speech bubble continuation reads "...or the Earth will be plunged into eternal darkness." Panel 3: Close-up on the calm, thoughtful face of the man in dark armor from CHAR-ManInDarkArmor as he absorbs her warning, his eyes reflecting faint silver starlight; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "620" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

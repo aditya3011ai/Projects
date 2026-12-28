@@ -1,0 +1,533 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 20/49: Pages 381–400 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 381–400).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Tailored Dark Charcoal Suit]` — Well-tailored dark charcoal-grey two-piece suit jacket and matching trousers worn over a crisp white collared dress shirt with the top button open, no tie, and polished black leather dress shoes.
+  - `[Holographic Micro-Reactor Projection]` — Large three-dimensional glowing cyan-blue translucent holographic model of a circular ring-core clean-energy reactor floating above a circular metallic stage emitter, surrounded by orbiting schematic readouts and energy flow arcs.
+  - `[Expo Main Stage]` — Sleek circular brushed-metal and dark-glass keynote stage in the center of a vast domed glass-and-steel convention pavilion, backed by sweeping curved LED walls bathed in cool cyan and white architectural lighting.
+  - `[Expo Audience Crowd]` — Diverse crowd of well-dressed tech journalists, investors, engineers, and expo visitors in smart business-casual attire, holding smartphones, tablets, and cameras beneath the pavilion's glowing blue-white skylights.
+  - `[Experimental Arc Generator]` — Waist-high cylindrical brushed-steel and thick curved glass prototype energy generator mounted on a dark alloy lab pedestal, housing glowing copper-wound toroidal coils and a pulsing cyan plasma core with faint unstable energy ripples.
+
+---
+
+# PAGE 381 — Beyond Doing It Alone
+
+**Scene:** Forested Hillside Overlooking New York — Realization of Effortless Leverage  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> High forested hillside clearing overlooking the distant New York skyline  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, uninjured, calm reflective expression)  
+**Panels on this page:** 3  
+**Story part:** Part 381  
+**Exact source excerpt:**
+
+> After doing all this, he discovered one thing: with such great power, he didn't need to do anything himself.
+
+**Page description:** Standing atop a sunlit forested ridge overlooking the distant metropolis after completing his secret experiments, the young man realizes that absolute power means never having to do the heavy lifting himself.
+
+**Panel 1:** Wide shot from behind the young man from CHAR-YoungMan standing calmly at the edge of a rocky forested ridge, hands tucked casually into his pockets as the distant gleaming skyline of New York rises across the river under a clear late-morning sky; narrator box reads "After doing all this, he realized one simple truth."  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan turning slightly in three-quarter profile, sunlight catching his composed expression as a faint golden aura shimmers subtly around his relaxed hand before fading; narrator box reads "With such overwhelming power..."  
+**Panel 3:** Close-up on the calm, self-assured eyes and faint half-smile of the young man from CHAR-YoungMan gazing toward the distant skyscrapers; narrator box reads "...he didn't need to lift a finger himself."
+
+# FINAL IMAGE PROMPT — PAGE 381
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 381) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR LATE-MORNING DAYLIGHT — crisp natural sunlight from high above casting clean shadows across the forested ridge and illuminating the distant city skyline across all panels. Panel Locations (Locked): Panel 1: Forested Hillside Overlooking New York Skyline; Panel 2: Forested Hillside Overlooking New York Skyline; Panel 3: Forested Hillside Overlooking New York Skyline (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Wide shot from behind the young man from CHAR-YoungMan standing calmly at the edge of a rocky forested ridge, hands tucked casually into his pockets as the distant gleaming skyline of New York rises across the river under a clear late-morning sky; narrator box reads "After doing all this, he realized one simple truth." Panel 2: Medium shot of the young man from CHAR-YoungMan turning slightly in three-quarter profile, sunlight catching his composed expression as a faint golden aura shimmers subtly around his relaxed hand before fading; narrator box reads "With such overwhelming power..." Panel 3: Close-up on the calm, self-assured eyes and faint half-smile of the young man from CHAR-YoungMan gazing toward the distant skyscrapers; narrator box reads "...he didn't need to lift a finger himself." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "381" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 382 — Recruiting the Greatest Mind
+
+**Scene:** Forested Hillside Overlooking New York — Formulating the Strategy  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> High forested hillside clearing overlooking the distant New York skyline  
+**Active character states:** CHAR-YoungMan -> Base sheet (thoughtful calculating expression, uninjured)  
+**Panels on this page:** 3  
+**Story part:** Part 382  
+**Exact source excerpt:**
+
+> He only needs to find the richest or smartest person in the world, and then give him some insignificant benefits to make him work for him.
+
+**Page description:** The young man formulates a pragmatic plan: locate the wealthiest and brightest mind in the world and offer a tiny taste of superior knowledge to bring that genius under his banner.
+
+**Panel 1:** Medium-wide shot of the young man from CHAR-YoungMan standing on the sunlit ridge with the sprawling glass towers of Manhattan shimmering on the horizon behind him, chin resting lightly against his thumb in quiet calculation; narrator box reads "All he needed was the richest or smartest person in the world."  
+**Panel 2:** Stylized visual metaphor panel showing the young man from CHAR-YoungMan in crisp side profile while faint translucent golden chess-piece silhouettes and geometric schematics drift softly in the sunlight beside the distant city skyline; narrator box reads "Offer a few insignificant crumbs of knowledge..."  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan narrowing his eyes slightly with an amused, confident smirk as sunlight glints across his irises; narrator box reads "...and let that genius do the work for him."
+
+# FINAL IMAGE PROMPT — PAGE 382
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 382) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR LATE-MORNING DAYLIGHT — bright natural sunlight with subtle golden atmospheric shimmer across the hillside and distant metropolis across all panels. Panel Locations (Locked): Panel 1: Forested Hillside Overlooking New York Skyline; Panel 2: Forested Hillside Overlooking New York Skyline; Panel 3: Forested Hillside Overlooking New York Skyline (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium-wide shot of the young man from CHAR-YoungMan standing on the sunlit ridge with the sprawling glass towers of Manhattan shimmering on the horizon behind him, chin resting lightly against his thumb in quiet calculation; narrator box reads "All he needed was the richest or smartest person in the world." Panel 2: Stylized visual metaphor panel showing the young man from CHAR-YoungMan in crisp side profile while faint translucent golden chess-piece silhouettes and geometric schematics drift softly in the sunlight beside the distant city skyline; narrator box reads "Offer a few insignificant crumbs of knowledge..." Panel 3: Close-up on the young man from CHAR-YoungMan narrowing his eyes slightly with an amused, confident smirk as sunlight glints across his irises; narrator box reads "...and let that genius do the work for him." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "382" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 383 — Sight Piercing the City
+
+**Scene:** Forested Hillside / Distant High-Tech Workshop (via X-Ray Telescopic Vision)  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan -> Forested hillside clearing; CHAR-BeardedMan -> High-tech workshop laboratory seen through telescopic X-ray vision  
+**Active character states:** CHAR-YoungMan -> Base sheet (pupils glowing faintly blue-gold with telescopic vision); CHAR-BeardedMan -> Base sheet (casual workshop attire, focused on tinkering)  
+**Panels on this page:** 3  
+**Story part:** Part 383  
+**Exact source excerpt:**
+
+> And the smartest and richest man in the Marvel world... his sight pierced through layers of obstacles and saw Tony Stark tinkering in the laboratory.
+
+**Page description:** Focusing his superhuman telescopic X-ray vision across miles of air, concrete, and steel, the young man spots the bearded billionaire genius hard at work in his private high-tech laboratory.
+
+**Panel 1:** Extreme close-up of the eyes of the young man from CHAR-YoungMan on the sunlit hillside as his pupils contract sharply and emit a crisp translucent cyan-gold telescopic focal shimmer; narrator box reads "And the smartest, richest man in this world..."  
+**Panel 2:** Dynamic perspective tunneling shot slicing across the sunlit river and piercing straight through ghosted translucent wireframe layers of skyscraper glass, concrete walls, and steel beams toward a glowing lab interior far inside; narrator box reads "...his gaze pierced through layers of steel and stone."  
+**Panel 3:** Medium shot framed with subtle translucent optical-zoom edge rings showing the bearded man from CHAR-BeardedMan inside his high-tech workshop laboratory under cool blue holographic workbench light, leaning forward with a micro-welding tool in hand as he tinkers intently with a metallic mechanical gauntlet component; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 383
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 383) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR LATE-MORNING DAYLIGHT in Panel 1 transitioning through translucent X-ray architectural scan layers in Panel 2 into COOL BLUE HOLOGRAPHIC WORKSHOP LIGHTING inside the distant laboratory in Panel 3. Panel Locations (Locked): Panel 1: Forested Hillside Overlooking New York; Panel 2: Telescopic X-Ray Tunneling View Across City Buildings; Panel 3: High-Tech Private Workshop Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with subtle cyan-gold telescopic eye shimmer in Panel 1; CHAR-BeardedMan (the bearded man) uses Base sheet appearance in casual workshop attire in Panel 3. Panel 1: Extreme close-up of the eyes of the young man from CHAR-YoungMan on the sunlit hillside as his pupils contract sharply and emit a crisp translucent cyan-gold telescopic focal shimmer; narrator box reads "And the smartest, richest man in this world..." Panel 2: Dynamic perspective tunneling shot slicing across the sunlit river and piercing straight through ghosted translucent wireframe layers of skyscraper glass, concrete walls, and steel beams toward a glowing lab interior far inside; narrator box reads "...his gaze pierced through layers of steel and stone." Panel 3: Medium shot framed with subtle translucent optical-zoom edge rings showing the bearded man from CHAR-BeardedMan inside his high-tech workshop laboratory under cool blue holographic workbench light, leaning forward with a micro-welding tool in hand as he tinkers intently with a metallic mechanical gauntlet component; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "383" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 384 — Time for the City
+
+**Scene:** Forested Hillside Overlooking New York — Decision Made  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> High forested hillside clearing overlooking the distant New York skyline  
+**Active character states:** CHAR-YoungMan -> Base sheet (relaxed posture, determined expression)  
+**Panels on this page:** 3  
+**Story part:** Part 384  
+**Exact source excerpt:**
+
+> "It's time to go into the city."
+
+**Page description:** Ending his telescopic scan, the young man steps toward the ridge's edge overlooking the sunlit city, ready to enter New York.
+
+**Panel 1:** Close-up on the face of the young man from CHAR-YoungMan as the faint optical shimmer fades from his dark eyes, leaving a calm, focused gaze fixed on the horizon; no dialogue.  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan brushing a speck of dust from his shoulder and stepping forward toward the edge of the grassy cliff overlooking the river and gleaming skyscrapers; speech bubble reads "It's time to go into the city."  
+**Panel 3:** Wide low-angle shot of the young man from CHAR-YoungMan silhouetted cleanly against the bright blue sky and white clouds as a gentle late-morning breeze ruffles his black hair and casual clothes while he prepares to depart; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 384
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 384) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR LATE-MORNING DAYLIGHT — crisp golden sunlight and bright blue sky across all panels. Panel Locations (Locked): Panel 1: Forested Hillside Overlooking New York; Panel 2: Forested Hillside Overlooking New York; Panel 3: Forested Hillside Overlooking New York (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the face of the young man from CHAR-YoungMan as the faint optical shimmer fades from his dark eyes, leaving a calm, focused gaze fixed on the horizon; no dialogue. Panel 2: Medium shot of the young man from CHAR-YoungMan brushing a speck of dust from his shoulder and stepping forward toward the edge of the grassy cliff overlooking the river and gleaming skyscrapers; speech bubble reads "It's time to go into the city." Panel 3: Wide low-angle shot of the young man from CHAR-YoungMan silhouetted cleanly against the bright blue sky and white clouds as a gentle late-morning breeze ruffles his black hair and casual clothes while he prepares to depart; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "384" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 385 — Departure with a Smile
+
+**Scene:** Forested Hillside Overlooking New York — Effortless Takeoff  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> High forested hillside clearing lifting into the bright sky  
+**Active character states:** CHAR-YoungMan -> Base sheet (warm confident smile, uninjured)  
+**Panels on this page:** 3  
+**Story part:** Part 385  
+**Exact source excerpt:**
+
+> Xiao Han said with a smile.
+
+**Page description:** With a relaxed smile, the young man lifts effortlessly off the grassy hilltop and glides smoothly through the bright sky toward Manhattan.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan smiling warmly and effortlessly, sunlight illuminating the side of his face against a backdrop of green pines and clear blue sky; narrator box reads "He said with an easy smile."  
+**Panel 2:** Medium-wide shot of the young man from CHAR-YoungMan rising silently a few feet above the sunlit hillside grass, small leaves swirling gently beneath his shoes as he ascends without strain; no dialogue.  
+**Panel 3:** Extreme wide aerial shot showing the young man from CHAR-YoungMan streaking smoothly like a faint golden-white glint across the bright blue sky high above the river toward the glittering towers of Manhattan; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 385
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 385) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR LATE-MORNING DAYLIGHT — bright natural sunlight, vivid blue sky, and crisp reflections on the river and distant towers across all panels. Panel Locations (Locked): Panel 1: Forested Hillside Overlooking New York; Panel 2: Forested Hillside Clearing; Panel 3: High Sky Above the River Approaching Manhattan (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the young man from CHAR-YoungMan smiling warmly and effortlessly, sunlight illuminating the side of his face against a backdrop of green pines and clear blue sky; narrator box reads "He said with an easy smile." Panel 2: Medium-wide shot of the young man from CHAR-YoungMan rising silently a few feet above the sunlit hillside grass, small leaves swirling gently beneath his shoes as he ascends without strain; no dialogue. Panel 3: Extreme wide aerial shot showing the young man from CHAR-YoungMan streaking smoothly like a faint golden-white glint across the bright blue sky high above the river toward the glittering towers of Manhattan; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "385" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 386 — New York Technology Expo
+
+**Scene:** New York — Technology Industries Expo Grounds  
+**Characters used:** None  
+**Active location(s):** Environment only -> Sunlit New York skyline and futuristic domed Technology Expo pavilion  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 386  
+**Exact source excerpt:**
+
+> new York
+> Stark Industries Expo
+
+**Page description:** Establishing sequence introducing bustling midday New York and the grand futuristic glass-and-steel pavilion hosting the flagship clean-energy technology expo.
+
+**Panel 1:** Extreme wide aerial establishing shot of sun-drenched midday New York City with gleaming glass skyscrapers, busy avenues, and green parklands stretching to the horizon; styled location label reads "NEW YORK".  
+**Panel 2:** Wide exterior low-angle shot of a massive futuristic domed glass-and-steel exhibition pavilion surrounded by reflecting pools, sleek white banners, and streaming crowds of visitors walking through grand arched entrances; styled label reads "TECHNOLOGY INDUSTRIES EXPO".  
+**Panel 3:** Sweeping wide interior establishing shot of the vast soaring expo hall filled with `[Expo Audience Crowd]` (diverse well-dressed tech journalists, investors, engineers, and visitors in smart business-casual attire) gathered around glowing holographic display kiosks beneath bright glass skylights and curved cyan-lit architectural arches; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 386
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 386) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MIDDAY SUNLIGHT on exteriors in Panels 1–2 transitioning cleanly into BRIGHT GLASS-SKYLIGHT AND COOL CYAN ARCHITECTURAL LIGHTING inside the expo pavilion in Panel 3. Panel Locations (Locked): Panel 1: New York City Aerial Skyline; Panel 2: Technology Expo Pavilion Exterior Plaza; Panel 3: Technology Expo Grand Interior Hall (zero location bleed). Panel 1: Extreme wide aerial establishing shot of sun-drenched midday New York City with gleaming glass skyscrapers, busy avenues, and green parklands stretching to the horizon; styled location label reads "NEW YORK". Panel 2: Wide exterior low-angle shot of a massive futuristic domed glass-and-steel exhibition pavilion surrounded by reflecting pools, sleek white banners, and streaming crowds of visitors walking through grand arched entrances; styled label reads "TECHNOLOGY INDUSTRIES EXPO". Panel 3: Sweeping wide interior establishing shot of the vast soaring expo hall filled with the expo audience crowd (diverse well-dressed tech journalists, investors, engineers, and visitors in smart business-casual attire) gathered around glowing holographic display kiosks beneath bright glass skylights and curved cyan-lit architectural arches; no dialogue. Lettering rules: Include ONLY the exact quoted location labels above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "386" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 387 — Blending Into the Crowd
+
+**Scene:** Technology Expo Grand Interior Hall — Arrival in a Suit  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Technology Expo grand interior hall among the audience crowd  
+**Active character states:** CHAR-YoungMan -> State Override: Wearing `[Tailored Dark Charcoal Suit]` (well-tailored dark charcoal-grey two-piece suit jacket and matching trousers over a crisp white collared dress shirt with top button open, no tie, black dress shoes), black hair neatly styled slightly raised  
+**Panels on this page:** 3  
+**Story part:** Part 387  
+**Exact source excerpt:**
+
+> Xiao Han stood among the crowd at the expo, his black hair slightly raised and wearing a well-tailored dark gray suit.
+
+**Page description:** Standing effortlessly among the bustling expo attendees, the young man wears a sharply tailored dark charcoal-grey suit with his black hair neatly styled slightly upward.
+
+**Panel 1:** Medium-wide shot through the moving shoulders of the `[Expo Audience Crowd]` (diverse well-dressed tech journalists, investors, engineers, and visitors in smart business-casual attire) revealing the young man from CHAR-YoungMan standing calmly in center focus wearing the `[Tailored Dark Charcoal Suit]` (well-tailored dark charcoal-grey two-piece suit jacket and matching trousers over a crisp white collared dress shirt, top button open, no tie, black leather dress shoes); narrator box reads "He stood quietly among the crowd at the expo."  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan adjusting the clean lapel of his dark charcoal-grey suit jacket, his black hair neatly styled slightly raised, bathed in cool white skylight and faint blue holographic reflections from the hall; no dialogue.  
+**Panel 3:** Eye-level medium shot of the young man from CHAR-YoungMan standing with hands clasped loosely in front of him, observing the distant illuminated keynote stage with serene composure while expo visitors bustle past around him; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 387
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 387) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN EXPO HALL LIGHTING — crisp overhead skylight daylight mixed with cool cyan architectural LED accents across all panels. Panel Locations (Locked): Panel 1: Technology Expo Grand Interior Hall; Panel 2: Technology Expo Grand Interior Hall; Panel 3: Technology Expo Grand Interior Hall (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket and matching trousers over a crisp white collared dress shirt with top button open, no tie, black leather dress shoes, and black hair neatly styled slightly raised (overriding base casual clothing). Panel 1: Medium-wide shot through the moving shoulders of the expo audience crowd (diverse well-dressed tech journalists, investors, engineers, and visitors in smart business-casual attire) revealing the young man from CHAR-YoungMan standing calmly in center focus in his tailored dark charcoal-grey suit; narrator box reads "He stood quietly among the crowd at the expo." Panel 2: Medium close-up of the young man from CHAR-YoungMan adjusting the clean lapel of his dark charcoal-grey suit jacket, his black hair neatly styled slightly raised, bathed in cool white skylight and faint blue holographic reflections from the hall; no dialogue. Panel 3: Eye-level medium shot of the young man from CHAR-YoungMan standing with hands clasped loosely in front of him, observing the distant illuminated keynote stage with serene composure while expo visitors bustle past around him; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "387" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 388 — A Low-Key Young Scholar
+
+**Scene:** Technology Expo Grand Interior Hall — Understated Presence  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Technology Expo grand interior hall among the audience crowd  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, calm scholarly demeanor  
+**Panels on this page:** 3  
+**Story part:** Part 388  
+**Exact source excerpt:**
+
+> He looked like a young and low-key scholar.
+
+**Page description:** Blending seamlessly into the crowd of researchers and executives, the young man exudes the understated poise of a quiet academic rather than an unstoppable powerhouse.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan standing gracefully beside a glowing glass exhibit pillar in his `[Tailored Dark Charcoal Suit]`, hands folded casually behind his back as he reads a floating tech banner; narrator box reads "To anyone passing by, he looked like a young, low-key scholar."  
+**Panel 2:** Over-the-shoulder perspective from two chatting expo attendees glancing briefly past the young man from CHAR-YoungMan without a second thought, seeing only an unassuming, refined young researcher in a dark charcoal suit; no dialogue.  
+**Panel 3:** Close-up on the poised, understated profile of the young man from CHAR-YoungMan gazing calmly toward the brightly lit central pavilion stage; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 388
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 388) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN EXPO HALL LIGHTING — clean overhead daylight through glass roof domes with cool cyan ambient bounce across all panels. Panel Locations (Locked): Panel 1: Technology Expo Grand Interior Hall; Panel 2: Technology Expo Grand Interior Hall; Panel 3: Technology Expo Grand Interior Hall (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket and matching trousers over a crisp white collared dress shirt with top button open, no tie, black dress shoes, and black hair slightly raised. Panel 1: Medium shot of the young man from CHAR-YoungMan standing gracefully beside a glowing glass exhibit pillar in his tailored dark charcoal-grey suit, hands folded casually behind his back as he reads a floating tech banner; narrator box reads "To anyone passing by, he looked like a young, low-key scholar." Panel 2: Over-the-shoulder perspective from two chatting expo attendees glancing briefly past the young man from CHAR-YoungMan without a second thought, seeing only an unassuming, refined young researcher in a dark charcoal suit; no dialogue. Panel 3: Close-up on the poised, understated profile of the young man from CHAR-YoungMan gazing calmly toward the brightly lit central pavilion stage; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "388" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 389 — Considering a Disguise
+
+**Scene:** Technology Expo Grand Interior Hall — Fleeting Thought of Disguise  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Technology Expo grand interior hall among the audience crowd  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, faint bio-field shimmer around face in Panel 2  
+**Panels on this page:** 3  
+**Story part:** Part 389  
+**Exact source excerpt:**
+
+> He should have used his bionic field to slightly adjust his facial contours, making his features softer and less noticeable.
+
+**Page description:** For a brief moment, the young man considers using his bio-force field to subtly soften his facial structure and become completely inconspicuous.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan looking faintly at his own reflection in a polished chrome exhibit column inside the expo hall, brow furrowing slightly in brief thought; narrator box reads "By all logic, he should have used his bio-field to alter his contours..."  
+**Panel 2:** Conceptual close-up showing a hairline translucent golden bio-field lattice shimmering lightly across the jawline and cheekbones of the young man from CHAR-YoungMan as he briefly tests the idea of softening his features; narrator box reads "...making his face blander and easier to overlook."  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan letting the subtle golden lattice vanish instantly, leaving his natural sharp features completely untouched; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 389
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 389) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN EXPO HALL LIGHTING — crisp overhead pavilion light with subtle cyan ambient reflections and a brief faint golden bio-field glow in Panel 2. Panel Locations (Locked): Panel 1: Technology Expo Grand Interior Hall; Panel 2: Technology Expo Grand Interior Hall; Panel 3: Technology Expo Grand Interior Hall (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open and black hair slightly raised. Panel 1: Close-up on the young man from CHAR-YoungMan looking faintly at his own reflection in a polished chrome exhibit column inside the expo hall, brow furrowing slightly in brief thought; narrator box reads "By all logic, he should have used his bio-field to alter his contours..." Panel 2: Conceptual close-up showing a hairline translucent golden bio-field lattice shimmering lightly across the jawline and cheekbones of the young man from CHAR-YoungMan as he briefly tests the idea of softening his features; narrator box reads "...making his face blander and easier to overlook." Panel 3: Medium close-up of the young man from CHAR-YoungMan letting the subtle golden lattice vanish instantly, leaving his natural sharp features completely untouched; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "389" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 390 — Why Hide at All?
+
+**Scene:** Technology Expo Grand Interior Hall — Supreme Confidence  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Technology Expo grand interior hall among the audience crowd  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, amused unbothered expression  
+**Panels on this page:** 3  
+**Story part:** Part 390  
+**Exact source excerpt:**
+
+> But think about it, he is already a superman, why should he care about these things?
+
+**Page description:** Dismissing the need to hide in the shadows, the young man smiles lightly—when you possess godlike strength, sneaking around is beneath you.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan letting out a quiet, amused chuckle as he glances upward toward the sunlit glass dome of the expo hall; narrator box reads "Then again—he already possessed godlike strength."  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan slipping one hand casually into his dark charcoal suit trouser pocket, standing tall and completely unguarded amidst the bustling expo crowd; narrator box reads "Why would someone at the pinnacle of power bother hiding?"  
+**Panel 3:** Dramatic low-angle medium close-up of the young man from CHAR-YoungMan turning smoothly toward the center stage as spotlights dim slightly across the pavilion for the main presentation; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 390
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 390) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN EXPO HALL LIGHTING dimming slightly toward dramatic keynote spotlight contrast in Panel 3. Panel Locations (Locked): Panel 1: Technology Expo Grand Interior Hall; Panel 2: Technology Expo Grand Interior Hall; Panel 3: Technology Expo Grand Interior Hall (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket and matching trousers over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised. Panel 1: Close-up on the young man from CHAR-YoungMan letting out a quiet, amused chuckle as he glances upward toward the sunlit glass dome of the expo hall; narrator box reads "Then again—he already possessed godlike strength." Panel 2: Medium shot of the young man from CHAR-YoungMan slipping one hand casually into his dark charcoal suit trouser pocket, standing tall and completely unguarded amidst the bustling expo crowd; narrator box reads "Why would someone at the pinnacle of power bother hiding?" Panel 3: Dramatic low-angle medium close-up of the young man from CHAR-YoungMan turning smoothly toward the center stage as spotlights dim slightly across the pavilion for the main presentation; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "390" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 391 — Center Stage Keynote
+
+**Scene:** Technology Expo Main Stage — Clean Energy Presentation  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> `[Expo Main Stage]` in the center of the Technology Expo hall  
+**Active character states:** CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, crisp pale-blue dress shirt with open collar, tinted designer glasses perched on nose (classic keynote presenter look), confident showman smile  
+**Panels on this page:** 3  
+**Story part:** Part 391  
+**Exact source excerpt:**
+
+> In the center of the expo, Tony Stark was standing in front of a holographic projection, showing the audience a new generation of clean energy technology.
+
+**Page description:** Under brilliant spotlights at the center of the expo hall, the bearded billionaire steps before a towering cyan holographic reactor projection to unveil his next-generation clean energy technology.
+
+**Panel 1:** Wide high-angle establishing shot of the `[Expo Main Stage]` (sleek circular brushed-metal and dark-glass keynote stage backed by curved cyan-lit LED walls) surrounded by the packed `[Expo Audience Crowd]` as beams of white spotlight converge on the bearded man from CHAR-BeardedMan standing center stage; narrator box reads "At the heart of the expo, the keynote presentation began."  
+**Panel 2:** Medium-wide front shot of the bearded man from CHAR-BeardedMan in his tailored charcoal-black business suit gesturing smoothly toward the floating `[Holographic Micro-Reactor Projection]` (large three-dimensional glowing cyan-blue translucent holographic model of a circular ring-core clean-energy reactor with orbiting schematic readouts) hovering beside him; no dialogue.  
+**Panel 3:** Close-up on the dazzling `[Holographic Micro-Reactor Projection]` rotating slowly in crisp cyan light while the bearded man from CHAR-BeardedMan smiles charismatically behind its translucent energy rings; narrator box reads "Showcasing a new generation of clean energy technology."
+
+# FINAL IMAGE PROMPT — PAGE 391
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 391) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DRAMATIC EXPO KEYNOTE STAGE LIGHTING — bright white overhead stage spotlights paired with vivid glowing cyan-blue light from the floating holographic reactor across all panels. Panel Locations (Locked): Panel 1: Technology Expo Main Stage; Panel 2: Technology Expo Main Stage; Panel 3: Technology Expo Main Stage (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue dress shirt with open collar and subtle tinted designer glasses. Panel 1: Wide high-angle establishing shot of the sleek circular brushed-metal and dark-glass keynote stage backed by curved cyan-lit LED walls surrounded by the packed expo audience crowd as beams of white spotlight converge on the bearded man from CHAR-BeardedMan standing center stage; narrator box reads "At the heart of the expo, the keynote presentation began." Panel 2: Medium-wide front shot of the bearded man from CHAR-BeardedMan gesturing smoothly toward the floating holographic micro-reactor projection (large three-dimensional glowing cyan-blue translucent holographic model of a circular ring-core clean-energy reactor with orbiting schematic readouts) hovering beside him; no dialogue. Panel 3: Close-up on the dazzling holographic micro-reactor projection rotating slowly in crisp cyan light while the bearded man from CHAR-BeardedMan smiles charismatically behind its translucent energy rings; narrator box reads "Showcasing a new generation of clean energy technology." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "391" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 392 — The Civilian Micro-Reactor Plan
+
+**Scene:** Technology Expo Main Stage — Unveiling the Initiative  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> `[Expo Main Stage]` in the center of the Technology Expo hall  
+**Active character states:** CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, subtle tinted glasses, charismatic showman poise  
+**Panels on this page:** 3  
+**Story part:** Part 392  
+**Exact source excerpt:**
+
+> "Stark Arc Reactor Civilianization Plan"
+
+**Page description:** With a theatrical sweep of his hand, the bearded presenter reveals the headline banner of his civilian clean-energy initiative across the glowing holographic stage display.
+
+**Panel 1:** Wide shot from the audience perspective looking up at the `[Expo Main Stage]` where the curved LED wall and glowing cyan holographic banner behind the bearded man from CHAR-BeardedMan illuminate dramatically; styled display banner reads "CIVILIAN ARC REACTOR INITIATIVE".  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan stepping forward to the edge of the illuminated circular stage, one hand raised toward the glowing `[Holographic Micro-Reactor Projection]` spinning cleanly behind him; speech bubble reads "The Civilian Arc Reactor Plan!"  
+**Panel 3:** Reaction shot of the `[Expo Audience Crowd]` leaning forward in awe as cameras flash and glowing blue schematic reflections shine across dozens of fascinated faces; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 392
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 392) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DRAMATIC EXPO KEYNOTE STAGE LIGHTING — bright white stage spotlights and rich glowing cyan-blue holographic light illuminating the presenter and audience across all panels. Panel Locations (Locked): Panel 1: Technology Expo Main Stage; Panel 2: Technology Expo Main Stage; Panel 3: Technology Expo Audience Floor (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue dress shirt with open collar and subtle tinted designer glasses. Panel 1: Wide shot from the audience perspective looking up at the sleek circular brushed-metal keynote stage where the curved LED wall and glowing cyan holographic banner behind the bearded man from CHAR-BeardedMan illuminate dramatically; styled display banner reads "CIVILIAN ARC REACTOR INITIATIVE". Panel 2: Medium shot of the bearded man from CHAR-BeardedMan stepping forward to the edge of the illuminated circular stage, one hand raised toward the glowing holographic micro-reactor projection (large three-dimensional glowing cyan-blue translucent ring-core clean-energy reactor) spinning cleanly behind him; speech bubble reads "The Civilian Arc Reactor Plan!" Panel 3: Reaction shot of the expo audience crowd (diverse well-dressed journalists, investors, and visitors) leaning forward in awe as cameras flash and glowing blue schematic reflections shine across dozens of fascinated faces; no dialogue. Lettering rules: Include ONLY the exact quoted display banner and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "392" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 393 — Freedom from the Power Grid
+
+**Scene:** Technology Expo Main Stage — Painting the Future  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> `[Expo Main Stage]` in the center of the Technology Expo hall  
+**Active character states:** CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, subtle tinted glasses, energetic visionary expression  
+**Panels on this page:** 3  
+**Story part:** Part 393  
+**Exact source excerpt:**
+
+> "Imagine that in the future every household will have its own micro reactor and completely say goodbye to dependence on the power grid!"
+
+**Page description:** Pacing dynamically across the illuminated stage, the bearded presenter expands the hologram into a miniature glowing neighborhood powered entirely by household micro-reactors.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan striding confidently across the `[Expo Main Stage]` while gesturing with both hands to expand the `[Holographic Micro-Reactor Projection]` into dozens of tiny glowing cyan icons; speech bubble reads "Imagine a future where every household has its own micro-reactor..."  
+**Panel 2:** Close-up on the holographic projection hovering strictly above the stage emitter, displaying stylized translucent blue 3D models of clean modern homes glowing smoothly with miniature circular energy cores while old power-line towers fade away in the projection; no dialogue.  
+**Panel 3:** Dynamic low-angle medium close-up of the bearded man from CHAR-BeardedMan flashing a dazzling grin under the stage spotlights; speech bubble reads "...saying goodbye to power-grid dependence forever!"
+
+# FINAL IMAGE PROMPT — PAGE 393
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 393) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DRAMATIC EXPO KEYNOTE STAGE LIGHTING — bright white spotlights and luminous cyan-blue holographic glow across all panels. Panel Locations (Locked): Panel 1: Technology Expo Main Stage; Panel 2: Technology Expo Main Stage Hologram View; Panel 3: Technology Expo Main Stage (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue dress shirt with open collar and subtle tinted designer glasses. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan striding confidently across the sleek circular keynote stage while gesturing with both hands to expand the glowing cyan-blue holographic micro-reactor projection into dozens of tiny glowing cyan icons; speech bubble reads "Imagine a future where every household has its own micro-reactor..." Panel 2: Close-up on the holographic projection hovering strictly above the stage emitter, displaying stylized translucent blue 3D models of clean modern homes glowing smoothly with miniature circular energy cores while old power-line towers fade away in the projection; no dialogue. Panel 3: Dynamic low-angle medium close-up of the bearded man from CHAR-BeardedMan flashing a dazzling grin under the stage spotlights; speech bubble reads "...saying goodbye to power-grid dependence forever!" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "393" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 394 — Thunderous Applause
+
+**Scene:** Technology Expo Main Stage — Standing Ovation  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> `[Expo Main Stage]` in the center of the Technology Expo hall  
+**Active character states:** CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, subtle tinted glasses, triumphant open-armed showman pose  
+**Panels on this page:** 3  
+**Story part:** Part 394  
+**Exact source excerpt:**
+
+> Tony opened his arms and the audience burst into applause.
+
+**Page description:** Throwing his arms wide in signature showman fashion, the bearded billionaire basks in the thunderous roar of applause echoing across the packed expo pavilion.
+
+**Panel 1:** Iconic low-angle medium-wide shot of the bearded man from CHAR-BeardedMan opening both arms wide in triumph on the `[Expo Main Stage]`, backlit brilliantly by the massive cyan `[Holographic Micro-Reactor Projection]` and sweeping golden-white spotlight rays; no dialogue.  
+**Panel 2:** Wide sweeping shot across the `[Expo Audience Crowd]` rising and clapping enthusiastically, hands raised in unison beneath flashing camera strobes; crisp comic SFX reads "CLAP! CLAP! CLAP!"  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan inclining his head slightly with a satisfied, charismatic grin as he soaks in the cheering crowd; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 394
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 394) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DRAMATIC EXPO KEYNOTE STAGE LIGHTING — brilliant overhead spotlights, glowing cyan holographic backlight, and bright camera-flash bursts across all panels. Panel Locations (Locked): Panel 1: Technology Expo Main Stage; Panel 2: Technology Expo Audience Floor; Panel 3: Technology Expo Main Stage (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue dress shirt with open collar and subtle tinted designer glasses. Panel 1: Iconic low-angle medium-wide shot of the bearded man from CHAR-BeardedMan opening both arms wide in triumph on the sleek circular keynote stage, backlit brilliantly by the massive glowing cyan holographic micro-reactor projection and sweeping white spotlight rays; no dialogue. Panel 2: Wide sweeping shot across the expo audience crowd (diverse well-dressed journalists, investors, engineers, and visitors) rising and clapping enthusiastically, hands raised in unison beneath flashing camera strobes; crisp comic SFX reads "CLAP! CLAP! CLAP!" Panel 3: Close-up on the bearded man from CHAR-BeardedMan inclining his head slightly with a satisfied, charismatic grin as he soaks in the cheering crowd; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "394" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 395 — A Quiet Observer's Gaze
+
+**Scene:** Technology Expo Audience Floor — Calm Scrutiny  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Technology Expo audience floor amidst the clapping crowd  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, calm amused smile  
+**Panels on this page:** 3  
+**Story part:** Part 395  
+**Exact source excerpt:**
+
+> Xiao Han smiled slightly, his eyes falling on the projection of the reactor.
+
+**Page description:** While everyone around him applauds wildly, the young man stands motionless with a subtle smile, his analytical gaze locked directly onto the rotating reactor hologram.
+
+**Panel 1:** Medium shot amidst the applauding `[Expo Audience Crowd]` showing the young man from CHAR-YoungMan in his `[Tailored Dark Charcoal Suit]` standing completely still with hands in his pockets, not clapping, a slight knowing smile curving his lips; no dialogue.  
+**Panel 2:** Extreme close-up on the dark eyes of the young man from CHAR-YoungMan reflecting the bright cyan circular schematic of the `[Holographic Micro-Reactor Projection]` in razor-sharp detail; no dialogue.  
+**Panel 3:** Over-the-shoulder shot from behind the young man from CHAR-YoungMan looking across the applauding silhouettes toward the glowing `[Holographic Micro-Reactor Projection]` hovering over the distant stage, where subtle red-tinted analytical highlight lines appear only in his mental perspective around its energy coils; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 395
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 395) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DRAMATIC EXPO KEYNOTE LIGHTING — dimmed ambient hall illumination with crisp glowing cyan-blue holographic bounce lighting across the crowd and stage across all panels. Panel Locations (Locked): Panel 1: Technology Expo Audience Floor; Panel 2: Technology Expo Audience Floor; Panel 3: Technology Expo Audience Floor Looking Toward Main Stage (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised. Panel 1: Medium shot amidst the applauding expo audience crowd showing the young man from CHAR-YoungMan in his tailored dark charcoal-grey suit standing completely still with hands in his pockets, not clapping, a slight knowing smile curving his lips; no dialogue. Panel 2: Extreme close-up on the dark eyes of the young man from CHAR-YoungMan reflecting the bright cyan circular schematic of the holographic micro-reactor projection in razor-sharp detail; no dialogue. Panel 3: Over-the-shoulder shot from behind the young man from CHAR-YoungMan looking across the applauding silhouettes toward the glowing cyan holographic micro-reactor projection hovering over the distant stage; no dialogue. Lettering rules: Zero visible text, speech bubbles, captions, or SFX. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "395" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 396 — One-Third the Efficiency
+
+**Scene:** Technology Expo Audience Floor — Quiet Verdict  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Technology Expo audience floor  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, understated amused smirk  
+**Panels on this page:** 3  
+**Story part:** Part 396  
+**Exact source excerpt:**
+
+> "It's only one-third as efficient as mine."
+
+**Page description:** Glancing once more at the celebrated hologram, the young man murmurs a casual verdict that dwarfs the world's premier energy breakthrough.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan tilting his head slightly with an effortless, faintly amused smile as blue light from the distant stage highlights his cheek; speech bubble reads "Only one-third as efficient as mine."  
+**Panel 2:** Medium close-up on the young man from CHAR-YoungMan resting two fingers lightly against the outside of his dark charcoal suit's breast pocket, where a faint unseen trace of superior technology rests concealed inside; no dialogue.  
+**Panel 3:** Medium-wide shot as the hall's bright overhead skylights illuminate again and the `[Expo Audience Crowd]` begins dispersing toward the exits while the young man from CHAR-YoungMan stands poised in calm contrast; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 396
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 396) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: EXPO HALL LIGHTING transitioning from cool cyan keynote glow in Panels 1–2 back to bright natural overhead glass-skylight illumination as the presentation concludes in Panel 3. Panel Locations (Locked): Panel 1: Technology Expo Audience Floor; Panel 2: Technology Expo Audience Floor; Panel 3: Technology Expo Grand Interior Hall (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised. Panel 1: Close-up on the young man from CHAR-YoungMan tilting his head slightly with an effortless, faintly amused smile as blue light from the distant stage highlights his cheek; speech bubble reads "Only one-third as efficient as mine." Panel 2: Medium close-up on the young man from CHAR-YoungMan resting two fingers lightly against the outside of his dark charcoal suit's breast pocket; no dialogue. Panel 3: Medium-wide shot as the hall's bright overhead skylights illuminate again and the expo audience crowd begins dispersing toward the exits while the young man from CHAR-YoungMan stands poised in calm contrast; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "396" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 397 — Toward the R&D Wing
+
+**Scene:** Technology Expo Hall -> Research & Development Exhibition Wing  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Walking from the main expo hall into the gleaming Research & Development Wing  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, purposeful stride  
+**Panels on this page:** 3  
+**Story part:** Part 397  
+**Exact source excerpt:**
+
+> After the expo ended, Xiao Han did not leave, but walked towards the research and development area of Stark Industries.
+
+**Page description:** Instead of exiting with the departing visitors, the young man turns deliberately toward the sleek glass-walled Research and Development wing showcasing live prototypes.
+
+**Panel 1:** Wide shot of the `[Expo Audience Crowd]` streaming toward the sunlit main exit doors while the young man from CHAR-YoungMan in his `[Tailored Dark Charcoal Suit]` moves calmly against the flow toward a brushed-steel archway; narrator box reads "When the keynote ended, he did not leave."  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan walking past a clean glass directional sign marking the entrance to the sleek white-and-steel research wing; styled architectural wall sign reads "RESEARCH & DEVELOPMENT WING".  
+**Panel 3:** Wide interior shot of the gleaming high-tech Research & Development Wing lined with glass display pedestals, diagnostic monitors, white-coated engineers, and humming energy prototypes as the young man from CHAR-YoungMan strolls confidently down the polished floor; narrator box reads "He headed straight for the research and development floor."
+
+# FINAL IMAGE PROMPT — PAGE 397
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 397) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT AFTERNOON INDOOR LIGHTING — crisp white architectural daylight in Panel 1 transitioning smoothly into clean bright laboratory-grade white and cool-blue display lighting inside the R&D wing in Panels 2–3. Panel Locations (Locked): Panel 1: Technology Expo Grand Interior Hall; Panel 2: Research & Development Wing Entrance Archway; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket and matching trousers over a crisp white collared dress shirt with top button open, no tie, black dress shoes, and black hair slightly raised. Panel 1: Wide shot of the expo audience crowd streaming toward the sunlit main exit doors while the young man from CHAR-YoungMan in his tailored dark charcoal-grey suit moves calmly against the flow toward a brushed-steel archway; narrator box reads "When the keynote ended, he did not leave." Panel 2: Medium shot of the young man from CHAR-YoungMan walking past a clean glass directional sign marking the entrance to the sleek white-and-steel research wing; styled architectural wall sign reads "RESEARCH & DEVELOPMENT WING". Panel 3: Wide interior shot of the gleaming high-tech Research & Development Wing lined with glass display pedestals, diagnostic monitors, white-coated engineers, and humming energy prototypes as the young man from CHAR-YoungMan strolls confidently down the polished floor; narrator box reads "He headed straight for the research and development floor." Lettering rules: Include ONLY the exact quoted narrator boxes and architectural wall sign above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "397" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 398 — A Deliberate Head Shake
+
+**Scene:** Research & Development Exhibition Floor — Inspecting the Prototype  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, theatrical mild disappointment  
+**Panels on this page:** 3  
+**Story part:** Part 398  
+**Exact source excerpt:**
+
+> He paused in front of an experimental arc generator and shook his head deliberately.
+
+**Page description:** Stopping right beside a humming experimental arc generator prototype, the young man studies its glowing plasma core and gives a slow, deliberate shake of his head to bait nearby staff.
+
+**Panel 1:** Medium-wide shot of the young man from CHAR-YoungMan in his `[Tailored Dark Charcoal Suit]` pausing squarely in front of the `[Experimental Arc Generator]` (waist-high cylindrical brushed-steel and thick curved glass prototype energy generator mounted on a dark alloy lab pedestal, housing glowing copper-wound toroidal coils and a pulsing cyan plasma core) while a white-coated engineer works nearby; narrator box reads "He paused before an experimental arc generator..."  
+**Panel 2:** Close-up on the pulsing cyan core inside the `[Experimental Arc Generator]`, showing subtle flickering blue plasma arcs skimming slightly unevenly along the inner copper-wound magnetic rings; no dialogue.  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan giving a slow, deliberate shake of his head with a subtly furrowed brow, making sure his disapproving gesture is impossible to miss; narrator box reads "...and shook his head deliberately."
+
+# FINAL IMAGE PROMPT — PAGE 398
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 398) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp overhead white ceiling panels paired with pulsing cyan-blue glow from the experimental arc generator across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket and matching trousers over a crisp white collared dress shirt with top button open, no tie, black dress shoes, and black hair slightly raised. Panel 1: Medium-wide shot of the young man from CHAR-YoungMan in his tailored dark charcoal-grey suit pausing squarely in front of the experimental arc generator (waist-high cylindrical brushed-steel and thick curved glass prototype energy generator mounted on a dark alloy lab pedestal, housing glowing copper-wound toroidal coils and a pulsing cyan plasma core) while a white-coated engineer works nearby; narrator box reads "He paused before an experimental arc generator..." Panel 2: Close-up on the pulsing cyan core inside the experimental arc generator, showing subtle flickering blue plasma arcs skimming slightly unevenly along the inner copper-wound magnetic rings; no dialogue. Panel 3: Medium close-up of the young man from CHAR-YoungMan giving a slow, deliberate shake of his head with a subtly furrowed brow; narrator box reads "...and shook his head deliberately." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "398" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 399 — Flaw in the Magnetic Confinement
+
+**Scene:** Research & Development Exhibition Floor — Pinpointing the Flaw  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, calm analytical expression  
+**Panels on this page:** 3  
+**Story part:** Part 399  
+**Exact source excerpt:**
+
+> "There's a problem with the magnetic field confinement method.
+
+**Page description:** Leaning slightly closer to the glass casing of the experimental generator, the young man calmly points out the flaw in its magnetic field confinement method.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan leaning slightly forward beside the `[Experimental Arc Generator]` (waist-high cylindrical brushed-steel and glass prototype energy generator with copper-wound toroidal coils and pulsing cyan plasma core), resting one hand casually in his pocket as he inspects the glowing coils; speech bubble reads "There's a flaw in the magnetic field confinement method."  
+**Panel 2:** Technical close-up looking through the thick curved glass wall of the `[Experimental Arc Generator]` where faint golden-blue magnetic field lines appear slightly lopsided around the copper coils; no dialogue.  
+**Panel 3:** Medium shot showing a nearby white-coated engineer freezing mid-step behind the pedestal, eyes widening slightly as he overhears the quiet critique; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 399
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 399) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp white overhead laboratory lights and pulsing cyan-blue plasma glow across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised. Panel 1: Medium shot of the young man from CHAR-YoungMan leaning slightly forward beside the experimental arc generator (waist-high cylindrical brushed-steel and thick curved glass prototype energy generator mounted on a dark alloy lab pedestal, housing glowing copper-wound toroidal coils and a pulsing cyan plasma core), resting one hand casually in his pocket as he inspects the glowing coils; speech bubble reads "There's a flaw in the magnetic field confinement method." Panel 2: Technical close-up looking through the thick curved glass wall of the experimental arc generator where faint luminous blue plasma ripples press unevenly against the copper coils; no dialogue. Panel 3: Medium shot showing a nearby unnamed lab engineer in a white lab coat freezing mid-step behind the pedestal, eyes widening slightly as he overhears the quiet critique; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "399" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 400 — Excessive Plasma Escape
+
+**Scene:** Research & Development Exhibition Floor — Finishing the Bait  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, calm matter-of-fact expression  
+**Panels on this page:** 3  
+**Story part:** Part 400  
+**Exact source excerpt:**
+
+> The plasma escape rate is too high."
+
+**Page description:** Completing his quiet diagnosis, the young man notes that the generator's plasma escape rate is far too high, cleanly hooking the attention of the nearby research staff.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan gazing calmly at the glowing cyan chamber of the `[Experimental Arc Generator]` with cool scholarly authority; speech bubble reads "The plasma escape rate is far too high."  
+**Panel 2:** Close-up on a nearby glass diagnostic monitor beside the `[Experimental Arc Generator]` showing a wavering cyan waveform with minor spiking instability markers along the upper graph line; no dialogue.  
+**Panel 3:** Medium-wide shot of the young man from CHAR-YoungMan straightening up smoothly beside the `[Experimental Arc Generator]` while the startled white-coated lab engineer turns hurriedly toward his supervisor down the aisle; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 400
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 400) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp white overhead illumination balanced with steady cyan-blue glow from the prototype generator and glass monitor across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket and matching trousers over a crisp white collared dress shirt with top button open, no tie, black dress shoes, and black hair slightly raised. Panel 1: Close-up on the young man from CHAR-YoungMan gazing calmly at the glowing cyan chamber of the experimental arc generator (waist-high cylindrical brushed-steel and glass prototype energy generator with copper-wound toroidal coils and pulsing cyan plasma core) with cool scholarly authority; speech bubble reads "The plasma escape rate is far too high." Panel 2: Close-up on a nearby glass diagnostic monitor beside the experimental arc generator showing a wavering cyan waveform with minor spiking instability markers along the upper graph line; no dialogue. Panel 3: Medium-wide shot of the young man from CHAR-YoungMan straightening up smoothly beside the experimental arc generator while a startled unnamed lab engineer in a white lab coat turns hurriedly toward his supervisor down the aisle; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "400" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

@@ -1,0 +1,543 @@
+# PAGE PLAN
+
+- **Selected page count:** Batch 39 (Pages 761–780 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `ch 11-20` (Pages 761–780).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Deep Cave Chamber]` — Rough-hewn subterranean rock cavern deep inside the abandoned mine, damp jagged slate walls, uneven gravel floor, and overhead stone crevices.
+  - `[Luminous Blue Alien Crystal]` — Faceted, organic-crystalline polyhedron (~1.2 m tall) hovering effortlessly in mid-air at chest height, glowing with vibrant sapphire-and-cyan cosmic light, containing intricate swirling starlight-like energy veins that pulse rhythmically like slow breathing.
+  - `[Handheld LED Flashlight]` — Compact matte-black knurled aluminum tactical flashlight casting a crisp narrow cone of cool-white light through cave darkness.
+  - `[Quarry Mine Clearing]` — Rugged dirt-and-gravel clearing outside a timber-braced dark mine tunnel cut into a rocky hillside, scattered loose pebbles, weathered wooden support beams, scrub grass, and shadowy tree silhouettes under a clear starry night sky.
+  - `[Gifted Academy Manor]` — Grand historic red-brick-and-limestone collegiate manor house nestled amid wooded estates on the outskirts of New York, tall warm-lit mullioned windows, manicured front lawn, and wide stone driveway under a starry night sky.
+
+---
+
+# PAGE 761 — Quiet Waiting
+
+**Scene:** Deep Cave Chamber — Silent Patience  
+**Characters used:** CHAR-QuietTeenageBoy (the quiet teenage boy), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-QuietTeenageBoy, CHAR-ManInDarkArmor -> Deep Cave Chamber  
+**Active character states:** CHAR-QuietTeenageBoy -> Base sheet (biting his lip, wrestling with his decision); CHAR-ManInDarkArmor -> Base sheet (standing patiently without rushing him)  
+**Panels on this page:** 3  
+**Story part:** Part 761  
+**Exact source excerpt:**
+
+> Andrew bit his lip and said nothing.
+> Xiao Han didn't urge him anymore, but just stood there quietly.
+
+**Page description:** The quiet teenage boy bites his lip in silent inner struggle while the man in dark armor waits patiently without pressuring him.
+
+**Panel 1:** Tight close-up on the quiet teenage boy from CHAR-QuietTeenageBoy biting his lower lip, eyes darting briefly toward the pulsing `[Luminous Blue Alien Crystal]` then down to the gravel; no dialogue.  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor standing motionless and composed in the sapphire-lit cavern, arms relaxed at his sides, giving the boy all the time he needs; no dialogue.  
+**Panel 3:** Wide quiet two-shot of both figures facing each other across the softly pulsing `[Luminous Blue Alien Crystal]` inside the `[Deep Cave Chamber]`; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 761
+
+Use - sheet reference CHAR-QuietTeenageBoy, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 761) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LUMINOUS SUBTERRANEAN SAPPHIRE GLOW — calm pulsing blue crystal light casting quiet shadows along the cavern floor across all panels. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the quiet teenage boy from CHAR-QuietTeenageBoy (the quiet teenage boy) and the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor) use Base sheet appearances. Panel 1: Tight close-up inside the rough-hewn subterranean rock cavern of the quiet teenage boy from CHAR-QuietTeenageBoy biting his lower lip in silent inner debate, blue crystal light reflecting in his eyes; no dialogue. Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor standing completely still and patient with relaxed posture, offering zero pressure; no dialogue. Panel 3: Wide balanced two-shot framing the man in dark armor from CHAR-ManInDarkArmor and the quiet teenage boy from CHAR-QuietTeenageBoy on opposite sides of the faceted, organic-crystalline polyhedron (~1.2 m tall) hovering effortlessly in mid-air at chest height; no dialogue. Lettering rules: No speech bubbles, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "761" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 762 — Please Take It Away
+
+**Scene:** Deep Cave Chamber — Making the Decision  
+**Characters used:** CHAR-QuietTeenageBoy (the quiet teenage boy), CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), CHAR-SmilingTeenageBoy (the smiling teenage boy)  
+**Active location(s):** CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Deep Cave Chamber  
+**Active character states:** CHAR-QuietTeenageBoy -> Base sheet (deep breath, resolute relief); CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Base sheet (quietly supportive)  
+**Panels on this page:** 3  
+**Story part:** Part 762  
+**Exact source excerpt:**
+
+> Finally, Andrew took a deep breath: "Please take it away!"
+
+**Page description:** Taking a steadying deep breath, the quiet teenage boy finally makes up his mind and firmly asks the man in dark armor to take the crystal away.
+
+**Panel 1:** Close-up on the quiet teenage boy from CHAR-QuietTeenageBoy closing his eyes briefly and drawing in a slow, steadying breath, tension leaving his jaw; no dialogue.  
+**Panel 2:** Medium close-up of the quiet teenage boy from CHAR-QuietTeenageBoy opening his eyes clearly and looking straight ahead with newfound resolve; clear speech bubble reads "Please take it away!"  
+**Panel 3:** Medium two-shot of the bespectacled teenage boy from CHAR-BespectacledTeenageBoy exhaling in quiet relief while the smiling teenage boy from CHAR-SmilingTeenageBoy gives a supportive nod behind him; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 762
+
+Use - sheet reference CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 762) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LUMINOUS SUBTERRANEAN SAPPHIRE GLOW — clear blue-and-cyan radiance from the hovering crystal lighting the boys' faces across all panels. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the quiet teenage boy from CHAR-QuietTeenageBoy (the quiet teenage boy), the bespectacled teenage boy from CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), and the smiling teenage boy from CHAR-SmilingTeenageBoy (the smiling teenage boy) use Base sheet appearances. Panel 1: Close-up inside the rough-hewn subterranean rock cavern of the quiet teenage boy from CHAR-QuietTeenageBoy closing his eyes and drawing a deep, steadying breath; no dialogue. Panel 2: Medium close-up of the quiet teenage boy from CHAR-QuietTeenageBoy lifting his gaze with clear, determined eyes; speech bubble reads "Please take it away!" Panel 3: Medium two-shot of the bespectacled teenage boy from CHAR-BespectacledTeenageBoy exhaling in visible relief beside the smiling teenage boy from CHAR-SmilingTeenageBoy, who nods solemnly; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "762" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 763 — Burst of Dazzling Light
+
+**Scene:** Deep Cave Chamber — Initiating Absorption  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-QuietTeenageBoy (the quiet teenage boy), CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), CHAR-SmilingTeenageBoy (the smiling teenage boy)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Deep Cave Chamber  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (placing palm firmly on the crystal, bright blue-white flare); CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Base sheet (shielding eyes from brilliance)  
+**Panels on this page:** 3  
+**Story part:** Part 763  
+**Exact source excerpt:**
+
+> Xiao Han nodded and put his hand on the crystal.
+> The crystal suddenly burst out with dazzling light!
+
+**Page description:** With a calm nod, the man in dark armor presses his palm flat against the hovering crystal, triggering a blinding eruption of sapphire-white energy throughout the cavern.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor giving a decisive nod and turning squarely toward the `[Luminous Blue Alien Crystal]`; no dialogue.  
+**Panel 2:** Tight dramatic shot of the palm of the man in dark armor from CHAR-ManInDarkArmor pressing flat against the faceted surface of the `[Luminous Blue Alien Crystal]`, instant radiant arcs spider-webbing across the crystal; crisp SFX reads "FWOOM!".  
+**Panel 3:** Explosive wide panel of the `[Deep Cave Chamber]` flooded in blinding sapphire-and-white starburst light radiating from the `[Luminous Blue Alien Crystal]` around the silhouetted man in dark armor from CHAR-ManInDarkArmor, while the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy raise their forearms to shield their eyes; bold SFX reads "BWOOOOSH!!".
+
+# FINAL IMAGE PROMPT — PAGE 763
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 763) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BLINDING SAPPHIRE-WHITE ENERGY FLASH — sudden intense cyan-white radiance erupting from the crystal and flooding every jagged rock wall of the cavern across Panels 2–3. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor), the quiet teenage boy from CHAR-QuietTeenageBoy (the quiet teenage boy), the bespectacled teenage boy from CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), and the smiling teenage boy from CHAR-SmilingTeenageBoy (the smiling teenage boy) use Base sheet appearances. Panel 1: Medium close-up inside the rough-hewn subterranean rock cavern of the man in dark armor from CHAR-ManInDarkArmor giving a calm, decisive nod; no dialogue. Panel 2: Tight action close-up of the open palm of the man in dark armor from CHAR-ManInDarkArmor pressing firmly onto the faceted, organic-crystalline polyhedron (~1.2 m tall) hovering effortlessly in mid-air at chest height as dazzling white-blue energy arcs flare outward from his hand; SFX reads "FWOOM!". Panel 3: Dramatic wide shot of the cavern erupting in dazzling sapphire-white starburst radiance around the steady silhouette of the man in dark armor from CHAR-ManInDarkArmor while the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy raise their arms to shade their eyes; bold SFX reads "BWOOOOSH!!". Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "763" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 764 — Alien Energy Resonance
+
+**Scene:** Deep Cave Chamber — System Detection & Bio-Force Field Sync  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-SystemInterfaceVoice (the system interface voice — UI alerts only)  
+**Active location(s):** CHAR-ManInDarkArmor -> Deep Cave Chamber  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet + shimmering golden-blue bio-force field resonating visibly around his dark armor  
+**Panels on this page:** 3  
+**Story part:** Part 764  
+**Exact source excerpt:**
+
+> [Ding!
+> Alien energy radiation detected]
+> [Analyzing...Resonating with the host's bio-force field]
+
+**Page description:** As blinding crystal energy streams into his hand, crisp golden-cyan system notifications chime into view, analyzing the alien radiation and locking it into resonance with his bio-force field.
+
+**Panel 1:** Close-up on the poised face of the man in dark armor from CHAR-ManInDarkArmor bathed in dazzling sapphire-and-gold light as a sleek translucent holographic system alert flashes beside him; glowing UI box reads "[Ding! Alien energy radiation detected.]"  
+**Panel 2:** Medium full shot of the man in dark armor from CHAR-ManInDarkArmor standing firmly with his palm pressed to the `[Luminous Blue Alien Crystal]` as swirling ribbons of sapphire radiation wrap around a shimmering golden bio-force field enveloping his suit; no dialogue.  
+**Panel 3:** Dynamic close-up on his forearm and shoulder where sapphire energy threads weave seamlessly into golden geometric field lines; glowing UI box reads "[Analyzing... Resonating with the host's bio-force field.]"
+
+# FINAL IMAGE PROMPT — PAGE 764
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 764) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRILLIANT SAPPHIRE-AND-GOLD RESONANCE — intense cyan crystal radiance intertwining with warm golden bio-force field glow across the cavern walls across all panels. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance surrounded by a shimmering golden-and-cyan bio-force field aura. Panel 1: Close-up on the calm, focused face of the man in dark armor from CHAR-ManInDarkArmor amid dazzling blue light, accompanied by a sleek translucent golden-cyan holographic interface box; UI box reads "[Ding! Alien energy radiation detected.]" Panel 2: Medium full shot inside the rough-hewn subterranean rock cavern of the man in dark armor from CHAR-ManInDarkArmor holding his palm against the blazing hovering sapphire-blue crystal as ribbons of cyan energy harmonize with a luminous golden aura surrounding his body; no dialogue. Panel 3: Tight detail close-up on his dark armored arm as blue alien energy filaments spiral and merge seamlessly into golden bio-force field lines; UI box reads "[Analyzing... Resonating with the host's bio-force field.]" Lettering rules: Include ONLY the exact quoted UI boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "764" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 765 — Telekinetic Integration
+
+**Scene:** Deep Cave Chamber — Integrating Telekinesis  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-SystemInterfaceVoice (the system interface voice — UI alert only)  
+**Active location(s):** CHAR-ManInDarkArmor -> Deep Cave Chamber  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet + radiant blue-gold energy vortex centering on his hand and torso  
+**Panels on this page:** 3  
+**Story part:** Part 765  
+**Exact source excerpt:**
+
+> [Telekinetic power integration...]
+
+**Page description:** A dramatic three-panel progression showing the telekinetic power integrating directly into the man in dark armor's energy matrix while loose pebbles around him rise gently into orbit.
+
+**Panel 1:** Wide low-angle shot of the man in dark armor from CHAR-ManInDarkArmor standing at the eye of a swirling sapphire-and-gold energy vortex inside the `[Deep Cave Chamber]`, dozens of small cavern stones lifting gently off the gravel floor in smooth concentric orbits; glowing UI box reads "[Telekinetic power integration...]"  
+**Panel 2:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor closing his eyes briefly in serene concentration as luminous blue-gold threads flow smoothly up his arm toward his chest; no dialogue.  
+**Panel 3:** Close-up on several jagged slate rocks hovering effortlessly and rotating in perfect, calm stillness near his armored shoulder; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 765
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 765) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRILLIANT SAPPHIRE-AND-GOLD RESONANCE — rich swirling blue-and-gold energy illumination lighting the entire rough cavern across all panels. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance enveloped in a serene golden-blue energy flow. Panel 1: Wide low-angle shot inside the rough-hewn subterranean rock cavern of the man in dark armor from CHAR-ManInDarkArmor at the center of a luminous blue-gold energy swirl while loose stones and pebbles rise smoothly off the cavern floor in gentle orbits; sleek holographic UI box reads "[Telekinetic power integration...]" Panel 2: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor closing his eyes in calm focus as glowing sapphire-and-gold light streams smoothly up his arm; no dialogue. Panel 3: Tight close-up of dark slate rocks levitating smoothly in effortless, stable balance near his armored shoulder; no dialogue. Lettering rules: Include ONLY the exact quoted UI box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "765" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 766 — Reorganizing Nerve Endings
+
+**Scene:** Deep Cave Chamber — Internal Energy Evolution  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Deep Cave Chamber  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (eyes opening with crisp golden-blue clarity, subtle glowing pulse beneath his armor)  
+**Panels on this page:** 3  
+**Story part:** Part 766  
+**Exact source excerpt:**
+
+> Xiao Han felt that the energy structure in his body was being reorganized, and some new power was pulsating at his nerve endings.
+
+**Page description:** A stylized anatomical-energy cutaway visualizes the internal restructuring of the man in dark armor's power as a crisp new telekinetic current pulses along his nerve endings.
+
+**Panel 1:** Stylized translucent comic-cutaway medium shot of the man in dark armor from CHAR-ManInDarkArmor showing luminous golden-and-cyan energy pathways reorganizing into a sharper, intricate lattice inside his torso and arms; narrator box reads "The energy structure within his body was being reorganized..."  
+**Panel 2:** Extreme close-up of his gloved fingers flexing slightly as delicate sapphire-gold micro-sparks pulse softly along his fingertips; narrator box reads "...as a brand-new power pulsed at his very nerve endings."  
+**Panel 3:** Tight close-up on the man in dark armor from CHAR-ManInDarkArmor opening his eyes cleanly, a calm spark of sapphire-gold clarity shimmering briefly across his pupils; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 766
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 766) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRILLIANT SAPPHIRE-AND-GOLD RESONANCE — luminous golden-cyan internal glow contrasting against the dark subterranean cavern across all panels. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance with subtle stylized glowing energy-network visualization in Panel 1. Panel 1: Stylized comic energy-overlay medium shot of the man in dark armor from CHAR-ManInDarkArmor inside the rough-hewn subterranean rock cavern, showing radiant golden-and-blue energy channels weaving and reorganizing into a refined luminous lattice along his silhouette; narrator box reads "The energy structure within his body was being reorganized..." Panel 2: Extreme close-up of the flexing gloved fingers of the man in dark armor from CHAR-ManInDarkArmor with tiny, precise sapphire-gold energy pulses shimmering at his fingertips; narrator box reads "...as a brand-new power pulsed at his very nerve endings." Panel 3: Tight close-up on the calm eyes of the man in dark armor from CHAR-ManInDarkArmor opening with razor-sharp golden-blue clarity; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "766" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 767 — Effortless Lift
+
+**Scene:** Deep Cave Chamber — Testing Telekinesis  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Deep Cave Chamber  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (casual, effortless test of mental telekinesis)  
+**Panels on this page:** 3  
+**Story part:** Part 767  
+**Exact source excerpt:**
+
+> He tried to lift a stone with his mind, and the stone immediately floated up as if it were nothing.
+
+**Page description:** Testing the integrated ability, the man in dark armor glances down at a heavy cavern boulder and lifts it weightlessly into the air with nothing more than a thought.
+
+**Panel 1:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor glancing calmly downward toward a chunky, jagged grey boulder resting on the cavern floor, hands not even raised; no dialogue.  
+**Panel 2:** Low-angle action shot as the heavy stone lifts smoothly straight off the gravel with zero strain, surrounded by a hairline shimmer of translucent sapphire-gold light; subtle SFX reads "FSHHH...".  
+**Panel 3:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor watching the heavy stone hover and rotate effortlessly beside his shoulder as light as a feather, a faint satisfied tilt to his brow; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 767
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 767) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LUMINOUS SUBTERRANEAN SAPPHIRE GLOW — vibrant crystal light illuminating the cavern walls and the levitating rock across all panels. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Medium shot inside the rough-hewn subterranean rock cavern of the man in dark armor from CHAR-ManInDarkArmor glancing calmly down at a chunky grey rock on the gravel floor without lifting a hand; no dialogue. Panel 2: Low-angle shot as the heavy rock rises smoothly and weightlessly off the cavern floor wrapped in a delicate, near-invisible sapphire-gold shimmer; subtle SFX reads "FSHHH...". Panel 3: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor calmly observing the stone hovering effortlessly at eye level beside him as if weightless; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "767" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 768 — Finer Control
+
+**Scene:** Deep Cave Chamber — Assessing Precision  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Deep Cave Chamber  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (quietly impressed, testing fine telekinetic precision)  
+**Panels on this page:** 3  
+**Story part:** Part 768  
+**Exact source excerpt:**
+
+> "More precise control than the biological force field..." Xiao Han muttered to himself.
+
+**Page description:** Splitting tiny pebble fragments cleanly into a neat orbiting ring in mid-air, the man in dark armor murmurs to himself that this telekinetic precision surpasses his raw bio-force field.
+
+**Panel 1:** Tight close-up on the hovering stone breaking loose a few tiny dust grains and pebbles that align in a razor-precise floating ring in mid-air; no dialogue.  
+**Panel 2:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor studying the delicate hovering ring with quiet analytical satisfaction; soft speech bubble reads "More precise control than the biological force field..."  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor letting the stone settle back down silently onto the gravel without a sound; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 768
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 768) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LUMINOUS SUBTERRANEAN SAPPHIRE GLOW — pulsing cyan-blue crystal illumination across the dark rock cavern across all panels. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Tight close-up inside the rough-hewn subterranean rock cavern showing tiny pebbles and gravel specks hovering in an exact, motionless geometric ring around the suspended stone; no dialogue. Panel 2: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor examining the fine telekinetic precision with a subtle, thoughtful expression; quiet speech bubble reads "More precise control than the biological force field..." Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor gently lowering the floating rock back onto the cavern floor without kicking up dust; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "768" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 769 — Absorbing the Crystal
+
+**Scene:** Deep Cave Chamber — Drawing the Crystal Into His Palm  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-QuietTeenageBoy (the quiet teenage boy), CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), CHAR-SmilingTeenageBoy (the smiling teenage boy)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Deep Cave Chamber  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (raising open palm, pulling the shrinking crystal stream into his hand); CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Base sheet (watching in awe)  
+**Panels on this page:** 3  
+**Story part:** Part 769  
+**Exact source excerpt:**
+
+> As his mind moved, the blue light surged, and the entire crystal began to shrink, eventually turning into a stream of light that sank into his palm.
+
+**Page description:** With a single focused thought, the man in dark armor draws the entire hovering crystal inward; it shrinks rapidly, dissolves into a ribbon of pure sapphire light, and vanishes smoothly into his open palm.
+
+**Panel 1:** Dynamic medium-wide shot of the man in dark armor from CHAR-ManInDarkArmor holding his open palm toward the `[Luminous Blue Alien Crystal]` as its sapphire glow surges intensely and the faceted mass rapidly shrinks inward; crisp SFX reads "VOOOOM!".  
+**Panel 2:** Dramatic close-up as the shrunken crystal dissolves entirely into a brilliant, fluid ribbon of sapphire-and-white starlight spiraling directly into the center of the open palm of the man in dark armor from CHAR-ManInDarkArmor; SFX reads "SHWOOOOSH!".  
+**Panel 3:** Medium group reaction shot of the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy staring wide-eyed as the last bright blue trail disappears and darkness rushes back in; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 769
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 769) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SURGING SAPPHIRE LIGHT FADING TO CAVE DARKNESS — peak brilliant blue surge in Panels 1–2 rapidly dimming as the final light ribbon sinks into the palm in Panel 3. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor), the quiet teenage boy from CHAR-QuietTeenageBoy (the quiet teenage boy), the bespectacled teenage boy from CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), and the smiling teenage boy from CHAR-SmilingTeenageBoy (the smiling teenage boy) use Base sheet appearances. Panel 1: Dynamic medium-wide shot inside the rough-hewn subterranean rock cavern of the man in dark armor from CHAR-ManInDarkArmor extending an open palm toward the faceted, organic-crystalline polyhedron (~1.2 m tall) as its sapphire light surges and the entire crystal rapidly shrinks inward; SFX reads "VOOOOM!". Panel 2: Dramatic close-up of the shrinking blue crystal transforming into a luminous, fluid stream of sapphire starlight sinking cleanly into the open palm of the man in dark armor from CHAR-ManInDarkArmor; SFX reads "SHWOOOOSH!". Panel 3: Medium reaction shot of the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy staring in stunned awe as the fading blue glow ebbs from their faces; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "769" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 770 — The Completion Chime
+
+**Scene:** Deep Cave Chamber — System Chime in the Dark  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-SystemInterfaceVoice (the system interface voice — UI chime only)  
+**Active location(s):** CHAR-ManInDarkArmor -> Deep Cave Chamber (pitch dark except fading hand glow)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (closing his hand gently as the final spark fades)  
+**Panels on this page:** 3  
+**Story part:** Part 770  
+**Exact source excerpt:**
+
+> [Ding!
+
+**Page description:** As the last wisp of blue light seals inside his palm and plunges the cavern into stillness, a crisp golden-cyan chime announces completion.
+
+**Panel 1:** Extreme close-up of the hand of the man in dark armor from CHAR-ManInDarkArmor gently closing into a relaxed fist as the final spark of sapphire light vanishes inside his palm; no dialogue.  
+**Panel 2:** Dark atmospheric close-up on the poised silhouette of the man in dark armor from CHAR-ManInDarkArmor in the suddenly dim cavern, golden armor trim faintly gleaming; no dialogue.  
+**Panel 3:** Crisp close-up on the calm eyes of the man in dark armor from CHAR-ManInDarkArmor illuminated by the sudden pop of a clean golden-cyan holographic chime banner; glowing UI box reads "[Ding!]"
+
+# FINAL IMAGE PROMPT — PAGE 770
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 770) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DARK SUBTERRANEAN CAVERN — fading final spark of blue light giving way to deep cave darkness accented by a crisp golden-cyan holographic interface glow across all panels. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Extreme close-up inside the dark subterranean rock cavern of the gloved hand of the man in dark armor from CHAR-ManInDarkArmor gently curling shut as the last pinprick of sapphire light fades into his palm; no dialogue. Panel 2: Atmospheric dark close-up on the composed silhouette of the man in dark armor from CHAR-ManInDarkArmor standing steady in the shadowed cavern; no dialogue. Panel 3: Close-up on the serene eyes of the man in dark armor from CHAR-ManInDarkArmor reflecting a clean translucent golden-cyan holographic chime notification; UI box reads "[Ding!]" Lettering rules: Include ONLY the exact quoted UI box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "770" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 771 — Integration Complete
+
+**Scene:** Deep Cave Chamber — System Status Confirmation  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-SystemInterfaceVoice (the system interface voice — UI status only)  
+**Active location(s):** CHAR-ManInDarkArmor -> Deep Cave Chamber (dark cavern)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (calm, checking his internal system readouts)  
+**Panels on this page:** 3  
+**Story part:** Part 771  
+**Exact source excerpt:**
+
+> Energy absorption completed]
+> [The telekinetic module and the bio-force field have been integrated]
+
+**Page description:** Sleek translucent system readouts confirm that energy absorption is complete and the telekinetic module has fully fused with his bio-force field.
+
+**Panel 1:** Stylized translucent holographic HUD close-up floating cleanly in the dark cavern before the man in dark armor from CHAR-ManInDarkArmor, showing a 100% completed golden-cyan energy bar; UI box reads "[Energy absorption completed.]"  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor standing poised in the dark `[Deep Cave Chamber]` while a subtle, crisp golden-cyan harmonic ring ripples once around his body and dissipates cleanly; no dialogue.  
+**Panel 3:** Close-up on the calm, satisfied half-smile of the man in dark armor from CHAR-ManInDarkArmor beside a second glowing holographic confirmation; UI box reads "[The telekinetic module and the bio-force field have been integrated.]"
+
+# FINAL IMAGE PROMPT — PAGE 771
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 771) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DARK SUBTERRANEAN CAVERN — deep shadow lit solely by crisp translucent golden-cyan holographic interface panels and a brief subtle aura pulse across all panels. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up of a sleek translucent golden-cyan holographic HUD panel floating in the dark subterranean cavern showing a 100% progress completion bar; UI box reads "[Energy absorption completed.]" Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor standing composed in the dark cavern as a single faint golden-cyan harmonic ring expands cleanly around his armor and fades; no dialogue. Panel 3: Close-up on the calm, subtly pleased expression of the man in dark armor from CHAR-ManInDarkArmor beside a floating translucent golden-cyan readout; UI box reads "[The telekinetic module and the bio-force field have been integrated.]" Lettering rules: Include ONLY the exact quoted UI boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "771" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 772 — Bio-Force Field Enhanced
+
+**Scene:** Deep Cave Chamber — Power Upgrade Banner  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-SystemInterfaceVoice (the system interface voice — UI status only)  
+**Active location(s):** CHAR-ManInDarkArmor -> Deep Cave Chamber (dark cavern)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (quietly sensing his vastly expanded bio-force field)  
+**Panels on this page:** 3  
+**Story part:** Part 772  
+**Exact source excerpt:**
+
+> [The biological force field is greatly enhanced!
+> ]
+
+**Page description:** The final system notification flashes a major enhancement to his biological force field as an invisible wave of heightened spatial awareness sweeps through the dark cavern.
+
+**Panel 1:** Stylized wide overhead shot of the dark `[Deep Cave Chamber]` showing a faint, translucent golden wireframe shock-pulse expanding cleanly from the man in dark armor from CHAR-ManInDarkArmor to map every stone wall and crevice; no dialogue.  
+**Panel 2:** Bold close-up of the final luminous golden-cyan holographic banner hovering cleanly in the air; UI box reads "[The biological force field is greatly enhanced!]"  
+**Panel 3:** Close-up on the calm, confident face of the man in dark armor from CHAR-ManInDarkArmor as the holographic glow fades away, leaving him composed in the dark; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 772
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 772) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DARK SUBTERRANEAN CAVERN — deep shadow illuminated briefly by a subtle golden spatial-pulse wireframe and bright golden-cyan holographic banner across all panels. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Wide overhead shot inside the dark subterranean rock cavern showing a delicate translucent golden energy-grid pulse expanding smoothly outward from the man in dark armor from CHAR-ManInDarkArmor across the jagged cave walls; no dialogue. Panel 2: Crisp close-up of a glowing golden-cyan holographic status banner floating cleanly in the dark cavern air; UI box reads "[The biological force field is greatly enhanced!]" Panel 3: Close-up on the composed, quietly confident face of the man in dark armor from CHAR-ManInDarkArmor as the holographic glow fades out; no dialogue. Lettering rules: Include ONLY the exact quoted UI box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "772" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 773 — Darkness Returns to the Mine
+
+**Scene:** Deep Cave Chamber — Only the Flashlight Remains  
+**Characters used:** CHAR-SmilingTeenageBoy (the smiling teenage boy), CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), CHAR-QuietTeenageBoy (the quiet teenage boy), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-SmilingTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-QuietTeenageBoy, CHAR-ManInDarkArmor -> Deep Cave Chamber (dark, lit only by flashlight beam)  
+**Active character states:** CHAR-SmilingTeenageBoy -> Base sheet (clicking on `[Handheld LED Flashlight]`, blinking in the dark); CHAR-BespectacledTeenageBoy, CHAR-QuietTeenageBoy, CHAR-ManInDarkArmor -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 773  
+**Exact source excerpt:**
+
+> The mine went dark, leaving only the beam of the flashlight.
+> "Is it over?"
+
+**Page description:** With the alien crystal completely gone, pitch darkness returns to the cavern until the smiling teenage boy clicks on his flashlight and asks blankly if it is over.
+
+**Panel 1:** Wide dark shot of the now-empty center of the `[Deep Cave Chamber]` where the crystal used to hover—nothing remains but dark jagged stone and a single narrow white beam cutting through the dust from the `[Handheld LED Flashlight]`; subtle SFX reads "CLICK!".  
+**Panel 2:** Medium shot of the smiling teenage boy from CHAR-SmilingTeenageBoy sweeping the `[Handheld LED Flashlight]` beam across the empty air where the crystal floated, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy and the quiet teenage boy from CHAR-QuietTeenageBoy squinting into the dim bounce light beside him; no dialogue.  
+**Panel 3:** Close-up on the dazed face of the smiling teenage boy from CHAR-SmilingTeenageBoy rim-lit by his flashlight's bounce light; speech bubble reads "Is it over?"
+
+# FINAL IMAGE PROMPT — PAGE 773
+
+Use - sheet reference CHAR-SmilingTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-QuietTeenageBoy, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 773) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: PITCH-DARK CAVE WITH SINGLE FLASHLIGHT BEAM — zero blue crystal glow remaining; stark cool-white cone of light from the compact matte-black tactical flashlight cutting through dust motes and deep shadows across all panels. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the smiling teenage boy from CHAR-SmilingTeenageBoy (the smiling teenage boy), the bespectacled teenage boy from CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), the quiet teenage boy from CHAR-QuietTeenageBoy (the quiet teenage boy), and the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor) use Base sheet appearances. Panel 1: Wide dark shot inside the rough-hewn subterranean rock cavern showing the empty space where the crystal once floated, sliced by a single crisp cool-white beam from a compact matte-black knurled aluminum tactical flashlight; small SFX reads "CLICK!". Panel 2: Medium shot of the smiling teenage boy from CHAR-SmilingTeenageBoy shining the tactical flashlight toward the empty center of the cavern while the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, the quiet teenage boy from CHAR-QuietTeenageBoy, and the shadowy silhouette of the man in dark armor from CHAR-ManInDarkArmor stand nearby; no dialogue. Panel 3: Close-up on the blank, stunned face of the smiling teenage boy from CHAR-SmilingTeenageBoy illuminated by soft bounce light from his flashlight; speech bubble reads "Is it over?" Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "773" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 774 — Just the Beginning
+
+**Scene:** Deep Cave Chamber — A New Chapter Starts  
+**Characters used:** CHAR-SmilingTeenageBoy (the smiling teenage boy), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-SmilingTeenageBoy, CHAR-ManInDarkArmor -> Deep Cave Chamber (flashlight-lit darkness)  
+**Active character states:** CHAR-SmilingTeenageBoy -> Base sheet (blank, puzzled look); CHAR-ManInDarkArmor -> Base sheet (shaking his head calmly, quiet gravity)  
+**Panels on this page:** 3  
+**Story part:** Part 774  
+**Exact source excerpt:**
+
+> Steve asked blankly.
+> "No." Xiao Han shook his head, "This is just the beginning."
+
+**Page description:** Shaking his head calmly in the beam of the flashlight, the man in dark armor tells the stunned teenager that this is not the end—it is only the beginning.
+
+**Panel 1:** Medium close-up of the smiling teenage boy from CHAR-SmilingTeenageBoy holding the `[Handheld LED Flashlight]` steady, blinking blankly in the dim cavern; no dialogue.  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor caught cleanly in the cool-white flashlight cone, slowly shaking his head with calm gravity; speech bubble reads "No."  
+**Panel 3:** Dramatic close-up on the composed face of the man in dark armor from CHAR-ManInDarkArmor half-lit by the stark beam, deep eyes steady and forward-looking; speech bubble reads "This is just the beginning."
+
+# FINAL IMAGE PROMPT — PAGE 774
+
+Use - sheet reference CHAR-SmilingTeenageBoy, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 774) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: PITCH-DARK CAVE WITH SINGLE FLASHLIGHT BEAM — crisp cool-white flashlight beam cutting across faces and dark armor against deep cavern shadows across all panels. Panel Locations (Locked): Panel 1: Deep Cave Chamber; Panel 2: Deep Cave Chamber; Panel 3: Deep Cave Chamber (zero location bleed). Active Character State Overrides: the smiling teenage boy from CHAR-SmilingTeenageBoy (the smiling teenage boy) and the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor) use Base sheet appearances. Panel 1: Medium close-up inside the dark subterranean rock cavern of the smiling teenage boy from CHAR-SmilingTeenageBoy blinking blankly while aiming his compact matte-black knurled aluminum tactical flashlight; no dialogue. Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor caught in the white flashlight beam, calmly shaking his head; speech bubble reads "No." Panel 3: Dramatic close-up of the man in dark armor from CHAR-ManInDarkArmor half-illuminated by the crisp flashlight beam, eyes calm and steady; speech bubble reads "This is just the beginning." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "774" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 775 — Walking Out Together
+
+**Scene:** Subterranean Mine Passage — Following Instinctively  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-QuietTeenageBoy (the quiet teenage boy), CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), CHAR-SmilingTeenageBoy (the smiling teenage boy)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Subterranean Mine Passage leading toward Quarry Mine Clearing  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (walking calmly toward the exit); CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Base sheet (instinctively falling in step behind him)  
+**Panels on this page:** 3  
+**Story part:** Part 775  
+**Exact source excerpt:**
+
+> He walked towards the cave entrance, and the three of them followed instinctively.
+
+**Page description:** Without looking back, the man in dark armor strides toward the distant moonlit cave mouth, and the three teenagers instinctively follow in his footsteps.
+
+**Panel 1:** Medium rear shot of the man in dark armor from CHAR-ManInDarkArmor turning smoothly and striding down the rocky mine passage toward a faint silver glow of moonlight far ahead; no dialogue.  
+**Panel 2:** Medium shot of the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy (carrying the `[Handheld LED Flashlight]`) immediately stepping forward to follow him without a word; no dialogue.  
+**Panel 3:** Atmospheric wide shot looking out through the timber-braced cave mouth as the four silhouettes walk toward the open starry night outside; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 775
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 775) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DARK MINE PASSAGE OPENING TO STARRY NIGHT — flashlight beam inside the tunnel gradually blending into cool silver moonlight streaming through the cave mouth ahead across all panels. Panel Locations (Locked): Panel 1: Subterranean Mine Passage; Panel 2: Subterranean Mine Passage; Panel 3: Quarry Mine Tunnel Exit (nighttime) (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor), the quiet teenage boy from CHAR-QuietTeenageBoy (the quiet teenage boy), the bespectacled teenage boy from CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), and the smiling teenage boy from CHAR-SmilingTeenageBoy (the smiling teenage boy) use Base sheet appearances. Panel 1: Medium rear shot of the man in dark armor from CHAR-ManInDarkArmor striding calmly up the rough rocky mine tunnel toward a faint silver patch of moonlight at the far exit; no dialogue. Panel 2: Medium shot of the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy (holding his compact matte-black knurled aluminum tactical flashlight) falling instinctively into step behind him; no dialogue. Panel 3: Wide silhouette shot from inside the weathered timber-braced mine mouth looking out at the four figures walking toward the open starry night sky; no dialogue. Lettering rules: No speech bubbles, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "775" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 776 — Starlight and Night Breeze
+
+**Scene:** Quarry Mine Clearing — Stepping Back Into the Night  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-QuietTeenageBoy (the quiet teenage boy), CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), CHAR-SmilingTeenageBoy (the smiling teenage boy)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Quarry Mine Clearing (nighttime)  
+**Active character states:** CHAR-ManInDarkArmor, CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Base sheet (stepping into the cool night breeze under bright starlight)  
+**Panels on this page:** 3  
+**Story part:** Part 776  
+**Exact source excerpt:**
+
+> The night breeze blew, and the starlight sprinkled on the four of them.
+
+**Page description:** Stepping out of the stifling dark mine into the wide clearing, the four figures are greeted by a cool night breeze and a canopy of bright starlight.
+
+**Panel 1:** Sweeping wide establishing shot of the `[Quarry Mine Clearing]` beneath an expansive indigo sky glittering with dense stars as the man in dark armor from CHAR-ManInDarkArmor and the three teenagers (CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy) emerge from the tunnel mouth; no dialogue.  
+**Panel 2:** Poetic medium shot of the cool night breeze ruffling the hair and jackets of the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy as they inhale the fresh air; no dialogue.  
+**Panel 3:** Calm low-angle shot of all four figures standing beneath the silver starlight sprinkled gently across their faces and shoulders; narrator box reads "The night breeze blew, and starlight sprinkled across the four of them."
+
+# FINAL IMAGE PROMPT — PAGE 776
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 776) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR STARRY NIGHTTIME — luminous silver starlight and cool moonlight bathing the rocky clearing and gentle wind-swept hair across all panels. Panel Locations (Locked): Panel 1: Quarry Mine Clearing (nighttime); Panel 2: Quarry Mine Clearing (nighttime); Panel 3: Quarry Mine Clearing (nighttime) (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor), the quiet teenage boy from CHAR-QuietTeenageBoy (the quiet teenage boy), the bespectacled teenage boy from CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), and the smiling teenage boy from CHAR-SmilingTeenageBoy (the smiling teenage boy) use Base sheet appearances. Panel 1: Sweeping wide shot of the rugged dirt-and-gravel clearing outside the timber-braced dark mine tunnel under a vast glittering starry night sky as the man in dark armor from CHAR-ManInDarkArmor, the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy emerge into the open air; no dialogue. Panel 2: Atmospheric medium shot of a gentle night breeze ruffling the hair and jackets of the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy as they breathe in the cool air; no dialogue. Panel 3: Serene low-angle group shot of all four figures bathed in soft silver starlight against the night sky; narrator box reads "The night breeze blew, and starlight sprinkled across the four of them." Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "776" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 777 — Offering Help
+
+**Scene:** Quarry Mine Clearing — Turning Back With a Smile  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-QuietTeenageBoy (the quiet teenage boy), CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), CHAR-SmilingTeenageBoy (the smiling teenage boy)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Quarry Mine Clearing (nighttime)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (turning around with a slight warm smile); CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Base sheet (listening hopefully)  
+**Panels on this page:** 3  
+**Story part:** Part 777  
+**Exact source excerpt:**
+
+> "If you want to learn how to control your abilities," Xiao Han turned around, his lips slightly raised.
+> "I can help you."
+
+**Page description:** Pausing in the starlit clearing, the man in dark armor turns back to the three teenagers with a faint, reassuring smile and offers to help them learn control.
+
+**Panel 1:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor pausing on the gravel clearing and turning smoothly back toward the three teenagers under the starry sky; speech bubble reads "If you want to learn how to control your abilities..."  
+**Panel 2:** Warm close-up on the face of the man in dark armor from CHAR-ManInDarkArmor, the corners of his lips curving upward into a slight, reassuring smile; speech bubble reads "I can help you."  
+**Panel 3:** Medium reaction shot of the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy lighting up with cautious hope; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 777
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 777) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR STARRY NIGHTTIME — soft silver moonlight and gentle starlight across the rocky clearing across all panels. Panel Locations (Locked): Panel 1: Quarry Mine Clearing (nighttime); Panel 2: Quarry Mine Clearing (nighttime); Panel 3: Quarry Mine Clearing (nighttime) (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor), the quiet teenage boy from CHAR-QuietTeenageBoy (the quiet teenage boy), the bespectacled teenage boy from CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), and the smiling teenage boy from CHAR-SmilingTeenageBoy (the smiling teenage boy) use Base sheet appearances. Panel 1: Medium shot in the rugged dirt-and-gravel clearing of the man in dark armor from CHAR-ManInDarkArmor turning back toward the three boys under the starry night sky; speech bubble reads "If you want to learn how to control your abilities..." Panel 2: Warm close-up on the composed face of the man in dark armor from CHAR-ManInDarkArmor with a slight, reassuring smile; speech bubble reads "I can help you." Panel 3: Medium three-shot of the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy looking back with sudden, quiet hope; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "777" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 778 — I Know a Place
+
+**Scene:** Quarry Mine Clearing — Asking About a Teacher  
+**Characters used:** CHAR-QuietTeenageBoy (the quiet teenage boy), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-QuietTeenageBoy, CHAR-ManInDarkArmor -> Quarry Mine Clearing (nighttime)  
+**Active character states:** CHAR-QuietTeenageBoy -> Base sheet (finally raising his head with a spark of hope); CHAR-ManInDarkArmor -> Base sheet (calm knowing expression)  
+**Panels on this page:** 3  
+**Story part:** Part 778  
+**Exact source excerpt:**
+
+> Andrew finally raised his head: "Will you teach us?"
+> "I know a place."
+
+**Page description:** Lifting his head at last with real hope in his eyes, the quiet teenage boy asks if the man in dark armor will teach them—only to hear that he knows the perfect place.
+
+**Panel 1:** Close-up on the quiet teenage boy from CHAR-QuietTeenageBoy finally lifting his chin out of shadow, moonlight catching a fragile, genuine spark of hope in his eyes; speech bubble reads "Will you teach us?"  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor gazing thoughtfully off toward the distant starlit horizon beyond the trees; speech bubble reads "I know a place."  
+**Panel 3:** Medium close-up of the quiet teenage boy from CHAR-QuietTeenageBoy blinking curiously at that cryptic answer; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 778
+
+Use - sheet reference CHAR-QuietTeenageBoy, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 778) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR STARRY NIGHTTIME — cool silver moonlight illuminating hopeful eyes against the deep starry sky across all panels. Panel Locations (Locked): Panel 1: Quarry Mine Clearing (nighttime); Panel 2: Quarry Mine Clearing (nighttime); Panel 3: Quarry Mine Clearing (nighttime) (zero location bleed). Active Character State Overrides: the quiet teenage boy from CHAR-QuietTeenageBoy (the quiet teenage boy) and the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor) use Base sheet appearances. Panel 1: Close-up in the rugged dirt-and-gravel clearing of the quiet teenage boy from CHAR-QuietTeenageBoy finally lifting his head with genuine hope shining in his eyes; speech bubble reads "Will you teach us?" Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor glancing calmly toward the distant wooded horizon under the stars; speech bubble reads "I know a place." Panel 3: Medium close-up of the quiet teenage boy from CHAR-QuietTeenageBoy looking puzzled and curious in the moonlight; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "778" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 779 — Every Gifted Person Needs a Guide
+
+**Scene:** Quarry Mine Clearing — Words of Guidance  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-QuietTeenageBoy (the quiet teenage boy), CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), CHAR-SmilingTeenageBoy (the smiling teenage boy)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Quarry Mine Clearing (nighttime)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (warm hint of a smile); CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> Base sheet (exchanging hopeful glances)  
+**Panels on this page:** 3  
+**Story part:** Part 779  
+**Exact source excerpt:**
+
+> There was a hint of smile in Xiao Han's voice.
+> "After all, every person with super powers needs a guide."
+
+**Page description:** With a faint smile in his voice, the man in dark armor explains that every person gifted with superpowers needs a guide to help them find their way.
+
+**Panel 1:** Warm medium close-up of the man in dark armor from CHAR-ManInDarkArmor smiling faintly beneath the starlight, his tone gentle and encouraging; speech bubble reads "After all, every person with superpowers needs a guide."  
+**Panel 2:** Medium three-shot of the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy trading relieved, intrigued glances in the moonlight; no dialogue.  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor turning fully toward the distant dark skyline on the outskirts of the city, posture straightening with purpose; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 779
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 779) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR STARRY NIGHTTIME — cool silver moonlight and crisp starlight across the clearing across all panels. Panel Locations (Locked): Panel 1: Quarry Mine Clearing (nighttime); Panel 2: Quarry Mine Clearing (nighttime); Panel 3: Quarry Mine Clearing (nighttime) (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor), the quiet teenage boy from CHAR-QuietTeenageBoy (the quiet teenage boy), the bespectacled teenage boy from CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), and the smiling teenage boy from CHAR-SmilingTeenageBoy (the smiling teenage boy) use Base sheet appearances. Panel 1: Warm medium close-up in the rugged dirt-and-gravel clearing of the man in dark armor from CHAR-ManInDarkArmor smiling faintly under the stars; speech bubble reads "After all, every person with superpowers needs a guide." Panel 2: Medium three-shot of the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy exchanging hopeful, intrigued glances; no dialogue. Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor turning toward the distant horizon beyond the pine silhouettes with calm purpose; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "779" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 780 — Locking Onto the Hidden Manor
+
+**Scene:** Quarry Mine Clearing -> Super-Vision Lock on Gifted Academy Manor  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Quarry Mine Clearing (nighttime); Panel 3 -> Telescopic Super-Vision view of Gifted Academy Manor (nighttime)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet + faint golden super-vision glow in his eyes  
+**Panels on this page:** 3  
+**Story part:** Part 780  
+**Exact source excerpt:**
+
+> Xiao Han's eyes glowed with a faint golden light, and his super vision penetrated layers of obstacles and quickly locked onto a hidden manor on the outskirts of New York.
+
+**Page description:** A faint golden glow ignites in the man in dark armor's eyes as his super vision pierces miles of dark trees, hills, and distance to lock directly onto a secluded estate manor on the outskirts of New York.
+
+**Panel 1:** Extreme close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor glowing with a crisp, radiant golden light against the starry night sky; no dialogue.  
+**Panel 2:** Dynamic high-speed telescopic-vision perspective streaking cleanly across miles of moonlit forests, highway ridges, and silhouetted hills with faint golden optical focus rings; no dialogue.  
+**Panel 3:** Sharp telescopic-vision frame locking directly onto the `[Gifted Academy Manor]` hidden amid dense wooded hills on the outskirts of New York, subtle golden targeting reticles framing its warm-lit mullioned windows and manicured lawn; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 780
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 780) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR STARRY NIGHTTIME — cool silver moonlight across the clearing and distant wooded hills, accented by warm golden super-vision glow and warm interior window lights at the manor across all panels. Panel Locations (Locked): Panel 1: Quarry Mine Clearing (nighttime); Panel 2: Telescopic Night Sky & Forest Vista (super-vision zoom); Panel 3: Gifted Academy Manor Exterior (super-vision zoom, nighttime) (zero location bleed). Active Character State Overrides: the man in dark armor from CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance with a faint golden glow in his eyes in Panel 1. Panel 1: Extreme close-up on the focused eyes of the man in dark armor from CHAR-ManInDarkArmor glowing with a crisp, faint golden light under the night sky; no dialogue. Panel 2: Dynamic telescopic super-vision perspective zipping across layers of dark pine forests, misty ridges, and distant hills with subtle golden optical focus lines; no dialogue. Panel 3: Sharp super-vision zoom frame locking onto the grand historic red-brick-and-limestone collegiate manor house nestled amid wooded estates on the outskirts of New York, tall warm-lit mullioned windows, manicured front lawn, and wide stone driveway under a starry night sky, framed by faint golden visual focus rings; no dialogue. Lettering rules: No speech bubbles, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "780" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

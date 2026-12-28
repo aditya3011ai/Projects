@@ -1,0 +1,542 @@
+# PAGE PLAN
+
+- **Selected page count:** 960 (Batch 23/48: Pages 441–460 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 11-20\ch 11-20.txt` (Pages 441–460 covering the realization about comic-world vigilantes, the telepathic invitation from Nepal, supersonic flight across the sky, landing in Kathmandu, opening the golden mystic portal, and meeting the serious robed guide at the ancient sanctuary gate).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[High-Tech Skyscraper Laboratory]` — Spacious circular high-rise engineering workshop with dark polished slate floors, curved brushed-steel workbenches, recessed central table scanner, glass equipment cases, and massive floor-to-ceiling panoramic windows overlooking a sunlit city skyline.
+  - `[Holographic Molecular Model]` — Intricate translucent electric-blue 3D holographic lattice of interlocking hexagonal nanoparticles, glowing energy-conduction filaments, and floating technical readout rings hovering above the central lab table.
+  - `[Kathmandu Ancient Street & Alley]` — Sunlit traditional Himalayan city street lined with weathered red-brick facades, intricately carved dark-timber balconies, colorful prayer flags strung overhead, narrow cobblestone alleys, and distant misty mountain peaks.
+  - `[Golden Mystic Portal]` — Swirling circular ring of incandescent golden-amber sparks rotating counterclockwise in midair, framing a crisp doorway into a sunlit carved-timber courtyard beyond.
+  - `[Hidden Mountain Sanctuary Courtyard]` — Serene ancient Himalayan compound featuring dark carved-wood pavilions with tiered tiled roofs, stone-flagged courtyards, ornate bronze incense braziers trailing pale smoke, and distant hooded apprentices in muted earth-toned robes practicing glowing golden geometric sigils.
+
+---
+
+# PAGE 441 — Faces Only Found in Comics
+
+**Scene:** High-Tech Skyscraper Laboratory — Unexpected Discovery  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (mildly surprised, eyes closed in reflection)  
+**Panels on this page:** 3  
+**Story part:** Part 441  
+**Exact source excerpt:**
+
+> The only thing that surprised him was discovering that there were certain characters in this world that only existed in comics.
+
+**Page description:** Reflecting quietly on what his global senses have picked up, the man in dark armor is genuinely surprised to realize this world blends together costumed vigilantes he only ever knew from comic pages.
+
+**Panel 1:** Close-up on the man in dark armor from CHAR-ManInDarkArmor standing near the panoramic windows of the [High-Tech Skyscraper Laboratory], one eyebrow rising gently in mild surprise while his eyes remain lightly shut; narrator box reads "The only thing that surprised him was discovering certain figures in this world who previously only existed in comics."  
+**Panel 2:** Stylized translucent thought-echo overlay panel floating beside the sunlit window showing abstract monochrome comic-halftone silhouettes of masked urban heroes perched on distant water towers and alleys.  
+**Panel 3:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor letting a quiet, intrigued half-smile cross his lips as he appreciates how vast this universe really is.
+
+# FINAL IMAGE PROMPT — PAGE 441
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 441) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT LATE-AFTERNOON DAYLIGHT — warm golden sun streaming through the panoramic laboratory windows in Panels 1 and 3, paired with crisp monochrome comic-halftone thought montage lighting in Panel 2. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: Stylized Monochrome Comic-Silhouette Thought Montage; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up on the man in dark armor from CHAR-ManInDarkArmor standing near the panoramic windows of the high-rise engineering workshop, one eyebrow rising gently in mild surprise while his eyes remain lightly shut; narrator box reads "The only thing that surprised him was discovering certain figures in this world who previously only existed in comics." Panel 2: Stylized monochrome comic-halftone thought-montage panel depicting shadowy silhouettes of masked urban vigilantes perched on distant city rooftops and alleys. Panel 3: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor letting a quiet, intrigued half-smile cross his lips. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "441" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 442 — The Classic Wall-Crawler
+
+**Scene:** High-Tech Skyscraper Laboratory — Remembering the Acrobat  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory (with distant rooftop memory vignette)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (reminiscent smirk)  
+**Panels on this page:** 3  
+**Story part:** Part 442  
+**Exact source excerpt:**
+
+> For example, the last Spider-Man we saw was the first generation version.
+
+**Page description:** He recalls the agile masked wall-crawler spotted earlier—an unmistakable classic first-generation acrobat swinging effortlessly between Manhattan rooftops.
+
+**Panel 1:** Stylized memory vignette panel bathed in warm dusk-amber tones showing a distant silhouetted masked acrobat swinging gracefully on a slender silk line between tall brick skyscrapers; narrator box reads "For example, the masked wall-crawler seen earlier was the classic first-generation version."  
+**Panel 2:** Dynamic low-angle silhouette shot in the same memory vignette of the agile web-swinging figure flipping cleanly past a sunlit spire with organic grace.  
+**Panel 3:** Return to a close-up on the man in dark armor from CHAR-ManInDarkArmor standing in the [High-Tech Skyscraper Laboratory], nodding slightly in quiet amusement at the unexpected mashup of eras.
+
+# FINAL IMAGE PROMPT — PAGE 442
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 442) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM DUSK MEMORY VIGNETTE TO BRIGHT LATE-AFTERNOON LABORATORY — nostalgic warm amber memory-vignette lighting in Panels 1–2 returning to crisp golden afternoon laboratory daylight in Panel 3. Panel Locations (Locked): Panel 1: Stylized Memory Vignette Over City Rooftops; Panel 2: Stylized Memory Vignette Over City Spires; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Stylized memory vignette panel bathed in warm dusk-amber tones showing a distant silhouetted masked acrobat swinging gracefully on a slender white line between tall brick skyscrapers; narrator box reads "For example, the masked wall-crawler seen earlier was the classic first-generation version." Panel 2: Dynamic low-angle silhouette shot in the same memory vignette of the agile swinging figure flipping cleanly past a sunlit skyscraper spire. Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor standing in the high-rise engineering workshop, nodding slightly in quiet amusement. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "442" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 443 — Shadows Across the Streets
+
+**Scene:** Stylized Vigilante Sensory Montage — Street-Level Legends  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory (paired with nocturnal street-level sensory vignettes)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (calmly reflecting)  
+**Panels on this page:** 3  
+**Story part:** Part 443  
+**Exact source excerpt:**
+
+> For example, Daredevil, Blade, Taskmaster, etc.
+
+**Page description:** His sensory echoes briefly flicker through three shadowy street-level silhouettes operating across the darker corners of the world: a horned rooftop fighter, a trench-coated swordsman, and a hooded mercenary wielding sword and shield.
+
+**Panel 1:** Stylized crimson-shadowed sensory vignette of an unnamed silhouetted rooftop acrobat in a horned cowl crouched atop a rain-slicked gargoyle; narrator box reads "Across the city's shadows lurked other street-level legends..."  
+**Panel 2:** Stylized cool-indigo sensory vignette split cleanly between two shadowy silhouettes—a tall trench-coated swordsman drawing a gleaming silver katana in a neon alley on the left, and a hooded tactical mercenary holding a round shield and blade on the right.  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor back in the sunlit [High-Tech Skyscraper Laboratory], folding his arms calmly as the sensory visions dissolve.
+
+# FINAL IMAGE PROMPT — PAGE 443
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 443) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: STYLIZED NOCTURNAL SENSORY VIGNETTES TO LATE-AFTERNOON LABORATORY — moody crimson-and-indigo nocturnal silhouette lighting in Panels 1–2 returning to bright golden afternoon daylight inside the laboratory in Panel 3. Panel Locations (Locked): Panel 1: Stylized Nocturnal Rooftop Sensory Vignette; Panel 2: Stylized Nocturnal Alley Sensory Vignette; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Stylized crimson-shadowed sensory vignette of an unnamed silhouetted rooftop acrobat in a horned cowl crouched atop a rain-slicked stone gargoyle; narrator box reads "Across the city's shadows lurked other street-level legends...". Panel 2: Stylized cool-indigo sensory vignette showing two distant shadowy figures in rain-slicked alleys: a tall trench-coated swordsman drawing a silver katana and a hooded tactical mercenary holding a round metal buckler and sword. Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor back in the sunlit high-rise engineering workshop, folding his arms calmly as the visions dissolve. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "443" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 444 — A Gentle Telepathic Call
+
+**Scene:** High-Tech Skyscraper Laboratory — Voice in the Mind  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (suddenly still as golden telepathic ripples touch his mind)  
+**Panels on this page:** 3  
+**Story part:** Part 444  
+**Exact source excerpt:**
+
+> At this moment, a gentle voice suddenly sounded in Xiao Han's mind.
+> "Mr. Xiao, if you are willing, Kama Taj welcomes you."
+
+**Page description:** Out of nowhere, a serene golden-tinted telepathic resonance brushes directly across the man in dark armor's mind, extending a gracious invitation to the hidden mountain sanctuary.
+
+**Panel 1:** Close-up on the man in dark armor from CHAR-ManInDarkArmor standing in the [High-Tech Skyscraper Laboratory] as delicate, ethereal golden-amber ripples shimmer softly around his temples; narrator box reads "At that moment, a gentle voice suddenly echoed in his mind."  
+**Panel 2:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor holding completely still as translucent golden lotus-like resonance rings drift gently across the air beside his head; soft wavy telepathic voice bubble reads "Honored guest, if you are willing, our mountain sanctuary welcomes you."  
+**Panel 3:** Tight close-up on his closed eyelids twitching subtly as he instantly recognizes the unmistakable mystic frequency of that voice.
+
+# FINAL IMAGE PROMPT — PAGE 444
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 444) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT LATE-AFTERNOON DAYLIGHT WITH ETHEREAL GOLDEN TELEPATHIC RIPPLES — warm afternoon laboratory sunlight accented by delicate glowing golden resonance ripples around the armored man's head across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up on the man in dark armor from CHAR-ManInDarkArmor standing in the high-rise engineering workshop as delicate ethereal golden-amber ripples shimmer softly around his temples; narrator box reads "At that moment, a gentle voice suddenly echoed in his mind." Panel 2: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor holding completely still as translucent golden resonance rings drift gently beside his head; soft wavy telepathic bubble reads "Honored guest, if you are willing, our mountain sanctuary welcomes you." Panel 3: Tight close-up on his closed eyelids twitching subtly as he recognizes the serene mystic frequency. Lettering rules: Include ONLY the exact quoted narrator box and telepathic bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "444" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 445 — Recognizing the Supreme Sorcerer
+
+**Scene:** High-Tech Skyscraper Laboratory — Eyes Snap Open  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (eyes opening sharply, intrigued composure)  
+**Panels on this page:** 3  
+**Story part:** Part 445  
+**Exact source excerpt:**
+
+> Xiao Han opened his eyes.
+> This voice belongs to Master Ancient One.
+
+**Page description:** Opening his eyes with crisp clarity, the man in dark armor immediately identifies the serene telepathic speaker as Earth's Supreme Sorcerer.
+
+**Panel 1:** Extreme close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor snapping calmly open inside the [High-Tech Skyscraper Laboratory], a fleeting reflection of golden mystic light fading from his dark pupils.  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor lowering his folded arms and turning away from the panoramic glass wall, expression thoughtful and intrigued; narrator box reads "That voice belonged to Earth's Supreme Sorcerer."  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor nodding subtly to himself, already deciding to accept the invitation.
+
+# FINAL IMAGE PROMPT — PAGE 445
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 445) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT LATE-AFTERNOON DAYLIGHT — warm golden sun streaming through the panoramic laboratory windows with a faint fading golden glint in Panel 1. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Extreme close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor snapping calmly open inside the high-rise engineering workshop, a fleeting reflection of golden mystic light fading from his pupils. Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor lowering his folded arms and turning away from the panoramic glass wall, expression thoughtful and intrigued; narrator box reads "That voice belonged to Earth's Supreme Sorcerer." Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor nodding subtly to himself, already deciding to accept the invitation. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "445" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 446 — Leaving for a While
+
+**Scene:** High-Tech Skyscraper Laboratory — Telling His Host  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Skyscraper Laboratory; CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (pausing hologram work, quizzical look); CHAR-ManInDarkArmor -> Base sheet (thoughtful, calm farewell)  
+**Panels on this page:** 3  
+**Story part:** Part 446  
+**Exact source excerpt:**
+
+> Tony noticed his abnormality: "Xiao, what's wrong?"
+> Xiao Han pondered for a moment: "Tony, I have to leave for a while."
+
+**Page description:** Catching the sudden shift in his guest's demeanor, the bearded man pauses his holographic tinkering to ask what's wrong; after a brief pause, the man in dark armor replies that he needs to step away for a while.
+
+**Panel 1:** Medium shot across the glowing [Holographic Molecular Model] in the [High-Tech Skyscraper Laboratory] showing the bearded man from CHAR-BeardedMan looking up curiously from his floating schematics toward his guest; speech bubble reads "Hey, what's wrong?"  
+**Panel 2:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor pausing thoughtfully for a beat before answering calmly; speech bubble reads "I have to leave for a while."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan blinking in mild surprise, hands still resting midair inside the blue holographic rings.
+
+# FINAL IMAGE PROMPT — PAGE 446
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 446) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT WITH ELECTRIC-BLUE HOLOGRAPHIC GLOW — warm panoramic window sunlight balanced with glowing cyan hologram light across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Medium shot across the glowing translucent electric-blue 3D holographic lattice in the high-rise engineering workshop showing the bearded man from CHAR-BeardedMan looking up curiously from his floating schematics toward his guest; speech bubble reads "Hey, what's wrong?" Panel 2: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor pausing thoughtfully for a beat before answering calmly; speech bubble reads "I have to leave for a while." Panel 3: Close-up on the bearded man from CHAR-BeardedMan blinking in mild surprise, hands resting midair inside the blue holographic rings. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "446" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 447 — Bound for Nepal
+
+**Scene:** High-Tech Skyscraper Laboratory — Naming the Destination  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Skyscraper Laboratory; CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (raised eyebrow, curious); CHAR-ManInDarkArmor -> Base sheet (matter-of-fact reply)  
+**Panels on this page:** 3  
+**Story part:** Part 447  
+**Exact source excerpt:**
+
+> Tony raised an eyebrow, "Where to?"
+> "Nepal."
+
+**Page description:** Raising a curious eyebrow, the bearded man asks where his friend is headed so abruptly, receiving a single unexpected destination in return: Nepal.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan inside the [High-Tech Skyscraper Laboratory] raising one eyebrow in quizzical surprise; speech bubble reads "Where to?"  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor stepping smoothly toward the sliding glass terrace door leading out to the tower's rooftop apron; speech bubble reads "Nepal."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan tilting his head in baffled amusement—wondering what on earth could be calling his friend all the way to the Himalayas.
+
+# FINAL IMAGE PROMPT — PAGE 447
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 447) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT LATE-AFTERNOON DAYLIGHT WITH SUBTLE CYAN HOLOGRAM GLOW — warm sunlight from the panoramic laboratory windows with faint cyan reflection on the bearded man across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Close-up on the bearded man from CHAR-BeardedMan inside the high-rise engineering workshop raising one eyebrow in quizzical surprise; speech bubble reads "Where to?" Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor stepping smoothly toward the sliding glass terrace door leading out to the tower's rooftop apron; speech bubble reads "Nepal." Panel 3: Close-up on the bearded man from CHAR-BeardedMan tilting his head in baffled amusement. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "447" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 448 — An Old Friend Wants to See Me
+
+**Scene:** High-Tech Skyscraper Laboratory — Brief Explanation  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory terrace doorway; CHAR-BeardedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (enigmatic slight smile); CHAR-BeardedMan -> Base sheet (curious shrug)  
+**Panels on this page:** 3  
+**Story part:** Part 448  
+**Exact source excerpt:**
+
+> Xiao Han didn't explain much, "An old friend wants to see me."
+
+**Page description:** Offering no further details, the man in dark armor glances back over his shoulder from the glass terrace doorway with a casual smile, remarking only that an old friend wants to meet him.
+
+**Panel 1:** Medium over-the-shoulder shot of the man in dark armor from CHAR-ManInDarkArmor pausing at the open glass terrace doorway of the [High-Tech Skyscraper Laboratory], warm afternoon breeze brushing past him; speech bubble reads "An old friend wants to see me."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan beside the glowing [Holographic Molecular Model] giving a slight, bemused shrug at the cryptic answer.  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor stepping cleanly out onto the sunlit concrete landing apron beyond the glass.
+
+# FINAL IMAGE PROMPT — PAGE 448
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 448) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT LATE-AFTERNOON DAYLIGHT — golden sunlight flooding through the open glass terrace doorway onto the workshop floor and rooftop apron across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory Terrace Doorway; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: Skyscraper Rooftop Landing Apron (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Medium over-the-shoulder shot of the man in dark armor from CHAR-ManInDarkArmor pausing at the open glass terrace doorway of the high-rise engineering workshop; speech bubble reads "An old friend wants to see me." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan beside the glowing electric-blue 3D holographic lattice giving a slight, bemused shrug at the cryptic answer. Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor stepping cleanly out onto the sunlit concrete landing apron beyond the glass. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "448" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 449 — Keeping the Armor On
+
+**Scene:** High-Tech Skyscraper Laboratory & Rooftop Apron — Ready for Takeoff  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Skyscraper Laboratory; CHAR-ManInDarkArmor -> Skyscraper Rooftop Landing Apron  
+**Active character states:** CHAR-BeardedMan -> Base sheet (nodding, waving casually); CHAR-ManInDarkArmor -> Base sheet (standing poised in full dark armor on rooftop apron)  
+**Panels on this page:** 3  
+**Story part:** Part 449  
+**Exact source excerpt:**
+
+> Although Tony was confused, he nodded and said, "Okay, I have to figure out this project."
+> Xiao Han did not take off his armor.
+
+**Page description:** Though puzzled, the bearded man waves him off and turns eagerly back to cracking the nanotech project, while the man in dark armor stands poised on the rooftop apron without removing a single plate of his dark suit.
+
+**Panel 1:** Medium close-up on the bearded man from CHAR-BeardedMan inside the [High-Tech Skyscraper Laboratory] nodding with a casual wave of one hand toward the terrace; speech bubble reads "Okay, I have to figure out this project anyway."  
+**Panel 2:** Dramatic low-angle full shot on the sunlit skyscraper rooftop apron showing the man in dark armor from CHAR-ManInDarkArmor standing tall against the vast afternoon sky, his dark nano-armor gleaming sleekly in the golden light without being removed.  
+**Panel 3:** Tight close-up on the dark armored boots of the man in dark armor from CHAR-ManInDarkArmor lifting cleanly off the concrete apron as air begins to swirl around his stance.
+
+# FINAL IMAGE PROMPT — PAGE 449
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 449) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT LATE-AFTERNOON DAYLIGHT — warm golden sun illuminating the laboratory interior in Panel 1 and blazing across the open rooftop landing apron in Panels 2–3. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: Skyscraper Rooftop Landing Apron; Panel 3: Skyscraper Rooftop Landing Apron (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Medium close-up on the bearded man from CHAR-BeardedMan inside the high-rise engineering workshop nodding with a casual wave of one hand toward the terrace; speech bubble reads "Okay, I have to figure out this project anyway." Panel 2: Dramatic low-angle full shot on the sunlit skyscraper rooftop apron showing the man in dark armor from CHAR-ManInDarkArmor standing tall against the vast afternoon sky, his dark armor gleaming sleekly in the golden light. Panel 3: Tight close-up on the dark armored boots of the man in dark armor from CHAR-ManInDarkArmor lifting cleanly off the concrete apron as wind swirls around his stance. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "449" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 450 — Black Stream of Light
+
+**Scene:** High-Altitude Sky — Supersonic Flight Toward Nepal  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Soaring skyward above the metropolis and high above cloud decks  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (high-speed aerodynamic flight pose, trailing a sleek black-and-silver vapor streak)  
+**Panels on this page:** 3  
+**Story part:** Part 450  
+**Exact source excerpt:**
+
+> He soared into the sky, turned into a black stream of light, and rushed towards Nepal.
+
+**Page description:** Launching skyward in a thunderous sonic burst, the man in dark armor accelerates into a blazing dark streak across the upper atmosphere, racing halfway around the globe toward Nepal.
+
+**Panel 1:** Explosive low-angle shot looking up from the skyscraper rooftop as the man in dark armor from CHAR-ManInDarkArmor rockets vertically into the late-afternoon sky, shattering a crisp white conical vapor ring around him; bold SFX reads "BOOOOM!".  
+**Panel 2:** Sweeping high-altitude aerial shot above a vast sea of sunlit clouds as the man in dark armor from CHAR-ManInDarkArmor levels out into a razor-fast horizontal flight pose, transformed into a gleaming black stream of speed-light slicing cleanly across the sky; crisp speed SFX reads "FSHHHHHHH!".  
+**Panel 3:** Extreme wide stratospheric vista showing a single sleek dark contrail curving dramatically across the blue-gold horizon toward the distant snow-capped peaks of the Himalayas.
+
+# FINAL IMAGE PROMPT — PAGE 450
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 450) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: HIGH-ALTITUDE SUNLIT DAYLIGHT — brilliant crisp high-altitude sunlight reflecting off gleaming cloud decks and the distant horizon across all panels. Panel Locations (Locked): Panel 1: Sky Above Glass Skyscraper; Panel 2: High-Altitude Cloud Deck Sky; Panel 3: Upper Atmosphere Horizon Toward Himalayas (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance (aerodynamic flight posture). Panel 1: Explosive low-angle shot looking up from the skyscraper rooftop as the man in dark armor from CHAR-ManInDarkArmor rockets vertically into the afternoon sky, shattering a crisp white conical sonic vapor ring around him; bold SFX reads "BOOOOM!". Panel 2: Sweeping high-altitude aerial shot above a vast sea of sunlit clouds as the man in dark armor from CHAR-ManInDarkArmor levels out into a razor-fast horizontal flight pose, trailing a gleaming black-and-silver stream of light across the sky; speed SFX reads "FSHHHHHHH!". Panel 3: Extreme wide stratospheric vista showing a single sleek dark contrail curving dramatically across the blue-gold horizon toward distant snow-capped Himalayan peaks. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "450" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 451 — Kathmandu Establishing Shot
+
+**Scene:** Nepal, Kathmandu — Himalayan Arrival  
+**Characters used:** None  
+**Active location(s):** Environment only -> Sunlit Himalayan mountain valley, Kathmandu rooftops, and ancient cobblestone market street  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 451  
+**Exact source excerpt:**
+
+> 尼泊尔
+> Kathmandu
+
+**Page description:** Establishing sequence transitioning across the soaring snow-crowned Himalayas down into the vibrant, ancient red-brick streets and prayer-flag-draped alleys of Kathmandu.
+
+**Panel 1:** Sweeping wide aerial establishing shot of majestic snow-dusted Himalayan peaks rising above a sunlit mountain valley bathed in crisp golden morning-to-midday light; styled location label reads "NEPAL".  
+**Panel 2:** Wide high-angle cityscape shot descending over densely packed red-brick roofs, tiered pagoda temples, golden stupas, and fluttering strings of colorful prayer flags; styled location label reads "KATHMANDU".  
+**Panel 3:** Atmospheric street-level establishing shot along [Kathmandu Ancient Street & Alley] (sunlit traditional Himalayan city street lined with weathered red-brick facades, intricately carved dark-timber balconies, colorful prayer flags strung overhead, and narrow cobblestone alleys).
+
+# FINAL IMAGE PROMPT — PAGE 451
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 451) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP SUNLIT HIMALAYAN DAYLIGHT — clear mountain sunshine illuminating snow-capped peaks, colorful prayer flags, and warm red-brick alleys across all panels. Panel Locations (Locked): Panel 1: Himalayan Mountain Valley Aerial; Panel 2: Kathmandu Rooftops and Pagoda Cityscape; Panel 3: Kathmandu Ancient Cobblestone Street (zero location bleed). Panel 1: Sweeping wide aerial establishing shot of majestic snow-dusted Himalayan peaks rising above a sunlit mountain valley; styled location label reads "NEPAL". Panel 2: Wide high-angle cityscape shot descending over densely packed red-brick roofs, tiered pagoda temples, golden stupas, and fluttering strings of colorful prayer flags; styled location label reads "KATHMANDU". Panel 3: Atmospheric street-level establishing shot along a sunlit traditional Himalayan city street lined with weathered red-brick facades, intricately carved dark-timber balconies, colorful prayer flags strung overhead, and narrow cobblestone alleys. Lettering rules: Include ONLY the exact quoted location labels above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "451" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 452 — Touching Down in Kathmandu
+
+**Scene:** Kathmandu Ancient Street — Sensing Energy Fluctuations  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Kathmandu Ancient Street & Alley  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (landing smoothly on cobblestones, scanning surroundings)  
+**Panels on this page:** 3  
+**Story part:** Part 452  
+**Exact source excerpt:**
+
+> Xiao Han landed on the ancient streets of Kathmandu, his super senses quickly capturing the energy fluctuations around him.
+
+**Page description:** Descending silently onto a quiet sunlit cobblestone corner of Kathmandu, the man in dark armor immediately expands his heightened senses to trace unusual mystic energy ripples threading through the old quarter.
+
+**Panel 1:** Dynamic medium full shot of the man in dark armor from CHAR-ManInDarkArmor landing lightly onto the worn flagstones of a quiet corner of [Kathmandu Ancient Street & Alley] (sunlit traditional Himalayan city street lined with weathered red-brick facades, carved dark-timber balconies, and colorful prayer flags strung overhead), kicking up a tiny puff of dust; soft landing SFX reads "THUD.".  
+**Panel 2:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor straightening up and glancing calmly down the maze of narrow sunlit brick alleys, faint translucent sensory ripples radiating subtly around his head.  
+**Panel 3:** Tight close-up on his sharp eyes focusing intently as faint shimmering golden-amber energy threads become faintly visible in the air ahead of him.
+
+# FINAL IMAGE PROMPT — PAGE 452
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 452) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP SUNLIT HIMALAYAN DAYLIGHT — warm mountain sunshine slanting between weathered red-brick buildings and colorful overhead prayer flags across all panels. Panel Locations (Locked): Panel 1: Kathmandu Ancient Street & Alley; Panel 2: Kathmandu Ancient Street & Alley; Panel 3: Kathmandu Ancient Street & Alley (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Dynamic medium full shot of the man in dark armor from CHAR-ManInDarkArmor landing lightly onto the worn cobblestones of a quiet corner of a traditional Himalayan street lined with weathered red-brick facades, carved dark-timber balconies, and colorful prayer flags strung overhead; soft SFX reads "THUD.". Panel 2: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor straightening up and glancing calmly down the maze of narrow brick alleys as faint translucent sensory ripples radiate subtly around his head. Panel 3: Tight close-up on his sharp eyes focusing intently as faint shimmering golden-amber energy threads glint subtly in the sunlit air ahead. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "452" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 453 — Found It
+
+**Scene:** Kathmandu Hidden Alley — Tracing the Mystic Current  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Narrow cobblestone alley off Kathmandu Ancient Street  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (confident slight smile, zeroing in on target)  
+**Panels on this page:** 3  
+**Story part:** Part 453  
+**Exact source excerpt:**
+
+> Soon, he sensed a strange magical energy flowing deep in an alley.
+> "Found it."
+
+**Page description:** Following the faint shimmer of arcane energy down a quiet, shaded brick alleyway, the man in dark armor pinpoints the hidden mystic threshold and murmurs with satisfaction.
+
+**Panel 1:** Point-of-view atmospheric shot looking down a narrow, shaded cobblestone side alley in [Kathmandu Ancient Street & Alley] between tall weathered brick walls where delicate golden-amber wisps of mystic energy curl faintly near a seemingly dead-end timber doorway.  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor turning smoothly into the narrow sunlit-and-shaded alley, his dark armor contrasting sharply against the warm terracotta brick and hanging prayer flags.  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor smiling faintly with quiet satisfaction; speech bubble reads "Found it."
+
+# FINAL IMAGE PROMPT — PAGE 453
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 453) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SUNLIT HIMALAYAN DAYLIGHT WITH SHADED ALLEY CONTRAST — bright overhead mountain sunlight slicing into a narrow shaded cobblestone alley with faint golden mystic wisps across all panels. Panel Locations (Locked): Panel 1: Kathmandu Hidden Cobblestone Alley; Panel 2: Kathmandu Hidden Cobblestone Alley; Panel 3: Kathmandu Hidden Cobblestone Alley (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Atmospheric perspective shot looking down a narrow shaded cobblestone side alley between weathered red-brick walls where delicate golden-amber wisps of mystic energy curl faintly near an ancient recessed doorway. Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor turning smoothly into the narrow alley, his dark armor contrasting sharply against the warm terracotta brick and colorful prayer flags above. Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor smiling faintly with quiet satisfaction; speech bubble reads "Found it." Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "453" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 454 — Approaching the Hidden Barrier
+
+**Scene:** Kathmandu Hidden Alley — Walking Toward the Veil  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Kathmandu Hidden Cobblestone Alley  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (calm, unhurried stride)  
+**Panels on this page:** 3  
+**Story part:** Part 454  
+**Exact source excerpt:**
+
+> He whispered and walked towards the hidden magic barrier.
+
+**Page description:** Stepping steadily deeper down the quiet cobblestone alley, the man in dark armor approaches the invisible arcane veil shimmering subtly across the far end of the passage.
+
+**Panel 1:** Medium back-three-quarter shot of the man in dark armor from CHAR-ManInDarkArmor walking unhurriedly down the shaded cobblestone passage of [Kathmandu Ancient Street & Alley] toward the far wall.  
+**Panel 2:** Atmospheric medium shot from ahead of him showing the empty air at the alley's end distorting ever so slightly like heat haze over sunlit water, laced with faint golden geometric runes responding to his approach.  
+**Panel 3:** Close-up on the gloved hand of the man in dark armor from CHAR-ManInDarkArmor hanging calmly at his side as golden motes of ambient light begin to swirl gently around his silhouette.
+
+# FINAL IMAGE PROMPT — PAGE 454
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 454) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SHADED ALLEY DAYLIGHT WITH RISING GOLDEN BARRIER SHIMMER — shafts of Himalayan daylight overhead combined with faint shimmering golden rune-light awakening at the alley's end across all panels. Panel Locations (Locked): Panel 1: Kathmandu Hidden Cobblestone Alley; Panel 2: Kathmandu Hidden Cobblestone Alley; Panel 3: Kathmandu Hidden Cobblestone Alley (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Medium back-three-quarter shot of the man in dark armor from CHAR-ManInDarkArmor walking unhurriedly down the shaded cobblestone alley lined with weathered red-brick walls and carved wooden eaves. Panel 2: Atmospheric medium shot showing the air at the alley's end distorting subtly like shimmering light ripples laced with faint golden geometric patterns responding to his approach. Panel 3: Close-up on the calm posture of the man in dark armor from CHAR-ManInDarkArmor as tiny golden motes of ambient light begin to swirl gently around him. Lettering rules: No speech bubbles, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "454" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 455 — The Golden Portal Opens
+
+**Scene:** Kathmandu Hidden Alley — Mystic Gateway Revealed  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Kathmandu Hidden Cobblestone Alley facing the opening portal  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (halting calmly, bathed in golden spark-light)  
+**Panels on this page:** 3  
+**Story part:** Part 455  
+**Exact source excerpt:**
+
+> As he approached, golden ripples suddenly appeared in the air, and a portal slowly opened, revealing the ancient gate of Kama Taj.
+
+**Page description:** As the man in dark armor draws near, ripples of liquid gold bloom in midair and spin outward into a blazing circular mystic portal, revealing the ancient carved wooden gate of the hidden mountain sanctuary beyond.
+
+**Panel 1:** Dynamic close-up on the air before the alley wall erupting into concentric golden-amber ripples and spiraling sparks of warm incandescent light; crisp arcane SFX reads "FSHWOOOOM!".  
+**Panel 2:** Dramatic wide shot of the [Golden Mystic Portal] (swirling circular ring of incandescent golden-amber sparks rotating counterclockwise in midair, framing a crisp doorway into a sunlit carved-timber sanctuary gate beyond) opening fully before the silhouetted figure of the man in dark armor from CHAR-ManInDarkArmor in the narrow brick alley.  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor bathed in warm golden spark-light, gazing calmly through the shimmering gateway at the ancient wooden threshold ahead.
+
+# FINAL IMAGE PROMPT — PAGE 455
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 455) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SHADED ALLEY DAYLIGHT ILLUMINATED BY INCANDESCENT GOLDEN PORTAL — cool alley shade dramatically lit by blazing golden-amber portal sparks across all panels. Panel Locations (Locked): Panel 1: Kathmandu Hidden Cobblestone Alley; Panel 2: Kathmandu Hidden Cobblestone Alley Opening Into Ancient Sanctuary Gate; Panel 3: Kathmandu Hidden Cobblestone Alley (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Dynamic close-up on the air before the alley wall erupting into concentric golden-amber ripples and spiraling sparks of warm incandescent light; crisp arcane SFX reads "FSHWOOOOM!". Panel 2: Dramatic wide shot of a swirling circular ring of incandescent golden-amber sparks rotating counterclockwise in midair, framing a crisp doorway revealing an ancient carved wooden sanctuary gate bathed in mountain sunlight beyond, with the man in dark armor from CHAR-ManInDarkArmor standing poised in the foreground brick alley. Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor bathed in warm golden spark-light, gazing calmly through the shimmering gateway. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "455" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 456 — The Guardian at the Gate
+
+**Scene:** Hidden Mountain Sanctuary Gate — First Encounter with the Robed Guide  
+**Characters used:** CHAR-DarkSkinnedRobedMan (the dark-skinned robed man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-DarkSkinnedRobedMan -> Ancient carved wooden gate of Hidden Mountain Sanctuary; CHAR-ManInDarkArmor -> Standing before the Golden Mystic Portal  
+**Active character states:** CHAR-DarkSkinnedRobedMan -> Base sheet (State Override: Wearing dark-blue layered mystic robes, hands clasped behind back, sharp serious gaze); CHAR-ManInDarkArmor -> Base sheet (calmly returning the look)  
+**Panels on this page:** 3  
+**Story part:** Part 456  
+**Exact source excerpt:**
+
+> A man in a dark blue robe and with a serious face stood inside the door, his hands behind his back, looking at Xiao Han sharply.
+
+**Page description:** Standing framed squarely inside the ancient wooden doorway beyond the spinning golden sparks is a stern robed sorcerer in dark blue vestments, hands clasped behind his back as he appraises the visitor with sharp, disciplined eyes.
+
+**Panel 1:** Medium full shot framed through the glowing ring of the [Golden Mystic Portal] showing the dark-skinned robed man from CHAR-DarkSkinnedRobedMan standing rigidly centered inside the ancient carved wooden sanctuary doorway, wearing layered dark-blue mystic robes with his hands clasped neatly behind his back.  
+**Panel 2:** Tight close-up on the serious, disciplined face of the dark-skinned robed man from CHAR-DarkSkinnedRobedMan studying the visitor with a sharp, watchful gaze.  
+**Panel 3:** Medium shot looking back from the sanctuary gate toward the man in dark armor from CHAR-ManInDarkArmor standing calmly on the cobblestone side of the sparkling portal ring, completely unintimidated.
+
+# FINAL IMAGE PROMPT — PAGE 456
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-DarkSkinnedRobedMan
+Create a full-colour 3:4 vertical comic page (Page 456) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNLIT HIMALAYAN DAYLIGHT WITH GOLDEN PORTAL SPARKS — bright mountain sunlight illuminating the carved wooden gate framed by the glowing golden-amber ring of sparks across all panels. Panel Locations (Locked): Panel 1: Ancient Carved Wooden Gate Framed by Golden Mystic Portal; Panel 2: Ancient Carved Wooden Gate; Panel 3: Kathmandu Hidden Alley Side of Golden Mystic Portal (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-DarkSkinnedRobedMan (the dark-skinned robed man) wears layered dark-blue mystic robes over Base sheet identity. Panel 1: Medium full shot framed through the glowing swirling ring of golden-amber sparks showing the dark-skinned robed man from CHAR-DarkSkinnedRobedMan standing rigidly centered inside the ancient carved wooden sanctuary doorway, wearing layered dark-blue mystic robes with his hands clasped neatly behind his back. Panel 2: Tight close-up on the serious, disciplined face of the dark-skinned robed man from CHAR-DarkSkinnedRobedMan studying the visitor with a sharp, watchful gaze. Panel 3: Medium shot looking back from the sanctuary gate toward the man in dark armor from CHAR-ManInDarkArmor standing calmly on the cobblestone side of the sparkling portal ring. Lettering rules: No speech bubbles, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "456" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 457 — Steady Inquiry
+
+**Scene:** Hidden Mountain Sanctuary Gate — Confirming the Visitor  
+**Characters used:** CHAR-DarkSkinnedRobedMan (the dark-skinned robed man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-DarkSkinnedRobedMan -> Ancient carved wooden gate of Hidden Mountain Sanctuary; CHAR-ManInDarkArmor -> Portal threshold  
+**Active character states:** CHAR-DarkSkinnedRobedMan -> State Override: Layered dark-blue mystic robes, composed steady demeanor; CHAR-ManInDarkArmor -> Base sheet (calm acknowledgment)  
+**Panels on this page:** 3  
+**Story part:** Part 457  
+**Exact source excerpt:**
+
+> "Mr. Xiao Han?"
+> His voice was steady.
+
+**Page description:** Speaking in a calm, steady baritone, the stern sorcerer in dark blue robes confirms the visitor's identity across the threshold.
+
+**Panel 1:** Medium close-up on the dark-skinned robed man from CHAR-DarkSkinnedRobedMan standing tall in his dark-blue mystic robes beneath the carved wooden lintel of the sanctuary gate; steady speech bubble reads "Our expected visitor?"  
+**Panel 2:** Tight close-up on his composed, unyielding posture with hands still neatly clasped behind his back; narrator box reads "His voice was calm and steady."  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor giving a subtle, polite nod across the shimmering golden portal ring.
+
+# FINAL IMAGE PROMPT — PAGE 457
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-DarkSkinnedRobedMan
+Create a full-colour 3:4 vertical comic page (Page 457) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNLIT HIMALAYAN DAYLIGHT WITH GOLDEN PORTAL GLOW — mountain sunlight across the carved timber doorway accented by warm sparks from the portal across all panels. Panel Locations (Locked): Panel 1: Ancient Carved Wooden Sanctuary Gate; Panel 2: Ancient Carved Wooden Sanctuary Gate; Panel 3: Golden Mystic Portal Threshold (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-DarkSkinnedRobedMan (the dark-skinned robed man) wears layered dark-blue mystic robes over Base sheet identity. Panel 1: Medium close-up on the dark-skinned robed man from CHAR-DarkSkinnedRobedMan standing tall in his layered dark-blue mystic robes beneath the carved wooden lintel of the sanctuary gate; steady speech bubble reads "Our expected visitor?" Panel 2: Tight close-up on his composed, unyielding posture with hands neatly clasped behind his back; narrator box reads "His voice was calm and steady." Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor giving a subtle, polite nod across the shimmering golden portal ring. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "457" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 458 — Sent by the Supreme Sorcerer
+
+**Scene:** Hidden Mountain Sanctuary Gate — Formal Introduction  
+**Characters used:** CHAR-DarkSkinnedRobedMan (the dark-skinned robed man)  
+**Active location(s):** CHAR-DarkSkinnedRobedMan -> Ancient carved wooden sanctuary gate  
+**Active character states:** CHAR-DarkSkinnedRobedMan -> State Override: Layered dark-blue mystic robes, offering a slight formal bow of the head  
+**Panels on this page:** 3  
+**Story part:** Part 458  
+**Exact source excerpt:**
+
+> "I am Mordo.
+> The Supreme Sorcerer asked me to wait for you here."
+
+**Page description:** Offering a crisp, formal inclination of his head, the dark-blue-robed sorcerer introduces himself as the envoy sent by the Supreme Sorcerer to await the guest at the gate.
+
+**Panel 1:** Medium shot of the dark-skinned robed man from CHAR-DarkSkinnedRobedMan bringing one hand briefly forward in a disciplined traditional greeting gesture before the carved sanctuary gate; speech bubble reads "I am the gatekeeper here."  
+**Panel 2:** Medium close-up on the dark-skinned robed man from CHAR-DarkSkinnedRobedMan gesturing respectfully back toward the sunlit ancient courtyard behind him; speech bubble reads "The Supreme Sorcerer asked me to wait for you here."  
+**Panel 3:** Close-up on the shimmering edge of the [Golden Mystic Portal] burning smoothly as warm mountain incense drifts gently through the open doorway.
+
+# FINAL IMAGE PROMPT — PAGE 458
+
+Use - sheet reference CHAR-DarkSkinnedRobedMan
+Create a full-colour 3:4 vertical comic page (Page 458) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNLIT HIMALAYAN DAYLIGHT WITH GOLDEN PORTAL GLOW — sunlit mountain courtyard beyond the carved doorway with warm golden portal sparks along the edge across all panels. Panel Locations (Locked): Panel 1: Ancient Carved Wooden Sanctuary Gate; Panel 2: Ancient Carved Wooden Sanctuary Gate; Panel 3: Golden Mystic Portal Threshold (zero location bleed). Active Character State Overrides: CHAR-DarkSkinnedRobedMan (the dark-skinned robed man) wears layered dark-blue mystic robes over Base sheet identity. Panel 1: Medium shot of the dark-skinned robed man from CHAR-DarkSkinnedRobedMan bringing one hand briefly forward in a disciplined traditional greeting gesture before the carved sanctuary gate; speech bubble reads "I am the gatekeeper here." Panel 2: Medium close-up on the dark-skinned robed man from CHAR-DarkSkinnedRobedMan gesturing respectfully back toward the sunlit ancient courtyard behind him; speech bubble reads "The Supreme Sorcerer asked me to wait for you here." Panel 3: Close-up on the shimmering circular ring of golden-amber sparks burning smoothly as delicate wisps of mountain incense drift through the open doorway. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "458" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 459 — Stepping Inside
+
+**Scene:** Hidden Mountain Sanctuary Gate — Crossing the Threshold  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-DarkSkinnedRobedMan (the dark-skinned robed man)  
+**Active location(s):** CHAR-ManInDarkArmor -> Crossing Golden Mystic Portal into Ancient Carved Wooden Gate; CHAR-DarkSkinnedRobedMan -> Stepping aside inside Ancient Carved Wooden Gate  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (calm nod, stepping through); CHAR-DarkSkinnedRobedMan -> State Override: Layered dark-blue mystic robes, stepping gracefully aside  
+**Panels on this page:** 3  
+**Story part:** Part 459  
+**Exact source excerpt:**
+
+> Xiao Han nodded: "Lead the way."
+> Mordo stepped aside and Xiao Han stepped into Kama Taj.
+
+**Page description:** Giving a concise nod, the man in dark armor tells the robed sorcerer to lead the way; the guide steps smoothly aside as the armored visitor crosses the sparkling threshold into the hidden sanctuary.
+
+**Panel 1:** Close-up on the man in dark armor from CHAR-ManInDarkArmor nodding concisely at the portal threshold; speech bubble reads "Lead the way."  
+**Panel 2:** Medium two-shot as the dark-skinned robed man from CHAR-DarkSkinnedRobedMan in layered dark-blue mystic robes steps respectfully aside with an inviting gesture of his hand while the man in dark armor from CHAR-ManInDarkArmor strides cleanly through the [Golden Mystic Portal] into the ancient wooden gateway.  
+**Panel 3:** Low-angle rear close-up as the sparkling ring of the [Golden Mystic Portal] swiftly spins shut behind the armored boots of the man in dark armor from CHAR-ManInDarkArmor with a crisp vanishing spark SFX "VWOOP!".
+
+# FINAL IMAGE PROMPT — PAGE 459
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-DarkSkinnedRobedMan
+Create a full-colour 3:4 vertical comic page (Page 459) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNLIT HIMALAYAN DAYLIGHT — golden mountain sunlight welcoming the visitor through the closing spark-portal across all panels. Panel Locations (Locked): Panel 1: Golden Mystic Portal Threshold; Panel 2: Ancient Carved Wooden Sanctuary Gate; Panel 3: Inside Ancient Carved Wooden Sanctuary Gate (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-DarkSkinnedRobedMan (the dark-skinned robed man) wears layered dark-blue mystic robes over Base sheet identity. Panel 1: Close-up on the man in dark armor from CHAR-ManInDarkArmor nodding concisely at the portal threshold; speech bubble reads "Lead the way." Panel 2: Medium two-shot as the dark-skinned robed man from CHAR-DarkSkinnedRobedMan in layered dark-blue mystic robes steps respectfully aside with an inviting hand gesture while the man in dark armor from CHAR-ManInDarkArmor strides cleanly through the swirling ring of golden-amber sparks into the ancient wooden gateway. Panel 3: Low-angle rear close-up as the sparkling golden portal swiftly spins shut behind the dark armored boots of the man in dark armor from CHAR-ManInDarkArmor; crisp SFX reads "VWOOP!". Lettering rules: Include ONLY the exact quoted speech bubble and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "459" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 460 — A World Transformed
+
+**Scene:** Hidden Mountain Sanctuary Courtyard — Revealing the Mystic Compound  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-DarkSkinnedRobedMan (the dark-skinned robed man)  
+**Active location(s):** CHAR-ManInDarkArmor -> Hidden Mountain Sanctuary Courtyard; CHAR-DarkSkinnedRobedMan -> Hidden Mountain Sanctuary Courtyard  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (taking in the breathtaking mystic courtyard); CHAR-DarkSkinnedRobedMan -> State Override: Layered dark-blue mystic robes, walking calmly ahead  
+**Panels on this page:** 3  
+**Story part:** Part 460  
+**Exact source excerpt:**
+
+> In an instant, the surrounding scene changed suddenly, with ancient wooden buildings, burning incense burners, magical energy in the air, and mages practicing spells in the distance.
+
+**Page description:** The cramped brick alley vanishes completely, opening out into a breathtaking hidden Himalayan sanctuary of carved wooden pavilions, smoking bronze incense braziers, shimmering ambient magic, and distant robed apprentices weaving golden light.
+
+**Panel 1:** Sweeping panoramic wide shot of the [Hidden Mountain Sanctuary Courtyard] (serene ancient Himalayan compound featuring dark carved-wood pavilions with tiered tiled roofs, stone-flagged courtyards, ornate bronze incense braziers trailing pale smoke, and distant hooded apprentices in muted earth-toned robes practicing glowing golden geometric sigils), with the man in dark armor from CHAR-ManInDarkArmor and the dark-skinned robed man from CHAR-DarkSkinnedRobedMan framed in the lower foreground.  
+**Panel 2:** Atmospheric medium detail shot of an ornate bronze incense burner sending slender ribbons of fragrant smoke upward into sunbeams laced with tiny drifting golden motes of arcane energy while distant robed apprentices trace glowing circular shields in the courtyard.  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor glancing across the tranquil, timeless compound with genuine appreciation.
+
+# FINAL IMAGE PROMPT — PAGE 460
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-DarkSkinnedRobedMan
+Create a full-colour 3:4 vertical comic page (Page 460) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNLIT HIMALAYAN DAYLIGHT WITH GOLDEN MYSTIC MOTES — serene golden mountain sun washing across ancient timber pavilions, drifting incense smoke, and glowing golden practice sigils across all panels. Panel Locations (Locked): Panel 1: Hidden Mountain Sanctuary Courtyard; Panel 2: Hidden Mountain Sanctuary Courtyard; Panel 3: Hidden Mountain Sanctuary Courtyard (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-DarkSkinnedRobedMan (the dark-skinned robed man) wears layered dark-blue mystic robes over Base sheet identity. Panel 1: Sweeping panoramic wide shot of the serene ancient Himalayan compound featuring dark carved-wood pavilions with tiered tiled roofs, stone-flagged courtyards, ornate bronze incense braziers trailing pale smoke, and distant hooded apprentices in muted earth-toned robes practicing glowing golden geometric sigils, with the man in dark armor from CHAR-ManInDarkArmor and the dark-skinned robed man from CHAR-DarkSkinnedRobedMan framed in the lower foreground. Panel 2: Atmospheric medium detail shot of an ornate bronze incense burner sending slender ribbons of fragrant smoke upward into sunbeams laced with tiny drifting golden motes of arcane energy while distant robed apprentices trace glowing circular shields in the courtyard. Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor glancing across the tranquil, timeless compound with genuine appreciation. Lettering rules: No speech bubbles, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "460" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

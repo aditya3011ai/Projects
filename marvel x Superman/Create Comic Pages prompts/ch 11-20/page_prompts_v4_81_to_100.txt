@@ -1,0 +1,542 @@
+# PAGE PLAN
+
+- **Selected page count:** 120 (Worker 1, Batch 5/6: Pages 81–100 — freshly generated under Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `ch 11-20` (Pages 81–100 covered verbatim from the page manifest).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Desert Containment Compound]` — Temporary modular military-scientific compound built around a deep circular rocky crater in the arid desert, featuring white-and-grey corrugated prefab walls, shattered overhead roof trusses open to the stormy night sky, steel catwalk scaffolding, and floodlight towers.
+  - `[Enchanted War Hammer]` — Heavy rectangular matte-silver forged-metal war hammer with beveled edges, subtle geometric runic engravings along its faces, a short leather-wrapped handle, and a braided leather wrist loop.
+  - `[Mortal Exile Attire]` — Rugged casual earthbound clothing worn by the banished warrior until his transformation on Page 84: faded charcoal-grey Henley shirt, worn dark denim jeans, heavy scuffed brown leather work boots, no armor, no cape.
+  - `[Golden Royal Spear]` — Tall, ornate forged-gold ceremonial war spear with a twin-pronged blazing energy tip, intricately fluted metallic shaft, and glowing golden runes near the spearhead.
+  - `[Rainbow Transport Beam]` — Brilliant multi-hued prismatic column of swirling iridescent energy (violet, cyan, gold, and magenta light ribbons) descending vertically from the sky.
+  - `[Golden Throne Hall]` — Vast, cavernous gilded palace hall with towering fluted golden columns, polished mirror-like amber-gold stone floors, stepped golden dais leading up to a sculpted high throne at the far end, and warm celestial sunlight streaming through tall arched windows.
+  - `[Golden Palace Guards]` — Unnamed royal realm soldiers wearing full-body gleaming burnished-gold fluted plate armor, tall crested golden helms with open faceplates, crimson waist sashes, and carrying long golden polearm spears.
+
+---
+
+# PAGE 81 — Gathering Storm
+
+**Scene:** Golden Throne Hall to Desert Containment Compound — The Sky Darkens  
+**Characters used:** CHAR-DarkHairedManInGreen (the dark-haired man in green), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-DarkHairedManInGreen -> Inside the Golden Throne Hall (Panel 1); CHAR-TallBeardedWarrior -> Central rocky crater floor inside the Desert Containment Compound (Panels 2–3)  
+**Active character states:** CHAR-DarkHairedManInGreen -> Base sheet (holding the Golden Royal Spear, shaken); CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, gazing up as storm clouds boil overhead  
+**Panels on this page:** 3  
+**Story part:** Part 81  
+**Exact source excerpt:**
+
+> That's Odin's destroyer!"
+> At the same time, the sky suddenly darkened.
+
+**Page description:** Still reeling in the Golden Throne Hall over the destruction of his father's unstoppable construct, the scene snaps back to the desert where the night sky suddenly boils black with storm clouds.
+
+**Panel 1:** Close-up inside the radiant `[Golden Throne Hall]` on the dark-haired man in green from CHAR-DarkHairedManInGreen gripping the `[Golden Royal Spear]` with trembling disbelief; speech bubble reads "That's Father's unstoppable construct!"  
+**Panel 2:** Dramatic wide exterior shot above the breached `[Desert Containment Compound]` as massive, pitch-black thunderheads suddenly churn and swallow the desert night sky; narrator box reads "At that exact moment, the sky suddenly darkened."  
+**Panel 3:** Low-angle medium shot inside the central crater showing the tall bearded warrior from CHAR-TallBeardedWarrior in `[Mortal Exile Attire]` staring upward as fierce wind whips his hair and blue static sparks crackle across the clouds above; rumbling SFX reads "KRRR-RUMBLE..."
+
+# FINAL IMAGE PROMPT — PAGE 81
+
+Use - sheet reference CHAR-DarkHairedManInGreen, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 81) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: GOLDEN PALACE DAYLIGHT TO STORMY DESERT NIGHT — warm sunlit gold interior in Panel 1 transitioning cleanly into pitch-black storm clouds and electric blue-white night flashes above the desert crater in Panels 2–3. Panel Locations (Locked): Panel 1: Inside Golden Throne Hall; Panel 2: Stormy Night Sky Above Desert Containment Compound; Panel 3: Central Rocky Crater Floor Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-DarkHairedManInGreen (the dark-haired man in green) uses Base sheet appearance holding the ornate golden royal spear; CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, heavy brown leather work boots, no armor, no cape, no weapon). Panel 1: Close-up inside the gilded golden throne hall on the dark-haired man in green from CHAR-DarkHairedManInGreen gripping the golden royal spear with trembling disbelief; speech bubble reads "That's Father's unstoppable construct!" Panel 2: Dramatic wide exterior shot above the breached desert containment compound as massive pitch-black thunderheads suddenly churn and swallow the night sky; narrator box reads "At that exact moment, the sky suddenly darkened." Panel 3: Low-angle medium shot inside the central crater showing the tall bearded warrior from CHAR-TallBeardedWarrior staring upward as fierce wind whips his hair and blue static crackles overhead; SFX reads "KRRR-RUMBLE..." Lettering rules: Include ONLY the exact quoted speech bubble, narrator box, and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "81" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 82 — Vortex of Thunderclouds
+
+**Scene:** Desert Containment Compound — Calling the Storm  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-TallBeardedWarrior -> Central rocky crater floor inside the Desert Containment Compound  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, eyes blazing with awakening blue-white static, roaring upward  
+**Panels on this page:** 3  
+**Story part:** Part 82  
+**Exact source excerpt:**
+
+> Dark clouds gathered madly with Thor as the center, and thunder rolled in the clouds.
+> "Loki!"
+
+**Page description:** Towering storm clouds spiral violently around the warrior as their center, rolling with deafening thunder as he roars his brother's name into the tempest.
+
+**Panel 1:** Epic high-angle wide shot looking down through the breached roof of the `[Desert Containment Compound]` as a colossal funnel of pitch-black storm clouds spirals directly above the tall bearded warrior from CHAR-TallBeardedWarrior, forked blue-white lightning spiderwebbing through the vortex; narrator box reads "Dark clouds gathered madly with him at the center..."  
+**Panel 2:** Medium low-angle shot of the tall bearded warrior from CHAR-TallBeardedWarrior in `[Mortal Exile Attire]` clenching both fists at his sides as fierce gale winds whip dust around his boots and crackles of blue lightning dance along his forearms; deafening SFX reads "KRA-KOOOOM!"  
+**Panel 3:** Intense close-up on the face of the tall bearded warrior from CHAR-TallBeardedWarrior as electric blue-white sparks flash inside his eyes and he unleashes a furious roar; jagged speech bubble reads "BROTHER!"
+
+# FINAL IMAGE PROMPT — PAGE 82
+
+Use - sheet reference CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 82) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: STORMY NIGHT & ELECTRIC BLUE-WHITE FLASHES — pitch-dark storm clouds violently illuminated by crackling cyan-white lightning arcs across all panels. Panel Locations (Locked): Panel 1: Stormy Night Sky & Breached Roof of Desert Containment Compound; Panel 2: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 3: Central Rocky Crater Floor Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, heavy brown leather work boots, no armor, no cape) with crackling blue-white lightning sparks dancing across his arms and eyes. Panel 1: Epic high-angle wide shot looking down through the breached roof of the desert containment compound as a colossal funnel of pitch-black storm clouds spirals directly above the tall bearded warrior from CHAR-TallBeardedWarrior, lightning spiderwebbing through the vortex; narrator box reads "Dark clouds gathered madly with him at the center..." Panel 2: Medium low-angle shot of the tall bearded warrior from CHAR-TallBeardedWarrior clenching both fists as gale winds whip dust around his boots and blue lightning crackles along his forearms; SFX reads "KRA-KOOOOM!" Panel 3: Intense close-up on the face of the tall bearded warrior from CHAR-TallBeardedWarrior with electric blue-white sparks flashing inside his eyes as he roars; jagged speech bubble reads "BROTHER!" Lettering rules: Include ONLY the exact quoted narrator box, SFX, and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "82" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 83 — Struck by Awakening Lightning
+
+**Scene:** Desert Containment Compound — The Sky Strikes Down  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-TallBeardedWarrior -> Central rocky crater floor inside the Desert Containment Compound  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, engulfed in a colossal vertical pillar of blinding blue-white lightning  
+**Panels on this page:** 3  
+**Story part:** Part 83  
+**Exact source excerpt:**
+
+> Thor's roar echoed through the desert with thunder.
+> "You are lying!"
+> A bolt of lightning struck Thor!
+
+**Page description:** Realizing his brother's deception at last, the warrior's thunderous roar shakes the desert just as a blinding pillar of heavenly lightning strikes straight down upon him.
+
+**Panel 1:** Wide exterior shot of the `[Desert Containment Compound]` in the dark desert as sonic thunder ripples outward from the crater and lightning forks across the entire horizon; narrator box reads "His roar echoed across the desert with rolling thunder."  
+**Panel 2:** Fierce medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior glaring straight up at his brother's shimmering emerald illusion on the rim, blue lightning swirling around his shoulders; jagged speech bubble reads "You are lying!"  
+**Panel 3:** Spectacular vertical full-height impact panel showing a massive, blinding column of pure blue-white lightning slamming straight down from the storm vortex onto the tall bearded warrior from CHAR-TallBeardedWarrior at the center of the crater, blasting rocks and sparks outward; titanic SFX reads "KRA-BOOOOOOM!!"
+
+# FINAL IMAGE PROMPT — PAGE 83
+
+Use - sheet reference CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 83) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: STORMY NIGHT & BLINDING LIGHTNING COLUMN — intense dazzling cyan-white electric glare illuminating the desert night and crater across all panels. Panel Locations (Locked): Panel 1: Exterior of Desert Containment Compound Under Stormy Sky; Panel 2: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 3: Central Rocky Crater Floor Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing in Panel 2 and is engulfed in a massive vertical pillar of blinding blue-white lightning in Panel 3. Panel 1: Wide exterior shot of the desert containment compound in the dark desert as lightning forks across the entire stormy horizon; narrator box reads "His roar echoed across the desert with rolling thunder." Panel 2: Fierce medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior glaring upward with blue lightning swirling around his shoulders; jagged speech bubble reads "You are lying!" Panel 3: Spectacular vertical impact shot showing a massive, blinding column of pure blue-white lightning slamming straight down from the storm vortex onto the tall bearded warrior from CHAR-TallBeardedWarrior at the center of the crater, blasting sparks outward; titanic SFX reads "KRA-BOOOOOOM!!" Lettering rules: Include ONLY the exact quoted narrator box, speech bubble, and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "83" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 84 — Transformation in Blinding Light
+
+**Scene:** Desert Containment Compound — Divine Armor Materializes  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-TallBeardedWarrior -> Central rocky crater floor inside the Desert Containment Compound  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Mid-transformation inside swirling blue-white lightning, mortal clothes dissolving as gleaming metallic warrior armor plates weave across his arms and torso  
+**Panels on this page:** 3  
+**Story part:** Part 84  
+**Exact source excerpt:**
+
+> In the dazzling light, Thor's figure began to change.
+
+**Page description:** Enveloped inside the dazzling column of crackling electricity, the warrior's mortal clothes vanish as gleaming metallic battle armor and chainmail plates forge themselves directly onto his body.
+
+**Panel 1:** Radiant medium full shot of the tall bearded warrior from CHAR-TallBeardedWarrior standing tall inside the blinding vortex of spiraling blue-white lightning arcs, his posture straightening with renewed divine strength; narrator box reads "Within the dazzling light, his form began to transform."  
+**Panel 2:** Dynamic close-up on the warrior's forearm and chest as shimmering silver-steel mail and dark metallic armor plates materialize out of crackling white-blue sparks, replacing his mortal shirt; electric SFX reads "ZZZ-SHING!"  
+**Panel 3:** Low-angle medium shot through glowing electric haze as heavy armored greaves and silver-plated pauldrons lock cleanly into place across the frame of the tall bearded warrior from CHAR-TallBeardedWarrior; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 84
+
+Use - sheet reference CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 84) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DAZZLING BLUE-WHITE LIGHTNING AURA — brilliant incandescent cyan-white electrical light radiating outward from the warrior across the dark night crater in all panels. Panel Locations (Locked): Panel 1: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 2: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 3: Central Rocky Crater Floor Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) is mid-transformation, with crackling lightning weaving his Base sheet metallic battle armor directly over his body. Panel 1: Radiant medium full shot of the tall bearded warrior from CHAR-TallBeardedWarrior standing tall inside a blinding vortex of spiraling blue-white lightning arcs; narrator box reads "Within the dazzling light, his form began to transform." Panel 2: Dynamic close-up on the forearm and chest of the tall bearded warrior from CHAR-TallBeardedWarrior as shimmering silver-steel mail and dark metallic battle armor plates materialize out of crackling sparks; SFX reads "ZZZ-SHING!" Panel 3: Low-angle medium shot through glowing electric haze as armored greaves and silver-plated pauldrons lock cleanly into place across the tall bearded warrior from CHAR-TallBeardedWarrior; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "84" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 85 — The Cloak and the Returning Hammer
+
+**Scene:** Desert Containment Compound — Summoning the Hammer  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-TallBeardedWarrior -> Central rocky crater floor inside the Desert Containment Compound  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (full metallic battle armor with flowing crimson cloak billowing dramatically, right hand outstretched)  
+**Panels on this page:** 3  
+**Story part:** Part 85  
+**Exact source excerpt:**
+
+> The red cloak flew automatically without wind, and Thor's hammer flew into his hands automatically.
+
+**Page description:** A sweeping crimson cloak unfurls from his shoulders without wind as the enchanted war hammer rips free from the rocky mound and rockets straight into his outstretched hand.
+
+**Panel 1:** Heroic medium shot from behind and to the side of the tall bearded warrior from CHAR-TallBeardedWarrior in full battle armor as his vivid crimson cloak unfurls and billows dramatically behind him in the electric air while he extends his right hand; no dialogue.  
+**Panel 2:** Dynamic action close-up on the rocky crater mound as the `[Enchanted War Hammer]` (heavy rectangular matte-silver forged-metal war hammer with beveled edges and short leather-wrapped handle) shatters loose from the stone with a burst of blue lightning and rockets horizontally through the air; explosive SFX reads "KRA-SHHH—WHOOSH!"  
+**Panel 3:** Impact close-up as the handle of the `[Enchanted War Hammer]` slaps squarely into the open palm of the tall bearded warrior from CHAR-TallBeardedWarrior, erupting with a radial shockwave of crackling cyan-white lightning; crisp SFX reads "THWACK—ZZZT!"
+
+# FINAL IMAGE PROMPT — PAGE 85
+
+Use - sheet reference CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 85) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DAZZLING BLUE-WHITE LIGHTNING & NIGHT CRATER — brilliant cyan-white lightning arcs flashing across gleaming silver armor and vivid crimson fabric across all panels. Panel Locations (Locked): Panel 1: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 2: Central Rocky Crater Mound Inside Desert Containment Compound; Panel 3: Central Rocky Crater Floor Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) now uses his full Base sheet armored appearance with flowing crimson cloak. Panel 1: Heroic medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior in full battle armor as his vivid crimson cloak unfurls and billows dramatically behind him without wind while he extends his right hand; no dialogue. Panel 2: Dynamic action close-up on the rocky mound as the heavy rectangular matte-silver forged-metal war hammer shatters loose from the stone in a burst of blue lightning and rockets through the air; SFX reads "KRA-SHHH—WHOOSH!" Panel 3: Impact close-up as the leather-wrapped handle of the matte-silver war hammer slaps squarely into the outstretched palm of the tall bearded warrior from CHAR-TallBeardedWarrior, erupting with a radial ring of crackling lightning; SFX reads "THWACK—ZZZT!" Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "85" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 86 — Reborn as the God of Thunder
+
+**Scene:** Desert Containment Compound — Full Restored Majesty  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-TallBeardedWarrior -> Central rocky crater floor inside the Desert Containment Compound  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (full metallic battle armor, flowing crimson cloak, wielding the lightning-wreathed Enchanted War Hammer)  
+**Panels on this page:** 3  
+**Story part:** Part 86  
+**Exact source excerpt:**
+
+> When the lightning dissipated, Thor had regained his form as the God of Thunder, with Mjolnir flashing with lightning in his hand.
+
+**Page description:** As the blinding lightning fades, the tall bearded warrior stands fully restored in all his armored glory, crimson cloak streaming and his war hammer crackling fiercely with blue-white arcs.
+
+**Panel 1:** Wide atmospheric shot inside the central crater of the `[Desert Containment Compound]` as the blinding column of lightning dissipates into curling tendrils of electric mist around the towering armored silhouette; no dialogue.  
+**Panel 2:** Iconic low-angle full-body hero shot of the tall bearded warrior from CHAR-TallBeardedWarrior fully restored in his gleaming battle armor and sweeping crimson cloak, wielding the `[Enchanted War Hammer]` crackling vividly with blue-white lightning at his side; narrator box reads "When the lightning faded, the God of Thunder stood restored."  
+**Panel 3:** Tight close-up on the `[Enchanted War Hammer]` gripped firmly in his right hand as jagged arcs of cyan-white lightning dance across its runic silver head; electric SFX reads "KZZZT—CRACKLE!"
+
+# FINAL IMAGE PROMPT — PAGE 86
+
+Use - sheet reference CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 86) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: STORMY NIGHT & ELECTRIC BLUE-WHITE AURA — white crater floodlights enriched by vibrant cyan-white lightning arcs illuminating polished silver armor and crimson cape across all panels. Panel Locations (Locked): Panel 1: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 2: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 3: Central Rocky Crater Floor Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) uses full Base sheet armored appearance holding the lightning-charged matte-silver war hammer. Panel 1: Wide atmospheric shot inside the central crater of the desert containment compound as the blinding lightning column dissipates into curling electric mist; no dialogue. Panel 2: Iconic low-angle full-body hero shot of the tall bearded warrior from CHAR-TallBeardedWarrior fully restored in gleaming battle armor and sweeping crimson cloak, holding his matte-silver war hammer crackling vividly with blue-white lightning; narrator box reads "When the lightning faded, the God of Thunder stood restored." Panel 3: Tight close-up on the matte-silver war hammer gripped firmly in his hand as jagged arcs of lightning dance across its runic surface; SFX reads "KZZZT—CRACKLE!" Lettering rules: Include ONLY the exact quoted narrator box and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "86" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 87 — Deadpan Critique
+
+**Scene:** Desert Containment Compound — Dry Remark  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior -> Central rocky crater floor inside the Desert Containment Compound  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (arms crossed, deadpan dry expression); CHAR-TallBeardedWarrior -> Base sheet (heroic armored pose slightly deflated)  
+**Panels on this page:** 3  
+**Story part:** Part 87  
+**Exact source excerpt:**
+
+> Xiao Han crossed his arms and said, "You're only starting to transform after the enemy is gone?"
+
+**Page description:** Undercutting the grand heroic moment completely, the man in dark armor folds his arms beside the cooling split wreckage of the construct and dryly asks why he waited until the enemy was already gone to transform.
+
+**Panel 1:** Wide comedic-contrast shot across the crater floor of the `[Desert Containment Compound]` showing the cooling split metal wreckage of the defeated construct smoking quietly in the background while the man in dark armor from CHAR-ManInDarkArmor folds his arms calmly and eyes the dramatic, lightning-wreathed tall bearded warrior from CHAR-TallBeardedWarrior; no dialogue.  
+**Panel 2:** Medium close-up on the deadpan, faintly wry face of the man in dark armor from CHAR-ManInDarkArmor tilting his head slightly; speech bubble reads "You're only starting to transform after the enemy is gone?"  
+**Panel 3:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior blinking awkwardly as the dramatic lightning around his shoulders sputters down a notch; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 87
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 87) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT CRATER FLOODLIGHT & FADING LIGHTNING — crisp white floodlights with soft fading blue sparks around the warrior across all panels. Panel Locations (Locked): Panel 1: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 2: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 3: Central Rocky Crater Floor Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Panel 1: Wide contrast shot across the crater floor of the desert containment compound showing the smoking split metal wreckage in the background while the man in dark armor from CHAR-ManInDarkArmor folds his arms calmly and eyes the lightning-wreathed tall bearded warrior from CHAR-TallBeardedWarrior; no dialogue. Panel 2: Medium close-up on the deadpan, faintly wry face of the man in dark armor from CHAR-ManInDarkArmor tilting his head slightly; speech bubble reads "You're only starting to transform after the enemy is gone?" Panel 3: Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior blinking awkwardly as the lightning around his shoulders sputters down; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "87" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 88 — "The Sense of Ritual"
+
+**Scene:** Desert Containment Compound — Awkward Defense  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor -> Central rocky crater floor inside the Desert Containment Compound  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (coughing awkwardly behind a gauntleted fist, trying to keep his dignity); CHAR-ManInDarkArmor -> Base sheet (unimpressed)  
+**Panels on this page:** 3  
+**Story part:** Part 88  
+**Exact source excerpt:**
+
+> Thor coughed awkwardly: "This... the sense of ritual is very important."
+
+**Page description:** Clearing his throat awkwardly to salvage his regal dignity, the tall bearded warrior insists that a proper sense of ritual is very important.
+
+**Panel 1:** Medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior lifting one gauntleted fist to his mouth and coughing awkwardly while glancing sideways; small SFX reads "AHEM—"  
+**Panel 2:** Medium two-shot of the tall bearded warrior from CHAR-TallBeardedWarrior straightening his crimson cloak with earnest pride while the man in dark armor from CHAR-ManInDarkArmor looks on dryly; speech bubble reads "This... the sense of ritual is very important."  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor turning his gaze back up toward the crater rim as green sparks flicker there; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 88
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 88) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT CRATER FLOODLIGHT & FAINT EMERALD RIM — white overhead floodlights with fading green glow from the upper crater rim across all panels. Panel Locations (Locked): Panel 1: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 2: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 3: Central Rocky Crater Floor Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) and CHAR-ManInDarkArmor (the man in dark armor) use Base sheet appearances. Panel 1: Medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior lifting a gauntleted fist to his mouth and coughing awkwardly while glancing sideways; small SFX reads "AHEM—" Panel 2: Medium two-shot of the tall bearded warrior from CHAR-TallBeardedWarrior straightening his crimson cloak with earnest pride while the man in dark armor from CHAR-ManInDarkArmor looks on dryly; speech bubble reads "This... the sense of ritual is very important." Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor turning his gaze back up toward the crater rim as green sparks flicker; no dialogue. Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "88" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 89 — The Illusion Dissolves
+
+**Scene:** Desert Containment Compound — Fading Projection  
+**Characters used:** CHAR-DarkHairedManInGreen (the dark-haired man in green)  
+**Active location(s):** CHAR-DarkHairedManInGreen -> Crater rim inside the Desert Containment Compound  
+**Active character states:** CHAR-DarkHairedManInGreen -> State Override: Translucent emerald-rimmed magical illusion beginning to shimmer and break apart into drifting green light wisps  
+**Panels on this page:** 3  
+**Story part:** Part 89  
+**Exact source excerpt:**
+
+> Loki's illusion began to dissipate.
+
+**Page description:** Up on the crater rim, the dark-haired man in green's magical projection flickers violently and begins dissolving into ribbons of emerald mist.
+
+**Panel 1:** Medium full shot on the crater rim of the `[Desert Containment Compound]` as the form of the dark-haired man in green from CHAR-DarkHairedManInGreen ripples like distorted water, turning semi-transparent along the edges of his emerald cloak; shimmering SFX reads "SHHHHMM—"  
+**Panel 2:** Medium close-up showing glowing green geometric wisps peeling away from the shoulders and `[Golden Royal Spear]` of the fading projection of the dark-haired man in green from CHAR-DarkHairedManInGreen; narrator box reads "His illusion began to dissolve."  
+**Panel 3:** Tight close-up on the flickering, semi-transparent face of the dark-haired man in green from CHAR-DarkHairedManInGreen scowling bitterly downward as the emerald vortex behind him snaps shut; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 89
+
+Use - sheet reference CHAR-DarkHairedManInGreen
+Create a full-colour 3:4 vertical comic page (Page 89) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT CRATER FLOODLIGHT & FADING EMERALD GLOW — white crater floodlights overpowering the dissipating green mystical light on the crater rim across all panels. Panel Locations (Locked): Panel 1: Crater Rim Inside Desert Containment Compound; Panel 2: Crater Rim Inside Desert Containment Compound; Panel 3: Crater Rim Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-DarkHairedManInGreen (the dark-haired man in green) appears as a semi-transparent emerald-rimmed magical illusion dissolving into wisps of green light while holding the golden royal spear. Panel 1: Medium full shot on the crater rim of the desert containment compound as the form of the dark-haired man in green from CHAR-DarkHairedManInGreen ripples and turns semi-transparent along the edges of his green cloak; SFX reads "SHHHHMM—" Panel 2: Medium close-up showing glowing green wisps peeling away from the shoulders and golden royal spear of the fading projection of the dark-haired man in green from CHAR-DarkHairedManInGreen; narrator box reads "His illusion began to dissolve." Panel 3: Tight close-up on the flickering, semi-transparent face of the dark-haired man in green from CHAR-DarkHairedManInGreen scowling bitterly downward; no dialogue. Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "89" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 90 — Parting Threat and Call to the Gatekeeper
+
+**Scene:** Desert Containment Compound — Challenge Accepted  
+**Characters used:** CHAR-DarkHairedManInGreen (the dark-haired man in green), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-DarkHairedManInGreen -> Crater rim (Panel 1); CHAR-TallBeardedWarrior -> Central rocky crater floor inside the Desert Containment Compound (Panels 2–3)  
+**Active character states:** CHAR-DarkHairedManInGreen -> State Override: Nearly dissolved emerald illusion snarling in shock and anger; CHAR-TallBeardedWarrior -> Base sheet (raising his war hammer high toward the night sky)  
+**Panels on this page:** 3  
+**Story part:** Part 90  
+**Exact source excerpt:**
+
+> His final expression was one of shock and anger: "Do you think this is the end?
+> See you in Asgard!"
+> Thor raised his hammer high: "Heimdall!
+
+**Page description:** Snarling a parting challenge before his illusion vanishes completely, the dark-haired man in green invites them to the golden realm—and the tall bearded warrior immediately raises his hammer high to summon the gatekeeper.
+
+**Panel 1:** Tight close-up on the dissolving emerald projection of the dark-haired man in green from CHAR-DarkHairedManInGreen glaring down with shock and fury as his face breaks apart into green sparks; speech bubble reads "Do you think this is the end? See you in the golden realm!"  
+**Panel 2:** Medium shot of the empty crater rim where only a fading swirl of emerald dust drifts into the night air; no dialogue.  
+**Panel 3:** Heroic low-angle medium full shot of the tall bearded warrior from CHAR-TallBeardedWarrior in full armor and crimson cloak planting his boots wide and raising the lightning-charged `[Enchanted War Hammer]` straight toward the dark starry sky; bold speech bubble reads "Gatekeeper!"
+
+# FINAL IMAGE PROMPT — PAGE 90
+
+Use - sheet reference CHAR-DarkHairedManInGreen, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 90) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT CRATER FLOODLIGHT — fading green illusion glow in Panels 1–2 transitioning to cool blue-white lightning highlights and white floodlights on the warrior in Panel 3. Panel Locations (Locked): Panel 1: Crater Rim Inside Desert Containment Compound; Panel 2: Crater Rim Inside Desert Containment Compound; Panel 3: Central Rocky Crater Floor Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-DarkHairedManInGreen (the dark-haired man in green) is nearly dissolved into green light sparks in Panel 1; CHAR-TallBeardedWarrior (the tall bearded warrior) uses full Base sheet armored appearance holding the lightning-charged matte-silver war hammer. Panel 1: Tight close-up on the dissolving emerald projection of the dark-haired man in green from CHAR-DarkHairedManInGreen glaring down with shock and fury as his face breaks apart into green sparks; speech bubble reads "Do you think this is the end? See you in the golden realm!" Panel 2: Medium shot of the empty crater rim where only a fading swirl of emerald dust drifts into the night air; no dialogue. Panel 3: Heroic low-angle medium full shot of the tall bearded warrior from CHAR-TallBeardedWarrior planting his boots wide and raising his matte-silver war hammer straight toward the night sky; bold speech bubble reads "Gatekeeper!" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "90" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 91 — "Open the Rainbow Bridge!"
+
+**Scene:** Desert Containment Compound — Summoning the Bridge  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor -> Central rocky crater floor inside the Desert Containment Compound  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (shouting skyward with hammer raised); CHAR-ManInDarkArmor -> Base sheet (standing beside him, glancing calmly up at the sky)  
+**Panels on this page:** 3  
+**Story part:** Part 91  
+**Exact source excerpt:**
+
+> Open the Rainbow Bridge!"
+
+**Page description:** Calling skyward with thunderous authority, the tall bearded warrior commands the Rainbow Bridge to open as the night clouds part in a brilliant prismatic flare.
+
+**Panel 1:** Dynamic low-angle close-up on the tall bearded warrior from CHAR-TallBeardedWarrior shouting straight upward toward the open night sky through the torn compound roof, crimson cloak billowing behind him; bold speech bubble reads "Open the Rainbow Bridge!"  
+**Panel 2:** Medium two-shot of the tall bearded warrior from CHAR-TallBeardedWarrior holding the `[Enchanted War Hammer]` aloft beside the calm man in dark armor from CHAR-ManInDarkArmor, who gazes upward with quiet curiosity as multi-colored light begins to reflect across their armor; no dialogue.  
+**Panel 3:** Dramatic upward sky shot above the breached `[Desert Containment Compound]` as the dark clouds split open into a dazzling swirling pinhole of iridescent violet, gold, cyan, and magenta light; resonant SFX reads "SHWOOOOOOM—"
+
+# FINAL IMAGE PROMPT — PAGE 91
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 91) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT CRATER FLOODLIGHT & PRISMATIC SKY FLARE — dark desert night broken open by brilliant iridescent rainbow-hued light pouring down from above across all panels. Panel Locations (Locked): Panel 1: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 2: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 3: Night Sky Above Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) and CHAR-ManInDarkArmor (the man in dark armor) use Base sheet appearances. Panel 1: Dynamic low-angle close-up on the tall bearded warrior from CHAR-TallBeardedWarrior shouting straight upward toward the open night sky, crimson cloak billowing; bold speech bubble reads "Open the Rainbow Bridge!" Panel 2: Medium two-shot of the tall bearded warrior from CHAR-TallBeardedWarrior holding his matte-silver war hammer aloft beside the calm man in dark armor from CHAR-ManInDarkArmor as multi-colored light reflects across their armor; no dialogue. Panel 3: Dramatic upward sky shot above the breached desert containment compound as dark clouds split open into a dazzling swirling vortex of iridescent violet, gold, cyan, and magenta light; SFX reads "SHWOOOOOOM—" Lettering rules: Include ONLY the exact quoted speech bubble and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "91" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 92 — Prismatic Pillar of Light
+
+**Scene:** Desert Containment Compound — Dimensional Transport  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-ToweringMetalConstruct (the towering metal construct)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior, CHAR-ToweringMetalConstruct -> Engulfed inside the Rainbow Transport Beam in the central crater  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet; CHAR-TallBeardedWarrior -> Base sheet; CHAR-ToweringMetalConstruct -> State Override: Split lifeless metal remains lying on the crater floor beside them  
+**Panels on this page:** 3  
+**Story part:** Part 92  
+**Exact source excerpt:**
+
+> Colorful beams of light descended from the sky, covering Xiao Han, Thor, and the remains of the Destroyer.
+
+**Page description:** A colossal prismatic pillar of rainbow light slams down from the heavens, enveloping the man in dark armor, the tall bearded warrior, and the split metallic remains of the construct before whisking them upward.
+
+**Panel 1:** Epic wide exterior shot of the `[Desert Containment Compound]` as the colossal `[Rainbow Transport Beam]` (brilliant multi-hued prismatic column of swirling iridescent violet, cyan, gold, and magenta light ribbons) plunges vertically from the night sky straight into the breached crater; thunderous SFX reads "BWOOOOOOOM!!"  
+**Panel 2:** Dramatic interior beam shot showing the man in dark armor from CHAR-ManInDarkArmor, the tall bearded warrior from CHAR-TallBeardedWarrior, and the split metallic remains of the towering metal construct from CHAR-ToweringMetalConstruct engulfed together inside the swirling iridescent energy column as they begin to lift off the rocky ground; narrator box reads "Prismatic beams of light descended, enveloping them and the construct's remains."  
+**Panel 3:** High-speed vertical ascension shot as the `[Rainbow Transport Beam]` snaps skyward in a blinding flash, leaving only glowing circular geometric scorch marks etched into the empty crater floor below; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 92
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior, CHAR-ToweringMetalConstruct
+Create a full-colour 3:4 vertical comic page (Page 92) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRILLIANT IRIDESCENT RAINBOW LIGHT — intense violet, cyan, gold, and magenta prismatic illumination transforming the dark desert night across all panels. Panel Locations (Locked): Panel 1: Exterior of Desert Containment Compound; Panel 2: Inside Rainbow Transport Beam in Central Crater; Panel 3: Empty Scorched Central Crater Floor Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances; CHAR-ToweringMetalConstruct (the towering metal construct) appears strictly as its split lifeless metal remains lifted beside them. Panel 1: Epic wide exterior shot of the desert containment compound as a colossal multi-hued prismatic column of swirling violet, cyan, gold, and magenta light plunges vertically from the night sky into the breached crater; SFX reads "BWOOOOOOOM!!" Panel 2: Dramatic shot inside the swirling prismatic beam showing the man in dark armor from CHAR-ManInDarkArmor, the tall bearded warrior from CHAR-TallBeardedWarrior, and the split metallic remains of the towering metal construct from CHAR-ToweringMetalConstruct engulfed together and lifting skyward; narrator box reads "Prismatic beams of light descended, enveloping them and the construct's remains." Panel 3: High-speed shot as the rainbow beam snaps skyward in a blinding flash, leaving glowing geometric scorch rings on the empty crater floor; no dialogue. Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "92" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 93 — Arrival in the Golden Hall
+
+**Scene:** Golden Throne Hall — Surrounded by Spears  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior -> Center of the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (standing calmly amid gleaming spears); CHAR-TallBeardedWarrior -> Base sheet (gripping his war hammer, surveying the encircling guards)  
+**Panels on this page:** 3  
+**Story part:** Part 93  
+**Exact source excerpt:**
+
+> When the light faded, the two were already standing in the golden hall of Asgard, surrounded by dozens of Asgardian guards who were on high alert, with spears pointed at them.
+
+**Page description:** As the prismatic light fades away, the two warriors materialize inside the magnificent Golden Throne Hall, instantly encircled by dozens of gleaming golden palace guards with long spears leveled at them.
+
+**Panel 1:** Radiant transition shot inside the vast `[Golden Throne Hall]` (cavernous gilded palace hall with towering fluted golden columns, polished mirror-like amber-gold stone floors, and warm celestial sunlight streaming through tall arched windows) as the shimmering `[Rainbow Transport Beam]` fades cleanly away around the man in dark armor from CHAR-ManInDarkArmor and the tall bearded warrior from CHAR-TallBeardedWarrior; narrator box reads "When the light faded, they stood inside the golden palace hall."  
+**Panel 2:** Sweeping wide dramatic shot showing dozens of `[Golden Palace Guards]` (full-body gleaming burnished-gold fluted plate armor, tall crested golden helms with open faceplates, crimson waist sashes, long golden polearm spears) forming a tight, bristling ring around the two arrivals with every spear point aimed inward; crisp metallic SFX reads "SHING—CLANK!"  
+**Panel 3:** Medium two-shot of the man in dark armor from CHAR-ManInDarkArmor and the tall bearded warrior from CHAR-TallBeardedWarrior standing back-to-shoulder at the center of the gilded spear ring, completely undaunted; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 93
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 93) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — warm celestial sunlight pouring through towering arched windows across polished amber-gold stone and gleaming burnished-gold armor in all panels. Panel Locations (Locked): Panel 1: Inside Golden Throne Hall; Panel 2: Inside Golden Throne Hall; Panel 3: Inside Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Panel 1: Radiant shot inside a vast gilded palace hall with towering fluted golden columns and polished amber-gold stone floors as a fading prismatic rainbow light column dissipates around the man in dark armor from CHAR-ManInDarkArmor and the tall bearded warrior from CHAR-TallBeardedWarrior; narrator box reads "When the light faded, they stood inside the golden palace hall." Panel 2: Sweeping wide shot showing dozens of unnamed royal palace guards in gleaming burnished-gold fluted plate armor, tall crested golden helms, and crimson waist sashes forming a tight ring around the two arrivals with long golden polearm spears leveled at them; SFX reads "SHING—CLANK!" Panel 3: Medium two-shot of the man in dark armor from CHAR-ManInDarkArmor and the tall bearded warrior from CHAR-TallBeardedWarrior standing undaunted at the center of the gleaming spear ring; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "93" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 94 — "Welcome Home."
+
+**Scene:** Golden Throne Hall — Greeting From the Dais  
+**Characters used:** CHAR-DarkHairedManInGreen (the dark-haired man in green), CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-DarkHairedManInGreen -> Top of the stepped golden throne dais; CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor -> Center floor of the Golden Throne Hall  
+**Active character states:** CHAR-DarkHairedManInGreen -> Base sheet (standing imperiously before the throne, holding the Golden Royal Spear); CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor -> Base sheet (looking down the grand hall toward him)  
+**Panels on this page:** 3  
+**Story part:** Part 94  
+**Exact source excerpt:**
+
+> "Welcome home."
+
+**Page description:** From the far end of the gleaming gilded hall, the dark-haired man in green looks down from the throne dais with cold theatrical poise and greets his brother home.
+
+**Panel 1:** Grand symmetrical perspective shot down the sunlit length of the `[Golden Throne Hall]` past the bristling ranks of `[Golden Palace Guards]` toward the elevated stepped golden dais where the dark-haired man in green from CHAR-DarkHairedManInGreen stands poised before the high throne; no dialogue.  
+**Panel 2:** Medium close-up on the dark-haired man in green from CHAR-DarkHairedManInGreen resting one hand on the `[Golden Royal Spear]`, his emerald cloak draped smoothly over his shoulders and a cold, composed smile on his lips; speech bubble reads "Welcome home."  
+**Panel 3:** Medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior glaring down the hall past the golden spear tips while the man in dark armor from CHAR-ManInDarkArmor stands calmly beside him; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 94
+
+Use - sheet reference CHAR-DarkHairedManInGreen, CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 94) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — rich celestial sunbeams illuminating fluted golden pillars and polished amber-gold floors across all panels. Panel Locations (Locked): Panel 1: Inside Golden Throne Hall; Panel 2: Stepped Golden Throne Dais Inside Golden Throne Hall; Panel 3: Center Floor of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-DarkHairedManInGreen (the dark-haired man in green) uses Base sheet appearance holding the ornate golden royal spear; CHAR-TallBeardedWarrior (the tall bearded warrior) and CHAR-ManInDarkArmor (the man in dark armor) use Base sheet appearances. Panel 1: Grand symmetrical perspective shot down the sunlit golden throne hall past ranks of golden-armored palace guards toward the stepped golden dais where the dark-haired man in green from CHAR-DarkHairedManInGreen stands before the high throne; no dialogue. Panel 2: Medium close-up on the dark-haired man in green from CHAR-DarkHairedManInGreen resting one hand on the golden royal spear with a cold, composed smile; speech bubble reads "Welcome home." Panel 3: Medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior glaring down the hall past leveled golden spear tips while the man in dark armor from CHAR-ManInDarkArmor stands calmly beside him; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "94" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 95 — Well Prepared
+
+**Scene:** Golden Throne Hall — Calm Appraisal  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior -> Center floor of the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (raising an eyebrow in casual amusement); CHAR-TallBeardedWarrior -> Base sheet (tense and ready)  
+**Panels on this page:** 3  
+**Story part:** Part 95  
+**Exact source excerpt:**
+
+> Xiao Han raised his eyebrows, "It seems your brother is well prepared."
+
+**Page description:** Glancing casually around the gleaming circle of golden-armored soldiers and their leveled polearms, the man in dark armor raises his eyebrows and remarks lightly on the reception.
+
+**Panel 1:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor raising his eyebrows slightly as warm golden palace light gleams off his dark exoskeleton armor; no dialogue.  
+**Panel 2:** Medium wide shot sweeping past the ring of tense `[Golden Palace Guards]` gripping their long golden spears, framing the relaxed man in dark armor from CHAR-ManInDarkArmor glancing toward the tall bearded warrior from CHAR-TallBeardedWarrior; speech bubble reads "It seems your brother is well prepared."  
+**Panel 3:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior narrowing his eyes toward the throne dais, jaw set tight; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 95
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 95) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — bright warm celestial sunlight reflecting off gilded stone floors and armor across all panels. Panel Locations (Locked): Panel 1: Center Floor of Golden Throne Hall; Panel 2: Center Floor of Golden Throne Hall; Panel 3: Center Floor of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Panel 1: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor raising his eyebrows slightly as warm golden light gleams off his dark armor; no dialogue. Panel 2: Medium wide shot sweeping past the ring of golden-armored palace guards gripping long golden spears, framing the relaxed man in dark armor from CHAR-ManInDarkArmor glancing toward the tall bearded warrior from CHAR-TallBeardedWarrior; speech bubble reads "It seems your brother is well prepared." Panel 3: Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior narrowing his eyes toward the throne dais, jaw set tight; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "95" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 96 — Crackling Lightning Stance
+
+**Scene:** Golden Throne Hall — Ready for Battle  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-TallBeardedWarrior -> Center floor of the Golden Throne Hall  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (gripping his Enchanted War Hammer tightly as blue-white lightning arcs around his armor)  
+**Panels on this page:** 3  
+**Story part:** Part 96  
+**Exact source excerpt:**
+
+> Thor gripped his hammer tightly, lightning darting around him.
+> "He's always like this."
+
+**Page description:** Tightening his grip on his war hammer until blue-white lightning darts fiercely around his armor, the tall bearded warrior mutters that his brother has always been this way.
+
+**Panel 1:** Tight close-up on the armored fist of the tall bearded warrior from CHAR-TallBeardedWarrior clenching tightly around the leather-wrapped handle of the `[Enchanted War Hammer]` as bright cyan-white sparks snap off his knuckles; electric SFX reads "KZZZT!"  
+**Panel 2:** Dynamic medium full shot of the tall bearded warrior from CHAR-TallBeardedWarrior settling into a battle stance on the polished golden floor of the `[Golden Throne Hall]`, arcs of vivid lightning darting around his silver armor and billowing crimson cloak; no dialogue.  
+**Panel 3:** Close-up on the determined, battle-ready face of the tall bearded warrior from CHAR-TallBeardedWarrior lit by flickering blue sparks; speech bubble reads "He's always like this."
+
+# FINAL IMAGE PROMPT — PAGE 96
+
+Use - sheet reference CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 96) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT & BLUE LIGHTNING — warm sunlit gold palace backdrop contrasted sharply by crackling cyan-white lightning arcs around the warrior across all panels. Panel Locations (Locked): Panel 1: Center Floor of Golden Throne Hall; Panel 2: Center Floor of Golden Throne Hall; Panel 3: Center Floor of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) uses Base sheet appearance with vivid blue-white lightning darting around his armor and matte-silver war hammer. Panel 1: Tight close-up on the armored fist of the tall bearded warrior from CHAR-TallBeardedWarrior clenching tightly around the leather-wrapped handle of his matte-silver war hammer as bright sparks snap off his knuckles; SFX reads "KZZZT!" Panel 2: Dynamic medium full shot of the tall bearded warrior from CHAR-TallBeardedWarrior settling into a battle stance on the polished golden floor, arcs of vivid lightning darting around his armor and crimson cloak; no dialogue. Panel 3: Close-up on the determined, battle-ready face of the tall bearded warrior from CHAR-TallBeardedWarrior lit by flickering blue sparks; speech bubble reads "He's always like this." Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "96" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 97 — "Deal With Them."
+
+**Scene:** Golden Throne Hall — The Usurper Gives the Order  
+**Characters used:** CHAR-DarkHairedManInGreen (the dark-haired man in green)  
+**Active location(s):** CHAR-DarkHairedManInGreen -> Top of the stepped golden throne dais inside the Golden Throne Hall  
+**Active character states:** CHAR-DarkHairedManInGreen -> Base sheet (holding the Golden Royal Spear, face dark and gloomy)  
+**Panels on this page:** 3  
+**Story part:** Part 97  
+**Exact source excerpt:**
+
+> At the end of the hall, Loki stood in front of the throne, holding the spear Gungnir, his face gloomy: "Deal with them."
+
+**Page description:** Standing darkly before the high throne at the far end of the hall with the golden royal spear in hand, the dark-haired man in green orders his palace guards to attack.
+
+**Panel 1:** Low-angle wide shot at the far end of the `[Golden Throne Hall]` framing the dark-haired man in green from CHAR-DarkHairedManInGreen standing tall in front of the sculpted golden throne, the `[Golden Royal Spear]` gleaming beside him; no dialogue.  
+**Panel 2:** Medium close-up on the gloomy, coldly angered face of the dark-haired man in green from CHAR-DarkHairedManInGreen as he tilts the `[Golden Royal Spear]` slightly forward toward the intruders; speech bubble reads "Deal with them."  
+**Panel 3:** Tight close-up on the twin-pronged golden tip of the `[Golden Royal Spear]` flaring brightly as the order rings across the gilded chamber; subtle energy SFX reads "HMMMM—"
+
+# FINAL IMAGE PROMPT — PAGE 97
+
+Use - sheet reference CHAR-DarkHairedManInGreen
+Create a full-colour 3:4 vertical comic page (Page 97) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — rich golden sunbeams with moody long shadows cast down the throne dais across all panels. Panel Locations (Locked): Panel 1: Stepped Golden Throne Dais Inside Golden Throne Hall; Panel 2: Stepped Golden Throne Dais Inside Golden Throne Hall; Panel 3: Stepped Golden Throne Dais Inside Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-DarkHairedManInGreen (the dark-haired man in green) uses Base sheet appearance holding the ornate golden royal spear. Panel 1: Low-angle wide shot at the far end of the golden throne hall framing the dark-haired man in green from CHAR-DarkHairedManInGreen standing tall before the sculpted golden throne, holding the golden royal spear; no dialogue. Panel 2: Medium close-up on the gloomy, coldly angered face of the dark-haired man in green from CHAR-DarkHairedManInGreen tilting the golden royal spear slightly forward; speech bubble reads "Deal with them." Panel 3: Tight close-up on the twin-pronged golden tip of the ornate golden royal spear flaring brightly; SFX reads "HMMMM—" Lettering rules: Include ONLY the exact quoted speech bubble and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "97" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 98 — The Golden Guards Charge
+
+**Scene:** Golden Throne Hall — Palace Soldiers Attack  
+**Characters used:** None  
+**Active location(s):** Environment only -> Center floor of the Golden Throne Hall  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 98  
+**Exact source excerpt:**
+
+> The Asgardian guards roared and rushed forward.
+
+**Page description:** Letting out a unified battle cry, dozens of gleaming golden palace guards lower their spears and charge forward across the polished hall floor.
+
+**Panel 1:** Dynamic medium action shot of a front line of `[Golden Palace Guards]` (full-body gleaming burnished-gold fluted plate armor, tall crested golden helms, crimson waist sashes, long golden polearm spears) roaring in unison and lowering their gleaming spear tips; battle-cry SFX reads "HAAAAAH!!"  
+**Panel 2:** Wide kinetic charge shot across the sunlit `[Golden Throne Hall]` as dozens of `[Golden Palace Guards]` surge inward from all sides, armored boots thundering across the amber-gold stone floor; heavy SFX reads "THOOM-THOOM-THOOM!"  
+**Panel 3:** Dramatic low-angle POV shot looking straight into a closing wall of gleaming golden shields, crested helmets, and lunging spear points; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 98
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 98) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — bright celestial sunlight glinting intensely off dozens of charging burnished-gold armor suits and spearheads across all panels. Panel Locations (Locked): Panel 1: Center Floor of Golden Throne Hall; Panel 2: Center Floor of Golden Throne Hall; Panel 3: Center Floor of Golden Throne Hall (zero location bleed). Panel 1: Dynamic medium action shot of a front line of unnamed royal palace guards in gleaming burnished-gold fluted plate armor, tall crested golden helms, and crimson sashes roaring in unison and lowering long golden polearm spears; SFX reads "HAAAAAH!!" Panel 2: Wide kinetic charge shot across the sunlit golden throne hall as dozens of golden-armored palace guards surge inward from all sides, boots thundering on amber-gold stone; SFX reads "THOOM-THOOM-THOOM!" Panel 3: Dramatic low-angle POV shot looking straight into a closing wall of gleaming golden armor, crested helmets, and lunging spear points; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "98" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 99 — Time to Stretch
+
+**Scene:** Golden Throne Hall — Eager Warm-Up  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Center floor of the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (eyes shining brightly with golden battle eagerness, cracking his armored knuckles)  
+**Panels on this page:** 3  
+**Story part:** Part 99  
+**Exact source excerpt:**
+
+> Xiao Han's eyes shone brightly: "It's a good time to stretch my muscles."
+
+**Page description:** Eyes lighting up with bright golden excitement at the sight of the charging golden phalanx, the man in dark armor rolls his shoulders and welcomes the chance to stretch his muscles.
+
+**Panel 1:** Tight close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor flaring brightly with eager golden luminescence against the sunlit gilded hall; no dialogue.  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor rolling his broad armored shoulders and clasping one black-gauntleted fist into his palm with a confident half-smile; crisp SFX reads "CRACK."  
+**Panel 3:** Dynamic low-angle shot of the man in dark armor from CHAR-ManInDarkArmor stepping calmly forward toward the oncoming gleaming wall of spears, golden chest crest shining warmly; speech bubble reads "It's a good time to stretch my muscles."
+
+# FINAL IMAGE PROMPT — PAGE 99
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 99) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — rich golden sunlight flashing across dark exoskeleton armor and bright golden eye glow across all panels. Panel Locations (Locked): Panel 1: Center Floor of Golden Throne Hall; Panel 2: Center Floor of Golden Throne Hall; Panel 3: Center Floor of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance with eyes shining brightly with golden light. Panel 1: Tight close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor flaring brightly with eager golden luminescence; no dialogue. Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor rolling his broad armored shoulders and clasping one black-gauntleted fist into his palm with a confident half-smile; SFX reads "CRACK." Panel 3: Dynamic low-angle shot of the man in dark armor from CHAR-ManInDarkArmor stepping calmly forward toward oncoming golden spear tips, golden chest crest shining; speech bubble reads "It's a good time to stretch my muscles." Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "99" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 100 — Chapter 12 Opening: The Golden Realm
+
+**Scene:** Golden Throne Hall — Calm Shake of the Head  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Center floor of the Golden Throne Hall  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (standing calmly before the charging guards, shaking his head lightly)  
+**Panels on this page:** 3  
+**Story part:** Part 100  
+**Exact source excerpt:**
+
+> Chapter 12 Asgard
+> Xiao Han looked at the Asgardian guards rushing towards him and shook his head.
+
+**Page description:** Chapter 12 opens in the radiant Golden Throne Hall as the man in dark armor looks calmly at the rushing wave of golden palace guards and shakes his head in mild amusement.
+
+**Panel 1:** Sweeping wide architectural shot of the sunlit `[Golden Throne Hall]` showing the vast gilded arches, towering columns, and the charging ring of `[Golden Palace Guards]` converging on the lone dark-armored figure at the center; top styled chapter banner reads "CHAPTER 12: THE GOLDEN REALM".  
+**Panel 2:** Medium over-the-shoulder shot past the man in dark armor from CHAR-ManInDarkArmor looking out at the oncoming wave of gleaming gold armor and lowered polearm spears rushing straight toward him; no dialogue.  
+**Panel 3:** Close-up on the calm, faintly amused face of the man in dark armor from CHAR-ManInDarkArmor giving a slow, effortless shake of his head as golden light glints across his armor; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 100
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 100) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN PALACE DAYLIGHT — luminous celestial sunbeams streaming across towering fluted golden columns and polished amber-gold stone floors in all panels. Panel Locations (Locked): Panel 1: Wide Interior of Golden Throne Hall; Panel 2: Center Floor of Golden Throne Hall; Panel 3: Center Floor of Golden Throne Hall (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Sweeping wide architectural shot of the sunlit golden throne hall with towering columns and charging golden-armored palace guards converging on the man in dark armor from CHAR-ManInDarkArmor at the center; top styled chapter banner reads "CHAPTER 12: THE GOLDEN REALM". Panel 2: Medium over-the-shoulder shot past the man in dark armor from CHAR-ManInDarkArmor looking out at the oncoming wave of gleaming gold armor and lowered spears rushing straight toward him; no dialogue. Panel 3: Close-up on the calm, faintly amused face of the man in dark armor from CHAR-ManInDarkArmor giving a slow, effortless shake of his head; no dialogue. Lettering rules: Include ONLY the exact quoted chapter banner above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "100" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

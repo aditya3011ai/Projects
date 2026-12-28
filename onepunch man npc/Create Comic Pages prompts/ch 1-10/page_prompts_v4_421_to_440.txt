@@ -1,0 +1,2486 @@
+# PAGE PLAN
+
+- **Selected page count:** 862 (Batch pages 421–440 of ch 1-10)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Sequential, contiguous line-by-line adaptation of ch 1-10 lines 673–840 across Pages 401–500, matching natural dialogue, action, comedic timing, and scene transitions without omitting or reordering any source text.
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `Floating Translucent System Window` — a sleek, semi-transparent pale-blue holographic rectangular interface panel with crisp white text and subtle glowing cyan borders floating mid-air in front of the black-haired young man.
+  - `Hero Association Front Desk Clerk` — a young woman in her mid-20s with shoulder-length dark brown hair tied neatly back, black-framed rectangular glasses, warm polite smile, wearing a crisp white collared blouse under a navy-blue blazer with an official association lapel pin.
+  - `Burly Sailor-Uniform Applicant` — a towering, heavily muscled man in his late 20s with a broad square chiseled jaw, light chin stubble, short spiky dark brown hair topped with a bright red ribbon bow, massive wide shoulders and thick hairy muscular calves, wearing a tightly stretched classic blue-and-white sailor blouse, a taut pleated gray school skirt, and dainty black dress shoes.
+
+---
+
+# PAGE 421 — Still Too Loose
+
+**Scene:** Scene 32 — Rematch in the White Expanse  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man), CHAR-WhiteBeardedElderMaster (the white-bearded elderly master)  
+**Active location(s):** CHAR-BlackHairedYouth, CHAR-WhiteBeardedElderMaster -> Infinite White Training Expanse  
+**Active character states:** CHAR-BlackHairedYouth -> Casual indoor T-shirt & lounge pants, panting and sweaty | CHAR-WhiteBeardedElderMaster -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 421 (Lines 706–707)  
+**Exact source excerpt:**
+
+> He gave the panting Shu a small nod.
+> "Your movements are still too loose.
+
+**Page description:** The elderly master gives the panting young man a small approving nod, then points out that his movements are still too loose.
+
+**Panel 1:** Medium shot of the black-haired young man from CHAR-BlackHairedYouth leaning forward slightly with hands on his knees, breathing heavily and smiling despite his exhaustion.
+**Panel 2:** Close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster giving a small, dignified nod.
+**Panel 3:** Medium shot of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster tucking his hands behind his back, offering constructive martial criticism.
+
+# FINAL IMAGE PROMPT — PAGE 421
+
+Use - sheet reference CHAR-BlackHairedYouth, CHAR-WhiteBeardedElderMaster
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Infinite White Training Expanse; Panel 2 Location: Infinite White Training Expanse; Panel 3 Location: Infinite White Training Expanse.
+
+Lighting & Time-of-Day Continuity: BRIGHT UNIFORM WHITE VOID LIGHTING — boundless, shadowless luminous white training expanse with crisp directional highlights and clean visibility across all panels.
+
+Active Character State Overrides: the black-haired young man from CHAR-BlackHairedYouth wears a casual fitted dark T-shirt and relaxed lounge pants indoors (with his newly toned, subtly fuller athletic build), overriding his default street jacket while preserving his face and black hair.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Medium shot in the luminous white training expanse of the black-haired young man from CHAR-BlackHairedYouth catching his breath with hands on his knees, sweat glistening on his face.
+
+- Panel 2: Close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster giving a small, composed nod of acknowledgment.
+
+- Panel 3: Medium shot in the white expanse of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster clasping his hands behind his back with a serious instructor's gaze. Speech bubble: "Your movements are still too loose."
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "421" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 422 — Muscle Memory
+
+**Scene:** Scene 32 — Rematch in the White Expanse  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man), CHAR-WhiteBeardedElderMaster (the white-bearded elderly master)  
+**Active location(s):** CHAR-BlackHairedYouth, CHAR-WhiteBeardedElderMaster -> Infinite White Training Expanse  
+**Active character states:** CHAR-BlackHairedYouth -> Casual indoor T-shirt & lounge pants, panting and sweaty | CHAR-WhiteBeardedElderMaster -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 422 (Lines 708–709)  
+**Exact source excerpt:**
+
+> You need to train harder until the motions become muscle memory.
+> That's enough for today's basic lesson."
+
+**Page description:** The master instructs him to keep drilling until every motion becomes pure muscle memory, then concludes the day's basic lesson.
+
+**Panel 1:** Close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster speaking sternly yet warmly about turning every technique into instinct.
+**Panel 2:** Medium shot of the black-haired young man from CHAR-BlackHairedYouth straightening up, wiping sweat from his forehead with the back of his wrist as he listens attentively.
+**Panel 3:** Wide shot of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster turning slightly as the training session concludes.
+
+# FINAL IMAGE PROMPT — PAGE 422
+
+Use - sheet reference CHAR-BlackHairedYouth, CHAR-WhiteBeardedElderMaster
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Infinite White Training Expanse; Panel 2 Location: Infinite White Training Expanse; Panel 3 Location: Infinite White Training Expanse.
+
+Lighting & Time-of-Day Continuity: BRIGHT UNIFORM WHITE VOID LIGHTING — boundless, shadowless luminous white training expanse with crisp directional highlights and clean visibility across all panels.
+
+Active Character State Overrides: the black-haired young man from CHAR-BlackHairedYouth wears a casual fitted dark T-shirt and relaxed lounge pants indoors (with his newly toned, subtly fuller athletic build), overriding his default street jacket while preserving his face and black hair.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Close-up in the luminous white training expanse of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster giving firm guidance. Speech bubble: "You need to train harder until the motions become muscle memory."
+
+- Panel 2: Medium shot of the black-haired young man from CHAR-BlackHairedYouth straightening his posture and wiping sweat from his brow with a focused, attentive expression.
+
+- Panel 3: Wide shot in the white expanse of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster standing calmly as the session winds down. Speech bubble: "That's enough for today's basic lesson."
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "422" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 423 — One More Round
+
+**Scene:** Scene 32 — Rematch in the White Expanse  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man), CHAR-WhiteBeardedElderMaster (the white-bearded elderly master)  
+**Active location(s):** CHAR-BlackHairedYouth, CHAR-WhiteBeardedElderMaster -> Infinite White Training Expanse  
+**Active character states:** CHAR-BlackHairedYouth -> Casual indoor T-shirt & lounge pants, determined | CHAR-WhiteBeardedElderMaster -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 423 (Lines 710–711)  
+**Exact source excerpt:**
+
+> Shu started another session as soon as he was done.
+> Ordinary drills made him stronger, but he learned more from a real fight.
+
+**Page description:** Instead of resting, the young man immediately restarts another sparring session, convinced that real combat teaches him faster than ordinary drills.
+
+**Panel 1:** Close-up of the black-haired young man from CHAR-BlackHairedYouth tapping 'Restart Session' on the floating pale-blue interface with a fiercely driven look.
+**Panel 2:** Dynamic wide shot of the boundless white expanse resetting as the white-bearded elderly master from CHAR-WhiteBeardedElderMaster steps back into a sharp combat stance.
+**Panel 3:** Explosive action shot of the black-haired young man from CHAR-BlackHairedYouth charging right back into another intense sparring exchange.
+
+# FINAL IMAGE PROMPT — PAGE 423
+
+Use - sheet reference CHAR-BlackHairedYouth, CHAR-WhiteBeardedElderMaster
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Infinite White Training Expanse; Panel 2 Location: Infinite White Training Expanse; Panel 3 Location: Infinite White Training Expanse.
+
+Lighting & Time-of-Day Continuity: BRIGHT UNIFORM WHITE VOID LIGHTING — boundless, shadowless luminous white training expanse with crisp directional highlights and clean visibility across all panels.
+
+Active Character State Overrides: the black-haired young man from CHAR-BlackHairedYouth wears a casual fitted dark T-shirt and relaxed lounge pants indoors (with his newly toned, subtly fuller athletic build), overriding his default street jacket while preserving his face and black hair.
+
+Locked Unsheeted Visual Profiles: Floating Translucent System Window: a sleek, semi-transparent pale-blue holographic rectangular interface panel with crisp white text and subtle glowing cyan borders floating mid-air in front of the black-haired young man.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Close-up in the luminous white training expanse of the black-haired young man from CHAR-BlackHairedYouth tapping 'Restart Training' on a sleek, semi-transparent pale-blue holographic rectangular interface panel with crisp white text and subtle glowing cyan borders floating mid-air in front of the black-haired young man with unwavering resolve.
+
+- Panel 2: Wide shot in the white expanse showing the white-bearded elderly master from CHAR-WhiteBeardedElderMaster resetting cleanly into a ready combat stance.
+
+- Panel 3: Dynamic action panel in the white expanse as the black-haired young man from CHAR-BlackHairedYouth rushes forward once more to clash with the white-bearded elderly master from CHAR-WhiteBeardedElderMaster.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "423" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 424 — Morning Sun
+
+**Scene:** Scene 33 — Morning at the Mountain Dojo  
+**Characters used:** None  
+**Active location(s):** Traditional Mountain Dojo Exterior (Bright Morning)  
+**Active character states:** None  
+**Panels on this page:** 3  
+**Story part:** Part 424 (Lines 712–713)  
+**Exact source excerpt:**
+
+> …
+> The sun was high, and the skies were clear.
+
+**Page description:** Night passes into a bright, clear morning; the sun shines high over a serene traditional hilltop martial arts dojo.
+
+**Panel 1:** Wide scenic shot of a bright, clear azure morning sky with a radiant sun high above soft wisps of white clouds.
+**Panel 2:** Establishing exterior shot of a traditional wooden martial arts dojo perched high atop stone stairs surrounded by lush green pines in crisp morning sunlight.
+**Panel 3:** Peaceful close-up of warm golden morning sunlight slanting across the polished wooden veranda and paper shoji doors of the quiet dojo.
+
+# FINAL IMAGE PROMPT — PAGE 424
+
+Use - sheet reference None
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Clear Blue Morning Sky; Panel 2 Location: Traditional Mountain Dojo Exterior; Panel 3 Location: Traditional Wooden Dojo Veranda.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING DAYLIGHT — clear sunny blue sky outside and warm natural morning sunlight streaming through paper shoji screens into the traditional wooden dojo across all panels.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Wide scenic landscape panel of a brilliant clear blue morning sky with the bright sun shining high above wispy white clouds.
+
+- Panel 2: Establishing exterior shot of a traditional Japanese-style wooden martial arts dojo nestled among green pine trees under bright morning daylight.
+
+- Panel 3: Quiet atmospheric shot of warm morning sunbeams falling across the wooden veranda and sliding paper shoji screens of the dojo.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "424" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 425 — Waking in the Dojo
+
+**Scene:** Scene 33 — Morning at the Mountain Dojo  
+**Characters used:** CHAR-WhiteBeardedElderMaster (the white-bearded elderly master)  
+**Active location(s):** CHAR-WhiteBeardedElderMaster -> Traditional Dojo Bedroom  
+**Active character states:** CHAR-WhiteBeardedElderMaster -> Loose traditional sleeping robe (yukata) on floor futon  
+**Panels on this page:** 3  
+**Story part:** Part 425 (Lines 714–714)  
+**Exact source excerpt:**
+
+> In a dojo, Bang slowly opened his eyes and sat up in bed.
+
+**Page description:** Inside his quiet tatami bedroom at the dojo, the elderly master slowly opens his eyes and sits up from his futon.
+
+**Panel 1:** Close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster lying on a neat tatami-room futon, his eyes slowly fluttering open as warm morning light falls across his face.
+**Panel 2:** Medium shot of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster pushing the quilt back and sitting upright on his futon in the serene traditional wooden room.
+**Panel 3:** Wide interior shot of the tidy tatami bedroom with morning sunbeams striping the woven mats and glowing softly through the shoji screen.
+
+# FINAL IMAGE PROMPT — PAGE 425
+
+Use - sheet reference CHAR-WhiteBeardedElderMaster
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Traditional Dojo Bedroom; Panel 2 Location: Traditional Dojo Bedroom; Panel 3 Location: Traditional Dojo Bedroom.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING DAYLIGHT — clear sunny blue sky outside and warm natural morning sunlight streaming through paper shoji screens into the traditional wooden dojo across all panels.
+
+Active Character State Overrides: the white-bearded elderly master from CHAR-WhiteBeardedElderMaster wears a simple loose traditional light-gray cotton sleeping robe (yukata) instead of his martial arts attire while waking up in his dojo bedroom, preserving his face, white hair, and white beard.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Close-up inside a serene traditional tatami bedroom of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster slowly opening his eyes on his futon in warm morning sunlight.
+
+- Panel 2: Medium shot of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster sitting up on his floor futon, wearing a loose light-gray traditional sleeping robe.
+
+- Panel 3: Wide interior shot of the quiet traditional dojo bedroom bathed in bright morning light streaming through the paper shoji screens.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "425" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 426 — A Puzzled Master
+
+**Scene:** Scene 33 — Morning at the Mountain Dojo  
+**Characters used:** CHAR-WhiteBeardedElderMaster (the white-bearded elderly master)  
+**Active location(s):** CHAR-WhiteBeardedElderMaster -> Traditional Dojo Bedroom  
+**Active character states:** CHAR-WhiteBeardedElderMaster -> Loose traditional sleeping robe (yukata) on floor futon  
+**Panels on this page:** 3  
+**Story part:** Part 426 (Lines 715–715)  
+**Exact source excerpt:**
+
+> He stroked his white beard, a puzzled look on his face.
+
+**Page description:** Still seated on his futon, the elderly master strokes his long white beard with a deeply puzzled look.
+
+**Panel 1:** Medium close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster sitting cross-legged on his futon, raising a weathered hand to his white beard.
+**Panel 2:** Close-up of his furrowed brow and thoughtful, puzzled eyes as he slowly strokes his beard in the quiet morning light.
+**Panel 3:** Quiet side-profile shot of him gazing toward the sunlit shoji screen, replaying the vivid memory of his strange dream.
+
+# FINAL IMAGE PROMPT — PAGE 426
+
+Use - sheet reference CHAR-WhiteBeardedElderMaster
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Traditional Dojo Bedroom; Panel 2 Location: Traditional Dojo Bedroom; Panel 3 Location: Traditional Dojo Bedroom.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING DAYLIGHT — clear sunny blue sky outside and warm natural morning sunlight streaming through paper shoji screens into the traditional wooden dojo across all panels.
+
+Active Character State Overrides: the white-bearded elderly master from CHAR-WhiteBeardedElderMaster wears a simple loose traditional light-gray cotton sleeping robe (yukata) instead of his martial arts attire while waking up in his dojo bedroom, preserving his face, white hair, and white beard.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Medium close-up in the sunlit dojo bedroom of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster sitting cross-legged on his futon in his light-gray sleeping robe, lifting one hand to his beard.
+
+- Panel 2: Close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster stroking his white beard with a genuinely puzzled, contemplative expression.
+
+- Panel 3: Side-profile medium shot of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster gazing thoughtfully toward the sunlit paper screens.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "426" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 427 — Desperate for a Student
+
+**Scene:** Scene 33 — Morning at the Mountain Dojo  
+**Characters used:** CHAR-WhiteBeardedElderMaster (the white-bearded elderly master)  
+**Active location(s):** CHAR-WhiteBeardedElderMaster -> Traditional Dojo Bedroom  
+**Active character states:** CHAR-WhiteBeardedElderMaster -> Loose traditional sleeping robe (yukata) on floor futon  
+**Panels on this page:** 3  
+**Story part:** Part 427 (Lines 716–717)  
+**Exact source excerpt:**
+
+> "Who'd have thought I'd still have dreams like that at my age?
+> I must be desperate for a student."
+
+**Page description:** He chuckles softly to himself in disbelief at having such vivid dreams at his age, musing that he must really be eager for a new disciple.
+
+**Panel 1:** Medium close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster shaking his head slightly with a bemused expression as he speaks aloud.
+**Panel 2:** Close-up of his eyes softening into a wry, self-deprecating smile in the warm sunlit dojo bedroom.
+**Panel 3:** Medium-wide shot of the empty, quiet wooden dojo hallway visible beyond his open bedroom sliding door, underscoring his solitude.
+
+# FINAL IMAGE PROMPT — PAGE 427
+
+Use - sheet reference CHAR-WhiteBeardedElderMaster
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Traditional Dojo Bedroom; Panel 2 Location: Traditional Dojo Bedroom; Panel 3 Location: Traditional Dojo Bedroom.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING DAYLIGHT — clear sunny blue sky outside and warm natural morning sunlight streaming through paper shoji screens into the traditional wooden dojo across all panels.
+
+Active Character State Overrides: the white-bearded elderly master from CHAR-WhiteBeardedElderMaster wears a simple loose traditional light-gray cotton sleeping robe (yukata) instead of his martial arts attire while waking up in his dojo bedroom, preserving his face, white hair, and white beard.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Medium close-up in the sunlit dojo bedroom of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster stroking his beard with a bemused expression. Speech bubble: "Who'd have thought I'd still have dreams like that at my age?"
+
+- Panel 2: Close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster smiling wryly to himself. Speech bubble: "I must be desperate for a student."
+
+- Panel 3: Medium-wide atmospheric shot looking past the white-bearded elderly master from CHAR-WhiteBeardedElderMaster into the empty, sunlit wooden dojo corridor.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "427" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 428 — Dream of the White Void
+
+**Scene:** Scene 33 — Morning at the Mountain Dojo (Dream Flashback)  
+**Characters used:** CHAR-WhiteBeardedElderMaster (the white-bearded elderly master), CHAR-BlackHairedYouth (the black-haired young man — blurred face in dream memory)  
+**Active location(s):** Dream Memory -> Infinite White Training Expanse (soft hazy flashback vignette)  
+**Active character states:** CHAR-WhiteBeardedElderMaster -> Base sheet (in dream memory) | CHAR-BlackHairedYouth -> Casual indoor T-shirt & lounge pants, face softly obscured in misty glow (dream memory)  
+**Panels on this page:** 3  
+**Story part:** Part 428 (Lines 718–719)  
+**Exact source excerpt:**
+
+> He'd dreamed that he was in an empty white space.
+> A voice had instructed him to teach a young man whose face he couldn't see clearly.
+
+**Page description:** He recalls his dream: standing in a boundless empty white space where an unseen voice asked him to train a young man whose face remained blurred.
+
+**Panel 1:** Soft-edged dream-memory wide shot of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster standing alone in the boundless luminous white void.
+**Panel 2:** Dream-memory shot of subtle ethereal light ripples overhead symbolizing the unseen voice instructing him.
+**Panel 3:** Dream-memory medium shot of the black-haired young man from CHAR-BlackHairedYouth standing opposite him in a combat stance, his facial features obscured by a soft, hazy white dream-glow.
+
+# FINAL IMAGE PROMPT — PAGE 428
+
+Use - sheet reference CHAR-WhiteBeardedElderMaster, CHAR-BlackHairedYouth
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Dream Memory — Infinite White Training Expanse; Panel 2 Location: Dream Memory — Infinite White Training Expanse; Panel 3 Location: Dream Memory — Infinite White Training Expanse.
+
+Lighting & Time-of-Day Continuity: BRIGHT UNIFORM WHITE VOID LIGHTING — boundless, shadowless luminous white training expanse with crisp directional highlights and clean visibility across all panels.
+
+Active Character State Overrides: In this dream-memory sequence, the black-haired young man from CHAR-BlackHairedYouth wears casual indoor T-shirt and pants with his face softly obscured by a hazy dreamlight blur, while the white-bearded elderly master from CHAR-WhiteBeardedElderMaster appears in his base sheet martial attire.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Soft-edged dream-flashback wide panel in the boundless white training expanse showing the white-bearded elderly master from CHAR-WhiteBeardedElderMaster looking around the empty white space.
+
+- Panel 2: Dream-flashback panel in the luminous white void with soft concentric light ripples radiating from above as if an unseen voice speaks.
+
+- Panel 3: Dream-flashback medium shot in the white void showing the black-haired young man from CHAR-BlackHairedYouth facing the master, his silhouette clear in casual T-shirt and lounge pants while his face is softly veiled in hazy dreamlight.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "428" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 429 — A Night of Serious Sparring
+
+**Scene:** Scene 33 — Morning at the Mountain Dojo (Dream Flashback)  
+**Characters used:** CHAR-WhiteBeardedElderMaster (the white-bearded elderly master), CHAR-BlackHairedYouth (the black-haired young man — blurred face in dream memory)  
+**Active location(s):** Dream Memory -> Infinite White Training Expanse  
+**Active character states:** CHAR-WhiteBeardedElderMaster -> Base sheet (in dream memory) | CHAR-BlackHairedYouth -> Casual indoor T-shirt & lounge pants, face softly obscured in misty glow (dream memory)  
+**Panels on this page:** 3  
+**Story part:** Part 429 (Lines 720–720)  
+**Exact source excerpt:**
+
+> He'd been unable to hear the boy speak or make out his features, yet he'd spent the entire night taking their sparring seriously.
+
+**Page description:** Even without hearing the boy's voice or seeing his face clearly, the master spent the entire night sparring with him in complete earnest.
+
+**Panel 1:** Dream-flashback action shot of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster earnestly deflecting a punch from the blurred-face black-haired young man from CHAR-BlackHairedYouth.
+**Panel 2:** Dream-flashback close-up of the focused, dedicated expression of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster demonstrating a clean palm technique.
+**Panel 3:** Dream-flashback wide shot of the two trading crisp martial exchanges endlessly across the glowing white expanse.
+
+# FINAL IMAGE PROMPT — PAGE 429
+
+Use - sheet reference CHAR-WhiteBeardedElderMaster, CHAR-BlackHairedYouth
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Dream Memory — Infinite White Training Expanse; Panel 2 Location: Dream Memory — Infinite White Training Expanse; Panel 3 Location: Dream Memory — Infinite White Training Expanse.
+
+Lighting & Time-of-Day Continuity: BRIGHT UNIFORM WHITE VOID LIGHTING — boundless, shadowless luminous white training expanse with crisp directional highlights and clean visibility across all panels.
+
+Active Character State Overrides: In this dream-memory sequence, the black-haired young man from CHAR-BlackHairedYouth wears casual indoor T-shirt and pants with his face softly obscured by a hazy dreamlight blur, while the white-bearded elderly master from CHAR-WhiteBeardedElderMaster appears in his base sheet martial attire.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Soft-edged dream-flashback action panel in the luminous white expanse showing the white-bearded elderly master from CHAR-WhiteBeardedElderMaster smoothly parrying a strike from the black-haired young man from CHAR-BlackHairedYouth, whose face remains hazily obscured.
+
+- Panel 2: Dream-flashback close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster wearing a deeply serious, devoted instructor's expression as he guides a strike.
+
+- Panel 3: Dream-flashback wide shot of the two sparring tirelessly in the boundless white void, crisp motion trails swirling around their hands and feet.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "429" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 430 — A Boy With Talent
+
+**Scene:** Scene 33 — Morning at the Mountain Dojo  
+**Characters used:** CHAR-WhiteBeardedElderMaster (the white-bearded elderly master)  
+**Active location(s):** CHAR-WhiteBeardedElderMaster -> Traditional Dojo Bedroom  
+**Active character states:** CHAR-WhiteBeardedElderMaster -> Loose traditional sleeping robe (yukata) on floor futon  
+**Panels on this page:** 3  
+**Story part:** Part 430 (Lines 721–722)  
+**Exact source excerpt:**
+
+> "Heh.
+> The boy in that dream had talent, though.
+
+**Page description:** Returning to the sunlit bedroom, the master lets out an amused chuckle, fondly acknowledging that the boy in his dream had real talent.
+
+**Panel 1:** Close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster back in his sunlit dojo bedroom, letting out a warm, low chuckle.
+**Panel 2:** Medium close-up of him smiling fondly while folding the edge of his futon blanket in the bright morning light.
+**Panel 3:** Warm portrait shot of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster with gentle, appreciative eyes.
+
+# FINAL IMAGE PROMPT — PAGE 430
+
+Use - sheet reference CHAR-WhiteBeardedElderMaster
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Traditional Dojo Bedroom; Panel 2 Location: Traditional Dojo Bedroom; Panel 3 Location: Traditional Dojo Bedroom.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING DAYLIGHT — clear sunny blue sky outside and warm natural morning sunlight streaming through paper shoji screens into the traditional wooden dojo across all panels.
+
+Active Character State Overrides: the white-bearded elderly master from CHAR-WhiteBeardedElderMaster wears a simple loose traditional light-gray cotton sleeping robe (yukata) instead of his martial arts attire while waking up in his dojo bedroom, preserving his face, white hair, and white beard.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Close-up inside the sunlit traditional dojo bedroom of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster chuckling warmly. Speech bubble: "Heh."
+
+- Panel 2: Medium close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster in his light-gray sleeping robe, smiling fondly as he begins folding his blanket.
+
+- Panel 3: Warm portrait close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster in bright morning sunbeams. Speech bubble: "The boy in that dream had talent, though."
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "430" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 431 — Plenty of Potential
+
+**Scene:** Scene 33 — Morning at the Mountain Dojo  
+**Characters used:** CHAR-WhiteBeardedElderMaster (the white-bearded elderly master)  
+**Active location(s):** CHAR-WhiteBeardedElderMaster -> Traditional Dojo Bedroom  
+**Active character states:** CHAR-WhiteBeardedElderMaster -> Loose traditional sleeping robe (yukata)  
+**Panels on this page:** 3  
+**Story part:** Part 431 (Lines 723–724)  
+**Exact source excerpt:**
+
+> Worked hard, too.
+> Plenty of potential."
+
+**Page description:** Still smiling warmly, he praises the dream boy's relentless work ethic and bright potential.
+
+**Panel 1:** Medium shot of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster standing up cleanly from his neatly folded futon.
+**Panel 2:** Close-up of his eyes crinkling with genuine warmth as he recalls the boy's sheer persistence.
+**Panel 3:** Medium shot of him sliding open the wooden shoji door to let bright morning air into the dojo.
+
+# FINAL IMAGE PROMPT — PAGE 431
+
+Use - sheet reference CHAR-WhiteBeardedElderMaster
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Traditional Dojo Bedroom; Panel 2 Location: Traditional Dojo Bedroom; Panel 3 Location: Traditional Dojo Bedroom.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING DAYLIGHT — clear sunny blue sky outside and warm natural morning sunlight streaming through paper shoji screens into the traditional wooden dojo across all panels.
+
+Active Character State Overrides: the white-bearded elderly master from CHAR-WhiteBeardedElderMaster wears a simple loose traditional light-gray cotton sleeping robe (yukata) instead of his martial arts attire while waking up in his dojo bedroom, preserving his face, white hair, and white beard.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Medium shot in the sunlit dojo bedroom of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster rising gracefully from his neatly folded futon in his light-gray sleeping robe. Speech bubble: "Worked hard, too."
+
+- Panel 2: Close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster with eyes crinkling in warm approval. Speech bubble: "Plenty of potential."
+
+- Panel 3: Medium shot of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster sliding open the paper shoji screen to reveal the sunlit wooden dojo hall.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "431" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 432 — Morning Routine
+
+**Scene:** Scene 33 — Morning at the Mountain Dojo  
+**Characters used:** CHAR-WhiteBeardedElderMaster (the white-bearded elderly master)  
+**Active location(s):** CHAR-WhiteBeardedElderMaster -> Traditional Dojo Veranda & Washbasin  
+**Active character states:** CHAR-WhiteBeardedElderMaster -> Loose traditional sleeping robe (yukata)  
+**Panels on this page:** 3  
+**Story part:** Part 432 (Lines 725–725)  
+**Exact source excerpt:**
+
+> Bang shook his head with a smile and got up to wash.
+
+**Page description:** Shaking his head with a fond smile, the elderly master steps out along the sunlit veranda to wash up for the morning.
+
+**Panel 1:** Medium shot of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster strolling peacefully along the sunlit wooden dojo veranda, shaking his head with a gentle smile.
+**Panel 2:** Close-up of clear cool water pouring from a wooden spout into a stone washbasin as his weathered hands scoop it up.
+**Panel 3:** Medium close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster refreshing his face with water in the bright morning breeze.
+
+# FINAL IMAGE PROMPT — PAGE 432
+
+Use - sheet reference CHAR-WhiteBeardedElderMaster
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Traditional Dojo Veranda; Panel 2 Location: Traditional Dojo Washbasin; Panel 3 Location: Traditional Dojo Washbasin.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING DAYLIGHT — clear sunny blue sky outside and warm natural morning sunlight streaming through paper shoji screens into the traditional wooden dojo across all panels.
+
+Active Character State Overrides: the white-bearded elderly master from CHAR-WhiteBeardedElderMaster wears a simple loose traditional light-gray cotton sleeping robe (yukata) instead of his martial arts attire while waking up in his dojo bedroom, preserving his face, white hair, and white beard.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Medium shot on the sunlit wooden veranda of the traditional dojo showing the white-bearded elderly master from CHAR-WhiteBeardedElderMaster walking calmly in his light-gray sleeping robe with a gentle smile.
+
+- Panel 2: Close-up of sparkling clear water splashing into a traditional stone basin as the elderly master's hands cup the water.
+
+- Panel 3: Medium close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster splashing cool water onto his face under bright morning sunlight.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "432" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 433 — An Empty Dojo
+
+**Scene:** Scene 33 — Morning at the Mountain Dojo  
+**Characters used:** CHAR-WhiteBeardedElderMaster (the white-bearded elderly master)  
+**Active location(s):** CHAR-WhiteBeardedElderMaster -> Traditional Dojo Main Hall  
+**Active character states:** CHAR-WhiteBeardedElderMaster -> Loose traditional sleeping robe (yukata)  
+**Panels on this page:** 3  
+**Story part:** Part 433 (Lines 726–727)  
+**Exact source excerpt:**
+
+> Ever since Garou ran off after driving the other students out of the dojo, he'd had time on his hands.
+> It would be nice to take on a pupil.
+
+**Page description:** Gazing into his wide, empty training hall—deserted ever since his rogue former disciple drove the other students away—he quietly wishes to take on a new pupil.
+
+**Panel 1:** Wide poignant shot of the vast, spotless wooden dojo training hall standing completely empty, sunbeams illuminating floating dust motes across the polished floor.
+**Panel 2:** Medium shot from behind the white-bearded elderly master from CHAR-WhiteBeardedElderMaster standing at the threshold of the silent hall, drying his hands with a small white towel.
+**Panel 3:** Close-up of his calm, wistful expression as he looks across the empty training floor, hoping for a worthy new student.
+
+# FINAL IMAGE PROMPT — PAGE 433
+
+Use - sheet reference CHAR-WhiteBeardedElderMaster
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Traditional Dojo Main Hall; Panel 2 Location: Traditional Dojo Main Hall; Panel 3 Location: Traditional Dojo Main Hall.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING DAYLIGHT — clear sunny blue sky outside and warm natural morning sunlight streaming through paper shoji screens into the traditional wooden dojo across all panels.
+
+Active Character State Overrides: the white-bearded elderly master from CHAR-WhiteBeardedElderMaster wears a simple loose traditional light-gray cotton sleeping robe (yukata) instead of his martial arts attire while waking up in his dojo bedroom, preserving his face, white hair, and white beard.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Wide cinematic shot of the grand, spotless traditional wooden dojo training hall standing completely empty, bright morning sunbeams slanting across the polished floorboards.
+
+- Panel 2: Medium over-the-shoulder shot of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster standing at the entrance of the quiet hall in his light-gray sleeping robe, holding a small white hand towel.
+
+- Panel 3: Close-up of the white-bearded elderly master from CHAR-WhiteBeardedElderMaster gazing wistfully yet hopefully across his empty dojo.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "433" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 434 — Dragged Out of Bed
+
+**Scene:** Scene 34 — Morning in City Z Apartment  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)  
+**Active location(s):** CHAR-BlackHairedYouth -> Cramped City Z Apartment Bedroom  
+**Active character states:** CHAR-BlackHairedYouth -> Exhausted, red-eyed, tousled hair, crumpled sleep T-shirt & lounge pants  
+**Panels on this page:** 3  
+**Story part:** Part 434 (Lines 728–728)  
+**Exact source excerpt:**
+
+> At the same time, in an apartment in the deserted part of City Z, Shu dragged himself out of bed, exhausted and red-eyed.
+
+**Page description:** At the exact same hour in the deserted district of City Z, the young man drags himself out of bed looking completely wiped out and red-eyed.
+
+**Panel 1:** Establishing exterior shot of the weathered, quiet concrete apartment block in the deserted district of City Z under a bright sunny morning sky. Small styled location label: 'City Z — Deserted District'.
+**Panel 2:** Medium shot inside the sunlit apartment bedroom as the black-haired young man from CHAR-BlackHairedYouth groans and drags himself upright out of his tangled blankets.
+**Panel 3:** Close-up of the face of the black-haired young man from CHAR-BlackHairedYouth with messy bedhead, heavy dark circles, and visibly red-rimmed exhausted eyes.
+
+# FINAL IMAGE PROMPT — PAGE 434
+
+Use - sheet reference CHAR-BlackHairedYouth
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Deserted City Z Apartment Building Exterior; Panel 2 Location: Cramped City Z Apartment Bedroom; Panel 3 Location: Cramped City Z Apartment Bedroom.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING DAYLIGHT — crisp natural morning sunlight filtering through apartment windows into the modest room and bathroom, and illuminating the open outdoor apartment walkway across all panels.
+
+Active Character State Overrides: the black-haired young man from CHAR-BlackHairedYouth is visibly exhausted with red-rimmed tired eyes and slightly tousled black hair, wearing a crumpled casual sleep T-shirt and lounge pants indoors, overriding his default street jacket while preserving his likeness.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Establishing exterior shot of a weathered concrete apartment building in a quiet deserted city district under bright morning sunlight. Small clean location label in the corner: 'City Z — Deserted District'.
+
+- Panel 2: Medium shot inside the modest sunlit apartment bedroom of the black-haired young man from CHAR-BlackHairedYouth groggily hauling himself off his bed in a crumpled T-shirt and lounge pants.
+
+- Panel 3: Close-up of the black-haired young man from CHAR-BlackHairedYouth looking utterly drained, with tousled black hair and tired red-rimmed eyes in the bright morning light.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "434" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 435 — Beaten Up All Night
+
+**Scene:** Scene 34 — Morning in City Z Apartment  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man), CHAR-WhiteBeardedElderMaster (the white-bearded elderly master — brief comedic flashback)  
+**Active location(s):** Panel 1, 3 -> Cramped City Z Apartment Bedroom | Panel 2 -> Flashback: Infinite White Training Expanse  
+**Active character states:** CHAR-BlackHairedYouth -> Exhausted, red-eyed, crumpled sleep T-shirt & lounge pants (Panels 1, 3); sparring in white void (Panel 2) | CHAR-WhiteBeardedElderMaster -> Base sheet (Panel 2 flashback)  
+**Panels on this page:** 3  
+**Story part:** Part 435 (Lines 729–730)  
+**Exact source excerpt:**
+
+> He'd fought Bang all night.
+> He'd gotten his ass kicked all night, too.
+
+**Page description:** Rubbing his sore shoulders, he reflects on spending the entire night sparring with—and getting thoroughly trounced by—the martial arts master.
+
+**Panel 1:** Medium shot of the black-haired young man from CHAR-BlackHairedYouth sitting slumped on the edge of his bed in the sunlit bedroom, rolling his stiff, sore shoulder with a grimace.
+**Panel 2:** Brief comedic flashback panel inside the boundless white training expanse showing the white-bearded elderly master from CHAR-WhiteBeardedElderMaster effortlessly flipping the black-haired young man from CHAR-BlackHairedYouth flat onto his back.
+**Panel 3:** Close-up back in the sunlit bedroom of the black-haired young man from CHAR-BlackHairedYouth rubbing the back of his neck with a rueful, exhausted expression.
+
+# FINAL IMAGE PROMPT — PAGE 435
+
+Use - sheet reference CHAR-BlackHairedYouth, CHAR-WhiteBeardedElderMaster
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Cramped City Z Apartment Bedroom; Panel 2 Location: Flashback — Infinite White Training Expanse (strictly isolated flashback frame); Panel 3 Location: Cramped City Z Apartment Bedroom.
+
+Lighting & Time-of-Day Continuity: Panel 1 & 3: BRIGHT MORNING DAYLIGHT inside the apartment bedroom; Panel 2: BRIGHT UNIFORM WHITE VOID LIGHTING strictly inside the flashback panel.
+
+Active Character State Overrides: the black-haired young man from CHAR-BlackHairedYouth is visibly exhausted with red-rimmed tired eyes and slightly tousled black hair, wearing a crumpled casual sleep T-shirt and lounge pants indoors, overriding his default street jacket while preserving his likeness.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Medium shot in the sunlit apartment bedroom of the exhausted, red-eyed black-haired young man from CHAR-BlackHairedYouth slumped on his bed, massaging his sore shoulder.
+
+- Panel 2: Isolated comedic flashback panel set strictly in the luminous white training expanse: the white-bearded elderly master from CHAR-WhiteBeardedElderMaster casually tosses the black-haired young man from CHAR-BlackHairedYouth through the air with effortless grace.
+
+- Panel 3: Close-up back in the sunlit apartment bedroom of the tired black-haired young man from CHAR-BlackHairedYouth rubbing his sore neck with a weary wince.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "435" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 436 — Totally Worth It
+
+**Scene:** Scene 34 — Morning in City Z Apartment  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)  
+**Active location(s):** CHAR-BlackHairedYouth -> Cramped City Z Apartment Bedroom  
+**Active character states:** CHAR-BlackHairedYouth -> Exhausted, red-eyed, crumpled sleep T-shirt & lounge pants  
+**Panels on this page:** 3  
+**Story part:** Part 436 (Lines 731–732)  
+**Exact source excerpt:**
+
+> He'd learned a great deal, at least.
+> It had been worth it.
+
+**Page description:** Despite the soreness and fatigue, he clenches his fist with a tired yet genuinely satisfied grin—everything he learned made it completely worth it.
+
+**Panel 1:** Close-up of the black-haired young man from CHAR-BlackHairedYouth flexing his fingers slowly, feeling the crisp new martial coordination humming in his muscles.
+**Panel 2:** Medium close-up of his tired, red-eyed face breaking into a small, genuinely satisfied smile in the morning sunlight.
+**Panel 3:** Medium shot of him pushing himself upright off the bed and heading toward the small apartment bathroom.
+
+# FINAL IMAGE PROMPT — PAGE 436
+
+Use - sheet reference CHAR-BlackHairedYouth
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Cramped City Z Apartment Bedroom; Panel 2 Location: Cramped City Z Apartment Bedroom; Panel 3 Location: Cramped City Z Apartment Bedroom.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING DAYLIGHT — crisp natural morning sunlight filtering through apartment windows into the modest room and bathroom, and illuminating the open outdoor apartment walkway across all panels.
+
+Active Character State Overrides: the black-haired young man from CHAR-BlackHairedYouth is visibly exhausted with red-rimmed tired eyes and slightly tousled black hair, wearing a crumpled casual sleep T-shirt and lounge pants indoors, overriding his default street jacket while preserving his likeness.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Close-up in the sunlit apartment bedroom of the right hand of the black-haired young man from CHAR-BlackHairedYouth opening and closing firmly with crisp control.
+
+- Panel 2: Medium close-up of the tired, red-eyed black-haired young man from CHAR-BlackHairedYouth smiling with quiet pride and satisfaction in the bright morning light.
+
+- Panel 3: Medium shot of the black-haired young man from CHAR-BlackHairedYouth standing up from his bed and walking toward the open bathroom door.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "436" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 437 — Cold Water Wake-Up
+
+**Scene:** Scene 34 — Morning in City Z Apartment  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)  
+**Active location(s):** CHAR-BlackHairedYouth -> Small Apartment Bathroom  
+**Active character states:** CHAR-BlackHairedYouth -> Exhausted, wet face, casual sleep T-shirt  
+**Panels on this page:** 3  
+**Story part:** Part 437 (Lines 733–733)  
+**Exact source excerpt:**
+
+> Shu went into the bathroom, splashed cold water on his face, and looked up at the mirror.
+
+**Page description:** Stepping into the small bathroom, he splashes cold tap water over his face and looks up at his reflection in the mirror.
+
+**Panel 1:** Medium shot inside the small tiled apartment bathroom of the black-haired young man from CHAR-BlackHairedYouth leaning over the porcelain sink, cupping cold running water from the faucet.
+**Panel 2:** Dynamic close-up as he splashes the sparkling cold water directly onto his face, droplets scattering in the clean bright light.
+**Panel 3:** Over-the-shoulder mirror reflection shot showing the black-haired young man from CHAR-BlackHairedYouth looking straight into the mirror, water dripping from his chin and his eyes much sharper now.
+
+# FINAL IMAGE PROMPT — PAGE 437
+
+Use - sheet reference CHAR-BlackHairedYouth
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Small Apartment Bathroom; Panel 2 Location: Small Apartment Bathroom; Panel 3 Location: Small Apartment Bathroom.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING INDOOR LIGHTING — clean white bathroom overhead light blended with crisp morning daylight across all panels.
+
+Active Character State Overrides: the black-haired young man from CHAR-BlackHairedYouth is visibly exhausted with red-rimmed tired eyes and slightly tousled black hair, wearing a crumpled casual sleep T-shirt and lounge pants indoors, overriding his default street jacket while preserving his likeness.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Medium shot inside a compact tiled apartment bathroom of the black-haired young man from CHAR-BlackHairedYouth leaning over the sink, scooping cold water from the running tap.
+
+- Panel 2: Crisp close-up of sparkling water splashing across the face of the black-haired young man from CHAR-BlackHairedYouth. Clean SFX: 'SPLASH!'
+
+- Panel 3: Reflection shot in the bathroom mirror showing the black-haired young man from CHAR-BlackHairedYouth looking up steadily with water droplets glistening on his cheeks and brow, his expression now awake and focused.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "437" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 438 — Today's Goal
+
+**Scene:** Scene 34 — Morning in City Z Apartment  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)  
+**Active location(s):** CHAR-BlackHairedYouth -> Small Apartment Bathroom  
+**Active character states:** CHAR-BlackHairedYouth -> Awake and focused, casual sleep T-shirt, holding towel  
+**Panels on this page:** 3  
+**Story part:** Part 438 (Lines 734–736)  
+**Exact source excerpt:**
+
+> Today, his goal was to take Saitama to the Hero Association and get certified.
+> They'd have an easier time finding assignments to take down monsters, and they'd get paid for it.
+> They both came out ahead.
+
+**Page description:** Towel-drying his face, he sets his plan for the day: bring his bald neighbor to the Hero Association to get officially certified, find monster work easily, and earn a paycheck for both of them.
+
+**Panel 1:** Medium close-up of the black-haired young man from CHAR-BlackHairedYouth wiping his wet face with a white hand towel in front of the mirror.
+**Panel 2:** Close-up of his reflection in the mirror, his dark eyes sharp and calculating as he maps out getting certified and paid for monster assignments.
+**Panel 3:** Medium shot of him hanging the towel neatly on the rack with a pleased, practical smirk—it's a win-win for both of them.
+
+# FINAL IMAGE PROMPT — PAGE 438
+
+Use - sheet reference CHAR-BlackHairedYouth
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Small Apartment Bathroom; Panel 2 Location: Small Apartment Bathroom; Panel 3 Location: Small Apartment Bathroom.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING INDOOR LIGHTING — clean white bathroom overhead light blended with crisp morning daylight across all panels.
+
+Active Character State Overrides: the black-haired young man from CHAR-BlackHairedYouth is visibly exhausted with red-rimmed tired eyes and slightly tousled black hair, wearing a crumpled casual sleep T-shirt and lounge pants indoors, overriding his default street jacket while preserving his likeness.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Medium close-up in the bright apartment bathroom of the black-haired young man from CHAR-BlackHairedYouth drying his face with a clean white towel.
+
+- Panel 2: Close-up in the bathroom mirror of the black-haired young man from CHAR-BlackHairedYouth looking determined and sharp-minded as he plans the day's errand.
+
+- Panel 3: Medium shot of the black-haired young man from CHAR-BlackHairedYouth setting the towel back on the rack with a confident, practical smirk.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "438" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 439 — Stepping Out Into the Morning
+
+**Scene:** Scene 35 — Episode 2 Begins in the Corridor  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)  
+**Active location(s):** CHAR-BlackHairedYouth -> Apartment Entryway -> Open Concrete Apartment Corridor  
+**Active character states:** CHAR-BlackHairedYouth -> Clean fitted casual T-shirt & dark pants (showing athletic build)  
+**Panels on this page:** 3  
+**Story part:** Part 439 (Lines 737–738)  
+**Exact source excerpt:**
+
+> He got dressed and walked out the door.
+> A notification sounded in his ear.
+
+**Page description:** Freshly dressed, he opens his apartment door and steps out into the sunlit walkway—just as a sudden system notification chimes in his ear.
+
+**Panel 1:** Medium shot of the black-haired young man from CHAR-BlackHairedYouth pulling on his sneakers at the apartment entryway, dressed in a clean fitted casual T-shirt and dark pants.
+**Panel 2:** Wide shot from outside on the sunlit concrete exterior apartment walkway as he opens his metal door and steps out into the crisp morning air.
+**Panel 3:** Close-up of his profile as he hears a sudden crisp chime right beside his ear, his eyes darting sharply to the side.
+
+# FINAL IMAGE PROMPT — PAGE 439
+
+Use - sheet reference CHAR-BlackHairedYouth
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Apartment Entryway; Panel 2 Location: Open Concrete Apartment Corridor; Panel 3 Location: Open Concrete Apartment Corridor.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING DAYLIGHT — crisp natural morning sunlight filtering through apartment windows into the modest room and bathroom, and illuminating the open outdoor apartment walkway across all panels.
+
+Active Character State Overrides: the black-haired young man from CHAR-BlackHairedYouth wears a clean fitted casual short-sleeve T-shirt and dark pants (showing his newly filled-out, athletic chest and shoulders through the T-shirt), overriding his default outer jacket while preserving his face and black hair.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Medium shot in the modest apartment entryway of the black-haired young man from CHAR-BlackHairedYouth dressed in a clean fitted T-shirt and dark pants, reaching for the doorknob.
+
+- Panel 2: Wide sunlit shot on the weathered concrete exterior apartment corridor as the black-haired young man from CHAR-BlackHairedYouth steps out into the bright morning daylight.
+
+- Panel 3: Close-up of the black-haired young man from CHAR-BlackHairedYouth pausing as a subtle glowing chime ripple appears near his ear. Crisp SFX: 'DING!'
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "439" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 440 — Episode 2 Filming Begins!
+
+**Scene:** Scene 35 — Episode 2 Begins in the Corridor  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)  
+**Active location(s):** CHAR-BlackHairedYouth -> Open Concrete Apartment Corridor  
+**Active character states:** CHAR-BlackHairedYouth -> Clean fitted casual T-shirt & dark pants (showing athletic build)  
+**Panels on this page:** 3  
+**Story part:** Part 440 (Lines 739–739)  
+**Exact source excerpt:**
+
+> [One-Punch Man: Remake, Episode 2 — Filming has begun!]
+
+**Page description:** A glowing holographic banner materializes in mid-air before him, announcing that Episode 2 of the Remake has begun filming.
+
+**Panel 1:** Wide shot on the sunlit concrete apartment walkway as a crisp pale-blue holographic notification banner snaps open in mid-air directly in front of the black-haired young man from CHAR-BlackHairedYouth.
+**Panel 2:** Focused close-up on the translucent glowing pale-blue interface displaying the Episode 2 filming alert in sharp white lettering.
+**Panel 3:** Close-up of the black-haired young man from CHAR-BlackHairedYouth blinking in genuine surprise as the bright morning sun illuminates the corridor behind him.
+
+# FINAL IMAGE PROMPT — PAGE 440
+
+Use - sheet reference CHAR-BlackHairedYouth
+
+Create a 3:4 full-colour Korean Manhwa comic page with EXACTLY 3 clearly separated panels in left-to-right, top-to-bottom reading order with clean white gutters. Do not add, omit, merge, or split panels.
+
+Locked Panel Backgrounds: Panel 1 Location: Open Concrete Apartment Corridor; Panel 2 Location: Open Concrete Apartment Corridor; Panel 3 Location: Open Concrete Apartment Corridor.
+
+Lighting & Time-of-Day Continuity: BRIGHT MORNING DAYLIGHT — crisp natural morning sunlight filtering through apartment windows into the modest room and bathroom, and illuminating the open outdoor apartment walkway across all panels.
+
+Active Character State Overrides: the black-haired young man from CHAR-BlackHairedYouth wears a clean fitted casual short-sleeve T-shirt and dark pants (showing his newly filled-out, athletic chest and shoulders through the T-shirt), overriding his default outer jacket while preserving his face and black hair.
+
+Locked Unsheeted Visual Profiles: Floating Translucent System Window: a sleek, semi-transparent pale-blue holographic rectangular interface panel with crisp white text and subtle glowing cyan borders floating mid-air in front of the black-haired young man.
+
+Panel-by-Panel Breakdown:
+
+- Panel 1: Wide sunlit shot on the weathered concrete apartment walkway as a sleek, semi-transparent pale-blue holographic rectangular interface panel with crisp white text and subtle glowing cyan borders floating mid-air in front of the black-haired young man pops open abruptly in mid-air in front of the black-haired young man from CHAR-BlackHairedYouth.
+
+- Panel 2: Close-up of a sleek, semi-transparent pale-blue holographic rectangular interface panel with crisp white text and subtle glowing cyan borders floating mid-air in front of the black-haired young man floating in the bright morning air, displaying crisp white notification text: '[Remake: Episode 2 — Filming has begun!]'
+
+- Panel 3: Close-up of the black-haired young man from CHAR-BlackHairedYouth widening his eyes in sudden surprise on the sunlit apartment corridor.
+
+Clean Artwork & Lettering Rule: Include ONLY the exact speech bubbles, narrator boxes, short styled labels, and SFX specified above. Keep all lettering crisp, legible, and away from faces. Do not include any character names, franchise names, watermarks, or extra text.
+
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "440" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

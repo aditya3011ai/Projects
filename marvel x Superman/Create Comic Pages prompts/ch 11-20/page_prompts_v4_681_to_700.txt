@@ -1,0 +1,540 @@
+# PAGE PLAN
+
+- **Selected page count:** 1,240+ (Batch ch 11-20 — Pages 681–700 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 11-20\ch 11-20.txt` (Pages 681–700 covered from manifest `ch11_20_w6.json`).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[High-Tech Tower Laboratory]` — Sleek circular penthouse engineering lab with dark polished slate floors, curved glass holographic display rails, floor-to-ceiling French windows overlooking the glittering night skyline of Manhattan, and illuminated overhead gantry rails.
+  - `[Cluttered Engineering Workbench]` — Heavy brushed-titanium central workbench littered with machined metallic armor fragments, glowing cyan cylindrical energy cores, precision hand wrenches and micro-drivers, and a half-empty white coffee mug beneath the hovering golden-cyan holographic lattice.
+  - `[Penthouse French Windows]` — Expansive floor-to-ceiling frameless reinforced glass windows wrapping the outer curve of the penthouse lab, framing the sprawling glittering nocturnal skyline of New York City and reflecting subtle cyan lab holograms.
+  - `[Laboratory Glass Security Doors]` — Twin frosted-and-clear sliding glass entrance doors framed in brushed titanium at the interior corridor edge of the penthouse lab, flanked by soft cyan biometric status strips.
+
+---
+
+# PAGE 681 — Rejected
+
+**Scene:** High-Tech Tower Laboratory — Walking Toward the Windows  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, calm decisive stride; CHAR-BeardedMan -> Base sheet casual workshop attire, tired dark circles under eyes, relieved reaction  
+**Panels on this page:** 3  
+**Story part:** Part 681  
+**Exact source excerpt:**
+
+> "Rejected."
+> Xiao Han walked towards the French window, "I have my own plan."
+
+**Page description:** Answering crisply that he turned the offer down, the man in dark armor strolls across the lab toward the floor-to-ceiling French windows, stating that he has his own plan.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor speaking calmly over his shoulder inside `[High-Tech Tower Laboratory]`; speech bubble reads "Rejected."  
+**Panel 2:** Wide cinematic shot as the man in dark armor from CHAR-ManInDarkArmor walks unhurriedly across the dark polished slate floor toward `[Penthouse French Windows]` framing the glittering Manhattan night skyline; speech bubble reads "I have my own plan."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan watching him cross the room from near `[Cluttered Engineering Workbench]`, his tense shoulders visibly relaxing; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 681
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 681) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — soft cyan holographic glow from the workbench and glittering golden-blue Manhattan city lights through floor-to-ceiling French windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory (Penthouse French Windows); Panel 3: High-Tech Tower Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance; CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor speaking calmly over his shoulder inside the sleek circular penthouse engineering lab; speech bubble reads "Rejected." Panel 2: Wide cinematic shot as the man in dark armor from CHAR-ManInDarkArmor walks unhurriedly across the dark polished slate floor toward expansive floor-to-ceiling French windows overlooking the glittering night skyline of New York City; speech bubble reads "I have my own plan." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan watching him cross the room from near the cluttered titanium workbench, his tense shoulders relaxing; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "681" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 682 — How Powerful Is the Supreme Sorcerer?
+
+**Scene:** High-Tech Tower Laboratory — Relief and Curiosity  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan, CHAR-ManInDarkArmor -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, tired dark circles under eyes, relieved then genuinely curious; CHAR-ManInDarkArmor -> Base sheet dark battle suit, standing by the tall windows  
+**Panels on this page:** 3  
+**Story part:** Part 682  
+**Exact source excerpt:**
+
+> Tony breathed a sigh of relief, then asked curiously, "Is the Sorcerer Supreme very powerful?"
+
+**Page description:** Letting out a quiet sigh of relief that his friend isn't vanishing off to become a mystic monk, the bearded man grows genuinely curious and asks how powerful the Supreme Sorcerer really is.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan exhaling a visible sigh of relief while leaning lightly against the edge of `[Cluttered Engineering Workbench]` inside `[High-Tech Tower Laboratory]`; narrator box reads "He breathed a sigh of relief, then asked curiously—"  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan tilting his head with genuine intrigue, still holding a small precision micro-driver loosely in one hand; speech bubble reads "Is the Supreme Sorcerer very powerful?"  
+**Panel 3:** Rear medium shot of the man in dark armor from CHAR-ManInDarkArmor standing before `[Penthouse French Windows]`, silhouetted against the sparkling nocturnal metropolis as his posture grows quietly reflective; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 682
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 682) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — cool cyan holographic bounce from the workbench contrasting with warm city lights through the expansive floor-to-ceiling night windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (Penthouse French Windows) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan exhaling a visible sigh of relief while leaning lightly against the cluttered titanium workbench; narrator box reads "He breathed a sigh of relief, then asked curiously—" Panel 2: Medium shot of the bearded man from CHAR-BeardedMan tilting his head with genuine intrigue, holding a small precision micro-driver loosely in one hand; speech bubble reads "Is the Supreme Sorcerer very powerful?" Panel 3: Rear medium shot of the man in dark armor from CHAR-ManInDarkArmor standing before the floor-to-ceiling French windows, silhouetted against the sparkling nocturnal New York skyline; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "682" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 683 — Eyes That See Through Time
+
+**Scene:** High-Tech Tower Laboratory — Remembering the Mystic's Gaze  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman — brief memory reflection only), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BeardedMan -> High-Tech Tower Laboratory (with faint translucent memory echo in glass reflection of Panel 1)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, solemn respect; CHAR-BaldRobedWoman -> Brief translucent golden-tinted eye memory image only; CHAR-BeardedMan -> Base sheet casual workshop attire, attentive  
+**Panels on this page:** 3  
+**Story part:** Part 683  
+**Exact source excerpt:**
+
+> Xiao Han thought of Ancient One's eyes that could see through time: "It's much stronger than you think."
+
+**Page description:** Recalling the bald robed woman's uncanny eyes that peered straight through the river of time, the man in dark armor replies quietly that she is far stronger than the inventor imagines.
+
+**Panel 1:** Atmospheric close-up on the face of the man in dark armor from CHAR-ManInDarkArmor reflected in the dark glass of `[Penthouse French Windows]`, overlaid with a faint, soft golden memory-tint silhouette of the piercing, timeless eyes of the bald robed woman from CHAR-BaldRobedWoman; narrator box reads "He thought of her eyes that could see through time."  
+**Panel 2:** Medium side-profile shot of the man in dark armor from CHAR-ManInDarkArmor standing calmly beside `[Penthouse French Windows]`, his tone sober and respectful; speech bubble reads "She's much stronger than you think."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan blinking in surprise as the casual banter suddenly turns serious; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 683
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 683) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — dark glittering night skyline through floor-to-ceiling glass windows with subtle cyan lab reflections and a soft golden-tinted translucent memory overlay strictly in Panel 1 across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory (Penthouse French Windows glass reflection); Panel 2: High-Tech Tower Laboratory (Penthouse French Windows); Panel 3: High-Tech Tower Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance; CHAR-BaldRobedWoman (the bald robed woman) appears solely as a faint translucent golden-tinted memory-echo of her calm piercing eyes in Panel 1; CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes. Panel 1: Atmospheric close-up on the face of the man in dark armor from CHAR-ManInDarkArmor reflected in the dark glass of the penthouse French windows, overlaid with a faint translucent golden memory-tint echo of the piercing timeless eyes of the bald robed woman from CHAR-BaldRobedWoman; narrator box reads "He thought of her eyes that could see through time." Panel 2: Medium side-profile shot of the man in dark armor from CHAR-ManInDarkArmor standing calmly beside the floor-to-ceiling windows against the sparkling night skyline; speech bubble reads "She's much stronger than you think." Panel 3: Close-up on the bearded man from CHAR-BeardedMan blinking in sudden surprise; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "683" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 684 — Stronger Than You?
+
+**Scene:** High-Tech Tower Laboratory — Pressing for an Answer  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan, CHAR-ManInDarkArmor -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, stunned intense curiosity; CHAR-ManInDarkArmor -> Base sheet dark battle suit, quiet stillness  
+**Panels on this page:** 3  
+**Story part:** Part 684  
+**Exact source excerpt:**
+
+> "Stronger than you?"
+> Tony demanded.
+
+**Page description:** Knowing firsthand just how unstoppable his dark-armored friend is, the bearded man immediately presses him—demanding to know if the Supreme Sorcerer is actually stronger than him.
+
+**Panel 1:** Tight dramatic close-up on the bearded man from CHAR-BeardedMan straightening up sharply beside `[Cluttered Engineering Workbench]`, his eyebrows knotted in intense disbelief; speech bubble reads "Stronger than you?"  
+**Panel 2:** Medium shot across `[High-Tech Tower Laboratory]` showing the bearded man from CHAR-BeardedMan staring intently across the dimly lit lab toward the silhouette of the man in dark armor from CHAR-ManInDarkArmor by `[Penthouse French Windows]`; narrator box reads "He demanded."  
+**Panel 3:** Close-up on the side profile of the man in dark armor from CHAR-ManInDarkArmor pausing silently before the vast starry night skyline, weighing the truth honestly; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 684
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 684) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — cool cyan holographic glow from the workbench contrasting with dark floor reflections and the glittering nocturnal Manhattan skyline outside across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (Penthouse French Windows) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes, intense and serious; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Tight dramatic close-up on the bearded man from CHAR-BeardedMan straightening up sharply beside the titanium workbench, eyebrows knotted in intense disbelief; speech bubble reads "Stronger than you?" Panel 2: Medium shot across the sleek circular penthouse lab showing the bearded man from CHAR-BeardedMan staring intently toward the silhouette of the man in dark armor from CHAR-ManInDarkArmor by the floor-to-ceiling windows; narrator box reads "He demanded." Panel 3: Close-up on the calm side profile of the man in dark armor from CHAR-ManInDarkArmor pausing silently before the sparkling nocturnal skyline; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "684" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 685 — In Some Respects, Yes
+
+**Scene:** High-Tech Tower Laboratory — A Sobering Admission  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, candid sober honesty; CHAR-BeardedMan -> Base sheet casual workshop attire, humor gone, deeply serious expression  
+**Panels on this page:** 3  
+**Story part:** Part 685  
+**Exact source excerpt:**
+
+> Xiao Han was silent for a moment: "In some respects, yes."
+> This answer made Tony's expression become serious.
+
+**Page description:** After a beat of honest silence, the man in dark armor admits that in some respects she truly is—instantly wiping all traces of humor from the bearded man's face.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor standing quietly by `[Penthouse French Windows]`, turning his head halfway back with candid, unvarnished honesty; speech bubble reads "In some respects, yes."  
+**Panel 2:** Tight close-up on the face of the bearded man from CHAR-BeardedMan as every trace of playful banter drains away, replaced by stark, heavy seriousness under the cool blue lab glow; narrator box reads "This answer made his expression become serious."  
+**Panel 3:** Wide moody shot of `[High-Tech Tower Laboratory]` showing the sudden heavy stillness between the two men as the golden-cyan hologram spins silently above the workbench; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 685
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 685) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — moody cool cyan holographic glow and deep nocturnal city shadows casting a sober, dramatic tone across the penthouse lab in all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory (Penthouse French Windows); Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance; CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes, deeply serious. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor standing quietly by the floor-to-ceiling French windows, turning his head halfway back with candid honesty; speech bubble reads "In some respects, yes." Panel 2: Tight close-up on the face of the bearded man from CHAR-BeardedMan as all playfulness drains away, replaced by grave seriousness under the cool cyan glow; narrator box reads "This answer made his expression become serious." Panel 3: Wide moody shot of the sleek circular penthouse lab showing the heavy stillness between the two men as the golden-cyan hologram rotates silently above the workbench; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "685" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 686 — Hidden Powers of the World
+
+**Scene:** High-Tech Tower Laboratory — Setting Down the Tools  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan, CHAR-ManInDarkArmor -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, solemn reflective mood; CHAR-ManInDarkArmor -> Base sheet dark battle suit, standing calmly at the tall glass windows  
+**Panels on this page:** 3  
+**Story part:** Part 686  
+**Exact source excerpt:**
+
+> He put down the tools in his hands and walked over to Xiao Han: "How many powerful beings are there in this world that I don't know about?"
+
+**Page description:** Setting his precision tools quietly down on the workbench, the bearded man walks over to stand beside the man in dark armor at the tall glass windows and asks how many hidden powerhouses exist in this world beyond his knowledge.
+
+**Panel 1:** Close-up on the hand of the bearded man from CHAR-BeardedMan setting his steel micro-driver gently down onto `[Cluttered Engineering Workbench]` beside the glowing alloy cores; narrator box reads "He put down the tools in his hands..."  
+**Panel 2:** Medium wide shot of the bearded man from CHAR-BeardedMan walking quietly across the polished slate floor of `[High-Tech Tower Laboratory]` to stand beside the man in dark armor from CHAR-ManInDarkArmor at `[Penthouse French Windows]`; narrator box reads "...and walked over to him."  
+**Panel 3:** Medium two-shot from slightly outside `[Penthouse French Windows]` looking in at both men standing side by side above the gleaming Manhattan skyline, the bearded man's face grave and troubled; speech bubble from CHAR-BeardedMan reads "How many powerful beings are there in this world that I don't know about?"
+
+# FINAL IMAGE PROMPT — PAGE 686
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 686) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — warm sparkling Manhattan city lights rising through the floor-to-ceiling glass windows mixed with soft cool cyan light from the workbench behind them across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory Workbench; Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (Penthouse French Windows) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes, grave and thoughtful; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Close-up on the hand of the bearded man from CHAR-BeardedMan setting his steel micro-driver gently down onto the cluttered titanium workbench; narrator box reads "He put down the tools in his hands..." Panel 2: Medium wide shot of the bearded man from CHAR-BeardedMan walking quietly across the dark slate floor to join the man in dark armor from CHAR-ManInDarkArmor at the floor-to-ceiling French windows; narrator box reads "...and walked over to him." Panel 3: Medium two-shot looking through the glass at both men standing side by side above the glittering Manhattan night skyline, the bearded man looking grave; speech bubble from the bearded man reads "How many powerful beings are there in this world that I don't know about?" Lettering rules: Include ONLY the exact quoted narrator boxes and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "686" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 687 — A Lot
+
+**Scene:** High-Tech Tower Laboratory — Blunt Truth  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BeardedMan -> High-Tech Tower Laboratory (Penthouse French Windows)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, calm unvarnished candor; CHAR-BeardedMan -> Base sheet casual workshop attire, sober contemplation  
+**Panels on this page:** 3  
+**Story part:** Part 687  
+**Exact source excerpt:**
+
+> "A lot."
+
+**Page description:** A blunt two-word answer—"A lot"—hangs in the quiet penthouse air as both men gaze out across the vast glittering night horizon.
+
+**Panel 1:** Close-up on the calm, steady face of the man in dark armor from CHAR-ManInDarkArmor lit by the warm golden-blue glow of the nocturnal city outside `[Penthouse French Windows]`; speech bubble reads "A lot."  
+**Panel 2:** Panoramic nighttime vista seen through `[Penthouse French Windows]`, looking out over millions of glittering city lights stretching toward the dark ocean and starry sky beyond, underscoring how vast and uncharted the world truly is; no dialogue.  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan absorbing the blunt answer in quiet, resolute silence, his jaw tightening slightly; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 687
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 687) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — warm sparkling nocturnal Manhattan city lights reflecting in the expansive French windows against cool dim laboratory shadows across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory (Penthouse French Windows); Panel 2: New York Night Skyline (view through Penthouse French Windows); Panel 3: High-Tech Tower Laboratory (Penthouse French Windows) (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance; CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes. Panel 1: Close-up on the calm steady face of the man in dark armor from CHAR-ManInDarkArmor lit by the glowing nocturnal city outside the floor-to-ceiling French windows; speech bubble reads "A lot." Panel 2: Panoramic nighttime vista seen through the tall glass windows overlooking millions of glittering New York City lights stretching toward the starry night sky; no dialogue. Panel 3: Close-up on the bearded man from CHAR-BeardedMan absorbing the blunt answer in quiet, resolute silence, his jaw tightening slightly; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "687" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 688 — Why I Need to Become Stronger
+
+**Scene:** High-Tech Tower Laboratory — Looking Out Over New York  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BeardedMan -> High-Tech Tower Laboratory (Penthouse French Windows)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, quiet driven ambition; CHAR-BeardedMan -> Base sheet casual workshop attire, understanding nod  
+**Panels on this page:** 3  
+**Story part:** Part 688  
+**Exact source excerpt:**
+
+> Xiao Han looked out the window at the New York night view, "That's why I need to become stronger."
+
+**Page description:** Gazing out over the sprawling nocturnal lights of New York, the man in dark armor states plainly why he cannot afford to stop growing stronger.
+
+**Panel 1:** Wide dramatic silhouette shot from inside `[High-Tech Tower Laboratory]` behind the man in dark armor from CHAR-ManInDarkArmor and the bearded man from CHAR-BeardedMan standing before `[Penthouse French Windows]` overlooking the luminous New York night skyline; narrator box reads "He looked out the window at the New York night view."  
+**Panel 2:** Tight close-up on the resolute eyes of the man in dark armor from CHAR-ManInDarkArmor reflecting the city's glowing towers, his tone calm yet fiercely driven; speech bubble reads "That's why I need to become stronger."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan glancing sideways at his friend's composed profile, recognizing a kindred obsession with preparing for whatever comes next; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 688
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 688) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — glittering golden-and-blue nocturnal skyline through the floor-to-ceiling French windows rim-lighting both figures inside the dimly lit lab across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory (Penthouse French Windows); Panel 2: High-Tech Tower Laboratory (Penthouse French Windows); Panel 3: High-Tech Tower Laboratory (Penthouse French Windows) (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance; CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes. Panel 1: Wide dramatic silhouette shot from inside the penthouse lab behind the man in dark armor from CHAR-ManInDarkArmor and the bearded man from CHAR-BeardedMan standing before the expansive French windows overlooking the luminous New York night view; narrator box reads "He looked out the window at the New York night view." Panel 2: Tight close-up on the resolute eyes of the man in dark armor from CHAR-ManInDarkArmor reflecting the city's glowing towers; speech bubble reads "That's why I need to become stronger." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan glancing sideways at his friend's composed profile with quiet understanding; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "688" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 689 — Do You Know Mutants?
+
+**Scene:** High-Tech Tower Laboratory — Shifting the Topic  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan, CHAR-ManInDarkArmor -> High-Tech Tower Laboratory (Penthouse French Windows)  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, thoughtful curiosity; CHAR-ManInDarkArmor -> Base sheet dark battle suit, casually enigmatic  
+**Panels on this page:** 3  
+**Story part:** Part 689  
+**Exact source excerpt:**
+
+> Tony nodded thoughtfully, "So what's your plan?"
+> Xiao Han did not answer directly, but asked: "Do you know mutants?"
+
+**Page description:** Nodding thoughtfully, the bearded man asks what his plan is—only for the man in dark armor to answer with an unexpected question of his own: whether he knows about mutants.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan nodding thoughtfully beside `[Penthouse French Windows]` with arms folded loosely over his chest; speech bubble reads "So what's your plan?"  
+**Panel 2:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor turning smoothly toward the bearded man from CHAR-BeardedMan with a calm, probing gaze against the glowing night skyline; speech bubble reads "Do you know mutants?"  
+**Panel 3:** Tight reaction shot of the bearded man from CHAR-BeardedMan blinking in surprise at the sudden pivot in subject; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 689
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 689) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — glittering nocturnal city lights through floor-to-ceiling glass windows paired with soft cyan ambient lab glow across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory (Penthouse French Windows); Panel 2: High-Tech Tower Laboratory (Penthouse French Windows); Panel 3: High-Tech Tower Laboratory (Penthouse French Windows) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan nodding thoughtfully beside the floor-to-ceiling French windows with arms folded loosely; speech bubble reads "So what's your plan?" Panel 2: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor turning smoothly toward him with a calm probing gaze against the glowing night skyline; speech bubble reads "Do you know mutants?" Panel 3: Tight reaction shot of the bearded man from CHAR-BeardedMan blinking in surprise at the unexpected question; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "689" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 690 — X-Gene Carriers
+
+**Scene:** High-Tech Tower Laboratory — Frowning in Recognition  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan, CHAR-ManInDarkArmor -> High-Tech Tower Laboratory (Penthouse French Windows)  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, thoughtful frown; CHAR-ManInDarkArmor -> Base sheet dark battle suit, subtle confirming nod  
+**Panels on this page:** 3  
+**Story part:** Part 690  
+**Exact source excerpt:**
+
+> "Mutants?"
+> Tony frowned.
+> "You mean those X-gene carriers?
+
+**Page description:** Frowning slightly as he digs through his memory, the bearded man repeats the word and asks if he means the rumored X-gene carriers.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan frowning thoughtfully beside `[Penthouse French Windows]`, touching his chin as he recalls classified rumors; speech bubble reads "Mutants?"  
+**Panel 2:** Medium two-shot by `[Penthouse French Windows]` showing the bearded man from CHAR-BeardedMan gesturing slightly as he clarifies with the calm man in dark armor from CHAR-ManInDarkArmor; speech bubble reads "You mean those X-gene carriers?"  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor giving a slight, unhurried nod of confirmation; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 690
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 690) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — sparkling night city lights through the expansive glass windows combined with soft cyan laboratory glow across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory (Penthouse French Windows); Panel 2: High-Tech Tower Laboratory (Penthouse French Windows); Panel 3: High-Tech Tower Laboratory (Penthouse French Windows) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes, frowning thoughtfully; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Close-up on the bearded man from CHAR-BeardedMan frowning thoughtfully beside the floor-to-ceiling French windows, touching his chin; speech bubble reads "Mutants?" Panel 2: Medium two-shot by the tall glass windows showing the bearded man from CHAR-BeardedMan gesturing slightly as he checks with the calm man in dark armor from CHAR-ManInDarkArmor; speech bubble reads "You mean those X-gene carriers?" Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor giving a slight, unhurried nod of confirmation; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "690" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 691 — Scarce Intelligence Files
+
+**Scene:** High-Tech Tower Laboratory — Rumors Only  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan, CHAR-ManInDarkArmor -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, candid shrug; CHAR-ManInDarkArmor -> Base sheet dark battle suit, unbothered knowing look  
+**Panels on this page:** 3  
+**Story part:** Part 691  
+**Exact source excerpt:**
+
+> I've heard some rumors, but there's almost no reliable information in SHIELD's files."
+
+**Page description:** Shrugging candidly, the bearded man admits he has heard scattered rumors about them, yet even the intelligence agency's classified databases hold almost no reliable records.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan spreading his hands in a candid shrug inside `[High-Tech Tower Laboratory]`; speech bubble reads "I've heard some rumors..."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan glancing back toward his glowing cyan workbench monitors as he explains the lack of data; speech bubble continuation reads "...but there's almost no reliable information in the agency's files."  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor showing no surprise at all, already aware of why those files are so empty; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 691
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 691) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — cool cyan holographic glow from the workbench and glittering Manhattan night skyline through floor-to-ceiling windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan spreading his hands in a candid shrug inside the penthouse engineering lab; speech bubble reads "I've heard some rumors..." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan glancing toward his glowing holographic monitors as he continues; speech bubble continuation reads "...but there's almost no reliable information in the agency's files." Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor looking completely unsurprised; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "691" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 692 — Living in Seclusion
+
+**Scene:** High-Tech Tower Laboratory — Hidden Across the World  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, matter-of-fact tone; CHAR-BeardedMan -> Base sheet casual workshop attire, listening intently  
+**Panels on this page:** 3  
+**Story part:** Part 692  
+**Exact source excerpt:**
+
+> "Because most of them are living in seclusion in various places."
+
+**Page description:** Turning away from the window, the man in dark armor explains calmly that the intelligence gap exists simply because most mutants live hidden in seclusion across the globe.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor stepping away from `[Penthouse French Windows]` inside `[High-Tech Tower Laboratory]`, speaking evenly; speech bubble reads "Because most of them are living in seclusion in various places."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan watching him cross back past `[Cluttered Engineering Workbench]`, his mind already turning over the implications; no dialogue.  
+**Panel 3:** Wide shot of `[High-Tech Tower Laboratory]` showing the sleek dark-armored figure striding calmly toward the far interior side of the lab while the glowing golden-cyan hologram hovers between them; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 692
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 692) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — crisp cyan-and-gold holographic glow from the central workbench and glittering nocturnal city lights through the tall glass windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance; CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor stepping away from the floor-to-ceiling French windows inside the sleek penthouse lab; speech bubble reads "Because most of them are living in seclusion in various places." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan watching him pass the cluttered titanium workbench, thinking hard; no dialogue. Panel 3: Wide shot of the circular penthouse engineering lab showing the man in dark armor from CHAR-ManInDarkArmor striding calmly across the dark slate floor while the golden-cyan holographic lattice hovers between them; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "692" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 693 — Going to Talk to Them
+
+**Scene:** High-Tech Tower Laboratory — Walking Toward the Door  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, unhurried stride toward the exit; CHAR-BeardedMan -> Base sheet casual workshop attire, surprised alertness  
+**Panels on this page:** 3  
+**Story part:** Part 693  
+**Exact source excerpt:**
+
+> Xiao Han turned and walked towards the door of the laboratory.
+> "Maybe I should go talk to them."
+
+**Page description:** Turning cleanly toward the laboratory's sliding glass entrance doors, the man in dark armor remarks casually that perhaps he should go pay the hidden mutants a visit and talk to them.
+
+**Panel 1:** Medium full shot inside `[High-Tech Tower Laboratory]` of the man in dark armor from CHAR-ManInDarkArmor walking steadily toward `[Laboratory Glass Security Doors]` flanked by glowing cyan biometric strips; narrator box reads "He turned and walked towards the door of the laboratory."  
+**Panel 2:** Over-the-shoulder close-up of the man in dark armor from CHAR-ManInDarkArmor glancing slightly sideways with a calm, casual air as he walks; speech bubble reads "Maybe I should go talk to them."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan blinking and immediately pushing off from the window rail to follow him; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 693
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 693) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — cool cyan biometric door strips and sleek overhead lab lighting contrasting with the dark polished slate floor across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory (Laboratory Glass Security Doors); Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance; CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes. Panel 1: Medium full shot inside the penthouse engineering lab of the man in dark armor from CHAR-ManInDarkArmor walking steadily toward twin frosted-and-clear sliding glass entrance doors framed in brushed titanium with soft cyan biometric strips; narrator box reads "He turned and walked towards the door of the laboratory." Panel 2: Over-the-shoulder close-up of the man in dark armor from CHAR-ManInDarkArmor glancing slightly sideways as he walks; speech bubble reads "Maybe I should go talk to them." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan pushing off from the window area to hurry after him; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "693" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 694 — Why the Sudden Interest?
+
+**Scene:** High-Tech Tower Laboratory — Two Steps Forward  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan, CHAR-ManInDarkArmor -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, puzzled urgency; CHAR-ManInDarkArmor -> Base sheet dark battle suit, halting near the doorway  
+**Panels on this page:** 3  
+**Story part:** Part 694  
+**Exact source excerpt:**
+
+> Tony took two steps forward: "Wait, why are you suddenly interested in mutants?"
+
+**Page description:** Taking two quick steps after him across the dark slate floor, the bearded man calls out, puzzled by his sudden interest in mutants.
+
+**Panel 1:** Dynamic medium shot inside `[High-Tech Tower Laboratory]` as the bearded man from CHAR-BeardedMan takes two brisk strides forward from `[Cluttered Engineering Workbench]`, raising one hand in question; narrator box reads "He took two steps forward."  
+**Panel 2:** Medium close-up of the bearded man from CHAR-BeardedMan frowning in sharp curiosity beneath the sleek overhead gantry lights; speech bubble reads "Wait, why are you suddenly interested in mutants?"  
+**Panel 3:** Medium rear shot of the man in dark armor from CHAR-ManInDarkArmor stopping smoothly just short of `[Laboratory Glass Security Doors]` as his head begins to turn back; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 694
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 694) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — crisp overhead white gantry lights and soft cyan holographic bounce across the dark slate floor in all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (Laboratory Glass Security Doors) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes, puzzled and alert; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Dynamic medium shot inside the penthouse engineering lab as the bearded man from CHAR-BeardedMan takes two brisk strides forward from the central workbench, raising one hand; narrator box reads "He took two steps forward." Panel 2: Medium close-up of the bearded man from CHAR-BeardedMan frowning in sharp curiosity beneath the overhead gantry lights; speech bubble reads "Wait, why are you suddenly interested in mutants?" Panel 3: Medium rear shot of the man in dark armor from CHAR-ManInDarkArmor stopping smoothly just short of the twin sliding glass security doors, beginning to turn his head back; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "694" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 695 — One of the Few Threats
+
+**Scene:** High-Tech Tower Laboratory — Looking Back  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, mock-serious deadpan look; CHAR-BeardedMan -> Base sheet casual workshop attire, alarmed attention  
+**Panels on this page:** 3  
+**Story part:** Part 695  
+**Exact source excerpt:**
+
+> Xiao Han stopped and looked back at Tony: "Because in this world, mutants are one of the few beings that may threaten me.
+
+**Page description:** Pausing near the glass security doors and looking back with a perfectly straight face, the man in dark armor tells the inventor that mutants are among the few beings in this world who might actually threaten him.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor pausing beside `[Laboratory Glass Security Doors]` and glancing back over his shoulder with an impressively solemn, deadpan expression; narrator box reads "He stopped and looked back."  
+**Panel 2:** Tight close-up on the man in dark armor from CHAR-ManInDarkArmor framed by the cool cyan door-strip glow, keeping his face completely serious; speech bubble reads "Because in this world, mutants are one of the few beings that may threaten me."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan widening his eyes slightly in genuine alarm, taking the claim completely at face value; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 695
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 695) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — crisp cyan biometric door-strip light and sleek overhead laboratory illumination across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory (Laboratory Glass Security Doors); Panel 2: High-Tech Tower Laboratory (Laboratory Glass Security Doors); Panel 3: High-Tech Tower Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance with an impressively serious deadpan expression; CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes, alarmed. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor pausing beside the twin sliding glass security doors and looking back over his shoulder; narrator box reads "He stopped and looked back." Panel 2: Tight close-up on the man in dark armor from CHAR-ManInDarkArmor framed by soft cyan door-strip light, keeping a completely solemn face; speech bubble reads "Because in this world, mutants are one of the few beings that may threaten me." Panel 3: Close-up on the bearded man from CHAR-BeardedMan widening his eyes in genuine alarm; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "695" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 696 — Manipulating Magnetic Fields
+
+**Scene:** High-Tech Tower Laboratory — A Specific Concern  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, slyly convincing deadpan; CHAR-BeardedMan -> Base sheet casual workshop attire, gears turning rapidly  
+**Panels on this page:** 3  
+**Story part:** Part 696  
+**Exact source excerpt:**
+
+> I need to understand them, especially...someone who can manipulate magnetic fields."
+
+**Page description:** Adding a deliberate dramatic pause, the man in dark armor claims he especially needs to understand a certain mutant capable of manipulating magnetic fields—making the metal-armored inventor instantly tense up.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor standing by `[Laboratory Glass Security Doors]` in `[High-Tech Tower Laboratory]`, speaking with measured mock-gravity; speech bubble reads "I need to understand them, especially..."  
+**Panel 2:** Tight close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor holding a mischievous glint barely hidden beneath his calm facade; speech bubble continuation reads "...someone who can manipulate magnetic fields."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan going stiff as the words "magnetic fields" register instantly with a man who builds metal exosuits, glancing reflexively toward the metallic armor fragments on `[Cluttered Engineering Workbench]`; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 696
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 696) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — crisp cyan door-strip and holographic workbench light inside the dark-floored penthouse laboratory across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory (Laboratory Glass Security Doors); Panel 2: High-Tech Tower Laboratory (Laboratory Glass Security Doors); Panel 3: High-Tech Tower Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance; CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor standing by the sliding glass security doors in the penthouse lab, speaking with measured mock-gravity; speech bubble reads "I need to understand them, especially..." Panel 2: Tight close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor holding a tiny mischievous glint beneath his calm facade; speech bubble continuation reads "...someone who can manipulate magnetic fields." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan stiffening immediately as he glances reflexively toward the metallic armor fragments on his cluttered titanium workbench; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "696" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 697 — Total Nonsense
+
+**Scene:** High-Tech Tower Laboratory — The Real Truth  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, inward amused smirk; CHAR-BeardedMan -> Base sheet casual workshop attire, dead serious and totally fooled  
+**Panels on this page:** 3  
+**Story part:** Part 697  
+**Exact source excerpt:**
+
+> Xiao Han started to make up stories, and Magneto might be knocked out by him with one punch.
+
+**Page description:** While the inventor buys the warning hook, line, and sinker, the narrator gleefully exposes the truth: the man in dark armor is completely bluffing—a master of magnetism would probably go down in a single punch.
+
+**Panel 1:** Comedic close-up on the man in dark armor from CHAR-ManInDarkArmor turning his face slightly aside so the inventor cannot see the faint, mischievous smirk tugging at his mouth; narrator box reads "He had completely started making up stories..."  
+**Panel 2:** Lighthearted stylized comic-gag vignette framed softly in a crisp thought-cloud tint above the lab scene: a dramatic gloved fist punching effortlessly through swirling cartoon magnetic field lines with a clean comic impact star; narrator box reads "...a master of magnetism might be knocked out by him with a single punch."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan standing completely earnest and gullible beside `[Cluttered Engineering Workbench]`, mentally taking notes on anti-magnetic shielding; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 697
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 697) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — cool cyan holographic lab glow in Panels 1 and 3, with a clean bright comic-gag thought-vignette palette strictly inside Panel 2. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: Stylized Comic-Gag Thought Vignette (magnetic field lines); Panel 3: High-Tech Tower Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance with a subtle mischievous smirk; CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes, completely earnest. Panel 1: Comedic close-up on the man in dark armor from CHAR-ManInDarkArmor turning his face slightly aside to hide a mischievous smirk inside the penthouse lab; narrator box reads "He had completely started making up stories..." Panel 2: Lighthearted stylized comic-gag vignette depicting a dramatic dark-armored fist punching effortlessly through swirling blue magnetic field arcs with a clean comic impact burst; narrator box reads "...a master of magnetism might be knocked out by him with a single punch." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan standing completely serious beside the titanium workbench, mentally taking notes; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "697" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 698 — Teaching a Few Naughty Kids
+
+**Scene:** High-Tech Tower Laboratory — Sudden Laugh  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, bright amused laugh; CHAR-BeardedMan -> Base sheet casual workshop attire, baffled blinking  
+**Panels on this page:** 3  
+**Story part:** Part 698  
+**Exact source excerpt:**
+
+> Xiao Han paused for a moment, then suddenly laughed, "But before that, I have to go teach a few naughty kids how to use their abilities."
+
+**Page description:** Pausing for a beat, the man in dark armor suddenly breaks into a relaxed laugh and remarks that before dealing with any mutants, he has to go teach a few unruly kids how to handle their abilities.
+
+**Panel 1:** Close-up on the man in dark armor from CHAR-ManInDarkArmor pausing for a heartbeat inside `[High-Tech Tower Laboratory]`, then breaking into a genuine, breezy laugh; narrator box reads "He paused for a moment, then suddenly laughed."  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor giving a casual wave as he steps back toward `[Penthouse French Windows]` overlooking the night city; speech bubble reads "But before that, I have to go teach a few naughty kids how to use their abilities."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan blinking in complete bewilderment at the sudden shift from existential threats to babysitting; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 698
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 698) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — cool cyan holographic glow and sparkling night city lights through the expansive French windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory (Penthouse French Windows); Panel 3: High-Tech Tower Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance, laughing warmly; CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes, bewildered. Panel 1: Close-up on the man in dark armor from CHAR-ManInDarkArmor pausing briefly inside the penthouse lab before breaking into a relaxed, genuine laugh; narrator box reads "He paused for a moment, then suddenly laughed." Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor giving a casual wave as he steps toward the floor-to-ceiling French windows overlooking the night metropolis; speech bubble reads "But before that, I have to go teach a few naughty kids how to use their abilities." Panel 3: Close-up on the bearded man from CHAR-BeardedMan blinking in total bewilderment; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "698" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 699 — Kids?
+
+**Scene:** High-Tech Tower Laboratory — Total Confusion  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan, CHAR-ManInDarkArmor -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, comical head-tilt confusion; CHAR-ManInDarkArmor -> Base sheet dark battle suit, amused calm  
+**Panels on this page:** 3  
+**Story part:** Part 699  
+**Exact source excerpt:**
+
+> "Kid?"
+
+**Page description:** Utterly thrown off by the sudden non sequitur, the bearded man tilts his head and repeats the word in pure confusion.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan tilting his head sharply with both eyebrows furrowed inside `[High-Tech Tower Laboratory]`; speech bubble reads "Kids?"  
+**Panel 2:** Medium two-shot across the dimly lit penthouse lab showing the baffled bearded man from CHAR-BeardedMan gesturing vaguely in the air while the man in dark armor from CHAR-ManInDarkArmor stands poised beside `[Penthouse French Windows]`; no dialogue.  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor lifting his shoulders slightly in an easy, unbothered half-smile; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 699
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 699) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — soft cyan holographic glow and sparkling night skyline light through the floor-to-ceiling windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (Penthouse French Windows) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes, comically confused; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Close-up on the bearded man from CHAR-BeardedMan tilting his head sharply with furrowed eyebrows inside the penthouse engineering lab; speech bubble reads "Kids?" Panel 2: Medium two-shot across the dimly lit lab showing the baffled bearded man from CHAR-BeardedMan gesturing vaguely while the man in dark armor from CHAR-ManInDarkArmor stands poised beside the floor-to-ceiling French windows; no dialogue. Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor wearing an easy, unbothered half-smile; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "699" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 700 — Accidental Superpowers
+
+**Scene:** High-Tech Tower Laboratory — Parting Shrug  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan, CHAR-ManInDarkArmor -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, baffled expression; CHAR-ManInDarkArmor -> Base sheet dark battle suit, casual shrug before departure  
+**Panels on this page:** 3  
+**Story part:** Part 700  
+**Exact source excerpt:**
+
+> Tony looked confused.
+> "A few children who accidentally gained super powers."
+> Xiao Han shrugged.
+
+**Page description:** Answering the inventor's confused look with a casual shrug, the man in dark armor explains that they are simply a few kids who stumbled into superpowers by accident.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan looking thoroughly perplexed inside `[High-Tech Tower Laboratory]`; narrator box reads "He looked confused."  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor standing in front of `[Penthouse French Windows]` with the glittering night city behind him, lifting both shoulders in a casual shrug; speech bubble reads "A few children who accidentally gained super powers."  
+**Panel 3:** Dynamic close-up on the dark-armored boots of CHAR-ManInDarkArmor lifting gently a few inches off the dark polished slate floor as faint dark-and-gold kinetic light gathers around his silhouette; narrator box reads "He shrugged."
+
+# FINAL IMAGE PROMPT — PAGE 700
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 700) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — glittering nocturnal city lights through floor-to-ceiling glass windows paired with cool cyan workbench bounce and subtle dark-gold kinetic rim light in Panel 3 across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory (Penthouse French Windows); Panel 3: High-Tech Tower Laboratory (Penthouse French Windows) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes, confused; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance, hovering slightly above the floor in Panel 3. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan looking thoroughly perplexed inside the penthouse lab; narrator box reads "He looked confused." Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor standing before the floor-to-ceiling French windows with the glittering night skyline behind him, giving a casual shrug; speech bubble reads "A few children who accidentally gained super powers." Panel 3: Dynamic close-up on the dark-armored boots of CHAR-ManInDarkArmor lifting a few inches off the dark polished slate floor as faint dark-gold kinetic light gathers around him; narrator box reads "He shrugged." Lettering rules: Include ONLY the exact quoted narrator boxes and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "700" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

@@ -1,0 +1,538 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 39/49: Pages 761–780 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 761–780).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[White Medical Recovery Bed]` — Sleek contoured matte-white high-tech medical examination bed with silver articulated side rails, crisp white linen sheet, and an overhead brushed-steel surgical light ring in the sterile medical bay.
+  - `[Clean Dark Recovery Shirt]` — Fresh dark-charcoal long-sleeve fitted cotton shirt (unwrinkled, unbranded) worn after the procedure, with a crisp triangular sapphire-blue glow shining cleanly through the center chest fabric.
+  - `[Biological Holographic Scanner]` — Brushed-steel medical imaging pedestal beside the recovery bed projecting a floating translucent pale-cyan 3D anatomical scan of a human ribcage, beating heart, and glowing triangular chest core.
+  - `[Modified Surgical Instruments]` — Neat stainless-steel cart holding precision scalpels, laser emitters, and an articulated silver surgical robot arm, all visibly retrofitted with sleek micro-etched metallic control modules and hair-thin glowing cyan circuitry seams.
+  - `[Amber Whiskey Tumbler]` — Heavy cut-crystal lowball glass holding two fingers of rich glowing amber aged liquor with subtle microscopic golden shimmer suspended inside.
+
+---
+
+# PAGE 761 — The Operation Was Successful
+
+**Scene:** Underground Lab Medical Bay — Calm Announcement  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Sterile medical bay alcove  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 761  
+**Exact source excerpt:**
+
+> "The operation was successful."
+
+**Page description:** A calm, unhurried voice breaks the silence of the medical bay, announcing that the procedure succeeded as the bearded man freezes in shock.
+
+**Panel 1:** Medium close-up from across the medical bay showing the young man from CHAR-YoungMan in his base-sheet casual outfit standing composed beside a softly glowing cyan scanner pedestal, glancing calmly toward the bed; speech bubble reads "The operation was successful."  
+**Panel 2:** Tight close-up on the bearded man from CHAR-BeardedMan on the [White Medical Recovery Bed], eyes snapping sharply sideways toward the sound of the voice with stunned disbelief.  
+**Panel 3:** Medium-wide shot across the bright sterile medical bay linking both figures—the bearded man from CHAR-BeardedMan propping himself up on the [White Medical Recovery Bed] and the young man from CHAR-YoungMan standing serenely by the scanner.
+
+# FINAL IMAGE PROMPT — PAGE 761
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 761) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — clean bright cool-white overhead lights balanced by soft cyan illumination from the biological scanner and sapphire chest glow across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Scanner Pedestal; Panel 2: Underground Lab Medical Bay Recovery Bed; Panel 3: Underground Lab Medical Bay Overview (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow shining through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium close-up from across the medical bay showing the young man from CHAR-YoungMan standing composed beside a brushed-steel biological scanner pedestal glowing pale cyan, glancing calmly toward the bed; speech bubble reads "The operation was successful." Panel 2: Tight close-up on the bearded man from CHAR-BeardedMan on the sleek matte-white medical recovery bed, eyes snapping sharply sideways toward the voice in stunned disbelief. Panel 3: Medium-wide shot across the bright sterile medical bay showing the bearded man from CHAR-BeardedMan propping himself up on the white recovery bed while the young man from CHAR-YoungMan stands serenely beside the scanner pedestal. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "761" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 762 — The 3D Chest Hologram
+
+**Scene:** Underground Lab Medical Bay — Turning to the Biological Scanner  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Medical bay beside the biological holographic scanner  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 762  
+**Exact source excerpt:**
+
+> Tony turned his head sharply and saw Xiao Han standing in front of the biological scanner, with a 3D model of his chest cavity displayed on the holographic projection.
+
+**Page description:** Snapping his head around, the bearded man sees the young man standing calmly before the biological scanner as a rotating 3D holographic model of his own chest cavity floats in crisp cyan light.
+
+**Panel 1:** Dynamic medium close-up of the bearded man from CHAR-BeardedMan turning his head sharply from the [White Medical Recovery Bed], gaze locking across the room; narrator box reads "He turned his head sharply."  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan standing serenely in front of the [Biological Holographic Scanner] (brushed-steel imaging pedestal projecting a floating translucent pale-cyan 3D anatomical scan of a ribcage, healthy heart, and glowing triangular chest core).  
+**Panel 3:** Detailed close-up of the luminous 3D holographic chest-cavity projection hovering cleanly above the scanner lens, showing pristine tissue integration and steady green biometric readouts; narrator box reads "A 3D model of his own chest cavity floated steadily in the holographic display."
+
+# FINAL IMAGE PROMPT — PAGE 762
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 762) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — cool-white overhead medical lights accented by bright translucent pale-cyan radiance from the 3D biological scanner projection across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Recovery Bed; Panel 2: Underground Lab Medical Bay Biological Scanner; Panel 3: Underground Lab Medical Bay Biological Scanner (Close-Up) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Dynamic medium close-up of the bearded man from CHAR-BeardedMan snapping his head sharply sideways from the white medical recovery bed; narrator box reads "He turned his head sharply." Panel 2: Medium shot of the young man from CHAR-YoungMan standing calmly in front of the brushed-steel biological scanner pedestal as a floating translucent pale-cyan 3D holographic anatomical model of a human ribcage, beating heart, and glowing triangular chest core rotates before him. Panel 3: Detailed close-up of the luminous cyan 3D holographic chest-cavity projection hovering cleanly above the scanner lens, showing flawless tissue integration and steady green biometric waves; narrator box reads "A 3D model of his own chest cavity floated steadily in the holographic display." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "762" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 763 — Modified Surgical Equipment
+
+**Scene:** Underground Lab Medical Bay — Retrofitted Instruments  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Looking toward the stainless-steel instrument cart in the medical bay  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, sharp engineering scrutiny  
+**Panels on this page:** 3  
+**Story part:** Part 763  
+**Exact source excerpt:**
+
+> Surgical instruments were neatly arranged aside, but the most striking thing was that all the equipment bore obvious signs of modification.
+
+**Page description:** Scanning the room, the bearded man's eyes catch on the neatly arranged surgical instruments and robotic arm—every single piece visibly rebuilt with futuristic custom hardware.
+
+**Panel 1:** Wide-angle view of the [Modified Surgical Instruments] (neat stainless-steel cart holding precision scalpels, laser emitters, and an articulated silver surgical robot arm retrofitted with sleek micro-etched metallic control modules and hair-thin glowing cyan circuitry seams); narrator box reads "Surgical instruments lay neatly arranged beside the console..."  
+**Panel 2:** Tight detail shot along the casing of the silver surgical robot arm and laser micro-emitter, showcasing freshly fused micro-etched alloy control blocks and faint cyan energy seams that clearly did not exist six hours earlier; narrator box reads "...yet every single piece of equipment bore unmistakable signs of modification."  
+**Panel 3:** Close-up on the narrowed, astonished eyes of the bearded man from CHAR-BeardedMan taking in the impossible overnight engineering overhaul.
+
+# FINAL IMAGE PROMPT — PAGE 763
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 763) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — crisp bright white overhead lamps reflecting sharply off polished stainless steel and hair-thin cyan circuitry seams across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Instrument Cart; Panel 2: Underground Lab Medical Bay Instrument Cart (Macro); Panel 3: Underground Lab Medical Bay Recovery Bed (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a triangular sapphire-blue glow through the center chest. Panel 1: Wide-angle view of the neat stainless-steel medical cart holding precision scalpels, laser emitters, and an articulated silver surgical robot arm, all visibly retrofitted with sleek micro-etched metallic control modules and hair-thin glowing cyan circuitry seams; narrator box reads "Surgical instruments lay neatly arranged beside the console..." Panel 2: Tight detail shot along the casing of the silver surgical robot arm and laser micro-emitter, showing freshly fused micro-etched alloy control blocks and faint glowing cyan energy seams; narrator box reads "...yet every single piece of equipment bore unmistakable signs of modification." Panel 3: Close-up on the narrowed, astonished eyes of the bearded man from CHAR-BeardedMan studying the impossible overnight hardware modifications. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "763" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 764 — You Operated on Me?
+
+**Scene:** Underground Lab Medical Bay — Stunned Disbelief  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Medical bay recovery bed and scanner area  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, shocked; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 764  
+**Exact source excerpt:**
+
+> "You...operated on me?"
+
+**Page description:** Realization hitting him all at once, the bearded man stares at the young man in disbelief and asks whether he actually performed open-heart surgery on him himself.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan sitting half-upright on the [White Medical Recovery Bed], one hand still hovering over his glowing triangular chest core as he stares across the bay.  
+**Panel 2:** Tight close-up on the shocked face of the bearded man from CHAR-BeardedMan; speech bubble reads "You... operated on me?"  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan standing calmly beside the [Biological Holographic Scanner], tilting his head slightly with an unbothered, matter-of-fact nod.
+
+# FINAL IMAGE PROMPT — PAGE 764
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 764) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — bright clean white overhead lighting with soft cyan scanner reflections across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Recovery Bed; Panel 2: Underground Lab Medical Bay Recovery Bed; Panel 3: Underground Lab Medical Bay Biological Scanner (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow shining through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan sitting half-upright on the sleek matte-white medical recovery bed, one hand hovering over his glowing triangular chest core as he stares across the bay. Panel 2: Tight close-up on the shocked, disbelieving face of the bearded man from CHAR-BeardedMan; speech bubble reads "You... operated on me?" Panel 3: Medium shot of the young man from CHAR-YoungMan standing calmly beside the brushed-steel biological scanner pedestal and its floating cyan 3D ribcage hologram, giving a slight unbothered nod. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "764" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 765 — Right Here?
+
+**Scene:** Underground Lab Medical Bay — Hoarse Incredulity  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> On the white medical recovery bed looking around the empty bay  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, hoarse and stunned  
+**Panels on this page:** 3  
+**Story part:** Part 765  
+**Exact source excerpt:**
+
+> Tony's voice was a little hoarse.
+> "Here?
+
+**Page description:** With a dry, hoarse voice, the bearded man looks around the empty private workshop alcove in disbelief that a delicate chest transplant happened right here.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan clearing his dry throat slightly, eyes flicking across the glass walls of his own underground workshop alcove; narrator box reads "His voice came out a little hoarse."  
+**Panel 2:** Medium-wide pan across the quiet glass-walled medical bay showing the [Modified Surgical Instruments] cart, the humming [Biological Holographic Scanner], and the empty workshop beyond the glass—not a single doctor or nurse in sight.  
+**Panel 3:** Medium close-up of the bearded man from CHAR-BeardedMan gesturing weakly with one hand toward the spotless room around him; speech bubble reads "Right here?"
+
+# FINAL IMAGE PROMPT — PAGE 765
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 765) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — bright even cool-white overhead lamps inside the glass-walled medical bay across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Recovery Bed; Panel 2: Underground Lab Medical Bay Overview; Panel 3: Underground Lab Medical Bay Recovery Bed (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow shining through the center chest. Panel 1: Close-up on the bearded man from CHAR-BeardedMan clearing his dry throat slightly as his eyes flick around the glass-walled medical alcove; narrator box reads "His voice came out a little hoarse." Panel 2: Medium-wide pan across the quiet empty glass-walled medical bay showing the stainless-steel cart of retrofitted silver surgical instruments, the biological scanner pedestal, and the empty underground laboratory visible beyond the glass. Panel 3: Medium close-up of the bearded man from CHAR-BeardedMan gesturing loosely with one hand toward the spotless empty room; speech bubble reads "Right here?" Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "765" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 766 — Without a Medical Team
+
+**Scene:** Underground Lab Medical Bay — Turning Off the Projection  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Medical bay scanner and recovery bed  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 766  
+**Exact source excerpt:**
+
+> Without a medical team?"
+> Xiao Han turned off the projection and walked to the bedside: "Your vital signs are stable.
+
+**Page description:** Pressing the question of how he operated without a surgical team, the bearded man watches as the young man calmly shuts off the hologram and walks over to the bedside to report his stable vitals.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan staring in disbelief from the [White Medical Recovery Bed]; speech bubble reads "Without a medical team?"  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan lightly tapping the brushed-steel panel on the [Biological Holographic Scanner] so the floating cyan 3D ribcage projection blinks cleanly out.  
+**Panel 3:** Medium two-shot as the young man from CHAR-YoungMan walks smoothly to the side of the [White Medical Recovery Bed], glancing briefly at the steady green bedside monitor before looking down at the bearded man from CHAR-BeardedMan; speech bubble from the young man reads "Your vital signs are stable."
+
+# FINAL IMAGE PROMPT — PAGE 766
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 766) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — clean bright cool-white overhead illumination, with the cyan hologram dimming out in Panel 2 and steady emerald monitor glow beside the bed in Panel 3. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Recovery Bed; Panel 2: Underground Lab Medical Bay Biological Scanner; Panel 3: Underground Lab Medical Bay Bedside (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow shining through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the bearded man from CHAR-BeardedMan staring in disbelief from the sleek matte-white medical recovery bed; speech bubble reads "Without a medical team?" Panel 2: Medium shot of the young man from CHAR-YoungMan tapping the brushed-steel control panel on the biological scanner pedestal as the floating cyan 3D chest hologram blinks cleanly off. Panel 3: Medium two-shot as the young man from CHAR-YoungMan walks calmly to the side of the white medical recovery bed, glancing at the steady green heartbeat monitor before speaking to the bearded man from CHAR-BeardedMan; speech bubble from the young man reads "Your vital signs are stable." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "766" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 767 — Poisoning Eradicated
+
+**Scene:** Underground Lab Medical Bay — Clean Bill of Health  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Beside the white medical recovery bed  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 767  
+**Exact source excerpt:**
+
+> The new element has perfectly integrated with the myocardial tissue, and the symptoms of palladium poisoning have disappeared."
+
+**Page description:** Standing calmly at the bedside, the young man confirms that the new element has integrated seamlessly with his heart tissue and that every trace of heavy-metal poisoning is completely gone.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan standing calmly beside the bed, speaking in an even, clinical tone; speech bubble reads "The new element has integrated seamlessly with your myocardial tissue..."  
+**Panel 2:** Close-up on the bedside biometric monitor displaying a glowing emerald-green cellular-toxicity bar dropping smoothly to "0.00% — CLEAR" alongside a strong, even cardiac rhythm line.  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan listening in stunned relief as the young man from CHAR-YoungMan finishes beside him; speech bubble from the young man reads "...and every symptom of heavy-metal poisoning is gone."
+
+# FINAL IMAGE PROMPT — PAGE 767
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 767) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — bright clean white overhead lights paired with crisp emerald-green monitor glow across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Bedside; Panel 2: Underground Lab Medical Bay Vital Monitor (Close-Up); Panel 3: Underground Lab Medical Bay Recovery Bed (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow shining through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium close-up of the young man from CHAR-YoungMan standing calmly beside the medical recovery bed, speaking in a steady, composed tone; speech bubble reads "The new element has integrated seamlessly with your myocardial tissue..." Panel 2: Close-up on the bedside medical monitor displaying a crisp emerald-green toxicity bar reading "0.00% — CLEAR" alongside a smooth, healthy cardiac waveform. Panel 3: Medium shot of the bearded man from CHAR-BeardedMan listening in stunned relief on the white recovery bed while the young man from CHAR-YoungMan stands beside him; speech bubble from the young man reads "...and every symptom of heavy-metal poisoning is gone." Lettering rules: Include ONLY the exact quoted speech bubbles and monitor readout above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "767" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 768 — Inspecting His Own Body
+
+**Scene:** Underground Lab Medical Bay — Looking Down at His Chest  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Sitting up on the white medical recovery bed  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, inspecting himself closely  
+**Panels on this page:** 3  
+**Story part:** Part 768  
+**Exact source excerpt:**
+
+> Tony looked down at his body.
+
+**Page description:** Lowering his gaze, the bearded man checks his own chest, arms, and hands—searching for any lingering trace of pain, dark veins, or post-surgical weakness.
+
+**Panel 1:** Medium high-angle shot of the bearded man from CHAR-BeardedMan sitting upright on the [White Medical Recovery Bed], looking intently down at his own torso and arms; narrator box reads "He looked down at his own body."  
+**Panel 2:** Close-up of the bearded man from CHAR-BeardedMan flexing his right hand and checking the clear, healthy skin along his forearm and wrist—completely free of the dark necrotic lines that used to plague him.  
+**Panel 3:** Over-the-shoulder view looking down as his hands pull the collar of his [Clean Dark Recovery Shirt] open to examine the glowing triangular reactor housing against his skin.
+
+# FINAL IMAGE PROMPT — PAGE 768
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 768) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — bright clean white overhead lighting with vivid sapphire-blue glow rising from the triangular chest reactor in Panel 3. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Recovery Bed; Panel 2: Underground Lab Medical Bay Recovery Bed; Panel 3: Underground Lab Medical Bay Recovery Bed (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue chest reactor glowing beneath the fabric, skin completely clear and healthy. Panel 1: Medium high-angle shot of the bearded man from CHAR-BeardedMan sitting upright on the sleek matte-white medical recovery bed, looking intently down at his own torso and arms; narrator box reads "He looked down at his own body." Panel 2: Close-up of the bearded man from CHAR-BeardedMan flexing his right hand and inspecting the healthy, clear skin along his wrist and forearm. Panel 3: Over-the-shoulder view looking down as his hands pull back the collar of his dark-charcoal shirt to closely examine the glowing triangular reactor set into his chest. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "768" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 769 — Not a Single Scar
+
+**Scene:** Underground Lab Medical Bay — Flawless Healing  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> On the white medical recovery bed  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] pulled slightly open at the collar, completely unscarred skin around the triangular sapphire-blue chest reactor  
+**Panels on this page:** 3  
+**Story part:** Part 769  
+**Exact source excerpt:**
+
+> There were no surgical incisions or sutures, as if he had never undergone open-heart surgery.
+
+**Page description:** To his utter amazement, the skin around the new triangular reactor is completely smooth and intact—without a single surgical incision, stitch, or bruise.
+
+**Panel 1:** Tight close-up on the skin immediately surrounding the flush-mounted triangular sapphire-blue reactor on the chest of the bearded man from CHAR-BeardedMan—completely smooth, seamless, and unblemished without a single stitch or scar; narrator box reads "There were no surgical incisions, no sutures..."  
+**Panel 2:** Close-up on the bearded man's fingertips tracing lightly around the clean rim of the glowing triangular housing, feeling smooth healthy skin everywhere he touches.  
+**Panel 3:** Medium close-up on the stunned expression of the bearded man from CHAR-BeardedMan as he lets his shirt collar fall back into place; narrator box reads "...as if he had never undergone open-heart surgery at all."
+
+# FINAL IMAGE PROMPT — PAGE 769
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 769) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — bright clean white overhead medical lights paired with pure sapphire-blue glow from the triangular chest reactor across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Recovery Bed (Close-Up); Panel 2: Underground Lab Medical Bay Recovery Bed (Close-Up); Panel 3: Underground Lab Medical Bay Recovery Bed (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt pulled slightly open at the collar in Panels 1–2, revealing completely smooth unscarred skin around the flush-mounted glowing triangular sapphire-blue chest reactor. Panel 1: Tight close-up on the skin surrounding the flush-mounted triangular sapphire-blue reactor on the chest of the bearded man from CHAR-BeardedMan—completely smooth, seamless, and intact without a single incision or stitch; narrator box reads "There were no surgical incisions, no sutures..." Panel 2: Close-up on the fingertips of the bearded man from CHAR-BeardedMan tracing lightly along the clean metal rim of the glowing triangular housing against unblemished healthy skin. Panel 3: Medium close-up on the stunned face of the bearded man from CHAR-BeardedMan as he lets his dark shirt collar settle back into place; narrator box reads "...as if he had never undergone open-heart surgery at all." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "769" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 770 — Beyond Human Medicine
+
+**Scene:** Underground Lab Medical Bay — Silent Realization  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Medical bay recovery bed and instrument cart  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, deeply awestruck; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 770  
+**Exact source excerpt:**
+
+> This medical technology...
+
+**Page description:** A quiet beat of pure awe settles over the bearded man as he grasps how many generations ahead this scarless medical science truly is.
+
+**Panel 1:** Extreme close-up on the eyes of the bearded man from CHAR-BeardedMan widening with silent scientific awe as bright white lab lights glint off his irises; thought/narrator box reads "This level of medical technology..."  
+**Panel 2:** Medium shot looking past the bearded man's shoulder toward the gleaming [Modified Surgical Instruments] cart where faint micro-etched cyan seams still softly pulse along the surgical arm.  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan standing effortlessly calm beside the cart, totally unfazed by having just performed a medical miracle.
+
+# FINAL IMAGE PROMPT — PAGE 770
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 770) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — bright cool-white overhead medical illumination with faint cyan micro-circuit reflections across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Recovery Bed; Panel 2: Underground Lab Medical Bay Instrument Cart; Panel 3: Underground Lab Medical Bay Instrument Cart (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Extreme close-up on the eyes of the bearded man from CHAR-BeardedMan widening in silent scientific awe; narrator box reads "This level of medical technology..." Panel 2: Medium shot looking past the shoulder of the bearded man from CHAR-BeardedMan toward the stainless-steel surgical cart where retrofitted silver tools and an articulated surgical arm gleam with hair-thin cyan circuitry seams. Panel 3: Medium shot of the young man from CHAR-YoungMan standing effortlessly calm beside the surgical cart, completely unfazed by the medical feat he just accomplished. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "770" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 771 — You Modified My Equipment?
+
+**Scene:** Underground Lab Medical Bay — Connecting the Dots  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Medical bay recovery bed and surgical cart  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 771  
+**Exact source excerpt:**
+
+> "Wait," Tony said, realizing something, "you modified my medical equipment?"
+
+**Page description:** Snapping out of his daze, the bearded man points straight at the retrofitted surgical cart and asks in astonishment if the young man actually rebuilt his medical hardware overnight.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan leaning forward sharply on the edge of the [White Medical Recovery Bed] with sudden realization; speech bubble reads "Wait..."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan pointing directly at the [Modified Surgical Instruments] cart with an incredulous stare; speech bubble reads "You modified my medical equipment?"  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan turning calmly toward the stainless-steel cart and reaching one hand casually toward the articulated silver surgical robot.
+
+# FINAL IMAGE PROMPT — PAGE 771
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 771) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — clean bright cool-white overhead lights reflecting off polished chrome surgical equipment across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Recovery Bed; Panel 2: Underground Lab Medical Bay Recovery Bed; Panel 3: Underground Lab Medical Bay Instrument Cart (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow shining through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan leaning sharply forward on the white medical recovery bed as a sudden thought strikes him; speech bubble reads "Wait..." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan pointing directly at the stainless-steel surgical cart in incredulous realization; speech bubble reads "You modified my medical equipment?" Panel 3: Medium shot of the young man from CHAR-YoungMan turning calmly toward the stainless-steel instrument cart and reaching one hand casually toward the retrofitted silver surgical robot arm. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "771" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 772 — Just Added Control Modules
+
+**Scene:** Underground Lab Medical Bay — Understated Engineering  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Beside the stainless-steel instrument cart in the medical bay  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 772  
+**Exact source excerpt:**
+
+> Xiao Han picked up an ordinary surgical robot: "Added some control modules."
+
+**Page description:** Casually lifting one of the compact silver surgical robots from the cart, the young man downplays the impossible overhaul as simply adding a few control modules.
+
+**Panel 1:** Close-up on the hand of the young man from CHAR-YoungMan effortlessly lifting a compact articulated silver surgical robot unit from the [Modified Surgical Instruments] tray.  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan holding the gleaming silver surgical robot lightly in his palm with an understated, matter-of-fact expression; speech bubble reads "Just added a few control modules."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan leaning forward from the [White Medical Recovery Bed], eyes narrowing in keen engineering fascination at the sleek silver chassis.
+
+# FINAL IMAGE PROMPT — PAGE 772
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 772) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — bright clean white overhead medical lighting catching crisp metallic highlights on the surgical robot across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Instrument Cart; Panel 2: Underground Lab Medical Bay Instrument Cart; Panel 3: Underground Lab Medical Bay Recovery Bed (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the hand of the young man from CHAR-YoungMan effortlessly lifting a compact articulated silver surgical robot unit retrofitted with micro-etched metallic modules off the stainless-steel tray. Panel 2: Medium close-up of the young man from CHAR-YoungMan holding the gleaming silver surgical robot lightly in one palm with a casual, matter-of-fact expression; speech bubble reads "Just added a few control modules." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan leaning forward on the white medical recovery bed, staring intently at the compact robot chassis with keen engineering curiosity. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "772" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 773 — Reconstructed Circuitry Within
+
+**Scene:** Underground Lab Medical Bay — Revealing the Micro-Circuitry  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Medical bay beside the instrument cart  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet (faint pale-blue light glowing at his fingertips)  
+**Panels on this page:** 3  
+**Story part:** Part 773  
+**Exact source excerpt:**
+
+> His fingertips glowed faintly as he lightly traced the metal surface, revealing the completely reconstructed circuitry within.
+
+**Page description:** With a faint glow at his fingertips, the young man traces the surgical robot's outer casing, sliding it seamlessly translucent to reveal an astonishingly intricate reconstructed circuit architecture inside.
+
+**Panel 1:** Close-up on the fingertips of the young man from CHAR-YoungMan emitting a subtle pale-cyan glow as he glides them lightly across the smooth silver casing of the surgical robot; narrator box reads "His fingertips glowed faintly as he traced the metal casing..."  
+**Panel 2:** Detailed macro cutaway-style shot of the surgical robot's outer panel parting smoothly to reveal densely woven, hyper-advanced crystalline micro-circuitry humming with microscopic blue-gold energy pathways; narrator box reads "...revealing the completely reconstructed circuitry inside."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan staring with parted lips as the shimmering micro-circuitry glow reflects brightly across his face.
+
+# FINAL IMAGE PROMPT — PAGE 773
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 773) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — cool white overhead medical lighting accented by vivid cyan-gold micro-circuit radiance in Panels 2–3. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay; Panel 2: Underground Lab Medical Bay (Macro); Panel 3: Underground Lab Medical Bay Recovery Bed (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance with a faint pale-cyan glow at his fingertips. Panel 1: Close-up on the fingertips of the young man from CHAR-YoungMan emitting a subtle pale-cyan glow as he lightly traces the brushed-silver metal casing of the compact surgical robot; narrator box reads "His fingertips glowed faintly as he traced the metal casing..." Panel 2: Detailed macro shot of the surgical robot's outer panel sliding smoothly open to expose densely woven, hyper-advanced crystalline micro-circuitry humming with intricate cyan-and-gold light pathways; narrator box reads "...revealing the completely reconstructed circuitry inside." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan staring with parted lips from the recovery bed as the shimmering cyan-gold circuitry glow reflects brightly across his face. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "773" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 774 — An Engineer's Realization
+
+**Scene:** Underground Lab Medical Bay — Rapid Breathing  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Sitting on the white medical recovery bed  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, deeply shaken and fascinated  
+**Panels on this page:** 3  
+**Story part:** Part 774  
+**Exact source excerpt:**
+
+> Tony's breathing became rapid.
+> As an engineer, he knew all too well what this meant.
+
+**Page description:** His breathing quickening, the bearded man grasps the staggering implication of what he is seeing—an engineering leap decades beyond anything on Earth.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan drawing a sharp, quick breath as his chest rises on the [White Medical Recovery Bed], eyes fixed wide on the exposed circuitry; narrator box reads "His breathing quickened."  
+**Panel 2:** Extreme close-up on his eyes reflecting intricate overlapping cyan-gold circuit geometries as his brilliant engineering mind races to comprehend the architecture.  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan gripping the silver side rail of the [White Medical Recovery Bed] tightly, jaw clenched in stunned respect; narrator box reads "As an engineer, he understood all too well what this meant."
+
+# FINAL IMAGE PROMPT — PAGE 774
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 774) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — clean cool-white overhead lights paired with crisp cyan-gold reflections gleaming across his face and eyes across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Recovery Bed; Panel 2: Underground Lab Medical Bay Recovery Bed (Extreme Close-Up); Panel 3: Underground Lab Medical Bay Recovery Bed (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow shining through the center chest. Panel 1: Close-up on the bearded man from CHAR-BeardedMan drawing a sharp, quick breath as his eyes remain locked wide on the exposed robot circuitry; narrator box reads "His breathing quickened." Panel 2: Extreme close-up on the eyes of the bearded man from CHAR-BeardedMan reflecting intricate cyan-and-gold geometric circuit patterns as his mind races to decode them. Panel 3: Medium shot of the bearded man from CHAR-BeardedMan gripping the silver side rail of the sleek matte-white medical recovery bed tightly, expression filled with stunned engineering respect; narrator box reads "As an engineer, he understood all too well what this meant." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "774" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 775 — Godlike Power and Superhuman Wisdom
+
+**Scene:** Underground Lab Medical Bay — Measuring an Extraordinary Ally  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Sterile medical bay  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 775  
+**Exact source excerpt:**
+
+> This man who calls himself Superman not only possesses godlike power, but also possesses superhuman wisdom.
+
+**Page description:** Looking at the young man calmly closing the robot chassis, the bearded man silently acknowledges that this extraordinary visitor combines godlike physical power with a genuinely superhuman intellect.
+
+**Panel 1:** Low-angle heroic medium shot of the young man from CHAR-YoungMan calmly setting the gleaming surgical robot back onto the stainless-steel tray, backlit softly by the bright overhead medical bay lights; narrator box reads "This visitor did not merely possess godlike power..."  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan glancing smoothly back toward the recovery bed with calm, fathomless composure; narrator box reads "...he possessed superhuman wisdom to match."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan watching him quietly from the [White Medical Recovery Bed], a rare mixture of caution and genuine admiration crossing his face.
+
+# FINAL IMAGE PROMPT — PAGE 775
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 775) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — clean bright cool-white overhead illumination creating a subtle crisp rim light around the young man's shoulders across Panels 1–2. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Instrument Cart; Panel 2: Underground Lab Medical Bay; Panel 3: Underground Lab Medical Bay Recovery Bed (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Low-angle medium shot of the young man from CHAR-YoungMan calmly setting the gleaming silver surgical robot back onto the stainless-steel tray, softly backlit by bright overhead white lights; narrator box reads "This visitor did not merely possess godlike power..." Panel 2: Medium close-up of the young man from CHAR-YoungMan glancing smoothly back toward the bed with calm, fathomless composure; narrator box reads "...he possessed superhuman wisdom to match." Panel 3: Close-up on the bearded man from CHAR-BeardedMan watching him quietly from the white medical recovery bed, a rare blend of wariness and genuine admiration in his eyes. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "775" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 776 — A Grudging Compliment
+
+**Scene:** Underground Lab Medical Bay — Letting Out a Breath of Relief  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Medical bay recovery bed  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, exhaling with wry respect; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 776  
+**Exact source excerpt:**
+
+> "I have to say, you're great."
+> Tony finally breathed a sigh of relief.
+
+**Page description:** Letting go of his tension in a long exhale, the bearded man offers a candid, wry compliment on the young man's extraordinary competence.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan exhaling deeply, shoulders relaxing for the first time in weeks on the [White Medical Recovery Bed]; narrator box reads "At last, he let out a long breath of relief."  
+**Panel 2:** Close-up on the bearded man from CHAR-BeardedMan offering a crooked, sincere smile as he looks up at the young man; speech bubble reads "I have to say—you're incredible."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan responding with a slight, understated grin as he steps smoothly away from the instrument cart.
+
+# FINAL IMAGE PROMPT — PAGE 776
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 776) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — warm-balanced clean white overhead lighting giving the medical bay a calmer, relieved atmosphere across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Recovery Bed; Panel 2: Underground Lab Medical Bay Recovery Bed; Panel 3: Underground Lab Medical Bay (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow through the center chest; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan exhaling deeply with his shoulders relaxing on the sleek matte-white medical recovery bed; narrator box reads "At last, he let out a long breath of relief." Panel 2: Close-up on the bearded man from CHAR-BeardedMan giving a crooked, genuinely appreciative smile as he looks across the room; speech bubble reads "I have to say—you're incredible." Panel 3: Medium shot of the young man from CHAR-YoungMan answering with a slight, understated smile as he turns calmly away from the stainless-steel instrument cart. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "776" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 777 — Moving Forward
+
+**Scene:** Underground Lab Medical Bay — Letting Go of Overthinking  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> On the white medical recovery bed  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, pragmatic and clear-headed  
+**Panels on this page:** 3  
+**Story part:** Part 777  
+**Exact source excerpt:**
+
+> He decided not to dwell on this issue anymore.
+
+**Page description:** Shaking his head with pragmatic resolve, the bearded man decides to stop agonizing over how the young man pulled it off and simply accept his second lease on life.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan giving a small, wry shake of his head as he pushes the white sheet off his legs; narrator box reads "He decided not to dwell on it any longer."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan swinging both legs cleanly over the edge of the [White Medical Recovery Bed], planting his feet steadily toward the floor.  
+**Panel 3:** Close-up on his determined, energized expression—the weight of terminal illness finally lifted from his shoulders.
+
+# FINAL IMAGE PROMPT — PAGE 777
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 777) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — clean bright cool-white overhead medical lights with crisp sapphire-blue glow shining from his chest across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Recovery Bed; Panel 2: Underground Lab Medical Bay Recovery Bed; Panel 3: Underground Lab Medical Bay Recovery Bed (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow through the center chest and dark-charcoal trousers. Panel 1: Close-up on the bearded man from CHAR-BeardedMan giving a small wry shake of his head as he pushes the crisp white sheet aside; narrator box reads "He decided not to dwell on it any longer." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan swinging both legs smoothly over the side of the sleek matte-white medical recovery bed, ready to stand. Panel 3: Close-up on the energized, clear-headed expression of the bearded man from CHAR-BeardedMan, free at last from the shadow of illness. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "777" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 778 — Feeling the New Energy
+
+**Scene:** Underground Lab Medical Bay — Testing His Strength  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Seated on the edge of the white medical recovery bed  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with triangular sapphire-blue chest glow, rolling his shoulders comfortably  
+**Panels on this page:** 3  
+**Story part:** Part 778  
+**Exact source excerpt:**
+
+> Tony sat up on the medical bed and moved his shoulders, feeling the new source of energy in his chest.
+
+**Page description:** Sitting straight up on the edge of the bed, the bearded man rolls his shoulders smoothly and marvels at the clean, surging vigor radiating from the new core in his chest.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan seated upright on the edge of the [White Medical Recovery Bed], rolling both shoulders back in a smooth, pain-free stretch; narrator box reads "He sat up on the medical bed and rolled his shoulders..."  
+**Panel 2:** Medium close-up from a three-quarter front angle as the bearded man from CHAR-BeardedMan takes a deep, effortless breath, feeling the clean surge of energy humming steadily inside his chest.  
+**Panel 3:** Close-up on his relaxed, invigorated grin as the vivid triangular sapphire glow pulses steadily beneath his [Clean Dark Recovery Shirt]; narrator box reads "...feeling the clean new source of energy pulsing in his chest."
+
+# FINAL IMAGE PROMPT — PAGE 778
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 778) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: 9:00 AM STERILE MEDICAL BAY LIGHTING — bright clean white overhead lights dimming slightly into cooler ambient lab tones as the vivid sapphire chest glow stands out clearly across all panels. Panel Locations (Locked): Panel 1: Underground Lab Medical Bay Recovery Bed; Panel 2: Underground Lab Medical Bay Recovery Bed; Panel 3: Underground Lab Medical Bay Recovery Bed (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a bright triangular sapphire-blue glow shining through the center chest and dark-charcoal trousers. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan seated upright on the edge of the sleek matte-white medical recovery bed, rolling both shoulders back in an easy, pain-free stretch; narrator box reads "He sat up on the medical bed and rolled his shoulders..." Panel 2: Medium close-up from a three-quarter front angle as the bearded man from CHAR-BeardedMan draws a deep, effortless breath, energized and completely steady. Panel 3: Close-up on his invigorated smile as the vivid triangular sapphire glow shines cleanly through his dark-charcoal shirt; narrator box reads "...feeling the clean new source of energy pulsing in his chest." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "778" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 779 — Blue Light in the Dim Lab
+
+**Scene:** High-Tech Laboratory — Stepping Out of the Medical Bay  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Dimly lit main laboratory area outside the medical bay  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with prominent triangular sapphire-blue chest glow; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 779  
+**Exact source excerpt:**
+
+> The blue light filtered through the fabric of the shirt, standing out prominently in the dim lab.
+> "How does it feel?"
+
+**Page description:** As the overhead surgical lamps dim down into the cool low-key lighting of the main lab, the triangular blue light shines strikingly through the bearded man's dark shirt while the young man asks how he feels.
+
+**Panel 1:** Dramatic medium shot of the bearded man from CHAR-BeardedMan stepping into the dimmer slate-toned main laboratory as the brilliant triangular sapphire-blue light filters vividly through his [Clean Dark Recovery Shirt]; narrator box reads "The blue light filtered through his shirt, shining vividly in the dim laboratory."  
+**Panel 2:** Tight close-up on the center of his dark-charcoal chest fabric where the crisp geometric triangle of pure blue radiance casts soft cyan highlights upward along his collar and jawline.  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan walking calmly back toward him from the side bar counter, holding a crystal glass; speech bubble reads "How does it feel?"
+
+# FINAL IMAGE PROMPT — PAGE 779
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 779) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DIM COOL MORNING LAB AMBIENCE — overhead surgical lamps dimmed down to sleek low-key slate-blue laboratory ambient lighting so the triangular sapphire chest light glows prominently across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Main Floor; Panel 2: High-Tech Laboratory Main Floor (Close-Up); Panel 3: High-Tech Laboratory Main Floor (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent bright triangular sapphire-blue glow shining through the center chest and dark-charcoal trousers; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Dramatic medium shot of the bearded man from CHAR-BeardedMan standing in the dimly lit dark-slate laboratory as vivid triangular sapphire-blue light shines prominently through the fabric of his dark shirt; narrator box reads "The blue light filtered through his shirt, shining vividly in the dim laboratory." Panel 2: Tight close-up on the center of his dark-charcoal shirt where the crisp triangular sapphire light radiates cleanly, casting cyan highlights upward onto his jaw. Panel 3: Medium shot of the young man from CHAR-YoungMan walking calmly back toward him carrying a heavy cut-crystal lowball glass of amber liquid; speech bubble reads "How does it feel?" Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "779" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 780 — A Cup of Amber Liquid
+
+**Scene:** High-Tech Laboratory — An Unexpected Drink  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> High-tech laboratory beside the workbench  
+**Active character states:** CHAR-BeardedMan -> State Override: Wearing [Clean Dark Recovery Shirt] with prominent triangular sapphire-blue chest glow, intrigued; CHAR-YoungMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 780  
+**Exact source excerpt:**
+
+> Xiao Han handed over a cup of amber liquid.
+> Tony took the cup and sniffed it, his eyebrows raised.
+
+**Page description:** The young man hands over a crystal glass of rich amber liquid; taking it, the bearded man lifts it to his nose and raises his eyebrows in instant, delighted recognition.
+
+**Panel 1:** Medium two-shot in the dim cool-lit laboratory as the young man from CHAR-YoungMan extends the [Amber Whiskey Tumbler] (heavy cut-crystal lowball glass holding two fingers of rich amber liquor with faint golden shimmer) toward the bearded man from CHAR-BeardedMan; narrator box reads "He handed over a glass of rich amber liquid."  
+**Panel 2:** Close-up on the bearded man's hand accepting the heavy crystal [Amber Whiskey Tumbler] as warm golden light catches the swirling amber facets against the cool blue glow of his chest reactor.  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan lifting the glass near his nose to catch the aroma, both eyebrows shooting upward in surprised connoisseur recognition; narrator box reads "He took a sniff, and his eyebrows shot up."
+
+# FINAL IMAGE PROMPT — PAGE 780
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 780) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DIM COOL MORNING LAB AMBIENCE — sleek low-key slate-blue laboratory lighting accented by warm golden-amber reflections from the crystal glass and crisp blue glow from the chest reactor across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory Main Floor; Panel 2: High-Tech Laboratory Main Floor (Close-Up); Panel 3: High-Tech Laboratory Main Floor (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a fresh, clean dark-charcoal long-sleeve fitted cotton shirt with a prominent triangular sapphire-blue glow through the center chest and dark-charcoal trousers; CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium two-shot in the dimly lit laboratory as the young man from CHAR-YoungMan hands a heavy cut-crystal lowball glass holding rich amber liquor with subtle golden shimmer to the bearded man from CHAR-BeardedMan; narrator box reads "He handed over a glass of rich amber liquid." Panel 2: Close-up on the hand of the bearded man from CHAR-BeardedMan accepting the heavy cut-crystal tumbler as warm amber light catches the glass facets against the cool blue glow of his shirt. Panel 3: Close-up on the bearded man from CHAR-BeardedMan lifting the amber tumbler near his nose to catch the aroma, both eyebrows raising high in surprised recognition; narrator box reads "He took a sniff, and his eyebrows shot up." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "780" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

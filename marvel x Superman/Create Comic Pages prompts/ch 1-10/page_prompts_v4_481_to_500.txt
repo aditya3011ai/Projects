@@ -1,0 +1,544 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 25/49: Pages 481–500 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 481–500).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Tailored Dark Charcoal Suit]` — Well-tailored dark charcoal-grey two-piece suit jacket and matching trousers worn over a crisp white collared dress shirt with the top button open, no tie, and polished black leather dress shoes.
+  - `[Penthouse Private Bar & Lounge]` — Sleek ultra-modern top-floor Manhattan penthouse featuring a dark obsidian-and-glass private bar counter with backlit crystal liquor decanters, plush low-slung dark-leather sectional sofa, matching dark-leather armchair, minimalist glass coffee table, and towering floor-to-ceiling bulletproof windows overlooking the sunset-to-dusk Manhattan skyline.
+  - `[Crystal Whiskey Glass]` — Heavy cut-crystal lowball tumbler glass containing rich amber whiskey.
+  - `[Crystal Whiskey Decanter]` — Heavy square cut-crystal decanter half-filled with glowing amber whiskey resting on the dark obsidian bar counter.
+
+---
+
+# PAGE 481 — Beyond Human Technology
+
+**Scene:** Top-Floor Penthouse Lounge — Scientific Assessment  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]` seated on the dark-leather sofa  
+**Active character states:** CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, sober analytical awe  
+**Panels on this page:** 3  
+**Story part:** Part 481  
+**Exact source excerpt:**
+
+> Breaking through the atmosphere and withstanding the high temperatures of re-entry are areas that human technology has not yet reached.
+
+**Page description:** Reflecting on the bare-handed escape from Earth's gravity well and effortless atmospheric re-entry, the top scientist realizes he has just witnessed power far beyond all human engineering.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan staring down at his own unblemished dark suit cuffs on the leather sofa, amazed that neither extreme atmospheric friction nor re-entry heat singed a single thread; narrator box reads "Piercing the atmosphere and enduring re-entry plasma effortlessly..."  
+**Panel 2:** Stylized mental-recall visual panel showing a blazing orange-white streak of atmospheric re-entry curving gracefully above Earth's cloud horizon; narrator box reads "...those are frontiers human technology has never come close to reaching."  
+**Panel 3:** Medium close-up of the bearded man from CHAR-BeardedMan slowly raising his eyes toward the young man seated calmly opposite him; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 481
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 481) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNSET PENTHOUSE LIGHTING in Panels 1 and 3, with a fiery orange-white atmospheric re-entry visualization in Panel 2. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Stylized Upper Atmosphere Re-Entry Mental Visualization; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt, hair slightly tousled, sober expression. Panel 1: Close-up on the bearded man from CHAR-BeardedMan staring down at his unblemished dark suit cuffs on the leather sofa, amazed that not a single thread was singed; narrator box reads "Piercing the atmosphere and enduring re-entry plasma effortlessly..." Panel 2: Stylized mental-recall visual panel showing a blazing orange-white streak of atmospheric re-entry curving gracefully above Earth's cloud horizon; narrator box reads "...those are frontiers human technology has never come close to reaching." Panel 3: Medium close-up of the bearded man from CHAR-BeardedMan slowly raising his eyes across the lounge with sober awe; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "481" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 482 — Dry Voice
+
+**Scene:** Top-Floor Penthouse Lounge — Asking for Confirmation  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, seated calmly in dark-leather armchair; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, throat dry and voice hushed  
+**Panels on this page:** 3  
+**Story part:** Part 482  
+**Exact source excerpt:**
+
+> "Are you really Superman?"
+> Tony's voice was dry.
+
+**Page description:** Leaning forward from the leather sofa with a dry, hushed voice, the billionaire asks directly if the young man really is a living Man of Steel.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan leaning forward from the dark-leather sofa, clasping his hands tightly between his knees as sunset light bathes the room in deep amber; narrator box reads "His voice came out dry."  
+**Panel 2:** Tight close-up on the bearded man from CHAR-BeardedMan looking squarely across the glass coffee table with intense, vulnerable curiosity; speech bubble reads "Are you really a Man of Steel?"  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan resting comfortably in the dark-leather armchair opposite him, golden sunset light casting a quiet depth across his dark eyes; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 482
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 482) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNSET PENTHOUSE LIGHTING — rich amber-orange sunset rays pouring through the panoramic Manhattan windows across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket and trousers over a crisp white collared dress shirt with top button open, no tie, black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan leaning forward from the dark-leather sofa, clasping his hands tightly between his knees; narrator box reads "His voice came out dry." Panel 2: Tight close-up on the bearded man from CHAR-BeardedMan looking squarely across the glass coffee table with intense curiosity; speech bubble reads "Are you really a Man of Steel?" Panel 3: Medium shot of the young man from CHAR-YoungMan resting comfortably in the dark-leather armchair opposite him, golden sunset light casting quiet depth across his dark eyes; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "482" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 483 — Like in the Comics?
+
+**Scene:** Top-Floor Penthouse Lounge — Deep Gaze  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, deep thoughtful eyes; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, sudden fascinated spark  
+**Panels on this page:** 3  
+**Story part:** Part 483  
+**Exact source excerpt:**
+
+> Xiao Han's eyes became deep: "I think so, you can call me Superman."
+> "Like in the comics?
+
+**Page description:** His gaze growing deep and contemplative, the young man accepts the legendary moniker—sparking the billionaire's racing mind to compare him straight to classic comic-book mythology.
+
+**Panel 1:** Extreme close-up on the dark eyes of the young man from CHAR-YoungMan growing deep and enigmatic in the golden sunset light; no dialogue.  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan reclining slightly in the dark-leather armchair with calm poise; speech bubble reads "I think so. You can call me the Man of Steel."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan leaning forward abruptly as a spark of pure fascinated disbelief lights up his face; speech bubble reads "Like in the comics?"
+
+# FINAL IMAGE PROMPT — PAGE 483
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 483) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNSET PENTHOUSE LIGHTING — deep amber-gold sunset rays through towering panoramic skyline windows across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Extreme close-up on the dark eyes of the young man from CHAR-YoungMan growing deep and enigmatic in the golden sunset light; no dialogue. Panel 2: Medium close-up of the young man from CHAR-YoungMan reclining slightly in the dark-leather armchair with calm poise; speech bubble reads "I think so. You can call me the Man of Steel." Panel 3: Close-up on the bearded man from CHAR-BeardedMan leaning forward abruptly as fascinated disbelief lights up his face; speech bubble reads "Like in the comics?" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "483" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 484 — Instinctive Analysis
+
+**Scene:** Top-Floor Penthouse Lounge — The Genius Mind Kicks In  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]` seated on the dark-leather sofa  
+**Active character states:** CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, rapid analytical gesturing  
+**Panels on this page:** 3  
+**Story part:** Part 484  
+**Exact source excerpt:**
+
+> Kryptonians?
+> Powers given by the yellow sun?"
+> Tony subconsciously began to analyze.
+
+**Page description:** Unable to suppress his scientific instincts, the bearded genius automatically launches into rapid-fire analysis—alien physiology, solar radiation absorption, and yellow-sun empowerment.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan gesturing briskly with one hand as his engineer's mind kicks back into high gear; speech bubble reads "An alien from a distant star?"  
+**Panel 2:** Close-up on the bearded man from CHAR-BeardedMan pointing instinctively toward the blazing golden sunset outside the towering glass windows; speech bubble reads "Powers fueled directly by the yellow sun?"  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan tapping his fingers rapidly against his knee in subconscious analytical focus; narrator box reads "Instinctively, his scientific mind began dissecting every detail."
+
+# FINAL IMAGE PROMPT — PAGE 484
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 484) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNSET PENTHOUSE LIGHTING — brilliant golden-orange sunset streaming across Manhattan through the panoramic glass across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan gesturing briskly with one hand as his analytical mind kicks into gear; speech bubble reads "An alien from a distant star?" Panel 2: Close-up on the bearded man from CHAR-BeardedMan pointing instinctively toward the blazing golden sunset outside the towering glass windows; speech bubble reads "Powers fueled directly by the yellow sun?" Panel 3: Medium shot of the bearded man from CHAR-BeardedMan tapping his fingers rapidly against his knee in subconscious analytical focus; narrator box reads "Instinctively, his scientific mind began dissecting every detail." Lettering rules: Include ONLY the exact quoted speech bubbles and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "484" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 485 — A More Complicated Story
+
+**Scene:** Top-Floor Penthouse Lounge — Mysterious Origin  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, faint enigmatic smile; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, attentive frown  
+**Panels on this page:** 3  
+**Story part:** Part 485  
+**Exact source excerpt:**
+
+> Xiao Han smiled slightly: "Almost.
+> But my story is much more complicated."
+
+**Page description:** Offering a slight, enigmatic smile, the young man replies that the billionaire is close—though his true origin is far more complex than any comic book.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan curving his lips into a calm, mysterious half-smile as golden sunset light glints across his cheek; speech bubble reads "Close enough."  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan resting one elbow casually on the dark-leather armchair, eyes distant with unspoken secrets; speech bubble reads "Though my story is much more complicated."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan pausing mid-thought on the leather sofa as a sudden, sharp realization flashes across his face; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 485
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 485) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNSET PENTHOUSE LIGHTING — rich amber-orange sunset rays through panoramic windows across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Close-up on the young man from CHAR-YoungMan curving his lips into a calm mysterious half-smile; speech bubble reads "Close enough." Panel 2: Medium close-up of the young man from CHAR-YoungMan resting one elbow casually on the dark-leather armchair, eyes distant with unspoken secrets; speech bubble reads "Though my story is much more complicated." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan pausing mid-thought on the leather sofa as a sudden sharp realization flashes across his face; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "485" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 486 — Grasping the Real Question
+
+**Scene:** Top-Floor Penthouse Lounge — Questioning the Motive  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, calm poised listening; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, sudden sharp realization  
+**Panels on this page:** 3  
+**Story part:** Part 486  
+**Exact source excerpt:**
+
+> Tony suddenly grasped the point: "Wait, why did you say the transaction was for shares of Stark Industries?
+
+**Page description:** Suddenly snapping onto the central paradox of the entire encounter, the billionaire sits upright and asks why a being of godlike power would even bother bargaining for corporate shares.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan snapping his fingers softly as the core contradiction clicks inside his head; narrator box reads "Suddenly, he grasped the real question."  
+**Panel 2:** Medium close-up of the bearded man from CHAR-BeardedMan leaning forward sharply on the dark-leather sofa, gesturing openly toward the young man; speech bubble reads "Wait—why bother asking for shares of my company?"  
+**Panel 3:** Two-shot across the minimalist glass coffee table as the young man from CHAR-YoungMan watches him calmly with folded hands against the glowing orange sunset skyline; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 486
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 486) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNSET PENTHOUSE LIGHTING — rich amber-orange sunset glow illuminating the Manhattan skyline behind the towering windows across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket and trousers over a crisp white collared dress shirt with top button open, no tie, black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Close-up on the bearded man from CHAR-BeardedMan snapping his fingers softly as the core contradiction clicks; narrator box reads "Suddenly, he grasped the real question." Panel 2: Medium close-up of the bearded man from CHAR-BeardedMan leaning forward sharply on the dark-leather sofa, gesturing openly toward the young man; speech bubble reads "Wait—why bother asking for shares of my company?" Panel 3: Two-shot across the minimalist glass coffee table as the young man from CHAR-YoungMan watches him calmly with folded hands against the glowing sunset skyline; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "486" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 487 — No Desire to Rule
+
+**Scene:** Top-Floor Penthouse Lounge — Calm Philosophy  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, calm firm clarity; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, gesturing toward the skyline  
+**Panels on this page:** 3  
+**Story part:** Part 487  
+**Exact source excerpt:**
+
+> With your ability, you can definitely..."
+> "Because I don't want to rule the world, Tony."
+
+**Page description:** As the billionaire gestures toward the sprawling city below—implying someone this powerful could simply take whatever he wants—the young man cuts in calmly: he has zero interest in ruling the world.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan gesturing widely toward the sprawling Manhattan skyline visible through the panoramic glass; speech bubble reads "With your power, you could easily..."  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan lifting one calm hand slightly to cut him off, eyes steady and completely devoid of tyranny; speech bubble reads "Because I don't want to rule the world."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan pausing in quiet surprise, absorbing the simple, reassuring honesty of that answer; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 487
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 487) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNSET PENTHOUSE LIGHTING — deepening amber-gold sunset rays across the Manhattan skyline across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan gesturing widely toward the sprawling Manhattan skyline visible through the panoramic glass; speech bubble reads "With your power, you could easily..." Panel 2: Medium close-up of the young man from CHAR-YoungMan lifting one calm hand slightly to cut him off, eyes steady and serene; speech bubble reads "Because I don't want to rule the world." Panel 3: Close-up on the bearded man from CHAR-BeardedMan pausing in quiet surprise, absorbing the simple honesty of that answer; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "487" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 488 — A Platform to Operate
+
+**Scene:** Top-Floor Penthouse Lounge — Explaining the Need  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, composed pragmatic posture; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, listening intently  
+**Panels on this page:** 3  
+**Story part:** Part 488  
+**Exact source excerpt:**
+
+> Xiao Han interrupted him.
+> "I need a legal identity and a platform to operate.
+
+**Page description:** Explaining his pragmatic goal plainly, the young man states that rather than conquering society, he simply needs a clean legal identity and a legitimate global platform to operate within it.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan leaning slightly forward in the dark-leather armchair, speaking with crisp, businesslike pragmatism; narrator box reads "He cut in smoothly."  
+**Panel 2:** Close-up on the young man from CHAR-YoungMan gazing steadily across the glass coffee table, silhouetted softly by the warm sunset skyline; speech bubble reads "I need a legal identity and a legitimate platform to operate."  
+**Panel 3:** Medium close-up of the bearded man from CHAR-BeardedMan nodding slowly as the logic begins to click cleanly into place; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 488
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 488) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNSET PENTHOUSE LIGHTING — rich amber-orange twilight beginning to blend with warm interior lounge lamps across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium shot of the young man from CHAR-YoungMan leaning slightly forward in the dark-leather armchair with crisp pragmatism; narrator box reads "He cut in smoothly." Panel 2: Close-up on the young man from CHAR-YoungMan gazing steadily across the glass coffee table, silhouetted softly by the warm sunset skyline; speech bubble reads "I need a legal identity and a legitimate platform to operate." Panel 3: Medium close-up of the bearded man from CHAR-BeardedMan nodding slowly as the logic clicks into place; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "488" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 489 — The Most Suitable Partner
+
+**Scene:** Top-Floor Penthouse Lounge — Chosen Ally  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, calm direct gaze; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, thoughtful silence  
+**Panels on this page:** 3  
+**Story part:** Part 489  
+**Exact source excerpt:**
+
+> And you are the most suitable person."
+
+**Page description:** Locking eyes across the glowing sunset lounge, the young man tells the billionaire bluntly that he is the single best partner in the world for this alliance.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan holding the billionaire's gaze with calm, unmistakable certainty; speech bubble reads "And you are the most suitable person."  
+**Panel 2:** Medium two-shot from the side showing the two men facing each other across the glass coffee table while the first city lights begin twinkling across the dusk-amber Manhattan skyline behind them; no dialogue.  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan resting his chin against his steepled fingers in deep, quiet calculation; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 489
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 489) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM SUNSET-TO-DUSK PENTHOUSE LIGHTING — deep amber-violet twilight outside with early Manhattan skyscraper lights twinkling and warm architectural lounge lamps inside across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Close-up on the young man from CHAR-YoungMan holding the bearded man's gaze with calm certainty; speech bubble reads "And you are the most suitable person." Panel 2: Medium two-shot from the side showing both men facing each other across the glass coffee table while early city lights begin twinkling across the dusk-amber Manhattan skyline behind them; no dialogue. Panel 3: Close-up on the bearded man from CHAR-BeardedMan resting his chin against his steepled fingers in deep calculation; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "489" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 490 — The Price of Absolute Safety
+
+**Scene:** Top-Floor Penthouse Lounge — Long Silence  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, calm finality; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, silent weighing of the deal  
+**Panels on this page:** 3  
+**Story part:** Part 490  
+**Exact source excerpt:**
+
+> "15% of the shares means you never have to worry about being kidnapped, assassinated, or threatened in any way."
+> Tony was silent for a long time.
+
+**Page description:** Reminding him what fifteen percent buys—total immunity from kidnapping, assassination, or any threat for life—the young man leaves the billionaire in long, heavy silence.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan speaking quietly and cleanly across the dusk-lit lounge; speech bubble reads "Fifteen percent means you never again worry about kidnapping, assassination, or any threat."  
+**Panel 2:** Wide quiet atmospheric shot of the `[Penthouse Private Bar & Lounge]` as dusk deepens over the glowing Manhattan skyline and the two men sit in total silence; narrator box reads "A long, heavy silence settled over the penthouse."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan staring down at the reflections of city lights on the glass coffee table, remembering past ambushes and close calls; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 490
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 490) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM DUSK PENTHOUSE LIGHTING — deepening indigo-amber twilight skyline dotted with bright skyscraper lights outside and warm soft lounge lamps inside across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium close-up of the young man from CHAR-YoungMan speaking quietly across the dusk-lit lounge; speech bubble reads "Fifteen percent means you never again worry about kidnapping, assassination, or any threat." Panel 2: Wide quiet shot of the penthouse lounge as dusk deepens over the glowing Manhattan skyline and both men sit in silence; narrator box reads "A long, heavy silence settled over the penthouse." Panel 3: Close-up on the bearded man from CHAR-BeardedMan staring down at the reflections of city lights on the glass coffee table in deep thought; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "490" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 491 — Arrogance Replaced by Respect
+
+**Scene:** Top-Floor Penthouse Lounge — The Turning Point  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, calm expectant gaze; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, arrogance gone, complex serious look  
+**Panels on this page:** 3  
+**Story part:** Part 491  
+**Exact source excerpt:**
+
+> Finally, he raised his head, and there was no longer arrogance in his eyes, but a complicated look.
+
+**Page description:** Lifting his head at last, the billionaire meets the young man's gaze with every trace of arrogance stripped away, replaced by a complex blend of caution, awe, and strategic respect.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan slowly raising his head from his steepled fingers on the dark-leather sofa, exhaling quietly; narrator box reads "At last, he lifted his head."  
+**Panel 2:** Tight close-up on the eyes of the bearded man from CHAR-BeardedMan reflecting the warm golden lounge lamps—every trace of mocking arrogance gone, replaced by complex, sober respect; narrator box reads "The arrogance was gone—replaced by a far more complicated look."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan offering a faint, approving nod as he senses the decision has been made; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 491
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 491) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM DUSK PENTHOUSE LIGHTING — indigo-twilight skyline glowing outside and warm golden interior lounge illumination across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan slowly raising his head from his steepled fingers on the dark-leather sofa; narrator box reads "At last, he lifted his head." Panel 2: Tight close-up on the eyes of the bearded man from CHAR-BeardedMan reflecting the warm golden lounge lamps—all arrogance gone, replaced by complex sober respect; narrator box reads "The arrogance was gone—replaced by a far more complicated look." Panel 3: Medium shot of the young man from CHAR-YoungMan offering a faint approving nod; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "491" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 492 — "Deal"
+
+**Scene:** Top-Floor Penthouse Lounge — Sealing the Alliance  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, calm handshake; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, eager curiosity immediately taking over  
+**Panels on this page:** 3  
+**Story part:** Part 492  
+**Exact source excerpt:**
+
+> "make a deal."
+> For the next half hour, Tony asked questions like a hungry student.
+
+**Page description:** Sealing the historic agreement with a firm handshake, the billionaire immediately shifts into relentless scientific curiosity, peppering the young man with eager questions for the next half hour.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan extending his right hand firmly across the glass coffee table with decisive clarity; speech bubble reads "You've got a deal."  
+**Panel 2:** Tight close-up on the firm handshake between the young man from CHAR-YoungMan and the bearded man from CHAR-BeardedMan illuminated warmly against the glowing dusk Manhattan skyline; no dialogue.  
+**Panel 3:** Dynamic montage medium shot inside the `[Penthouse Private Bar & Lounge]` as dusk turns to starry evening outside—showing the bearded man from CHAR-BeardedMan leaning forward excitedly gesturing with both hands like an eager student while firing off rapid-fire questions; narrator box reads "For the next half hour, he fired off questions like a hungry student."
+
+# FINAL IMAGE PROMPT — PAGE 492
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 492) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM DUSK-TO-EVENING PENTHOUSE LIGHTING — deep blue twilight outside transitioning smoothly to sparkling night-time city lights in Panel 3, paired with warm amber interior lounge lighting across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Close-up on the bearded man from CHAR-BeardedMan extending his right hand firmly across the glass coffee table; speech bubble reads "You've got a deal." Panel 2: Tight close-up on the firm handshake between the young man from CHAR-YoungMan and the bearded man from CHAR-BeardedMan illuminated warmly against the glowing dusk skyline; no dialogue. Panel 3: Medium shot inside the penthouse lounge as evening lights sparkle outside—showing the bearded man from CHAR-BeardedMan leaning forward excitedly gesturing with both hands like an eager student firing off questions; narrator box reads "For the next half hour, he fired off questions like a hungry student." Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "492" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 493 — Selective Answers
+
+**Scene:** Top-Floor Penthouse Lounge — Measured Transparency  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, relaxed amused composure; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, jotting notes on a glowing glass tablet  
+**Panels on this page:** 3  
+**Story part:** Part 493  
+**Exact source excerpt:**
+
+> Xiao Han patiently answered some of the questions and cleverly avoided others.
+
+**Page description:** Sitting comfortably opposite the intensely curious inventor, the young man patiently explains selected aspects of his abilities while smoothly sidestepping deeper secrets.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan seated relaxed in the dark-leather armchair, gesturing calmly with one open hand as he answers a scientific question with effortless grace; narrator box reads "He patiently answered a few of the questions..."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan swiping rapidly across a glowing translucent blue glass tablet resting on his knee, absorbing every physics clue with sparkling eyes; no dialogue.  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan deflecting a deeper probe with a polite, enigmatic half-smile and a subtle shake of his head; narrator box reads "...and deftly sidestepped the rest."
+
+# FINAL IMAGE PROMPT — PAGE 493
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 493) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM EVENING PENTHOUSE LIGHTING — sparkling night-time Manhattan skyline outside the panoramic glass, warm amber interior lamps, and cool cyan glow from the glass tablet in Panel 2 across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium close-up of the young man from CHAR-YoungMan seated relaxed in the dark-leather armchair, gesturing calmly with one open hand; narrator box reads "He patiently answered a few of the questions..." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan swiping rapidly across a glowing translucent blue glass tablet resting on his knee with fascinated eyes; no dialogue. Panel 3: Close-up on the young man from CHAR-YoungMan deflecting a deeper probe with a polite, enigmatic half-smile and a subtle shake of his head; narrator box reads "...and deftly sidestepped the rest." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "493" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 494 — Hearing the Entire World
+
+**Scene:** Top-Floor Penthouse Lounge — Super-Senses Inquiry  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, calm relaxed nod; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, fascinated leaning forward  
+**Panels on this page:** 3  
+**Story part:** Part 494  
+**Exact source excerpt:**
+
+> "So you can hear the sounds of the entire earth?
+
+**Page description:** Setting his tablet down, the billionaire leans forward in fascination to ask if the young man can truly hear sounds from across the entire planet.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan gesturing lightly near his own ear as he asks in wide-eyed fascination; speech bubble reads "So you can literally hear sounds across the entire planet?"  
+**Panel 2:** Close-up on the young man from CHAR-YoungMan giving an effortless, casual nod as if planetary super-hearing were nothing special; no dialogue.  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan sitting back slightly, his mind racing to the next logical super-sense; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 494
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 494) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM EVENING PENTHOUSE LIGHTING — glittering night-time Manhattan skyline outside the floor-to-ceiling windows and warm amber interior lounge lamps across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan gesturing lightly near his own ear in wide-eyed fascination; speech bubble reads "So you can literally hear sounds across the entire planet?" Panel 2: Close-up on the young man from CHAR-YoungMan giving an effortless, casual nod; no dialogue. Panel 3: Medium shot of the bearded man from CHAR-BeardedMan sitting back slightly as his mind races to the next super-sense; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "494" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 495 — Seeing Through Walls
+
+**Scene:** Top-Floor Penthouse Lounge — Awkward Realization  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]` seated on the dark-leather sofa  
+**Active character states:** CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, expression abruptly freezing into comical awkward alarm  
+**Panels on this page:** 3  
+**Story part:** Part 495  
+**Exact source excerpt:**
+
+> See things behind the walls?"
+> Tony suddenly thought of something and his face became strange.
+
+**Page description:** Asking if the young man can also see straight through solid walls, the famous billionaire playboy suddenly thinks of his own private life—and his face twists into priceless, awkward alarm.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan pointing two fingers from his own eyes toward the solid marble wall of the penthouse; speech bubble reads "And see straight through solid walls?"  
+**Panel 2:** Tight close-up on the bearded man from CHAR-BeardedMan freezing mid-gesture as a sudden, deeply uncomfortable thought hits him like a lightning bolt; narrator box reads "Suddenly, a very specific thought struck him."  
+**Panel 3:** Comedic close-up on the bearded man from CHAR-BeardedMan's face morphing into a strange, stiff, deeply awkward grimace as he glances nervously sideways; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 495
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 495) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM EVENING PENTHOUSE LIGHTING — warm amber interior lounge lighting against the glittering night Manhattan skyline outside across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan pointing two fingers from his own eyes toward the solid wall of the penthouse; speech bubble reads "And see straight through solid walls?" Panel 2: Tight close-up on the bearded man from CHAR-BeardedMan freezing mid-gesture as an uncomfortable thought hits him; narrator box reads "Suddenly, a very specific thought struck him." Panel 3: Comedic close-up on the bearded man from CHAR-BeardedMan's face morphing into a strange, stiff, deeply awkward grimace; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "495" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 496 — No Interest in Privacy
+
+**Scene:** Top-Floor Penthouse Lounge — Reassuring the Playboy  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, dryly amused wave of hand; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, flustered stammer  
+**Panels on this page:** 3  
+**Story part:** Part 496  
+**Exact source excerpt:**
+
+> "Then you are..."
+> "Don't worry, I'm not interested in other people's privacy."
+
+**Page description:** Catching the billionaire's flustered stammer immediately, the young man waves one hand dryly and assures him he has zero interest in spying on anyone's private life.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan gesturing awkwardly with both hands, stumbling slightly over his own sudden paranoia; speech bubble reads "Then you're—"  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan holding up one flat palm in calm, dry amusement before he can even finish the thought; speech bubble reads "Relax. I have zero interest in other people's privacy."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan letting out an audible, sheepish exhale of relief while rubbing the back of his neck; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 496
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 496) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM EVENING PENTHOUSE LIGHTING — warm amber interior lounge lamps and glittering Manhattan night skyline across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Lounge; Panel 3: Top-Floor Penthouse Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan gesturing awkwardly with both hands in sudden flustered paranoia; speech bubble reads "Then you're—" Panel 2: Medium close-up of the young man from CHAR-YoungMan holding up one flat palm in calm dry amusement; speech bubble reads "Relax. I have zero interest in other people's privacy." Panel 3: Close-up on the bearded man from CHAR-BeardedMan letting out a sheepish exhale of relief while rubbing the back of his neck; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "496" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 497 — Down in One Gulp
+
+**Scene:** Top-Floor Penthouse Private Bar — Needing a Strong Drink  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, helpless amused shake of head; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, walking to bar and downing amber whiskey  
+**Panels on this page:** 3  
+**Story part:** Part 497  
+**Exact source excerpt:**
+
+> Xiao Han said helplessly.
+> Tony walked to the bar, poured himself a drink, and drank it all in one gulp.
+
+**Page description:** Watching with a helpless half-smile as the billionaire strides back over to the private bar, the young man observes him pour a stiff glass of amber whiskey and toss it straight back in one gulp.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan shaking his head gently with a wry, helpless smile from the dark-leather armchair; narrator box reads "He added helplessly."  
+**Panel 2:** Medium shot at the sleek obsidian counter of the `[Penthouse Private Bar & Lounge]` as the bearded man from CHAR-BeardedMan tilts the `[Crystal Whiskey Decanter]` (heavy square cut-crystal decanter half-filled with glowing amber whiskey), pouring a generous splash into his `[Crystal Whiskey Glass]`; no dialogue.  
+**Panel 3:** Medium close-up of the bearded man from CHAR-BeardedMan tipping his head back and downing the entire glass of amber whiskey in one crisp gulp against the backlit liquor shelves; crisp comic SFX reads "GULP!"
+
+# FINAL IMAGE PROMPT — PAGE 497
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 497) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM EVENING PENTHOUSE LIGHTING — warm amber backlit bar shelves and sparkling night skyline outside across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge; Panel 2: Top-Floor Penthouse Private Bar; Panel 3: Top-Floor Penthouse Private Bar (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Close-up on the young man from CHAR-YoungMan shaking his head gently with a wry, helpless smile; narrator box reads "He added helplessly." Panel 2: Medium shot at the dark obsidian bar counter as the bearded man from CHAR-BeardedMan tilts the square cut-crystal decanter, pouring rich amber whiskey into his crystal whiskey glass; no dialogue. Panel 3: Medium close-up of the bearded man from CHAR-BeardedMan tipping his head back and downing the entire glass in one crisp gulp against the warm backlit shelves; crisp comic SFX reads "GULP!" Lettering rules: Include ONLY the exact quoted narrator box and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "497" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 498 — The Board Will Go Crazy
+
+**Scene:** Top-Floor Penthouse Private Bar — Corporate Headache  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]` leaning against the obsidian bar counter  
+**Active character states:** CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, steadied nerves and wry muttered dread  
+**Panels on this page:** 3  
+**Story part:** Part 498  
+**Exact source excerpt:**
+
+> The alcohol calmed him down a little.
+> "15% of the shares..." he muttered to himself, "The board will go crazy."
+
+**Page description:** Letting the warmth of the whiskey steady his nerves, the billionaire sets the empty glass down and mutters grimly about the uproar transferring fifteen percent of company shares will cause with the board.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan setting the empty `[Crystal Whiskey Glass]` down cleanly on the dark obsidian bar counter and exhaling a long, steadying breath; narrator box reads "The whiskey steadied his nerves a little."  
+**Panel 2:** Medium close-up of the bearded man from CHAR-BeardedMan leaning both palms on the obsidian bar edge, gazing out at the sparkling Manhattan skyline with a wry grimace; speech bubble reads "Fifteen percent of the shares..."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan rubbing his forehead tiredly as he pictures a boardroom full of shouting executives; speech bubble reads "...the board is going to lose their minds."
+
+# FINAL IMAGE PROMPT — PAGE 498
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 498) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM EVENING PENTHOUSE LIGHTING — warm amber bar lighting contrasting with the cool sparkling night Manhattan skyline through the glass across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Private Bar; Panel 2: Top-Floor Penthouse Private Bar; Panel 3: Top-Floor Penthouse Private Bar (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Close-up on the bearded man from CHAR-BeardedMan setting the empty crystal whiskey glass down cleanly on the dark obsidian bar counter and exhaling; narrator box reads "The whiskey steadied his nerves a little." Panel 2: Medium close-up of the bearded man from CHAR-BeardedMan leaning both palms on the obsidian bar edge, gazing out at the sparkling skyline; speech bubble reads "Fifteen percent of the shares..." Panel 3: Close-up on the bearded man from CHAR-BeardedMan rubbing his forehead tiredly with a wry grimace; speech bubble reads "...the board is going to lose their minds." Lettering rules: Include ONLY the exact quoted narrator box and speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "498" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 499 — A Simple Cover Story
+
+**Scene:** Top-Floor Penthouse Private Bar — Practical Advice  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, relaxed casual suggestion; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, listening over his shoulder  
+**Panels on this page:** 3  
+**Story part:** Part 499  
+**Exact source excerpt:**
+
+> "You can say I'm a representative of an offshore fund," Xiao Han suggested, "or simply say this is your personal decision."
+
+**Page description:** Offering an effortless solution to the boardroom headache, the young man suggests introducing him as an offshore fund representative—or simply telling the board it is the billionaire's personal decision.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan rising gracefully from the dark-leather armchair and strolling calmly toward the obsidian bar counter with hands in his trouser pockets; speech bubble reads "Tell them I represent an offshore investment fund..."  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan pausing beside the bar with a cool, knowing half-smile; speech bubble reads "...or just tell them it's your personal decision."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan turning his head smoothly from the bar counter as that second option resonates instantly with his rebellious streak; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 499
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 499) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM EVENING PENTHOUSE LIGHTING — warm amber backlit bar glow and sparkling Manhattan night skyline outside across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Lounge & Bar; Panel 2: Top-Floor Penthouse Private Bar; Panel 3: Top-Floor Penthouse Private Bar (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket and trousers over a crisp white collared dress shirt with top button open, no tie, black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium shot of the young man from CHAR-YoungMan rising gracefully from the dark-leather armchair and strolling calmly toward the obsidian bar counter with hands in his pockets; speech bubble reads "Tell them I represent an offshore investment fund..." Panel 2: Medium close-up of the young man from CHAR-YoungMan pausing beside the bar with a cool knowing half-smile; speech bubble reads "...or just tell them it's your personal decision." Panel 3: Close-up on the bearded man from CHAR-BeardedMan turning smoothly from the bar counter as that second option strikes a rebellious chord; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "499" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 500 — Signature Sly Smile
+
+**Scene:** Top-Floor Penthouse Private Bar — Back in Form  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> `[Penthouse Private Bar & Lounge]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, calm knowing poise; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, flashing his signature sly, mischievous billionaire grin  
+**Panels on this page:** 3  
+**Story part:** Part 500  
+**Exact source excerpt:**
+
+> Tony suddenly flashed his signature sly smile.
+
+**Page description:** Regaining his irrepressible billionaire swagger at the thought of blindsiding his own board of directors, the bearded inventor flashes his signature sly, mischievous smile as a new alliance takes shape above New York.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan as a sudden, wicked glint sparks in his dark eyes and the corner of his mouth curves upward; narrator box reads "Suddenly, his signature sly smile returned."  
+**Panel 2:** Iconic medium close-up of the bearded man from CHAR-BeardedMan leaning casually back against the obsidian bar counter with both hands tucked into his pockets, flashing his classic mischievous, confident grin bathed in warm amber light; no dialogue.  
+**Panel 3:** Sweeping wide closing shot inside the `[Penthouse Private Bar & Lounge]` framing both the young man from CHAR-YoungMan and the bearded man from CHAR-BeardedMan standing side by side before the towering panoramic windows overlooking the glittering night skyline of New York—an unstoppable new partnership forged high above the city; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 500
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 500) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM EVENING PENTHOUSE LIGHTING — warm golden bar sconces illuminating both figures against the glittering night-time Manhattan skyline outside across all panels. Panel Locations (Locked): Panel 1: Top-Floor Penthouse Private Bar; Panel 2: Top-Floor Penthouse Private Bar; Panel 3: Top-Floor Penthouse Private Bar & Lounge (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket and matching trousers over a crisp white collared dress shirt with top button open, no tie, black dress shoes, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Close-up on the bearded man from CHAR-BeardedMan as a sudden wicked glint sparks in his eyes and his mouth curves upward; narrator box reads "Suddenly, his signature sly smile returned." Panel 2: Iconic medium close-up of the bearded man from CHAR-BeardedMan leaning casually back against the obsidian bar counter with hands tucked into his pockets, flashing his classic mischievous, confident grin; no dialogue. Panel 3: Sweeping wide closing shot framing both the young man from CHAR-YoungMan and the bearded man from CHAR-BeardedMan standing side by side before the towering panoramic windows overlooking the glittering night skyline of New York; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "500" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

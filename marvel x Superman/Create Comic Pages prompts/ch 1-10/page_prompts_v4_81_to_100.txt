@@ -1,0 +1,535 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 5/49: Pages 81–100 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 81–100 covering X-ray scouting of the assembling army and heavy mechas, first flight smashing through twelve reinforced floors into the central hall, thermal vision slicing armor and pillars, hurling a 30-ton mecha into the other two, sunlight pouring through the blown-off roof, and overhearing the encrypted self-destruct order).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Lab Subject Garment]` — Plain pale-grey sleeveless cotton-blend pullover tunic and matching knee-length trousers, clean and unbranded, with simple flat seams.
+  - `[Thin Blue Lab Coat]` — Lightweight pale slate-blue long-sleeved laboratory coat with clean flat lapels and unbranded matte fabric, worn open over the plain pale-grey lab tunic and trousers.
+  - `[Syndicate Tactical Troopers]` — Unnamed armed base guards wearing matte-black and dark-charcoal armored tactical vests, sealed full-face dark-visor combat helmets, heavy tactical boots, and a small stylized crimson geometric crest patch on the left shoulder, wielding sleek dark-grey energy pulse rifles firing glowing pale-blue bolts.
+  - `[Heavy Combat Mechas]` — Towering ~4.5-meter-tall bulky gunmetal-and-olive bipedal armored combat walkers (30 tons each) with dual shoulder-mounted energy cannons, heavy hydraulic legs, glowing amber optic visors, and a small stylized crimson geometric crest painted on the chest plate.
+  - `[Surviving Base Commander]` — Middle-aged stern-faced Caucasian male military officer with slicked-back grey-streaked dark hair, wearing a crisp dark-charcoal double-breasted officer uniform with silver shoulder epaulets and a small stylized crimson geometric crest lapel pin, clutching a trembling steel service pistol.
+
+---
+
+# PAGE 81 — Repeating the Alarm
+
+**Scene:** Alpha Station Lab — Calm Amid the Blaring Siren  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Main Lab (frosted)  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, composed and expectant  
+**Panels on this page:** 3  
+**Story part:** Part 81  
+**Exact source excerpt:**
+
+> I repeat, all combat units..."
+
+**Page description:** As the automated PA voice repeats its mobilization order over and over, the young man stands unhurried in the frosted laboratory, ready to see what the entire base has to offer.
+
+**Panel 1:** Close-up on the flashing crimson alarm light above the frosted laboratory doorway as the echoing broadcast continues; electronic PA bubble reads "I repeat, all combat units..."  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan standing calmly in his open `[Thin Blue Lab Coat]` over his plain pale-grey tunic, hands tucked casually at his sides while frost mist swirls around the flattened console behind him.  
+**Panel 3:** Tight close-up on his eyes sharpening with a subtle luminous pale-blue glint as he focuses his X-ray vision straight upward through the concrete ceiling.
+
+# FINAL IMAGE PROMPT — PAGE 81
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 81) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB (FROSTED & RED ALERT) — cool frosted lab light overlaid with rhythmic crimson emergency strobe pulses across all panels. Panel Locations (Locked): Panel 1: Alpha Station Lab Doorway Siren; Panel 2: Alpha Station Main Lab Floor; Panel 3: Alpha Station Main Lab Close-Up (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan), with a subtle luminous pale-blue glint in his eyes in Panel 3. Panel 1: Close-up on a flashing red siren beacon over the frosted lab doorway; electronic PA bubble reads "I repeat, all combat units..." Panel 2: Medium shot of the young man from CHAR-YoungMan standing calm amid frost vapor near the flattened console. Panel 3: Tight close-up on his sharpening gaze looking upward with a faint pale-blue X-ray gleam. Lettering rules: Include ONLY the exact quoted electronic PA bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "81" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 82 — Hundreds Assembling
+
+**Scene:** Alpha Station Central Hall (X-Ray POV) — Seeing Through Layers of Steel  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Main Lab / X-ray cutaway view of Alpha Station Central Hall above  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, calm X-ray perception  
+**Panels on this page:** 3  
+**Story part:** Part 82  
+**Exact source excerpt:**
+
+> Xiao Han's eyes of perspective penetrated layers of walls and saw hundreds of Hydra soldiers gathering.
+
+**Page description:** Peering straight through thick reinforced walls and concrete decks with his X-ray vision, the young man effortlessly watches hundreds of armed soldiers massing in the cavernous central hall above.
+
+**Panel 1:** Stylized comic X-ray cutaway panel showing glowing translucent cyan layers of concrete slabs and steel bulkheads peeling away visually like glass from the young man's line of sight; narrator box reads "His piercing X-ray vision cut cleanly through layers of steel and concrete..."  
+**Panel 2:** Wide X-ray-tinted POV shot of the vast multi-story underground Central Hall far above, teeming with hundreds of `[Syndicate Tactical Troopers]` forming dense barricades and firing ranks; narrator box reads "...revealing hundreds of armed soldiers gathering in force."  
+**Panel 3:** Medium close-up back in the frosted lab of the young man from CHAR-YoungMan looking upward with an intrigued, utterly unbothered expression.
+
+# FINAL IMAGE PROMPT — PAGE 82
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 82) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: X-RAY CYAN OVERLAY (Panels 1–2) returning to ENCLOSED UNDERGROUND LAB RED-ALERT LIGHT (Panel 3). Panel Locations (Locked): Panel 1: X-Ray Cutaway Through Base Floors; Panel 2: X-Ray POV of Underground Central Hall; Panel 3: Alpha Station Main Lab Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Unsheeted Cast & Objects: Hundreds of black-armored tactical troopers assembling behind steel barricades in the vast underground central hall. Panel 1: Stylized cyan X-ray cutaway peering vertically through stacked steel bulkheads and concrete slabs; narrator box reads "His piercing X-ray vision cut cleanly through layers of steel and concrete..." Panel 2: Wide cyan-tinted X-ray POV of hundreds of armored soldiers massing in the massive central hall; narrator box reads "...revealing hundreds of armed soldiers gathering in force." Panel 3: Medium close-up back in the lab of the young man from CHAR-YoungMan gazing upward with calm interest. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "82" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 83 — Three Heavy Mechas Awakening
+
+**Scene:** Alpha Station Central Hall Hangar Alcove — Heavy Armor Booting Up  
+**Characters used:** None (unsheeted mechas and ground crew only)  
+**Active location(s):** Alpha Station Central Hall — Heavy Mecha Bay  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 83  
+**Exact source excerpt:**
+
+> Further away, three heavy mechas were starting up.
+
+**Page description:** Deep in the reinforced hangar alcove of the central hall, three towering thirty-ton armored combat mechas power up with glowing amber visors and hissing hydraulics.
+
+**Panel 1:** Wide low-angle shot of three massive `[Heavy Combat Mechas]` (towering 4.5-meter bulky gunmetal-and-olive bipedal walkers with dual shoulder-mounted energy cannons, heavy hydraulic legs, and a small stylized crimson geometric crest on each chest plate) standing in recessed steel docking cradles as gantry clamps release with jets of white steam.  
+**Panel 2:** Close-up on the central mecha's dark steel head unit as its recessed optic visor flares fiercely to life in blazing amber-orange light; mechanical SFX reads "WHIRRR-KZZZT!"  
+**Panel 3:** Dramatic medium low-angle shot of the three `[Heavy Combat Mechas]` taking a synchronized thunderous step forward onto the central hall floor, cracking the painted deck lines under their immense weight.
+
+# FINAL IMAGE PROMPT — PAGE 83
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 83) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND CENTRAL HALL (RED ALERT) — cavernous industrial overhead spotlights mixed with flashing crimson alert beacons and blazing amber mecha visors across all panels. Panel Locations (Locked): Panel 1: Central Hall Heavy Mecha Bay; Panel 2: Heavy Mecha Head Visor Close-Up; Panel 3: Central Hall Floor Mecha Advance (zero location bleed). Recurring Locked Objects: Three towering 4.5-meter bulky gunmetal-and-olive bipedal combat mechas with dual shoulder energy cannons, heavy hydraulic legs, glowing amber optic visors, and small stylized crimson geometric crests on their chest plates. Panel 1: Wide low-angle shot of the three heavy combat mechas detaching from steel docking cradles amid venting white hydraulic steam. Panel 2: Tight close-up on a mecha's visor snapping to life in bright amber glow; mechanical SFX reads "WHIRRR-KZZZT!" Panel 3: Low-angle shot of the three towering mechas marching heavily forward onto the central hall floor. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "83" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 84 — Weightless Ascent
+
+**Scene:** Alpha Station Lab — First Flight  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Main Lab  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, effortlessly floating off the floor  
+**Panels on this page:** 3  
+**Story part:** Part 84  
+**Exact source excerpt:**
+
+> He smiled slightly and his body slowly floated into the air.
+
+**Page description:** Smiling slightly at the prospect of a real warm-up, the young man lets gravity release its hold and floats smoothly upward off the frosted laboratory floor.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan's face as a slight, effortless smile crosses his lips, eyes lifted calmly toward the ceiling.  
+**Panel 2:** Low-angle close-up on his bare feet smoothly lifting several inches clear of the frosted, glass-strewn laboratory floor as tiny broken glass flecks and frost crystals levitate faintly around his ankles.  
+**Panel 3:** Medium full heroic shot of the young man from CHAR-YoungMan hovering gracefully a meter above the lab floor, the hem of his open `[Thin Blue Lab Coat]` billowing lightly in an invisible upward draft.
+
+# FINAL IMAGE PROMPT — PAGE 84
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 84) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB (FROSTED & RED ALERT) — crisp overhead white floodlight highlighting the levitating young man against red-strobed lab walls across all panels. Panel Locations (Locked): Panel 1: Alpha Station Main Lab; Panel 2: Alpha Station Main Lab Floor Level; Panel 3: Alpha Station Main Lab Midair (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, barefoot, floating effortlessly in midair (preserving exact face and hair from CHAR-YoungMan). Panel 1: Close-up on the young man from CHAR-YoungMan wearing a slight, calm smile while looking upward. Panel 2: Low-angle close-up of his feet rising smoothly off the frosted floor as tiny ice specks and glass shards hover faintly around them. Panel 3: Medium full shot of him floating gracefully a meter off the ground with his open thin blue lab coat gently billowing. Lettering rules: No speech bubbles, captions, or labels. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "84" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 85 — Testing His Strength
+
+**Scene:** Alpha Station Lab — Ready for Launch  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Main Lab midair  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, hovering and coiled to launch  
+**Panels on this page:** 3  
+**Story part:** Part 85  
+**Exact source excerpt:**
+
+> "It's a good opportunity to test my strength."
+
+**Page description:** Hovering casually beneath the reinforced concrete ceiling, the young man flexes his fingers and decides the waiting garrison will make a perfect stress test.
+
+**Panel 1:** Medium close-up of the hovering young man from CHAR-YoungMan in his open `[Thin Blue Lab Coat]`, rolling one shoulder loosely with an eager grin; speech bubble reads "It's a good opportunity to test my strength."  
+**Panel 2:** Dynamic low-angle shot from the frosted floor looking up at the young man from CHAR-YoungMan floating high beneath the concrete ceiling, tilting his body vertically upward with one fist raised.  
+**Panel 3:** Tight action close-up of the air compressing into a tight white sonic-cone ripple around his shoulders the split second before launch.
+
+# FINAL IMAGE PROMPT — PAGE 85
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 85) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND LAB (RED ALERT) — stark overhead fluorescent glare and crimson alert rim lighting across all panels. Panel Locations (Locked): Panel 1: Alpha Station Main Lab Midair; Panel 2: Alpha Station Main Lab Ceiling Approach; Panel 3: Alpha Station Main Lab Launch Moment (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Panel 1: Medium close-up of the hovering young man from CHAR-YoungMan rolling his shoulder with a confident grin; speech bubble reads "It's a good opportunity to test my strength." Panel 2: Low-angle shot looking up at him floating beneath the reinforced ceiling, angled upward with one fist raised to launch. Panel 3: Tight dynamic close-up of compressed white air ripples snapping around his shoulders just as he accelerates. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "85" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 86 — Twelve Floors Like Paper
+
+**Scene:** Alpha Station Vertical Shaft to Central Hall — Cannonball Breakthrough  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Alpha Station Laboratory Ceiling -> Twelve Reinforced Floors -> Underground Central Hall  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, rocketing upward in a white shockwave blur  
+**Panels on this page:** 3  
+**Story part:** Part 86  
+**Exact source excerpt:**
+
+> He crashed through the laboratory ceiling like a cannonball, broke through twelve layers of reinforced concrete floor slabs in succession, and rushed directly into the central hall of the base.
+
+**Page description:** Launching upward like a living artillery shell, the young man punches cleanly through twelve consecutive reinforced concrete decks and erupts straight up into the base's cavernous central hall.
+
+**Panel 1:** Explosive upward-angle panel as the young man from CHAR-YoungMan blasts straight through the laboratory's concrete ceiling in a ring of shattered rebar, dust, and white shock-cones; massive SFX reads "BOOOOM!"  
+**Panel 2:** Sweeping vertical cross-section cutaway panel showing a blazing streak punching cleanly upward through twelve stacked subterranean reinforced concrete floors in rapid succession, leaving a vertical tunnel of tumbling rubble and sparks; SFX reads "KRA-KRA-KRA-KRAKOOM!"  
+**Panel 3:** Epic wide shot inside the massive underground Central Hall as the reinforced center floor erupts upward in a volcano of concrete slabs and dust, the young man from CHAR-YoungMan shooting straight up into the vaulted center of the hall with his open `[Thin Blue Lab Coat]` snapping fiercely in the wind.
+
+# FINAL IMAGE PROMPT — PAGE 86
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 86) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND BASE (RED ALERT) — explosive bright dust-lit debris bursts against dark industrial concrete and flashing red sirens across all panels. Panel Locations (Locked): Panel 1: Alpha Station Lab Ceiling Breach; Panel 2: Vertical Cutaway of Twelve Subterranean Floors; Panel 3: Underground Central Hall Floor Eruption (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, rocketing upward amid white sonic shockwaves (preserving exact face and hair from CHAR-YoungMan). Panel 1: Explosive low-angle shot of the young man from CHAR-YoungMan smashing straight through the lab ceiling like a cannonball amid shattering concrete and rebar; bold SFX reads "BOOOOM!" Panel 2: Dramatic vertical cutaway showing his blazing flight trail punching through twelve consecutive reinforced concrete floors; SFX reads "KRA-KRA-KRA-KRAKOOM!" Panel 3: Epic wide shot in the huge underground Central Hall as he bursts upward through the central floor amid billowing dust and flying slabs, blue lab coat whipping behind him. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "86" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 87 — Swept Away by the Shockwave
+
+**Scene:** Alpha Station Central Hall — Instant Concussive Blast  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Alpha Station Underground Central Hall  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, hovering calmly in midair  
+**Panels on this page:** 3  
+**Story part:** Part 87  
+**Exact source excerpt:**
+
+> The Hydra soldiers were blown away by the shock wave before they could even see what was happening.
+
+**Page description:** A concentric ring of concussive air blasts outward from his explosive arrival, sending the entire front line of armored soldiers tumbling off their feet before they even register what hit them.
+
+**Panel 1:** Wide explosive action panel of a translucent white concentric shockwave expanding rapidly outward from the smoking floor crater in the Central Hall, flipping steel barricades and crates aside; bold SFX reads "WHOOOOSH!"  
+**Panel 2:** Dynamic medium shot of dozens of `[Syndicate Tactical Troopers]` swept off their boots and sent tumbling backward through swirling dust clouds, rifles flying from their hands (clean PG-13 comic knockback).  
+**Panel 3:** Heroic medium shot high above the billowing dust cloud showing the young man from CHAR-YoungMan hovering serenely in the center of the hall, arms crossed loosely as his open `[Thin Blue Lab Coat]` settles calmly.
+
+# FINAL IMAGE PROMPT — PAGE 87
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 87) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND CENTRAL HALL (RED ALERT) — billowing concrete dust lit by harsh overhead hall spotlights and flashing crimson alert strobes across all panels. Panel Locations (Locked): Panel 1: Underground Central Hall Floor Crater; Panel 2: Underground Central Hall Barricade Line; Panel 3: Underground Central Hall Midair (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, hovering calmly in midair (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Unsheeted Cast & Objects: Black-armored tactical troopers with dark-visor helmets and energy rifles. Panel 1: Wide dynamic shot of a massive white concussive shockwave blasting outward from the floor crater and overturning steel barricades; SFX reads "WHOOOOSH!" Panel 2: Action shot of armored troopers blown cleanly off their feet and tumbling backward through swirling dust (clean PG-13 action). Panel 3: Heroic medium shot of the young man from CHAR-YoungMan hovering serenely above the settling dust cloud. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "87" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 88 — Spotted in Midair
+
+**Scene:** Alpha Station Central Hall — Target Sighted  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Alpha Station Underground Central Hall  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, hovering aloft  
+**Panels on this page:** 3  
+**Story part:** Part 88  
+**Exact source excerpt:**
+
+> "There!
+
+**Page description:** Scrambling up through the clearing dust, a surviving trooper on the upper steel catwalk spots the hovering young man silhouetted against the ceiling spotlights and shouts out his position.
+
+**Panel 1:** Medium shot on an upper steel catwalk overlooking the Central Hall where a `[Syndicate Tactical Trooper]` grabs the railing and points urgently upward toward the center of the hall; jagged speech bubble reads "There!"  
+**Panel 2:** Dramatic low-angle POV from the hall floor looking up through thinning grey dust at the young man from CHAR-YoungMan suspended effortlessly twenty feet above the crater like a calm sovereign.  
+**Panel 3:** Wide shot across the lower floor and upper balconies as hundreds of `[Syndicate Tactical Troopers]` and the three `[Heavy Combat Mechas]` snap their glowing weapons upward in unison.
+
+# FINAL IMAGE PROMPT — PAGE 88
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 88) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND CENTRAL HALL (RED ALERT) — dust-hazy overhead spotlights and flashing red sirens accented by hundreds of glowing blue weapon sights across all panels. Panel Locations (Locked): Panel 1: Central Hall Upper Steel Catwalk; Panel 2: Central Hall Midair Low-Angle POV; Panel 3: Central Hall Wide Multi-Tier View (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, hovering calmly twenty feet above the floor (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Unsheeted Cast & Objects: Black-armored tactical troopers with dark-visor helmets and energy rifles; three towering 4.5-meter gunmetal-and-olive bipedal combat mechas with dual shoulder cannons and glowing amber visors. Panel 1: Medium shot of an armored trooper on the upper catwalk pointing urgently toward the center of the hall; speech bubble reads "There!" Panel 2: Dramatic low-angle POV looking up through thinning dust at the young man from CHAR-YoungMan floating effortlessly in midair. Panel 3: Wide shot of hundreds of troopers and the three towering heavy mechas aiming all weapons upward in unison. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "88" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 89 — Full Barrage Command
+
+**Scene:** Alpha Station Central Hall — All Units Open Fire  
+**Characters used:** None (unsheeted commander, troopers, and mechas only)  
+**Active location(s):** Alpha Station Underground Central Hall  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 89  
+**Exact source excerpt:**
+
+> Fire!"
+
+**Page description:** From the command balcony, the grim base commander slashes his arm down and orders every soldier, turret, and mecha in the central hall to unleash full firepower.
+
+**Panel 1:** Dynamic close-up on the `[Surviving Base Commander]` (stern middle-aged male officer with slicked-back grey-streaked dark hair, crisp dark-charcoal double-breasted officer uniform with silver epaulets and small crimson geometric crest lapel pin) leaning over the steel balcony rail and slashing his hand down fiercely; bold speech bubble reads "FIRE!"  
+**Panel 2:** Low-angle close-up on the twin shoulder-mounted energy cannons of a `[Heavy Combat Mecha]` elevating upward and charging with blinding white-blue plasma cores.  
+**Panel 3:** Massive wide action panel showing every balcony, floor barricade, ceiling turret, and all three `[Heavy Combat Mechas]` firing simultaneously upward toward the center of the hall in a blinding storm of energy beams; deafening SFX reads "KRA-KRA-KRA-BOOOOM!"
+
+# FINAL IMAGE PROMPT — PAGE 89
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 89) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND CENTRAL HALL — flashing crimson alert lighting abruptly drowned out by dazzling cyan-white plasma cannon fire across Panels 2–3. Panel Locations (Locked): Panel 1: Central Hall Command Balcony; Panel 2: Heavy Mecha Shoulder Cannons Close-Up; Panel 3: Underground Central Hall Wide Battle View (zero location bleed). Recurring Locked Unsheeted Cast & Objects: Stern middle-aged male commander with slicked-back grey-streaked dark hair in a dark-charcoal double-breasted officer uniform with silver epaulets and small crimson geometric crest lapel pin; three towering 4.5-meter gunmetal-and-olive bipedal combat mechas with dual shoulder energy cannons and glowing amber visors; hundreds of black-armored tactical troopers. Panel 1: Dynamic close-up of the base commander slashing his hand down fiercely from the balcony; bold speech bubble reads "FIRE!" Panel 2: Close-up of a heavy mecha's dual shoulder energy cannons glowing blindingly blue-white as they lock upward. Panel 3: Sweeping wide action panel of every trooper, turret, and mecha firing a torrential volley of energy beams upward; bold SFX reads "KRA-KRA-KRA-BOOOOM!" Lettering rules: Include ONLY the exact quoted speech bubble and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "89" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 90 — Web of Death
+
+**Scene:** Alpha Station Central Hall — Untouched Inside a Storm of Beams  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Underground Central Hall midair  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, calm inside an invisible bio-force shield  
+**Panels on this page:** 3  
+**Story part:** Part 90  
+**Exact source excerpt:**
+
+> Hundreds of energy beams intertwined into a web of death, but they couldn't even touch the corner of Xiao Han's clothes.
+
+**Page description:** Hundreds of searing cyan-blue beams converge into a blinding crossfire lattice—only to shatter harmlessly into dazzling sparks around the young man without ruffling a single thread of his blue lab coat.
+
+**Panel 1:** Spectacular wide action shot of the entire Central Hall crisscrossed by hundreds of brilliant cyan-blue energy beams converging into a blazing sphere of light around the hovering young man from CHAR-YoungMan; narrator box reads "Hundreds of energy beams wove into an inescapable web of death..."  
+**Panel 2:** Medium close-up inside the storm of energy showing the young man from CHAR-YoungMan hovering serenely with hands relaxed, every single beam deflecting off a faint translucent shimmering aura an inch outside his open `[Thin Blue Lab Coat]` in harmless showers of blue sparks; narrator box reads "...yet not a single beam could touch even the hem of his clothes."  
+**Panel 3:** Close-up on the calm, faintly glowing face of the young man from CHAR-YoungMan looking down over the firing army with cool, unshakable poise.
+
+# FINAL IMAGE PROMPT — PAGE 90
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 90) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND CENTRAL HALL — dazzling electric cyan-blue crossfire illumination flooding every surface and casting sharp rim light across all panels. Panel Locations (Locked): Panel 1: Underground Central Hall Wide Crossfire; Panel 2: Underground Central Hall Midair Aura Close-Up; Panel 3: Underground Central Hall Midair Portrait (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, completely unscathed inside a faint shimmering translucent bio-force barrier (preserving exact face and hair from CHAR-YoungMan). Panel 1: Spectacular wide shot of hundreds of interlocking cyan-blue energy beams converging onto the hovering young man from CHAR-YoungMan; narrator box reads "Hundreds of energy beams wove into an inescapable web of death..." Panel 2: Medium close-up of him hovering completely untouched as beams splash into harmless blue sparks off his invisible aura just outside his blue lab coat; narrator box reads "...yet not a single beam could touch even the hem of his clothes." Panel 3: Close-up on his cool, utterly unbothered expression gazing downward. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "90" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 91 — Thermal Vision Unleashed
+
+**Scene:** Alpha Station Central Hall — Twin Crimson Beams  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Underground Central Hall midair  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, eyes blazing with twin fiery crimson heat-vision beams  
+**Panels on this page:** 3  
+**Story part:** Part 91  
+**Exact source excerpt:**
+
+> He hovered in the center of the hall, a red light flashing in his eyes.
+> Thermal vision swept across!
+
+**Page description:** Hovering sovereignly at the center of the vaulted hall, the young man ignites his heat vision and sweeps twin searing crimson optic beams cleanly across the room.
+
+**Panel 1:** Extreme close-up on the eyes of the young man from CHAR-YoungMan flaring from calm dark pupils into blinding, molten crimson-gold heat energy with faint heat-haze rising off his brows.  
+**Panel 2:** Dynamic medium action shot of the hovering young man from CHAR-YoungMan turning his head smoothly as twin razor-bright crimson heat-vision beams lance outward from his eyes; fierce SFX reads "BZZZZZ-ZZZOOOM!"  
+**Panel 3:** Sweeping wide panoramic shot across the Central Hall showing the blazing twin crimson beams arcing cleanly across barricades, weapon emplacements, and steel floor plates in a dazzling curtain of sparks and superheated air.
+
+# FINAL IMAGE PROMPT — PAGE 91
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 91) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND CENTRAL HALL — blazing molten crimson-orange heat-vision illumination overpowering every other light source in the hall across all panels. Panel Locations (Locked): Panel 1: Central Hall Midair Eye Close-Up; Panel 2: Central Hall Midair Action Shot; Panel 3: Underground Central Hall Wide Sweep (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, hovering in midair with blazing molten crimson optic beams firing from both eyes (preserving exact face and hair from CHAR-YoungMan). Panel 1: Extreme close-up on his eyes igniting with intense crimson-gold heat light and faint thermal shimmer. Panel 2: Dynamic medium shot of him hovering smoothly as twin blazing crimson beams shoot from his eyes; fierce SFX reads "BZZZZZ-ZZZOOOM!" Panel 3: Sweeping wide shot of the twin crimson heat beams raking across the Central Hall's barricades and steel turrets amid blinding orange sparks. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "91" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 92 — Melting Steel Like Butter
+
+**Scene:** Alpha Station Central Hall — Collapsing Pillars and Armored Turrets  
+**Characters used:** None (unsheeted troopers and collapsing base architecture)  
+**Active location(s):** Alpha Station Underground Central Hall  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 92  
+**Exact source excerpt:**
+
+> Hydra's heavy armor was cut through like butter, the load-bearing columns melted into molten iron, and the entire base began to shake violently.
+
+**Page description:** The searing optic beams slice through armored barricades and heavy turrets like warm butter, liquefying thick load-bearing steel columns into glowing molten slag as the whole underground facility begins to shudder.
+
+**Panel 1:** Intense close-up action shot of the twin crimson heat beams slicing cleanly through a heavy armored gun-turret shield and steel barricade, edges glowing bright white-orange as the metal parts effortlessly (clean PG-13 equipment destruction, troopers diving safely clear).  
+**Panel 2:** Dramatic medium shot of two massive steel load-bearing hall columns sheared diagonally in half, glowing molten orange-gold iron dripping down as upper girders buckle loudly; bold SFX reads "GROOOAAN—KRRK!"  
+**Panel 3:** Tilted wide disaster panel showing the entire subterranean Central Hall trembling violently as concrete chunks and dust rain from the cracked ceiling while `[Syndicate Tactical Troopers]` scramble for cover.
+
+# FINAL IMAGE PROMPT — PAGE 92
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 92) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND CENTRAL HALL — fierce molten orange-crimson glow from sliced steel and dripping slag illuminating swirling grey dust clouds across all panels. Panel Locations (Locked): Panel 1: Central Hall Armored Turret Line; Panel 2: Central Hall Load-Bearing Columns; Panel 3: Underground Central Hall Wide Tremor View (zero location bleed). Recurring Locked Unsheeted Cast & Objects: Black-armored tactical troopers diving clear of collapsing barricades and falling debris. Panel 1: Intense action close-up of twin crimson heat beams slicing cleanly through heavy armored gun shields and steel barricades like butter (clean PG-13, no graphic harm). Panel 2: Dramatic medium shot of massive steel support pillars melted clean through with glowing molten orange iron oozing down as girders buckle; SFX reads "GROOOAAN—KRRK!" Panel 3: Tilted wide panel of the entire Central Hall shaking violently as ceiling concrete cracks and troopers scramble clear. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "92" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 93 — Thirty Tons Like a Toy
+
+**Scene:** Alpha Station Central Hall — Hurling a Heavy Mecha  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Underground Central Hall  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, flying effortlessly at high speed  
+**Panels on this page:** 3  
+**Story part:** Part 93  
+**Exact source excerpt:**
+
+> Xiao Han flew towards one of the mechas, grabbed its 30-ton body with one hand, and threw it towards the other two like a toy.
+
+**Page description:** Dashing through the smoke in a streak of speed, the young man latches onto one towering thirty-ton mecha with a single hand and casually hurls it straight at the other two walkers.
+
+**Panel 1:** Dynamic kinetic panel of the young man from CHAR-YoungMan streaking horizontally through the smoky Central Hall like a missile straight toward the lead `[Heavy Combat Mecha]` (4.5-meter bulky gunmetal-and-olive walker with dual shoulder cannons and glowing amber visor).  
+**Panel 2:** Dramatic low-angle medium shot of the young man from CHAR-YoungMan hovering effortlessly while gripping the massive thirty-ton mecha's leg/chassis armor with just one outstretched hand, hoisting the entire giant steel walker clean off the floor.  
+**Panel 3:** Sweeping action panel showing the young man from CHAR-YoungMan swinging his arm in a casual, fluid arc and flinging the spinning thirty-ton `[Heavy Combat Mecha]` hurtling straight across the hall toward the other two startled walkers; bold SFX reads "WHOOOSH!"
+
+# FINAL IMAGE PROMPT — PAGE 93
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 93) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND CENTRAL HALL — smoky red-and-orange backlit battle lighting with bright sparks and glowing amber mecha visors across all panels. Panel Locations (Locked): Panel 1: Underground Central Hall Airspace; Panel 2: Underground Central Hall Mecha Grapple; Panel 3: Underground Central Hall Wide Throw (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, flying effortlessly (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Three towering 4.5-meter bulky gunmetal-and-olive bipedal combat mechas with dual shoulder energy cannons, heavy hydraulic legs, glowing amber visors, and small crimson geometric crests on chest plates. Panel 1: Dynamic speed-line shot of the young man from CHAR-YoungMan darting straight toward the lead heavy combat mecha. Panel 2: Dramatic low-angle shot of him hovering calmly while lifting the entire 30-ton armored mecha clean off the ground with one hand. Panel 3: Wide sweeping action shot of him casually hurling the tumbling mecha straight toward the other two walkers across the hall; SFX reads "WHOOOSH!" Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "93" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 94 — BOOM!
+
+**Scene:** Alpha Station Central Hall — Mid-Hall Collision  
+**Characters used:** None (three heavy combat mechas colliding)  
+**Active location(s):** Alpha Station Underground Central Hall  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 94  
+**Exact source excerpt:**
+
+> Boom!
+
+**Page description:** With an earth-shattering metallic crash, the hurled thirty-ton mecha slams head-on into its two counterparts, triggering a blinding chain-reaction detonation.
+
+**Panel 1:** Split-second pre-impact close-up of the tumbling `[Heavy Combat Mecha]` smashing full-force straight into the chests of the other two `[Heavy Combat Mechas]`, heavy steel plates buckling inward with blinding white-orange collision sparks.  
+**Panel 2:** Massive explosive centerpiece panel as all three mecha energy reactors rupture simultaneously in a towering blinding white-and-orange flash; colossal comic SFX fills the upper air: "BOOOOOOOM!!"  
+**Panel 3:** High-impact shockwave panel showing sheared armor panels, glowing embers, and concentric fire-rings blasting outward across the hall floor.
+
+# FINAL IMAGE PROMPT — PAGE 94
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 94) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND CENTRAL HALL — blinding incandescent white-yellow and blazing orange explosion light dominating every surface across all panels. Panel Locations (Locked): Panel 1: Central Hall Mecha Impact Point; Panel 2: Central Hall Massive Explosion; Panel 3: Central Hall Shockwave Blast (zero location bleed). Recurring Locked Objects: Three towering 4.5-meter bulky gunmetal-and-olive bipedal combat mechas with dual shoulder cannons and glowing amber visors. Panel 1: Split-second impact shot of the hurled mecha slamming violently into the other two mechas amid crunching steel and sparks. Panel 2: Huge dramatic explosion panel as all three walkers detonate in a blinding orange-white flash; colossal bold comic SFX reads "BOOOOOOOM!!" Panel 3: Dynamic shockwave panel of concentric blast rings and glowing debris sweeping outward across the hall. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "94" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 95 — A Single Rising Fireball
+
+**Scene:** Alpha Station Central Hall — All Three Mechas Destroyed  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Underground Central Hall midair  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, hovering calmly in front of the inferno  
+**Panels on this page:** 3  
+**Story part:** Part 95  
+**Exact source excerpt:**
+
+> The three mechas collided with each other and turned into a fireball.
+
+**Page description:** The three shattered war machines fuse into one roaring mushroom of orange flame rising toward the vaulted ceiling while the young man hovers completely unfazed before the inferno.
+
+**Panel 1:** Wide dramatic shot of the three wrecked `[Heavy Combat Mechas]` engulfed inside one towering, churning orange-and-black fireball roaring upward toward the Central Hall ceiling.  
+**Panel 2:** Striking heroic silhouette-rimmed medium shot of the young man from CHAR-YoungMan hovering calmly in the foreground, hands loosely at his sides, his open `[Thin Blue Lab Coat]` streaming back from the hot blast wind while the raging fireball blazes harmlessly behind him.  
+**Panel 3:** Close-up on the blackened, smoking wreckage of a mecha's shoulder cannon clattering heavily onto the scorched concrete floor amid drifting glowing embers.
+
+# FINAL IMAGE PROMPT — PAGE 95
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 95) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND CENTRAL HALL — fierce blazing orange-gold firelight backlighting dark billowing smoke across all panels. Panel Locations (Locked): Panel 1: Underground Central Hall Fireball; Panel 2: Underground Central Hall Midair Foreground; Panel 3: Underground Central Hall Scorched Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, completely unharmed and calm (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Blazing wreckage of the three gunmetal-and-olive heavy combat mechas. Panel 1: Wide shot of the three collided mechas erupting into a single massive roaring orange fireball. Panel 2: Heroic medium shot of the young man from CHAR-YoungMan hovering serenely in the foreground, blue lab coat fluttering in the heat blast while the giant fireball rises behind him. Panel 3: Close-up on a charred, smoking mecha cannon hitting the cracked floor amid drifting embers. Lettering rules: No speech bubbles, captions, or labels. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "95" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 96 — Sunlight Piercing the Ruins
+
+**Scene:** Alpha Station Central Hall — The Roof Blows Open to the Sky  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Central Hall beneath the blown-open roof  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, bathed in radiant natural golden sunlight  
+**Panels on this page:** 3  
+**Story part:** Part 96  
+**Exact source excerpt:**
+
+> The shock wave blew off half of the base's roof, and sunlight shone through the hole onto Xiao Han.
+
+**Page description:** The upward concussive roar tears away half the underground ceiling and rock overhang, letting a glorious golden shaft of natural afternoon sunlight pour straight down through the smoke onto the hovering young man.
+
+**Panel 1:** Epic low-angle wide shot looking upward as the immense fiery shockwave blasts open half of the Central Hall's reinforced roof and mountainside cap, hurling huge chunks of concrete and pine-covered earth skyward; bold SFX reads "KRA-BOOOOM!"  
+**Panel 2:** Breathtaking wide vertical shot of a brilliant golden pillar of crisp natural daylight pouring straight down through the jagged smoking crater in the roof, parting the dark haze to spotlight the hovering young man from CHAR-YoungMan.  
+**Panel 3:** Serene medium close-up of the young man from CHAR-YoungMan tilting his face gently upward into the warm golden sunbeam, closing his eyes for a blissful split second as golden sunlight warms his skin and blue lab coat.
+
+# FINAL IMAGE PROMPT — PAGE 96
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 96) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: UNDERGROUND RUINS BROKEN OPEN TO NATURAL DAYLIGHT — fiery blast light in Panel 1 transitioning dramatically into a radiant golden shaft of natural daytime sunlight streaming down through dark rising smoke onto the young man in Panels 2–3. Panel Locations (Locked): Panel 1: Central Hall Blown-Open Roof Ceiling; Panel 2: Central Hall Sunbeam Shaft; Panel 3: Central Hall Midair Under Sunlight (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, bathed warmly in golden sunlight (preserving exact face and hair from CHAR-YoungMan). Panel 1: Epic low-angle shot of the shockwave blowing off half the reinforced roof and earth cover into the daylight sky; bold SFX reads "KRA-BOOOOM!" Panel 2: Majestic wide shot of a blazing golden pillar of natural sunlight streaming through the shattered roof straight onto the hovering young man from CHAR-YoungMan. Panel 3: Serene medium close-up of him tilting his face gently up into the warm sunlight with peaceful satisfaction. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "96" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 97 — Growing Stronger in the Sun
+
+**Scene:** Alpha Station Central Hall — Solar Empowerment & Terror Below  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Central Hall sunbeam / Unsheeted commander on shattered floor below  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, subtly glowing with warm solar vitality  
+**Panels on this page:** 3  
+**Story part:** Part 97  
+**Exact source excerpt:**
+
+> He felt his strength increase a little bit.
+> "Monster!
+
+**Page description:** Drinking in real yellow sunlight for the very first time, the young man feels his already immense strength tick tangibly higher—while down in the rubble, a horrified survivor cries out in panic.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan clenching his right fist gently inside the golden sunbeam as subtle shimmering solar motes absorb smoothly into his skin; narrator box reads "Basking in real sunlight, he felt his strength tick noticeably higher."  
+**Panel 2:** Low-angle dramatic shot from the smoking rubble floor looking up at the young man from CHAR-YoungMan framed like a radiant sunlit deity against the gaping blue sky above the ruined hall.  
+**Panel 3:** Tight close-up on the pale, dust-streaked face of the `[Surviving Base Commander]` staring upward in raw, trembling terror; shaky jagged speech bubble reads "Monster!"
+
+# FINAL IMAGE PROMPT — PAGE 97
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 97) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RUINED HALL OPEN TO NATURAL DAYLIGHT — bright golden sunbeam illuminating the hovering young man in Panels 1–2, cool smoky rubble shadows around the terrified commander in Panel 3. Panel Locations (Locked): Panel 1: Central Hall Sunbeam Midair; Panel 2: Central Hall Rubble Floor Low-Angle View; Panel 3: Central Hall Rubble Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, lightly rimmed with warm golden solar motes (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Unsheeted Cast & Objects: Middle-aged stern-faced male commander with slicked-back grey-streaked dark hair, now dust-streaked and pale with terror, wearing a dark-charcoal double-breasted officer uniform with silver epaulets and small crimson geometric crest lapel pin. Panel 1: Medium close-up of the young man from CHAR-YoungMan gently flexing his fist in the sunbeam as golden solar motes absorb into his skin; narrator box reads "Basking in real sunlight, he felt his strength tick noticeably higher." Panel 2: Low-angle heroic shot from the rubble looking up at him backlit gloriously by the open daylight sky. Panel 3: Tight close-up on the terrified, dust-smudged commander gaping upward; trembling speech bubble reads "Monster!" Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "97" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 98 — The Shaking Commander
+
+**Scene:** Alpha Station Central Hall — Collapsed Officer  
+**Characters used:** None (unsheeted surviving base commander only)  
+**Active location(s):** Alpha Station Central Hall rubble floor  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 98  
+**Exact source excerpt:**
+
+> This is a monster!"
+> The surviving Hydra commander collapsed on the ground, the pistol in his hand shaking constantly.
+
+**Page description:** Losing all strength in his knees, the surviving base commander collapses onto the shattered concrete floor, aiming a hopelessly trembling service pistol upward.
+
+**Panel 1:** Medium wide shot of the `[Surviving Base Commander]` dropping heavily onto his knees and seat amid cracked concrete chunks and smoking rubble, his dark-charcoal officer uniform scuffed with grey dust; trembling speech bubble reads "This is a monster!"  
+**Panel 2:** Tight close-up on his white-knuckled hand gripping a brushed-steel service pistol, crisp comic shake-lines rattling violently around the barrel as his fingers tremble uncontrollably.  
+**Panel 3:** High-angle shot looking straight down at the cowering `[Surviving Base Commander]` dwarfed by the vast smoking wreckage of the destroyed hall around him.
+
+# FINAL IMAGE PROMPT — PAGE 98
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 98) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RUINED HALL OPEN TO NATURAL DAYLIGHT — diffused natural daylight filtering down through drifting grey smoke and dusty air across all panels. Panel Locations (Locked): Panel 1: Central Hall Rubble Floor; Panel 2: Central Hall Rubble Floor Pistol Close-Up; Panel 3: Central Hall Rubble Floor High Angle (zero location bleed). Recurring Locked Unsheeted Cast & Objects: Middle-aged male base commander with slicked-back grey-streaked dark hair, wearing a dust-scuffed dark-charcoal double-breasted officer uniform with silver shoulder epaulets and a small stylized crimson geometric crest lapel pin, holding a brushed-steel service pistol. Panel 1: Medium wide shot of the commander collapsing heavily onto the shattered concrete rubble in terror; trembling speech bubble reads "This is a monster!" Panel 2: Tight close-up on his shaking hand aiming a rattling steel service pistol upward. Panel 3: High-angle shot looking down at the small, defeated commander surrounded by smoking ruin. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "98" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 99 — Overhearing the Encrypted Channel
+
+**Scene:** Alpha Station Central Hall — Landing Before the Commander  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Central Hall rubble floor  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, touching down lightly and tilting his head to listen  
+**Panels on this page:** 3  
+**Story part:** Part 99  
+**Exact source excerpt:**
+
+> Xiao Han landed in front of the commander, and his super hearing caught a conversation on an encrypted channel deep inside the base:
+
+**Page description:** Touching down silently right in front of the trembling commander, the young man pauses as his super hearing catches an urgent encrypted radio transmission deep beneath the base.
+
+**Panel 1:** Medium wide shot as the young man from CHAR-YoungMan touches down effortlessly and silently onto the cracked concrete directly in front of the collapsed `[Surviving Base Commander]`, his open `[Thin Blue Lab Coat]` fluttering softly as the commander flinches backward.  
+**Panel 2:** Close-up on the young man from CHAR-YoungMan pausing and tilting his head slightly as delicate glowing cyan sound-wave arcs travel upward from deep beneath the floor toward his ear; narrator box reads "His super hearing suddenly caught an encrypted transmission deep inside the base..."  
+**Panel 3:** Cutaway close-up of a glowing red tactical radio transceiver humming inside a hidden deep-level bunker console far below.
+
+# FINAL IMAGE PROMPT — PAGE 99
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 99) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RUINED HALL OPEN TO NATURAL DAYLIGHT (Panels 1–2) contrasting with DARK DEEP-BUNKER CONSOLE RED-LIT GLOW (Panel 3). Panel Locations (Locked): Panel 1: Central Hall Rubble Floor; Panel 2: Central Hall Rubble Floor Profile; Panel 3: Deep Subterranean Encrypted Radio Console (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Unsheeted Cast & Objects: Dust-scuffed middle-aged male commander in dark-charcoal double-breasted officer uniform with silver epaulets and steel service pistol. Panel 1: Medium wide shot of the young man from CHAR-YoungMan landing silently in front of the startled, cowering commander. Panel 2: Close-up on his focused profile as faint cyan super-hearing sound waves rise toward his ear; narrator box reads "His super hearing suddenly caught an encrypted transmission deep inside the base..." Panel 3: Cutaway close-up on a dark-steel encrypted radio console pulsing with crimson waveform bands deep underground. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "99" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 100 — Activate Self-Destruct!
+
+**Scene:** Deep Subterranean Control Bunker & Central Hall — The Doomsday Order  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Deep Bunker Reactor Control Room / Central Hall Rubble Floor  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, brows knitting calmly  
+**Panels on this page:** 3  
+**Story part:** Part 100  
+**Exact source excerpt:**
+
+> "Activate the self-destruct sequence!
+
+**Page description:** Over the encrypted channel deep inside the mountain, a cold remote voice barks the ruthless command to arm the base's self-destruct sequence.
+
+**Panel 1:** Close-up on a dark-shadowed microphone handset inside a hidden remote command booth as a cold, ruthless encrypted voice crackles over the line; jagged radio speech bubble reads "Activate the self-destruct sequence!"  
+**Panel 2:** Medium shot inside the deep subterranean reactor control room where two dark-uniformed technicians turn sharply toward a massive crimson-lit key-lock console labeled `CORE PURGE`.  
+**Panel 3:** Close-up back in the sunlit ruined Central Hall on the young man from CHAR-YoungMan listening intently, his brow furrowing slightly at the sheer ruthlessness of the order.
+
+# FINAL IMAGE PROMPT — PAGE 100
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 100) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DARK RED-LIT SUBTERRANEAN BUNKER (Panels 1–2) cutting back to DAYLIGHT-LIT RUINED CENTRAL HALL (Panel 3). Panel Locations (Locked): Panel 1: Encrypted Command Microphone Close-Up; Panel 2: Deep Underground Reactor Control Room; Panel 3: Central Hall Rubble Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Panel 1: Moody close-up on a dark tactical radio microphone pulsing red; jagged radio bubble reads "Activate the self-destruct sequence!" Panel 2: Medium shot inside a deep subterranean reactor control room as two uniformed technicians spin toward a crimson-lit master purge console. Panel 3: Close-up back in the sunlit ruined Central Hall on the young man from CHAR-YoungMan frowning slightly as he listens. Lettering rules: Include ONLY the exact quoted radio speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "100" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

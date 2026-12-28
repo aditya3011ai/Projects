@@ -1,0 +1,552 @@
+# PAGE PLAN
+
+- **Selected page count:** 120 (Worker 1, Batch 2/6: Pages 21–40 — freshly generated under Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `ch 11-20` (Pages 21–40 covered verbatim from the page manifest).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Dilapidated Desert Motel]` — Single-story weathered stucco roadside motel in a sun-baked desert town, faded turquoise-and-ochre trim, rusted corrugated awning, dusty gravel parking lot, cracked asphalt road, and distant red-rock mesas under a deep twilight sky.
+  - `[Makeshift Motel Lab]` — Cramped, cluttered roadside motel room converted into an improvised astrophysics workshop with folding tables covered in tangled cables, laptops, oscilloscopes, taped star charts on peeling beige walls, and warm tungsten desk lamps.
+  - `[Mortal Exile Attire]` — Rugged casual earthbound clothing worn by the banished warrior: faded charcoal-grey Henley shirt, worn dark denim jeans, heavy scuffed brown leather work boots, no armor, no cape, and no weapon.
+  - `[Desert Containment Compound]` — Temporary modular military-scientific compound built around a deep circular rocky crater in the arid desert, featuring white-and-grey corrugated prefab walls, steel catwalk scaffolding, tall floodlight towers, pressurized canvas corridors, and a glass-walled command monitoring room overlooking the central crater.
+  - `[Enchanted War Hammer]` — Heavy rectangular matte-silver forged-metal war hammer with beveled edges, subtle geometric runic engravings along its faces, a short leather-wrapped handle, and a braided leather wrist loop, resting upright on a small rocky mound in the center of the crater.
+  - `[Tactical Containment Agents]` — Unnamed agency security personnel wearing matte-black tactical vests over dark navy utility fatigues, black combat helmets or earpieces, combat boots, and carrying dark assault rifles (no franchise logos or acronyms).
+
+---
+
+# PAGE 21 — Not a Mortal
+
+**Scene:** Makeshift Motel Lab — Refusal and Counter  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, frowning sternly; CHAR-ManInDarkArmor -> Base sheet (calm, faint golden sheen in his eyes)  
+**Panels on this page:** 3  
+**Story part:** Part 21  
+**Exact source excerpt:**
+
+> Thor frowned, "Mortals cannot travel to the divine realm."
+> "I am not a mortal."
+
+**Page description:** The banished warrior frowns and insists mortals cannot enter the divine realm, only for the man in dark armor to answer coldly that he is no mortal.
+
+**Panel 1:** Medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt frowning deeply with arms folded inside the `[Makeshift Motel Lab]`; speech bubble reads "Mortals cannot travel to the divine realm."  
+**Panel 2:** Tight low-angle close-up on the stern face of the man in dark armor from CHAR-ManInDarkArmor as a subtle golden shimmer brightens inside his eyes and along the golden crest on his black chest plate; speech bubble reads "I am not a mortal."  
+**Panel 3:** Medium reaction shot of the tall bearded warrior from CHAR-TallBeardedWarrior staring back intently, sensing an overwhelming, non-human pressure radiating from the armored man; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 21
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 21) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & DIM DUSK BACKLIGHT — warm amber desk lamps illuminating the cluttered motel room with crisp golden rim highlights on the dark armor across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon); CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance with a subtle golden shimmer in his eyes. Panel 1: Medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior frowning deeply with arms folded inside the makeshift motel lab; speech bubble reads "Mortals cannot travel to the divine realm." Panel 2: Tight low-angle close-up on the stern face of the man in dark armor from CHAR-ManInDarkArmor as a subtle golden shimmer brightens inside his eyes and along the golden crest on his black chest plate; speech bubble reads "I am not a mortal." Panel 3: Medium reaction shot of the tall bearded warrior from CHAR-TallBeardedWarrior staring back intently, sensing an overwhelming pressure radiating from the armored man; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "21" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 22 — Temptation of the Hammer
+
+**Scene:** Makeshift Motel Lab — Grip on the Shoulder  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (calmly gripping the warrior's shoulder); CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, stunned by his iron grip  
+**Panels on this page:** 3  
+**Story part:** Part 22  
+**Exact source excerpt:**
+
+> Xiao Han said lightly, then grabbed Thor's shoulders.
+> "Besides, don't you want your hammer back?"
+
+**Page description:** Speaking lightly, the man in dark armor clamps an armored hand onto the banished warrior's shoulder and tempts him with the return of his hammer.
+
+**Panel 1:** Medium close-up of the black armored gauntlet of the man in dark armor from CHAR-ManInDarkArmor clamping firmly onto the shoulder of the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt inside the `[Makeshift Motel Lab]`; no dialogue.  
+**Panel 2:** Eye-level medium two-shot showing the man in dark armor from CHAR-ManInDarkArmor leaning slightly closer with a calm, knowing expression while holding the warrior's shoulder effortlessly; speech bubble reads "Besides, don't you want your hammer back?"  
+**Panel 3:** Tight close-up on the eyes of the tall bearded warrior from CHAR-TallBeardedWarrior widening sharply at the mention of his hammer; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 22
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 22) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & DIM DUSK BACKLIGHT — warm amber desk lamps lighting the cluttered motel lab across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon). Panel 1: Medium close-up of the black armored gauntlet of the man in dark armor from CHAR-ManInDarkArmor clamping firmly onto the shoulder of the tall bearded warrior from CHAR-TallBeardedWarrior inside the makeshift motel lab; no dialogue. Panel 2: Eye-level medium two-shot showing the man in dark armor from CHAR-ManInDarkArmor leaning slightly closer with a calm, knowing expression while gripping the warrior's shoulder; speech bubble reads "Besides, don't you want your hammer back?" Panel 3: Tight close-up on the eyes of the tall bearded warrior from CHAR-TallBeardedWarrior widening sharply at the mention of his hammer; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "22" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 23 — The Bargain Is Struck
+
+**Scene:** Makeshift Motel Lab — Desire Overrides Doubt  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor -> Inside the Makeshift Motel Lab  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, fierce determination overtaking hesitation; CHAR-ManInDarkArmor -> Base sheet (calmly waiting)  
+**Panels on this page:** 3  
+**Story part:** Part 23  
+**Exact source excerpt:**
+
+> Struggle flashed in Thor's eyes, but it was quickly replaced by desire: "Okay!
+> I'll take you there!
+
+**Page description:** Brief inner struggle flashes across the banished warrior's face before burning desire wins out, and he agrees to guide the armored stranger to the divine realm.
+
+**Panel 1:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior looking down briefly in conflicted hesitation, brow furrowed under warm motel lamp light; no dialogue.  
+**Panel 2:** Tight close-up as the tall bearded warrior from CHAR-TallBeardedWarrior snaps his gaze back up, fierce longing and determination blazing in his eyes; speech bubble reads "Okay!"  
+**Panel 3:** Medium two-shot of the tall bearded warrior from CHAR-TallBeardedWarrior nodding firmly toward the man in dark armor from CHAR-ManInDarkArmor inside the `[Makeshift Motel Lab]`; speech bubble reads "I'll take you there!"
+
+# FINAL IMAGE PROMPT — PAGE 23
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 23) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM INTERIOR TUNGSTEN & DIM DUSK BACKLIGHT — warm amber motel lamp light with twilight shadows behind the open door across all panels. Panel Locations (Locked): Panel 1: Inside Makeshift Motel Lab; Panel 2: Inside Makeshift Motel Lab; Panel 3: Inside Makeshift Motel Lab (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, no armor, no cape, no weapon); CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior looking down briefly in conflicted hesitation inside the makeshift motel lab; no dialogue. Panel 2: Tight close-up as the tall bearded warrior from CHAR-TallBeardedWarrior snaps his gaze back up, fierce longing and determination blazing in his eyes; speech bubble reads "Okay!" Panel 3: Medium two-shot of the tall bearded warrior from CHAR-TallBeardedWarrior nodding firmly toward the man in dark armor from CHAR-ManInDarkArmor; speech bubble reads "I'll take you there!" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "23" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 24 — Launch in a Flash
+
+**Scene:** Exterior Walkway of the Dilapidated Motel — Instant Liftoff  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor -> Gravel parking lot outside the Dilapidated Desert Motel  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, gripped by the armored man; CHAR-ManInDarkArmor -> Base sheet (crouching slightly then launching upward)  
+**Panels on this page:** 3  
+**Story part:** Part 24  
+**Exact source excerpt:**
+
+> But first, I have to find Mjolnir!"
+> Xiao Han nodded, and the next second
+> boom!
+
+**Page description:** Stepping outside into the dusk lot, the banished warrior insists they find his hammer first; the man in dark armor nods once and blasts off the ground with a thunderous boom.
+
+**Panel 1:** Medium two-shot on the dusty gravel outside the `[Dilapidated Desert Motel]` as the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt points out toward the desert horizon; speech bubble reads "But first, I have to find my hammer!"  
+**Panel 2:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor giving one sharp, composed nod while gripping the warrior's shoulder tightly; no dialogue.  
+**Panel 3:** Explosive low-angle action shot as the ground beneath the boots of the man in dark armor from CHAR-ManInDarkArmor fractures into a radial shockwave ring of dust and gravel, launching both him and the tall bearded warrior from CHAR-TallBeardedWarrior straight upward in a blur of speed; huge SFX reads "BOOM!"
+
+# FINAL IMAGE PROMPT — PAGE 24
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 24) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DEEP DUSK TWILIGHT — rich purple-crimson horizon glow with warm motel porch light casting edge highlights across all panels. Panel Locations (Locked): Panel 1: Gravel Parking Lot Outside Dilapidated Desert Motel; Panel 2: Gravel Parking Lot Outside Dilapidated Desert Motel; Panel 3: Gravel Parking Lot Outside Dilapidated Desert Motel (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, heavy brown leather work boots, no armor, no cape, no weapon); CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Medium two-shot on the dusty gravel outside the dilapidated desert motel as the tall bearded warrior from CHAR-TallBeardedWarrior points out toward the desert horizon; speech bubble reads "But first, I have to find my hammer!" Panel 2: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor giving one sharp, composed nod while gripping the warrior's shoulder tightly; no dialogue. Panel 3: Explosive low-angle action shot as the ground beneath the boots of the man in dark armor from CHAR-ManInDarkArmor fractures into a radial shockwave ring of dust and gravel, launching both him and the tall bearded warrior from CHAR-TallBeardedWarrior straight upward in a blur of speed; huge SFX reads "BOOM!" Lettering rules: Include ONLY the exact quoted speech bubble and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "24" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 25 — Sonic Boom Over the Town
+
+**Scene:** Twilight Sky Above the Desert Town — Supersonic Ascent  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior -> High twilight sky above the desert town  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (flying effortlessly at supersonic speed, holding the warrior); CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, hair whipping in the rushing wind  
+**Panels on this page:** 3  
+**Story part:** Part 25  
+**Exact source excerpt:**
+
+> The sonic boom resounded throughout the town!
+> The two of them instantly took off into the air and soared into the sky!
+
+**Page description:** A thunderous sonic boom ripples across the desert town as the man in dark armor carries the banished warrior skyward at blinding speed.
+
+**Panel 1:** Wide aerial shot above the sleepy desert town showing a massive white circular shockwave ring expanding across the twilight sky, rattling storefront signs and kicking up street dust below; sharp SFX reads "KRA-BOOOOM!" and narrator box reads "The sonic boom resounded throughout the town!"  
+**Panel 2:** Dynamic diagonal mid-air action shot of the man in dark armor from CHAR-ManInDarkArmor soaring effortlessly upward through a white vapor cone while holding the tall bearded warrior from CHAR-TallBeardedWarrior in `[Mortal Exile Attire]` by the shoulder, wind whipping the warrior's hair and shirt; no dialogue.  
+**Panel 3:** Extreme wide shot looking up into the vast indigo-and-crimson dusk sky as the two figures shrink into a blazing dark streak rocketing toward the central desert horizon; narrator box reads "In an instant, they soared high into the sky!"
+
+# FINAL IMAGE PROMPT — PAGE 25
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 25) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DEEP DUSK TWILIGHT — glowing crimson horizon fading into deep indigo night sky overhead with crisp white shockwave vapor cones across all panels. Panel Locations (Locked): Panel 1: Sky Above Desert Town; Panel 2: High Twilight Sky; Panel 3: High Twilight Sky Toward Central Desert (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, heavy brown leather work boots, no armor, no cape, no weapon). Panel 1: Wide aerial shot above the desert town showing a massive white circular shockwave ring expanding across the twilight sky, kicking up street dust below; sharp SFX reads "KRA-BOOOOM!" and narrator box reads "The sonic boom resounded throughout the town!" Panel 2: Dynamic diagonal mid-air action shot of the man in dark armor from CHAR-ManInDarkArmor soaring effortlessly upward through a white vapor cone while carrying the tall bearded warrior from CHAR-TallBeardedWarrior by the shoulder, wind whipping the warrior's hair and shirt; no dialogue. Panel 3: Extreme wide shot looking up into the vast indigo-and-crimson dusk sky as the two figures shrink into a dark streak rocketing toward the central desert horizon; narrator box reads "In an instant, they soared high into the sky!" Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "25" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 26 — Left Staring at the Sky
+
+**Scene:** Exterior of the Dilapidated Motel — Stunned Silence  
+**Characters used:** CHAR-YoungBrunetteWoman (the young brunette woman), CHAR-CheerfulYoungWoman (the cheerful young woman)  
+**Active location(s):** CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman -> Gravel parking lot outside the Dilapidated Desert Motel  
+**Active character states:** CHAR-YoungBrunetteWoman -> Base sheet (stunned, staring straight up); CHAR-CheerfulYoungWoman -> Base sheet (jaw dropped, staring straight up)  
+**Panels on this page:** 3  
+**Story part:** Part 26  
+**Exact source excerpt:**
+
+> Jane and Daisy stared blankly at the sky, unable to come back to their senses for a long time.
+
+**Page description:** Left standing in the swirling dust outside the motel, the two women stare blankly up at the fading vapor trail in the dusk sky, completely stunned.
+
+**Panel 1:** Wide low-angle shot outside the `[Dilapidated Desert Motel]` showing the young brunette woman from CHAR-YoungBrunetteWoman and the cheerful young woman from CHAR-CheerfulYoungWoman standing beside the cracked impact crater, heads tilted all the way back as dust settles around their shoes; no dialogue.  
+**Panel 2:** Medium close-up on the blank, speechless faces of the young brunette woman from CHAR-YoungBrunetteWoman and the cheerful young woman from CHAR-CheerfulYoungWoman gazing skyward, warm motel porch light catching their wide eyes; narrator box reads "They stared blankly at the sky..."  
+**Panel 3:** Quiet upward POV shot of the empty darkening twilight sky with only a faint dissolving ribbon of white vapor fading among the first stars; narrator box reads "...unable to come back to their senses for a long time."
+
+# FINAL IMAGE PROMPT — PAGE 26
+
+Use - sheet reference CHAR-YoungBrunetteWoman, CHAR-CheerfulYoungWoman
+Create a full-colour 3:4 vertical comic page (Page 26) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DEEP DUSK TWILIGHT — fading purple-crimson sky overhead with warm yellow motel porch light illuminating the two women in Panels 1–2. Panel Locations (Locked): Panel 1: Gravel Parking Lot Outside Dilapidated Desert Motel; Panel 2: Gravel Parking Lot Outside Dilapidated Desert Motel; Panel 3: Empty Twilight Sky Above Motel (zero location bleed). Active Character State Overrides: CHAR-YoungBrunetteWoman (the young brunette woman) and CHAR-CheerfulYoungWoman (the cheerful young woman) use Base sheet appearances. Panel 1: Wide low-angle shot outside the dilapidated desert motel showing the young brunette woman from CHAR-YoungBrunetteWoman and the cheerful young woman from CHAR-CheerfulYoungWoman standing beside the cracked impact crater, heads tilted all the way back as dust settles around their shoes; no dialogue. Panel 2: Medium close-up on the blank, speechless faces of the young brunette woman from CHAR-YoungBrunetteWoman and the cheerful young woman from CHAR-CheerfulYoungWoman gazing skyward; narrator box reads "They stared blankly at the sky..." Panel 3: Quiet upward POV shot of the empty darkening twilight sky with only a faint dissolving ribbon of white vapor fading among the first stars; narrator box reads "...unable to come back to their senses for a long time." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "26" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 27 — Scene Transition: Central Desert
+
+**Scene:** Central Desert — Nightfall Over the Barren Flats  
+**Characters used:** None  
+**Active location(s):** Environment only -> Central desert expanse and distant floodlit containment crater  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 27  
+**Exact source excerpt:**
+
+> ...
+> Central desert
+
+**Page description:** A quiet atmospheric scene transition sweeps across the darkening central desert toward a distant, brightly floodlit containment compound built around a rocky crater.
+
+**Panel 1:** Wide atmospheric shot of endless dark-violet desert flats and jagged mesas under early nightfall, cool moonlight silvering the sand; subtle transition caption reads "...".  
+**Panel 2:** High-angle aerial shot gliding across the desolate central desert toward a bright geometric oasis of white stadium floodlights glowing miles away in the darkness; styled location label reads "CENTRAL DESERT".  
+**Panel 3:** Wide establishing exterior shot of the `[Desert Containment Compound]` (temporary modular military-scientific compound built around a deep circular rocky crater, white-and-grey corrugated prefab walls, steel catwalk scaffolding, tall floodlight towers, and pressurized canvas corridors) humming with activity in the night desert; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 27
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 27) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: EARLY DESERT NIGHTFALL — deep indigo night sky with cool moonlight across the desert and harsh white-blue floodlight glare radiating from the containment compound in Panels 2–3. Panel Locations (Locked): Panel 1: Central Desert Flats; Panel 2: Aerial Approach Over Central Desert; Panel 3: Exterior of Desert Containment Compound (zero location bleed). Panel 1: Wide atmospheric shot of endless dark-violet desert flats and jagged mesas under early nightfall, cool moonlight silvering the sand; subtle transition caption reads "...". Panel 2: High-angle aerial shot gliding across the desolate central desert toward a bright geometric oasis of white stadium floodlights glowing in the distance; styled location label reads "CENTRAL DESERT". Panel 3: Wide establishing exterior shot of a temporary modular military-scientific compound built around a deep circular rocky crater in the arid desert, featuring white-and-grey corrugated prefab walls, steel catwalk scaffolding, tall floodlight towers, and pressurized canvas corridors; no dialogue. Lettering rules: Include ONLY the exact quoted transition caption and location label above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "27" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 28 — Inside the Temporary Base
+
+**Scene:** Desert Containment Compound — Command Monitoring Room  
+**Characters used:** CHAR-ManInASuit (the man in a suit)  
+**Active location(s):** CHAR-ManInASuit -> Glass-walled command monitoring room inside the Desert Containment Compound  
+**Active character states:** CHAR-ManInASuit -> Base sheet (crisp dark suit, brows furrowed intently at surveillance feeds)  
+**Panels on this page:** 3  
+**Story part:** Part 28  
+**Exact source excerpt:**
+
+> SHIELD temporary base.
+> Agent Coulson stood in front of the surveillance screen, his brows furrowed.
+
+**Page description:** Inside the temporary desert containment base, the man in a suit stands before a bank of glowing surveillance monitors with furrowed brows, watching the central crater below.
+
+**Panel 1:** Wide interior shot of the glass-walled command monitoring room inside the `[Desert Containment Compound]`, packed with glowing cyan tactical displays, radar consoles, and uniformed technicians while the central floodlit crater is visible through the reinforced window below; styled label reads "TEMPORARY CONTAINMENT BASE".  
+**Panel 2:** Medium shot from behind the man in a suit from CHAR-ManInASuit standing straight with hands clasped behind his back before a multi-panel surveillance monitor wall showing live camera feeds of the `[Enchanted War Hammer]` (heavy rectangular matte-silver forged-metal war hammer with beveled edges and short leather-wrapped handle) resting upright on a rocky mound strictly inside the screen frames; no dialogue.  
+**Panel 3:** Close-up on the face of the man in a suit from CHAR-ManInASuit bathed in cool blue monitor glow, brows furrowed in sharp concentration; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 28
+
+Use - sheet reference CHAR-ManInASuit
+Create a full-colour 3:4 vertical comic page (Page 28) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COOL NIGHT COMMAND ROOM LIGHTING — sterile recessed white overhead strips and glowing cyan-blue surveillance monitors contrasting with the dark desert night outside across all panels. Panel Locations (Locked): Panel 1: Command Monitoring Room Inside Desert Containment Compound; Panel 2: Command Monitoring Room Inside Desert Containment Compound (crater camera feed strictly confined inside monitor frames); Panel 3: Command Monitoring Room Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-ManInASuit (the man in a suit) uses Base sheet appearance. Panel 1: Wide interior shot of the glass-walled command monitoring room inside the temporary desert containment compound, packed with glowing cyan tactical displays and radar consoles overlooking the floodlit crater below; styled label reads "TEMPORARY CONTAINMENT BASE". Panel 2: Medium shot from behind the man in a suit from CHAR-ManInASuit standing straight with hands clasped behind his back before a multi-panel surveillance monitor wall displaying live camera feeds of a heavy rectangular matte-silver forged-metal war hammer with beveled edges and a short leather-wrapped handle resting upright on a rocky mound strictly inside the screen frames; no dialogue. Panel 3: Close-up on the face of the man in a suit from CHAR-ManInASuit bathed in cool blue monitor glow, brows furrowed in sharp concentration; no dialogue. Lettering rules: Include ONLY the exact quoted label above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "28" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 29 — Energy Spike Near the Hammer
+
+**Scene:** Desert Containment Compound — Urgent Sensor Report  
+**Characters used:** CHAR-ManInASuit (the man in a suit)  
+**Active location(s):** CHAR-ManInASuit -> Command monitoring room inside the Desert Containment Compound  
+**Active character states:** CHAR-ManInASuit -> Base sheet (turning sharply toward the sensor console)  
+**Panels on this page:** 3  
+**Story part:** Part 29  
+**Exact source excerpt:**
+
+> "Sir, the energy reading appeared again!
+> Right near the hammer!" an agent reported hurriedly.
+
+**Page description:** Flashing crimson waveform spikes erupt across a sensor console as a seated containment technician urgently reports a sudden energy reading right near the hammer.
+
+**Panel 1:** Close-up on a dark glass radar monitor flashing bright amber-red concentric energy spikes and surging waveform graphs strictly inside the screen frame; subtle console SFX reads "BEEP-BEEP-BEEP!"  
+**Panel 2:** Medium shot of an unnamed seated technician in a dark navy utility uniform spinning in his chair toward the man in a suit from CHAR-ManInASuit, pointing urgently at the flashing monitor; speech bubble reads "Sir, the energy reading appeared again!"  
+**Panel 3:** Medium over-the-shoulder shot as the man in a suit from CHAR-ManInASuit steps briskly to the console, eyes narrowing at the glowing spike centered over the crater map; speech bubble from the technician reads "Right near the hammer!"
+
+# FINAL IMAGE PROMPT — PAGE 29
+
+Use - sheet reference CHAR-ManInASuit
+Create a full-colour 3:4 vertical comic page (Page 29) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: COOL NIGHT COMMAND ROOM LIGHTING — sterile blue-white console glow punctuated by urgent pulsing amber-red alert reflections across all panels. Panel Locations (Locked): Panel 1: Sensor Monitor Close-Up Inside Command Monitoring Room; Panel 2: Command Monitoring Room Inside Desert Containment Compound; Panel 3: Command Monitoring Room Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-ManInASuit (the man in a suit) uses Base sheet appearance. Panel 1: Close-up on a dark glass radar monitor flashing bright amber-red concentric energy spikes and surging waveform graphs strictly inside the screen frame; subtle console SFX reads "BEEP-BEEP-BEEP!" Panel 2: Medium shot of an unnamed seated technician in a dark navy utility uniform spinning in his chair toward the man in a suit from CHAR-ManInASuit, pointing urgently at the flashing monitor; speech bubble reads "Sir, the energy reading appeared again!" Panel 3: Medium over-the-shoulder shot as the man in a suit from CHAR-ManInASuit steps briskly to the console, eyes narrowing at the glowing spike centered over the crater map; speech bubble from the technician reads "Right near the hammer!" Lettering rules: Include ONLY the exact quoted SFX and speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "29" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 30 — Raising Base Alert
+
+**Scene:** Desert Containment Compound — Tactical Mobilization  
+**Characters used:** CHAR-ManInASuit (the man in a suit)  
+**Active location(s):** CHAR-ManInASuit -> Command monitoring room inside the Desert Containment Compound  
+**Active character states:** CHAR-ManInASuit -> Base sheet (pressing his comms earpiece, commanding calmly)  
+**Panels on this page:** 3  
+**Story part:** Part 30  
+**Exact source excerpt:**
+
+> "Increase alert!"
+> Coulson immediately ordered, "Everyone, get in position.
+
+**Page description:** Without hesitation, the man in a suit orders the compound to high alert as tactical security personnel rush into firing positions along the crater walkways.
+
+**Panel 1:** Sharp medium close-up of the man in a suit from CHAR-ManInASuit pressing two fingers to his tactical earpiece as red warning strobes begin flashing along the command room ceiling; speech bubble reads "Increase alert!"  
+**Panel 2:** Dynamic wide shot along the steel catwalk scaffolding of the `[Desert Containment Compound]` as several `[Tactical Containment Agents]` (matte-black tactical vests over dark navy utility fatigues, black combat helmets, dark assault rifles) sprint rapidly toward the perimeter railings overlooking the crater; no dialogue.  
+**Panel 3:** Medium shot back inside the command room showing the man in a suit from CHAR-ManInASuit stepping up to the observation glass, watching the deployment with steely composure; speech bubble reads "Everyone, get in position."
+
+# FINAL IMAGE PROMPT — PAGE 30
+
+Use - sheet reference CHAR-ManInASuit
+Create a full-colour 3:4 vertical comic page (Page 30) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT ALERT STROBE LIGHTING — cool night floodlights and pulsing crimson emergency warning lights casting dramatic red-and-blue contrast across all panels. Panel Locations (Locked): Panel 1: Command Monitoring Room Inside Desert Containment Compound; Panel 2: Steel Catwalk Scaffolding Inside Desert Containment Compound; Panel 3: Command Monitoring Room Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-ManInASuit (the man in a suit) uses Base sheet appearance. Panel 1: Sharp medium close-up of the man in a suit from CHAR-ManInASuit pressing two fingers to his tactical earpiece as red warning strobes begin flashing along the command room ceiling; speech bubble reads "Increase alert!" Panel 2: Dynamic wide shot along the steel catwalk scaffolding of the temporary desert containment compound as several unnamed tactical security agents in matte-black tactical vests over dark navy utility fatigues, black helmets, and dark assault rifles sprint rapidly toward perimeter railings overlooking the crater; no dialogue. Panel 3: Medium shot back inside the command monitoring room showing the man in a suit from CHAR-ManInASuit stepping up to the observation glass, watching the deployment with steely composure; speech bubble reads "Everyone, get in position." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "30" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 31 — Cut Short by Impact
+
+**Scene:** Desert Containment Compound — Overhead Strike  
+**Characters used:** CHAR-ManInASuit (the man in a suit)  
+**Active location(s):** CHAR-ManInASuit -> Command monitoring room inside the Desert Containment Compound  
+**Active character states:** CHAR-ManInASuit -> Base sheet (mid-order, suddenly looking straight up as the ceiling shakes)  
+**Panels on this page:** 3  
+**Story part:** Part 31  
+**Exact source excerpt:**
+
+> The target may have appeared!"
+> However, as soon as he finished speaking
+> Boom!
+
+**Page description:** Before the man in a suit can even finish warning his team that the target may have appeared, a thunderous impact erupts directly overhead.
+
+**Panel 1:** Medium close-up of the man in a suit from CHAR-ManInASuit standing beside the observation glass in the command room, speaking briskly into his comms; speech bubble reads "The target may have appeared!"  
+**Panel 2:** High-angle exterior shot above the pressurized canvas-and-steel roof of the `[Desert Containment Compound]` as a blazing dark streak plunges vertically out of the night sky straight toward the center of the roof; narrator box reads "Before his words even faded—"  
+**Panel 3:** Violent interior reaction shot inside the command room as blinding overhead flashes and a deafening shockwave rattle the glass wall, making the man in a suit from CHAR-ManInASuit brace against a console and look sharply upward; massive SFX reads "BOOM!"
+
+# FINAL IMAGE PROMPT — PAGE 31
+
+Use - sheet reference CHAR-ManInASuit
+Create a full-colour 3:4 vertical comic page (Page 31) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT ALERT STROBE & IMPACT FLASH — pulsing crimson warning lights and cool floodlights suddenly overwhelmed by a stark white-gold impact glare in Panel 3. Panel Locations (Locked): Panel 1: Command Monitoring Room Inside Desert Containment Compound; Panel 2: Night Sky Above Desert Containment Compound Roof; Panel 3: Command Monitoring Room Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-ManInASuit (the man in a suit) uses Base sheet appearance. Panel 1: Medium close-up of the man in a suit from CHAR-ManInASuit standing beside the observation glass in the command monitoring room, speaking briskly into his comms; speech bubble reads "The target may have appeared!" Panel 2: High-angle exterior shot above the pressurized canvas-and-steel roof of the temporary desert containment compound as a dark streamlined figure plunges vertically out of the night sky straight toward the center of the roof; narrator box reads "Before his words even faded—" Panel 3: Violent interior reaction shot inside the command monitoring room as blinding overhead flashes and a deafening shockwave rattle the glass wall, making the man in a suit from CHAR-ManInASuit brace against a console and look sharply upward; massive SFX reads "BOOM!" Lettering rules: Include ONLY the exact quoted speech bubble, narrator box, and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "31" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 32 — The Roof Explodes
+
+**Scene:** Desert Containment Compound — Structural Breach  
+**Characters used:** None  
+**Active location(s):** Environment only -> Upper roof canopy and central crater scaffolding of the Desert Containment Compound  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 32  
+**Exact source excerpt:**
+
+> !
+> The top of the base suddenly exploded!
+
+**Page description:** The reinforced canopy atop the desert containment base blasts apart in a hail of torn steel trusses, shredded canvas, and sparks.
+
+**Panel 1:** Dramatic wide upward shot from inside the central crater of the `[Desert Containment Compound]` as the reinforced steel-and-canvas roof canopy erupts inward in a blinding burst of sparks and ripped framing; jagged SFX reads "KRA-SHHH!!"  
+**Panel 2:** Dynamic mid-air debris panel showing twisted corrugated metal panels, shattered floodlight fixtures, and billowing dust cascading down past steel catwalk scaffolding; narrator box reads "The top of the base suddenly exploded!"  
+**Panel 3:** Wide shot of several `[Tactical Containment Agents]` on the lower catwalks shielding their faces and diving clear as shredded canopy debris rains around the central crater; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 32
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 32) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT EXPLOSION & FLOODLIGHT GLARE — dark desert night sky visible through the torn roof, illuminated by bright sparks, harsh white floodlights, and pulsing red alarm beacons across all panels. Panel Locations (Locked): Panel 1: Central Crater Looking Up at Desert Containment Compound Roof; Panel 2: Mid-Air Steel Scaffolding Inside Desert Containment Compound; Panel 3: Lower Catwalks Inside Desert Containment Compound (zero location bleed). Panel 1: Dramatic wide upward shot from inside the central crater of the temporary desert containment compound as the reinforced steel-and-canvas roof canopy erupts inward in a blinding burst of sparks and ripped framing; jagged SFX reads "KRA-SHHH!!" Panel 2: Dynamic mid-air debris panel showing twisted corrugated metal panels, shattered floodlight fixtures, and billowing dust cascading down past steel catwalk scaffolding; narrator box reads "The top of the base suddenly exploded!" Panel 3: Wide shot of several unnamed tactical security agents in matte-black tactical vests and helmets on the lower catwalks shielding their faces and diving clear as debris rains around the central crater; no dialogue. Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "32" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 33 — Meteoric Landing Beside the Hammer
+
+**Scene:** Desert Containment Compound — Central Crater Impact  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior -> Central rocky crater inside the Desert Containment Compound  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (slamming through defenses like a meteorite); CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, carried safely in his grasp  
+**Panels on this page:** 3  
+**Story part:** Part 33  
+**Exact source excerpt:**
+
+> A black shadow smashed through layers of defense like a meteorite and landed directly next to Thor's hammer!
+
+**Page description:** Smashing cleanly through every reinforced barrier like a falling meteorite, the dark armored figure touches down directly beside the enchanted war hammer in the center of the crater.
+
+**Panel 1:** Dynamic vertical action shot of the man in dark armor from CHAR-ManInDarkArmor plunging straight through shattered steel security grates and glass containment barriers like a dark meteorite while shielding the tall bearded warrior from CHAR-TallBeardedWarrior in `[Mortal Exile Attire]` at his side; narrator box reads "A dark shadow smashed through every layer of defense like a meteorite..."  
+**Panel 2:** Explosive low-angle impact shot on the rocky crater floor of the `[Desert Containment Compound]` as the man in dark armor from CHAR-ManInDarkArmor slams down upright in a towering plume of dust and sparks, mere feet from the `[Enchanted War Hammer]` (heavy rectangular matte-silver forged-metal war hammer with beveled edges and short leather-wrapped handle) resting upright on its rocky mound; bold SFX reads "THOOM!"  
+**Panel 3:** Dramatic wide composition through drifting sparks and smoke showing the dark armored silhouette of the man in dark armor from CHAR-ManInDarkArmor and the tall bearded warrior from CHAR-TallBeardedWarrior standing directly beside the untouched `[Enchanted War Hammer]`; narrator box reads "...and landed directly beside the hammer!"
+
+# FINAL IMAGE PROMPT — PAGE 33
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 33) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT FLOODLIGHT & SPARK GLOW — stark white overhead crater floodlights cutting through dense impact dust and orange electrical sparks across all panels. Panel Locations (Locked): Panel 1: Interior Breached Roof & Barriers of Desert Containment Compound; Panel 2: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 3: Central Rocky Crater Floor Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, heavy brown leather work boots, no armor, no cape, no weapon). Panel 1: Dynamic vertical action shot of the man in dark armor from CHAR-ManInDarkArmor plunging straight through shattered steel security grates and glass containment barriers like a dark meteorite while shielding the tall bearded warrior from CHAR-TallBeardedWarrior at his side; narrator box reads "A dark shadow smashed through every layer of defense like a meteorite..." Panel 2: Explosive low-angle impact shot on the rocky crater floor of the temporary desert containment compound as the man in dark armor from CHAR-ManInDarkArmor slams down in a towering plume of dust and sparks, mere feet from a heavy rectangular matte-silver forged-metal war hammer with beveled edges and a short leather-wrapped handle resting upright on a rocky mound; bold SFX reads "THOOM!" Panel 3: Dramatic wide composition through drifting sparks and smoke showing the dark armored silhouette of the man in dark armor from CHAR-ManInDarkArmor and the tall bearded warrior from CHAR-TallBeardedWarrior standing directly beside the untouched matte-silver war hammer; narrator box reads "...and landed directly beside the hammer!" Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "33" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 34 — Sirens and Chaos
+
+**Scene:** Desert Containment Compound — Alarms Blaring  
+**Characters used:** None  
+**Active location(s):** Environment only -> Central crater perimeter and steel catwalks of the Desert Containment Compound  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 34  
+**Exact source excerpt:**
+
+> Dust flew and alarms blared!
+> "Enemy attack!
+> Enemy attack!"
+
+**Page description:** Swirling dust fills the breached containment hall as crimson sirens wail and security agents shout warnings of an enemy attack.
+
+**Panel 1:** Close-up on a rotating crimson klaxon beacon mounted on a steel girder inside the `[Desert Containment Compound]`, casting harsh red flashes through thick clouds of airborne dust; jagged SFX reads "WEE-OOO! WEE-OOO!"  
+**Panel 2:** Medium action shot of a `[Tactical Containment Agent]` (matte-black tactical vest over dark navy utility fatigues, black combat helmet, dark assault rifle) waving his squad forward through billowing dust along the crater rim; speech bubble reads "Enemy attack!"  
+**Panel 3:** Wide chaotic shot of additional `[Tactical Containment Agents]` pouring out of pressurized canvas corridors into the floodlit crater arena, shouting into shoulder radios; speech bubble reads "Enemy attack!"
+
+# FINAL IMAGE PROMPT — PAGE 34
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 34) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT ALARM STROBE & DUST HAZE — pulsing crimson siren flashes slicing through dense white-lit dust clouds across all panels. Panel Locations (Locked): Panel 1: Overhead Girder Inside Desert Containment Compound; Panel 2: Crater Rim Walkway Inside Desert Containment Compound; Panel 3: Crater Arena Perimeter Inside Desert Containment Compound (zero location bleed). Panel 1: Close-up on a rotating crimson klaxon beacon mounted on a steel girder inside the temporary desert containment compound, casting harsh red flashes through thick clouds of airborne dust; jagged SFX reads "WEE-OOO! WEE-OOO!" Panel 2: Medium action shot of an unnamed tactical security agent in a matte-black tactical vest, dark navy fatigues, and black helmet waving his squad forward through billowing dust along the crater rim; speech bubble reads "Enemy attack!" Panel 3: Wide chaotic shot of additional unnamed tactical security agents in matching dark vests and helmets pouring out of pressurized canvas corridors into the floodlit crater arena, shouting into shoulder radios; speech bubble reads "Enemy attack!" Lettering rules: Include ONLY the exact quoted SFX and speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "34" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 35 — Surrounded by Rifles
+
+**Scene:** Desert Containment Compound — Weapons Locked on the Smoke  
+**Characters used:** None  
+**Active location(s):** Environment only -> Central crater floor and upper catwalks of the Desert Containment Compound  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 35  
+**Exact source excerpt:**
+
+> The agents quickly gathered, loaded their guns, and aimed at the figure in the smoke and dust.
+
+**Page description:** Dozens of tactical agents rapidly form a tight ring around the crater floor and upper walkways, chambering rounds and aiming their rifles into the swirling smoke.
+
+**Panel 1:** Dynamic wide shot of a semicircle of `[Tactical Containment Agents]` (matte-black tactical vests over dark navy utility fatigues, black combat helmets, dark assault rifles) dropping into kneeling and standing firing stances around the dusty crater rim; no dialogue.  
+**Panel 2:** Tight crisp close-up on gloved hands racking the charging handle of a dark assault rifle and switching off the safety; sharp metallic SFX reads "CHK-CHAK!"  
+**Panel 3:** Dramatic over-the-shoulder shot past a forest of leveled rifle barrels and red laser sights converging tightly onto the tall dark silhouette standing motionless inside the billowing crater smoke; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 35
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 35) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT FLOODLIGHT & LASER SIGHT GLOW — harsh overhead white floodlights, red alarm reflections, and crisp crimson targeting beams slicing through crater smoke across all panels. Panel Locations (Locked): Panel 1: Crater Rim Inside Desert Containment Compound; Panel 2: Crater Rim Inside Desert Containment Compound; Panel 3: Central Crater Floor Inside Desert Containment Compound (zero location bleed). Panel 1: Dynamic wide shot of a semicircle of unnamed tactical security agents in matte-black tactical vests, dark navy fatigues, and black helmets dropping into kneeling and standing firing stances around the dusty crater rim; no dialogue. Panel 2: Tight crisp close-up on gloved hands racking the charging handle of a dark assault rifle; sharp metallic SFX reads "CHK-CHAK!" Panel 3: Dramatic over-the-shoulder shot past a forest of leveled rifle barrels and red laser sights converging tightly onto a tall dark silhouette standing motionless inside the billowing crater smoke; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "35" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 36 — Deliberate Provocation
+
+**Scene:** Desert Containment Compound — Smoke Clears Around the Intruders  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior -> Central rocky crater floor inside the Desert Containment Compound  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (completely unbothered, releasing the warrior); CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, eyes locking onto the hammer  
+**Panels on this page:** 3  
+**Story part:** Part 36  
+**Exact source excerpt:**
+
+> The smoke and dust cleared, Xiao Han let go of Thor, and looked around calmly.
+> Xiao Han did this on purpose.
+
+**Page description:** As the smoke clears, the man in dark armor calmly releases the banished warrior and surveys the ring of armed agents with deliberate, unhurried composure.
+
+**Panel 1:** Wide reveal shot inside the central crater of the `[Desert Containment Compound]` as the smoke drifts away, showing the man in dark armor from CHAR-ManInDarkArmor casually releasing his grip on the shoulder of the tall bearded warrior from CHAR-TallBeardedWarrior in `[Mortal Exile Attire]`, red targeting dots resting harmlessly on his black chest armor; no dialogue.  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor slowly turning his head to sweep a cool, unimpressed gaze across the surrounding ring of `[Tactical Containment Agents]` on the crater floor and catwalks; no dialogue.  
+**Panel 3:** Close-up on the composed, faintly smirking face of the man in dark armor from CHAR-ManInDarkArmor, eyes gleaming with deliberate calculation; narrator box reads "He had smashed straight through on purpose."
+
+# FINAL IMAGE PROMPT — PAGE 36
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 36) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT FLOODLIGHT & ALARM GLOW — stark white floodlights illuminating the rocky crater with subtle red targeting dots and alarm rim light across all panels. Panel Locations (Locked): Panel 1: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 2: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 3: Central Rocky Crater Floor Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, heavy brown leather work boots, no armor, no cape, no weapon). Panel 1: Wide reveal shot inside the central crater of the temporary desert containment compound as smoke drifts away, showing the man in dark armor from CHAR-ManInDarkArmor casually releasing the shoulder of the tall bearded warrior from CHAR-TallBeardedWarrior while red laser dots rest on his black chest armor; no dialogue. Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor slowly sweeping a cool, unimpressed gaze across the surrounding ring of unnamed tactical security agents on the crater rim and catwalks; no dialogue. Panel 3: Close-up on the composed, faintly smirking face of the man in dark armor from CHAR-ManInDarkArmor, eyes gleaming with deliberate calculation; narrator box reads "He had smashed straight through on purpose." Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "36" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 37 — Remembered Eavesdropping
+
+**Scene:** Flashback / Memory & Crater Present — Overheard Arrogance  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor -> Central rocky crater floor (Panel 1 & 3); CHAR-OneEyedMan, CHAR-BeardedMan -> Flashback desaturated office/workshop backdrop (Panel 2)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (coldly recalling past words); CHAR-OneEyedMan, CHAR-BeardedMan -> Base sheet (desaturated sepia-blue memory tint)  
+**Panels on this page:** 3  
+**Story part:** Part 37  
+**Exact source excerpt:**
+
+> He had heard the conversation between Nick Fury and Tony a long time ago.
+
+**Page description:** A brief visual flashback recalls the arrogant conversation between the one-eyed director and the bearded inventor that the man in dark armor overheard long ago.
+
+**Panel 1:** Close-up on the narrowed, sharp-focused eyes of the man in dark armor from CHAR-ManInDarkArmor standing in the floodlit crater, recalling a past memory; narrator box reads "He had overheard their conversation long ago..."  
+**Panel 2:** Desaturated cool-sepia flashback panel with soft vignette borders showing the one-eyed man from CHAR-OneEyedMan in his dark coat speaking sternly across a sleek room with the bearded man from CHAR-BeardedMan, both looking guarded and calculating; no dialogue.  
+**Panel 3:** Medium shot returning cleanly to the present night crater of the `[Desert Containment Compound]`, showing the man in dark armor from CHAR-ManInDarkArmor standing tall with arms relaxed at his sides and an icy, unyielding expression; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 37
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 37) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT FLOODLIGHT WITH FLASHBACK INSERT — harsh white crater floodlights in Panels 1 and 3; muted desaturated cool-sepia memory lighting in Panel 2. Panel Locations (Locked): Panel 1: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 2: Flashback Interior Room (clearly framed as a desaturated memory panel); Panel 3: Central Rocky Crater Floor Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor), CHAR-OneEyedMan (the one-eyed man), and CHAR-BeardedMan (the bearded man) use Base sheet appearances (CHAR-OneEyedMan and CHAR-BeardedMan appear strictly in the desaturated memory panel). Panel 1: Close-up on the narrowed, sharp-focused eyes of the man in dark armor from CHAR-ManInDarkArmor standing in the floodlit crater; narrator box reads "He had overheard their conversation long ago..." Panel 2: Desaturated cool-sepia flashback panel with soft vignette borders showing the one-eyed man from CHAR-OneEyedMan speaking sternly across a sleek interior room with the bearded man from CHAR-BeardedMan, both looking guarded and calculating; no dialogue. Panel 3: Medium shot returning to the night crater of the temporary desert containment compound, showing the man in dark armor from CHAR-ManInDarkArmor standing tall with an icy, unyielding expression; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "37" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 38 — No Face Given, Eyes on the Hammer
+
+**Scene:** Desert Containment Compound — Diverging Focus  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior -> Central rocky crater floor inside the Desert Containment Compound  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (cold disdain); CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, oblivious to every gun, transfixed by his hammer  
+**Panels on this page:** 3  
+**Story part:** Part 38  
+**Exact source excerpt:**
+
+> Since you are so arrogant, I won't give you any face.
+> Thor no longer cared about anything else, his eyes were only on Thor's hammer on the ground.
+
+**Page description:** Resolving to show the arrogant agency zero courtesy, the man in dark armor stands aside while the banished warrior ignores every rifle around him, his gaze locked solely on his hammer.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor tilting his chin slightly upward in cool disdain as red laser sights jitter across his armor; thought caption reads "Since you're so arrogant, I won't give you any face."  
+**Panel 2:** Medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior in `[Mortal Exile Attire]` stepping forward completely oblivious to the armed `[Tactical Containment Agents]` ringing the crater behind him, his face lit with emotional longing; no dialogue.  
+**Panel 3:** Dramatic low-angle close-up on the `[Enchanted War Hammer]` (heavy rectangular matte-silver forged-metal war hammer with beveled edges, subtle geometric runic engravings, short leather-wrapped handle, and braided leather wrist loop) resting upright on the rocky mound in the crater center under a harsh white spotlight; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 38
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 38) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT FLOODLIGHT & SPOTLIGHT — harsh overhead white crater floodlights and pulsing crimson alarm reflections across all panels. Panel Locations (Locked): Panel 1: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 2: Central Rocky Crater Floor Inside Desert Containment Compound; Panel 3: Central Rocky Crater Mound Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, heavy brown leather work boots, no armor, no cape, no weapon). Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor tilting his chin slightly upward in cool disdain as red laser sights jitter across his black armor; thought caption reads "Since you're so arrogant, I won't give you any face." Panel 2: Medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior stepping forward completely oblivious to the armed unnamed tactical security agents ringing the crater behind him, his face lit with emotional longing; no dialogue. Panel 3: Dramatic low-angle close-up on a heavy rectangular matte-silver forged-metal war hammer with beveled edges, subtle geometric runic engravings, a short leather-wrapped handle, and a braided leather wrist loop resting upright on the rocky mound under a harsh white spotlight; no dialogue. Lettering rules: Include ONLY the exact quoted thought caption above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "38" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 39 — Reaching for the Hammer
+
+**Scene:** Desert Containment Compound — Reunion with the Weapon  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-TallBeardedWarrior -> Central rocky crater mound inside the Desert Containment Compound  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, breathless with joy and relief  
+**Panels on this page:** 3  
+**Story part:** Part 39  
+**Exact source excerpt:**
+
+> "Mjolnir!"
+
+**Page description:** Overcome with relief and emotion, the banished warrior cries out for his beloved war hammer as he lunges toward the rocky mound.
+
+**Panel 1:** Close-up on the face of the tall bearded warrior from CHAR-TallBeardedWarrior illuminated by the overhead crater spotlight, eyes shining with fierce joy and relief; speech bubble reads "My hammer!"  
+**Panel 2:** Dynamic medium full shot of the tall bearded warrior from CHAR-TallBeardedWarrior in his faded charcoal-grey Henley shirt and worn jeans striding eagerly up the rocky mound toward the `[Enchanted War Hammer]`, arms reaching out; no dialogue.  
+**Panel 3:** Tight close-up of the warrior's calloused right hand hovering an inch from the short leather-wrapped handle of the `[Enchanted War Hammer]` resting on the stone; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 39
+
+Use - sheet reference CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 39) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT CRATER SPOTLIGHT — bright white overhead beam isolating the warrior and the rocky mound against the shadowed night compound across all panels. Panel Locations (Locked): Panel 1: Central Rocky Crater Mound Inside Desert Containment Compound; Panel 2: Central Rocky Crater Mound Inside Desert Containment Compound; Panel 3: Central Rocky Crater Mound Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, heavy brown leather work boots, no armor, no cape, no weapon). Panel 1: Close-up on the face of the tall bearded warrior from CHAR-TallBeardedWarrior illuminated by the overhead crater spotlight, eyes shining with fierce joy and relief; speech bubble reads "My hammer!" Panel 2: Dynamic medium full shot of the tall bearded warrior from CHAR-TallBeardedWarrior striding eagerly up the rocky mound toward the matte-silver forged-metal war hammer, arms reaching out; no dialogue. Panel 3: Tight close-up of the calloused right hand of the tall bearded warrior from CHAR-TallBeardedWarrior hovering an inch from the short leather-wrapped handle of the heavy rectangular matte-silver forged-metal war hammer resting upright on the stone; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "39" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 40 — Unyielding Weight
+
+**Scene:** Desert Containment Compound — The Hammer Refuses to Budge  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-TallBeardedWarrior -> Central rocky crater mound inside the Desert Containment Compound  
+**Active character states:** CHAR-TallBeardedWarrior -> State Override: Wearing `[Mortal Exile Attire]`, shifting from eager triumph to frozen shock  
+**Panels on this page:** 3  
+**Story part:** Part 40  
+**Exact source excerpt:**
+
+> He rushed over excitedly, grabbed the hammer handle and lifted it up with force.
+> Not moving.
+> Thor's expression froze.
+
+**Page description:** Gripping the leather handle with confident strength, the banished warrior yanks upward—only for the hammer to remain utterly immovable, freezing the triumph on his face.
+
+**Panel 1:** Dynamic medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior in `[Mortal Exile Attire]` wrapping his right hand tightly around the handle of the `[Enchanted War Hammer]` and heaving upward with confident power; no dialogue.  
+**Panel 2:** Tight dramatic close-up on the `[Enchanted War Hammer]` planted upright in the rock as the warrior's straining hand grips the leather handle—not a single millimeter of movement, not even a pebble shifting; narrator box reads "It did not budge an inch."  
+**Panel 3:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior as his triumphant grin freezes instantly into pale, hollowed-out shock; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 40
+
+Use - sheet reference CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 40) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: NIGHT CRATER SPOTLIGHT — harsh white overhead spotlight casting stark downward shadows across the rocky mound and the warrior's face across all panels. Panel Locations (Locked): Panel 1: Central Rocky Crater Mound Inside Desert Containment Compound; Panel 2: Central Rocky Crater Mound Inside Desert Containment Compound; Panel 3: Central Rocky Crater Mound Inside Desert Containment Compound (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) wears rugged mortal clothing (faded charcoal-grey Henley shirt, worn dark denim jeans, heavy brown leather work boots, no armor, no cape, no weapon). Panel 1: Dynamic medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior wrapping his right hand tightly around the short leather-wrapped handle of the heavy rectangular matte-silver forged-metal war hammer and heaving upward with confident power; no dialogue. Panel 2: Tight dramatic close-up on the matte-silver war hammer planted upright in the rock as the warrior's straining hand grips the leather handle without a millimeter of movement; narrator box reads "It did not budge an inch." Panel 3: Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior as his triumphant grin freezes instantly into pale, hollowed-out shock; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "40" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

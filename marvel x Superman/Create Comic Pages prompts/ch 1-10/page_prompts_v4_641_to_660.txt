@@ -1,0 +1,540 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 33/49: Pages 641–660 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 641–660).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[High-Tech Laboratory]` — Spacious modern Manhattan penthouse workshop with dark brushed-steel workbenches, articulated robotic tool arms, glowing cyan holographic drafting projectors, sleek metal shelving, and towering floor-to-ceiling glass French windows overlooking the twilight New York skyline.
+  - `[Armor Display Vault]` — Sleek circular subterranean armor bay inside the laboratory complex featuring dark carbon-slate floors, recessed cool-white ring ceiling lights, glass suit alcoves along the perimeter, a towering reflective floor-to-ceiling observation window on one side, and a glowing central raised steel pedestal.
+  - `[Matte-Black Nano-Armor on Pedestal]` — Sleek, minimalist matte-black form-fitting nano-tech combat suit standing upright on the glowing central pedestal, traced with fine flowing molten-gold circuit seams along the chest, ribs, and limbs, designed cleanly without a helmet or mask.
+  - `[Distant Police Cruisers & Bank Plaza]` — White-and-blue city patrol cars parked angled behind flashing red-and-blue roof beacons outside a stone-columned city bank entrance amid swirling smoke and orange muzzle flashes.
+
+---
+
+# PAGE 641 — A Little Help
+
+**Scene:** High-Tech Laboratory — Gazing Over the City  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> State Override: Base sheet with faint golden subsurface glow; CHAR-BeardedMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 641  
+**Exact source excerpt:**
+
+> "I felt like this city could use a little help."
+
+**Page description:** Standing before the panoramic window, the young man remarks quietly that the sprawling metropolis below could use a helping hand.
+
+**Panel 1:** Medium close-up in profile of the young man from CHAR-YoungMan gazing out the floor-to-ceiling glass wall of the [High-Tech Laboratory], the glittering twilight New York skyline reflecting faintly across his calm face; speech bubble reads "I felt like this city could use a little help."  
+**Panel 2:** Wide exterior view through the glass showing dense Manhattan skyscrapers and distant Queens boroughs stretching beneath a deep indigo twilight sky dotted with city lights.  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan stepping up beside the holographic table, tilting his head with an intrigued half-smile.
+
+# FINAL IMAGE PROMPT — PAGE 641
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 641) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DIM TWILIGHT LABORATORY INTERIOR — cool cyan workshop glow balanced with deep indigo twilight and warm sparkling city lights through the panoramic glass windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory; Panel 2: New York City Skyline View; Panel 3: High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet with faint golden subsurface glow; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Medium close-up in profile of the young man from CHAR-YoungMan gazing out the floor-to-ceiling glass wall of the modern penthouse workshop, the glittering twilight New York skyline reflecting faintly across his calm face; speech bubble reads "I felt like this city could use a little help." Panel 2: Wide exterior view over dense skyscrapers and distant city boroughs stretching beneath a deep indigo twilight sky dotted with streetlights. Panel 3: Medium shot of the bearded man from CHAR-BeardedMan stepping up beside the holographic table, tilting his head with an intrigued half-smile. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "641" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 642 — Distant Sirens and Blasts
+
+**Scene:** New York Skyline & High-Tech Laboratory — Trouble Across the River  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Environment -> Distant New York Borough; CHAR-YoungMan -> High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> State Override: Base sheet with faint golden subsurface glow (alert, listening)  
+**Panels on this page:** 3  
+**Story part:** Part 642  
+**Exact source excerpt:**
+
+> At this moment, sirens and explosions were heard in the distance.
+
+**Page description:** Right on cue, distant wailing sirens and an orange fireball erupt across the twilight skyline, drawing the young man's immediate attention.
+
+**Panel 1:** Wide elevated shot across the twilight city skyline showing a sudden fiery orange explosion blooming between mid-rise buildings in a distant borough, trailed by rising dark smoke; SFX reads "KA-BOOM!".  
+**Panel 2:** High-angle street-corridor glimpse of red-and-blue emergency lights streaking down a city avenue toward the smoke plume; wavy comic sound-text reads "WEE-OOO! WEE-OOO!".  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan standing inside the [High-Tech Laboratory] by the tall window, turning his head slightly with a subtle golden gleam in his eyes as he locks onto the distant sound; narrator box reads "At that exact moment, sirens and explosions echoed in the distance."
+
+# FINAL IMAGE PROMPT — PAGE 642
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 642) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: TWILIGHT CITY & DIM LABORATORY — deep indigo twilight skyline pierced by a bright orange blast and flashing red-blue sirens in Panels 1–2, matching the dim twilight window glow on the young man from CHAR-YoungMan inside the penthouse workshop in Panel 3. Panel Locations (Locked): Panel 1: Distant New York City Skyline; Panel 2: City Avenue Below; Panel 3: High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet with faint golden subsurface glow and softly luminous eyes. Panel 1: Wide elevated shot across the twilight city skyline showing a sudden fiery orange explosion blooming between mid-rise buildings in a distant borough, trailed by rising dark smoke; SFX reads "KA-BOOM!". Panel 2: High-angle glimpse of red-and-blue emergency beacons streaking down a city avenue toward the smoke plume; SFX reads "WEE-OOO! WEE-OOO!". Panel 3: Close-up on the young man from CHAR-YoungMan standing inside the penthouse workshop by the tall glass window, turning his head slightly with a subtle golden gleam in his eyes as he listens; narrator box reads "At that exact moment, sirens and explosions echoed in the distance." Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "642" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 643 — Super Hearing
+
+**Scene:** High-Tech Laboratory / Acoustic Perception — Bank Robbery Firefight  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> High-Tech Laboratory; Acoustic cutaway -> Distant Police Cruisers & Bank Plaza  
+**Active character states:** CHAR-YoungMan -> State Override: Base sheet with faint golden subsurface glow (eyes narrowed in sharp acoustic focus)  
+**Panels on this page:** 3  
+**Story part:** Part 643  
+**Exact source excerpt:**
+
+> Xiao Han's super hearing captured the details of the bank robbery and the police exchange of fire.
+
+**Page description:** Focusing his superhuman hearing across miles of city air, the young man zeroes in on the chaotic sounds of a bank robbery and police gunfight.
+
+**Panel 1:** Extreme close-up on the side of the face and ear of the young man from CHAR-YoungMan inside the [High-Tech Laboratory], subtle translucent golden soundwave rings rippling outward in the air around his head; narrator box reads "His superhuman hearing locked onto every sound miles away..."  
+**Panel 2:** Dynamic distant-scene panel showing the [Distant Police Cruisers & Bank Plaza] (white-and-blue city patrol cars parked angled behind flashing red-and-blue roof beacons outside a stone-columned city bank entrance amid swirling smoke and orange muzzle flashes) as uniformed officers take cover behind cruiser doors; SFX reads "RAT-TAT-TAT! BANG!".  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan inside the [High-Tech Laboratory] opening his eyes calmly with a knowing half-smile; narrator box reads "...capturing every detail of a bank robbery and a fierce police firefight."
+
+# FINAL IMAGE PROMPT — PAGE 643
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 643) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: TWILIGHT LABORATORY & DISTANT STREET — dim blue-indigo penthouse workshop lighting with subtle golden acoustic ripples in Panels 1 and 3, contrasted with flashing red-blue siren lights and warm muzzle flashes on the distant bank plaza in Panel 2. Panel Locations (Locked): Panel 1: High-Tech Laboratory; Panel 2: Distant Police Cruisers & Bank Plaza; Panel 3: High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet with faint golden subsurface glow. Panel 1: Extreme close-up on the side of the face and ear of the young man from CHAR-YoungMan inside the penthouse workshop, subtle translucent golden soundwave rings rippling in the air around his head; narrator box reads "His superhuman hearing locked onto every sound miles away..." Panel 2: Dynamic distant-scene panel of white-and-blue city patrol cars parked angled behind flashing red-and-blue roof beacons outside a stone-columned city bank entrance amid swirling smoke and orange muzzle flashes as uniformed officers take cover behind cruiser doors; SFX reads "RAT-TAT-TAT! BANG!". Panel 3: Close-up on the young man from CHAR-YoungMan inside the penthouse workshop opening his eyes calmly with a knowing half-smile; narrator box reads "...capturing every detail of a bank robbery and a fierce police firefight." Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "643" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 644 — Time to Test My Abilities
+
+**Scene:** High-Tech Laboratory — Walking Toward the Glass  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> State Override: Base sheet with faint golden subsurface glow (striding calmly); CHAR-BeardedMan -> Base sheet (watching)  
+**Panels on this page:** 3  
+**Story part:** Part 644  
+**Exact source excerpt:**
+
+> "New York is always in turmoil, so this is a good time to test my abilities."
+> Xiao Han walked towards the French window.
+
+**Page description:** Calling the unrest a perfect field test for his newly multiplied power, the young man strides purposefully toward the towering French glass windows.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan turning smoothly away from the holographic console inside the [High-Tech Laboratory], wearing an eager, composed smile; speech bubble reads "New York is always in turmoil—a good time to test my abilities."  
+**Panel 2:** Full-body tracking shot of the young man from CHAR-YoungMan striding briskly across the dark polished floor toward the towering floor-to-ceiling French glass windows overlooking the city.  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan watching him go with raised eyebrows and a sudden spark of inspiration.
+
+# FINAL IMAGE PROMPT — PAGE 644
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 644) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DIM TWILIGHT LABORATORY INTERIOR — cool cyan workshop glow and deep indigo twilight skyline beyond the tall glass French windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory; Panel 2: High-Tech Laboratory; Panel 3: High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet with faint golden subsurface glow; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Medium shot of the young man from CHAR-YoungMan turning smoothly away from the holographic console inside the penthouse workshop, wearing a composed smile; speech bubble reads "New York is always in turmoil—a good time to test my abilities." Panel 2: Full-body tracking shot of the young man from CHAR-YoungMan striding briskly across the dark polished floor toward the towering floor-to-ceiling glass French windows overlooking the city. Panel 3: Medium shot of the bearded man from CHAR-BeardedMan watching him go with raised eyebrows and a sudden spark of inspiration. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "644" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 645 — Invitation to Join
+
+**Scene:** High-Tech Laboratory — Glancing Back  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> State Override: Base sheet with faint golden subsurface glow (glancing back invitingly); CHAR-BeardedMan -> Base sheet (holding up a hand)  
+**Panels on this page:** 3  
+**Story part:** Part 645  
+**Exact source excerpt:**
+
+> "Want to go check it out together, Tony?"
+
+**Page description:** Pausing near the glass wall, the young man glances back over his shoulder and invites the bearded inventor to come along.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan pausing a pace from the floor-to-ceiling French windows of the [High-Tech Laboratory], glancing back over his shoulder with an easy, inviting grin.  
+**Panel 2:** Tight over-the-shoulder shot toward the bearded man from CHAR-BeardedMan standing by the glowing cyan console; speech bubble from the young man reads "Want to go check it out together?"  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan lifting one index finger excitedly, his eyes gleaming with designer pride as he looks over the young man's plain casual clothes.
+
+# FINAL IMAGE PROMPT — PAGE 645
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 645) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DIM TWILIGHT LABORATORY INTERIOR — cool cyan holographic workshop lighting contrasted with deep twilight city lights through the tall glass windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory; Panel 2: High-Tech Laboratory; Panel 3: High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet with faint golden subsurface glow; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Medium shot of the young man from CHAR-YoungMan pausing a pace from the floor-to-ceiling glass French windows of the penthouse workshop, glancing back over his shoulder with an easy, inviting grin. Panel 2: Tight over-the-shoulder shot toward the bearded man from CHAR-BeardedMan standing by the glowing cyan console; speech bubble reads "Want to go check it out together?" Panel 3: Close-up on the bearded man from CHAR-BeardedMan lifting one index finger excitedly, his eyes gleaming with designer pride as he looks over the young man's casual clothes. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "645" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 646 — Proper Gear Needed
+
+**Scene:** High-Tech Laboratory — Designer's Objection  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (excited, gesturing); CHAR-YoungMan -> State Override: Base sheet with faint golden subsurface glow (paused)  
+**Panels on this page:** 3  
+**Story part:** Part 646  
+**Exact source excerpt:**
+
+> "Wait, you need to put on the proper gear," Tony's voice was tinged with excitement.
+> "Unless you want to keep saving the world in this?"
+
+**Page description:** Stopping him excitedly, the bearded inventor insists that his guest put on proper combat gear instead of fighting crime in ordinary clothes.
+
+**Panel 1:** Dynamic medium shot of the bearded man from CHAR-BeardedMan striding forward from the workbench inside the [High-Tech Laboratory] with an excited grin, holding up a hand to halt his guest; speech bubble reads "Wait—you need to put on the proper gear!"  
+**Panel 2:** Medium two-shot as the bearded man from CHAR-BeardedMan gestures playfully up and down at the casual civilian outfit of the young man from CHAR-YoungMan; speech bubble reads "Unless you want to keep saving the world in this?"  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan blinking in slight surprise as he glances down toward his own shirt and jacket.
+
+# FINAL IMAGE PROMPT — PAGE 646
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 646) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DIM TWILIGHT LABORATORY INTERIOR — cool cyan holographic workshop illumination and deep twilight skyline outside the tall glass windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory; Panel 2: High-Tech Laboratory; Panel 3: High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet with faint golden subsurface glow; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Dynamic medium shot of the bearded man from CHAR-BeardedMan striding forward from the workbench inside the penthouse workshop with an excited grin, holding up a hand to halt his guest; speech bubble reads "Wait—you need to put on the proper gear!" Panel 2: Medium two-shot as the bearded man from CHAR-BeardedMan gestures playfully up and down at the casual outfit of the young man from CHAR-YoungMan; speech bubble reads "Unless you want to keep saving the world in this?" Panel 3: Close-up on the young man from CHAR-YoungMan blinking in slight surprise as he glances down toward his own civilian clothes. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "646" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 647 — No Battle Suit Yet
+
+**Scene:** High-Tech Laboratory — Realization  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> High-Tech Laboratory  
+**Active character states:** CHAR-YoungMan -> State Override: Base sheet with faint golden subsurface glow (thoughtful); CHAR-BeardedMan -> Base sheet (beckoning toward armor vault)  
+**Panels on this page:** 3  
+**Story part:** Part 647  
+**Exact source excerpt:**
+
+> Only then did Xiao Han realize that he really didn't have a suitable battle suit.
+
+**Page description:** Looking down at his plain civilian clothes, the young man realizes he genuinely lacks a proper battle suit, and follows the inventor's beckoning gesture.
+
+**Panel 1:** High-angle medium shot of the young man from CHAR-YoungMan inside the [High-Tech Laboratory] looking down at his everyday civilian clothing and sleeves; narrator box reads "Only then did he realize he really didn't have a suitable battle suit."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan tapping a glowing wall keypad beside a sliding reinforced titanium hatch, smirking proudly as cool white light spills out from the lower armor bay.  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan lifting his eyes with intrigued approval as he steps swiftly toward the opening vault passage.
+
+# FINAL IMAGE PROMPT — PAGE 647
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 647) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DIM TWILIGHT LABORATORY INTERIOR — cool cyan workshop glow contrasted with crisp white vault light spilling through the opening hatch in Panel 2 across all panels. Panel Locations (Locked): Panel 1: High-Tech Laboratory; Panel 2: High-Tech Laboratory; Panel 3: High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet with faint golden subsurface glow; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: High-angle medium shot of the young man from CHAR-YoungMan inside the penthouse workshop looking down at his everyday civilian clothing; narrator box reads "Only then did he realize he really didn't have a suitable battle suit." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan tapping a glowing wall keypad beside a sliding reinforced titanium hatch, smirking proudly as cool white light spills out from the lower armor bay. Panel 3: Close-up on the young man from CHAR-YoungMan lifting his eyes with intrigued approval as he steps swiftly toward the opening passage. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "647" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 648 — Three Seconds Later
+
+**Scene:** Armor Display Vault — Swift Arrival  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Armor Display Vault  
+**Active character states:** CHAR-YoungMan -> State Override: Base sheet with faint golden subsurface glow (touching down smoothly); CHAR-BeardedMan -> Base sheet (standing near console)  
+**Panels on this page:** 3  
+**Story part:** Part 648  
+**Exact source excerpt:**
+
+> Three seconds later, Xiao Han landed in Stark Laboratory.
+
+**Page description:** Just three seconds later, the young man touches down effortlessly inside the sleek circular armor vault of the main laboratory.
+
+**Panel 1:** Dynamic wide shot of the [Armor Display Vault] (sleek circular subterranean armor bay featuring dark carbon-slate floors, recessed cool-white ring ceiling lights, glass suit alcoves along the perimeter, a towering reflective floor-to-ceiling observation window on one side, and a glowing central raised steel pedestal) as a crisp golden-white speed trail descends smoothly to the floor; narrator box reads "Three seconds later, he touched down inside the main armor laboratory."  
+**Panel 2:** Low-angle medium full shot of the young man from CHAR-YoungMan landing silently on both feet on the dark carbon-slate floor without a sound, subtle dustless airflow rippling his clothes.  
+**Panel 3:** Medium shot showing the bearded man from CHAR-BeardedMan standing by the vault's glass control rail, gesturing grandly toward the illuminated center of the room.
+
+# FINAL IMAGE PROMPT — PAGE 648
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 648) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — crisp overhead cool-white circular ceiling lights and pale-cyan floor pedestal rim-lighting across dark carbon-slate surfaces in all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet with faint golden subsurface glow; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Dynamic wide shot of a sleek circular armor vault with dark carbon-slate floors, recessed cool-white ring ceiling lights, glass suit alcoves along the perimeter, a towering reflective observation window, and a glowing central raised steel pedestal as a crisp speed trail descends smoothly to the floor; narrator box reads "Three seconds later, he touched down inside the main armor laboratory." Panel 2: Low-angle medium full shot of the young man from CHAR-YoungMan landing silently on both feet on the dark carbon-slate floor. Panel 3: Medium shot of the bearded man from CHAR-BeardedMan standing by the vault's glass control rail, gesturing grandly toward the illuminated center of the room. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "648" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 649 — The Black Armor on Display
+
+**Scene:** Armor Display Vault — Centerpiece Reveal  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Armor Display Vault  
+**Active character states:** CHAR-YoungMan -> State Override: Base sheet with faint golden subsurface glow (captivated)  
+**Panels on this page:** 3  
+**Story part:** Part 649  
+**Exact source excerpt:**
+
+> His eyes were immediately drawn to the black armor on display in the center.
+
+**Page description:** Stepping into the vault, the young man's gaze locks immediately onto the striking matte-black battle suit displayed under the central spotlight.
+
+**Panel 1:** Close-up on the face of the young man from CHAR-YoungMan inside the [Armor Display Vault], his gaze snapping immediately forward with unmistakable appreciation; narrator box reads "His eyes were immediately drawn to the black armor displayed in the center."  
+**Panel 2:** Dramatic low-angle hero reveal of the [Matte-Black Nano-Armor on Pedestal] (sleek, minimalist matte-black form-fitting nano-tech combat suit standing upright on the glowing central raised steel pedestal, traced with fine flowing molten-gold circuit seams along the chest, ribs, and limbs, designed cleanly without a helmet or mask) bathed in a dramatic downward cone of crisp white light.  
+**Panel 3:** Wide over-the-shoulder shot from behind the young man from CHAR-YoungMan standing in quiet focus as he faces the illuminated [Matte-Black Nano-Armor on Pedestal] at the heart of the circular vault.
+
+# FINAL IMAGE PROMPT — PAGE 649
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 649) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — dramatic cool-white overhead spotlight illuminating the central pedestal against darker carbon-slate perimeter alcoves, accented by warm molten-gold lines on the displayed armor across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet with faint golden subsurface glow. Panel 1: Close-up on the face of the young man from CHAR-YoungMan inside the circular armor vault, his gaze snapping forward with unmistakable appreciation; narrator box reads "His eyes were immediately drawn to the black armor displayed in the center." Panel 2: Dramatic low-angle hero reveal of a sleek, minimalist matte-black form-fitting nano-tech combat suit standing upright on the glowing central raised steel pedestal, traced with fine flowing molten-gold circuit seams along the chest, ribs, and limbs, designed cleanly without a helmet or mask, bathed in a crisp white overhead spotlight. Panel 3: Wide over-the-shoulder shot from behind the young man from CHAR-YoungMan standing in quiet focus facing the illuminated matte-black combat suit on the central pedestal. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "649" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 650 — Flowing Magma Lines
+
+**Scene:** Armor Display Vault — Design Details  
+**Characters used:** None  
+**Active location(s):** Object study -> Armor Display Vault central pedestal  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 650  
+**Exact source excerpt:**
+
+> The pure matte black surface and golden lines are like flowing magma.
+> The overall design is simple yet powerful.
+
+**Page description:** A sleek trio of close-up craft shots showcases the armor's pure matte-black finish, magma-like golden seams, and clean, powerful silhouette.
+
+**Panel 1:** Extreme macro close-up of the torso plating of the [Matte-Black Nano-Armor on Pedestal] (sleek minimalist matte-black form-fitting nano-tech combat suit on the central pedestal of the [Armor Display Vault]), showing its light-absorbing pure matte-black texture interlaced with fine, softly glowing golden lines pulsing like slow-flowing magma; narrator box reads "Pure matte-black armor interlaced with golden lines like flowing magma."  
+**Panel 2:** Crisp detail shot along the sculpted shoulder and forearm contours of the [Matte-Black Nano-Armor on Pedestal], highlighting razor-clean seams and zero bulky mechanical clutter.  
+**Panel 3:** Full-height centered profile shot of the [Matte-Black Nano-Armor on Pedestal] rotating slowly on its luminous steel plinth beneath the overhead spotlight; narrator box reads "The overall design was simple—yet undeniably powerful."
+
+# FINAL IMAGE PROMPT — PAGE 650
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 650) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — crisp studio-grade cool-white spotlighting on the central pedestal with warm molten-gold glow emanating from the fine armor lines across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Panel 1: Extreme macro close-up of the torso plating of a sleek, minimalist matte-black form-fitting nano-tech combat suit standing on the glowing central pedestal of the circular armor vault, showing its light-absorbing pure matte-black texture interlaced with fine glowing golden lines like flowing magma; narrator box reads "Pure matte-black armor interlaced with golden lines like flowing magma." Panel 2: Crisp detail shot along the sculpted shoulder and forearm contours of the matte-black combat suit, highlighting razor-clean seams and minimal sleek geometry. Panel 3: Full-height centered profile shot of the maskless matte-black combat suit traced with fine molten-gold circuit lines rotating slowly on its glowing steel plinth beneath the overhead spotlight; narrator box reads "The overall design was simple—yet undeniably powerful." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "650" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 651 — The Dark Guardian Model
+
+**Scene:** Armor Display Vault — Proud Presentation  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Armor Display Vault  
+**Active character states:** CHAR-BeardedMan -> Base sheet (arms spread wide, proud grin); CHAR-YoungMan -> State Override: Base sheet with faint golden subsurface glow  
+**Panels on this page:** 3  
+**Story part:** Part 651  
+**Exact source excerpt:**
+
+> "Do you like it?"
+> Tony opened his arms.
+> "It's a custom-made model for the Dark Guardian.
+
+**Page description:** Spreading his arms proudly beside the glowing pedestal, the bearded inventor unveils the custom-built Dark Guardian suit.
+
+**Panel 1:** Medium wide shot inside the [Armor Display Vault] as the bearded man from CHAR-BeardedMan steps beside the [Matte-Black Nano-Armor on Pedestal] (sleek minimalist matte-black form-fitting nano-tech combat suit with fine molten-gold circuit lines, no helmet or mask) and opens both arms wide with showman flair; speech bubble reads "Do you like it?"  
+**Panel 2:** Medium close-up of the bearded man from CHAR-BeardedMan grinning proudly while gesturing at the matte-black suit behind him; speech bubble reads "It's a custom-made model for the Dark Guardian."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan nodding slowly with genuine approval, golden eyes glinting as he circles slightly around the pedestal.
+
+# FINAL IMAGE PROMPT — PAGE 651
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 651) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — crisp cool-white circular ceiling spotlights and pale-cyan pedestal glow highlighting the matte-black armor's molten-gold seams across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet with faint golden subsurface glow; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Medium wide shot inside the circular armor vault as the bearded man from CHAR-BeardedMan steps beside the sleek matte-black form-fitting nano-tech combat suit with fine molten-gold lines on the glowing central pedestal and opens both arms wide with showman flair; speech bubble reads "Do you like it?" Panel 2: Medium close-up of the bearded man from CHAR-BeardedMan grinning proudly while gesturing at the maskless matte-black suit behind him; speech bubble reads "It's a custom-made model for the Dark Guardian." Panel 3: Medium shot of the young man from CHAR-YoungMan nodding slowly with genuine approval as he circles slightly around the pedestal. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "651" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 652 — More Professional
+
+**Scene:** Armor Display Vault — Selling the Upgrade  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-YoungMan -> Armor Display Vault  
+**Active character states:** CHAR-BeardedMan -> Base sheet (smirking, pitching); CHAR-YoungMan -> State Override: Base sheet with faint golden subsurface glow  
+**Panels on this page:** 3  
+**Story part:** Part 652  
+**Exact source excerpt:**
+
+> It won't affect your abilities, but it will make you look..."
+> He paused, "More professional."
+
+**Page description:** The bearded inventor assures his guest that the featherlight nano-suit will never hinder his powers—only make him look far more professional.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan leaning casually against the edge of the illuminated pedestal inside the [Armor Display Vault] beside the [Matte-Black Nano-Armor on Pedestal], gesturing smoothly; speech bubble reads "It won't affect your abilities, but it will make you look..."  
+**Panel 2:** Tight close-up on the bearded man from CHAR-BeardedMan pausing for comedic timing with a sly wink and raised brow; speech bubble reads "More professional."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan smiling faintly as he steps right up to the glowing central plinth.
+
+# FINAL IMAGE PROMPT — PAGE 652
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 652) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — crisp cool-white overhead ring lights and pale-cyan pedestal glow across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet with faint golden subsurface glow; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan leaning casually against the edge of the illuminated pedestal inside the circular armor vault beside the matte-black combat suit with molten-gold seams, gesturing smoothly; speech bubble reads "It won't affect your abilities, but it will make you look..." Panel 2: Tight close-up on the bearded man from CHAR-BeardedMan pausing with a sly wink and raised brow; speech bubble reads "More professional." Panel 3: Medium shot of the young man from CHAR-YoungMan smiling faintly as he steps right up to the glowing central plinth. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "652" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 653 — First Touch
+
+**Scene:** Armor Display Vault — Activating the Suit  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Armor Display Vault  
+**Active character states:** CHAR-YoungMan -> State Override: Base sheet with faint golden subsurface glow (reaching out to touch armor)  
+**Panels on this page:** 3  
+**Story part:** Part 653  
+**Exact source excerpt:**
+
+> Xiao Han approached the armor and lightly touched the surface with his fingers.
+
+**Page description:** Stepping close to the pedestal, the young man reaches out and brushes his fingertips lightly against the matte-black chest plate, awakening the dormant nano-weave.
+
+**Panel 1:** Medium side shot inside the [Armor Display Vault] as the young man from CHAR-YoungMan steps directly in front of the [Matte-Black Nano-Armor on Pedestal] (sleek matte-black form-fitting nano-tech combat suit with molten-gold circuit lines, no helmet or mask) and raises his right hand.  
+**Panel 2:** Extreme close-up of the fingertips of the young man from CHAR-YoungMan lightly touching the pure matte-black chest surface of the [Matte-Black Nano-Armor on Pedestal] as a crisp ripple of molten-gold light flares outward from the exact point of contact; SFX reads "BZZT-HUM!".  
+**Panel 3:** Tight shot of the suit's matte-black surface shimmering into thousands of microscopic interlocking hexagonal nano-tiles preparing to detach from the pedestal.
+
+# FINAL IMAGE PROMPT — PAGE 653
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 653) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — cool-white overhead spotlight accented by a sudden warm molten-gold activation ripple at fingertip contact across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet with faint golden subsurface glow. Panel 1: Medium side shot inside the circular armor vault as the young man from CHAR-YoungMan steps directly in front of the sleek matte-black form-fitting nano-tech combat suit with molten-gold lines on the pedestal and raises his right hand. Panel 2: Extreme close-up of the fingertips of the young man from CHAR-YoungMan lightly touching the matte-black chest plate as a crisp ripple of molten-gold light flares outward from the point of contact; SFX reads "BZZT-HUM!". Panel 3: Tight shot of the suit's matte-black surface shimmering into thousands of microscopic interlocking hexagonal nano-tiles detaching from the pedestal. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "653" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 654 — Nano-Assembly
+
+**Scene:** Armor Display Vault — Suiting Up  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-YoungMan transitioning to CHAR-ManInDarkArmor -> Armor Display Vault  
+**Active character states:** CHAR-YoungMan -> Transitioning mid-panel as matte-black nano-particles flow over his body to form CHAR-ManInDarkArmor (the man in dark armor)  
+**Panels on this page:** 3  
+**Story part:** Part 654  
+**Exact source excerpt:**
+
+> The tiny materials began to assemble immediately.
+
+**Page description:** Flowing off the pedestal in a sleek liquid-like stream of microscopic nano-tiles, the black-and-gold armor instantly assembles around the young man's body.
+
+**Panel 1:** Dynamic medium shot inside the [Armor Display Vault] as streams of matte-black microscopic nano-particles lift off the central pedestal and rush smoothly up the outstretched arm of the young man from CHAR-YoungMan, trailing thin ribbons of molten-gold light; SFX reads "SHHHK-WHIRR!".  
+**Panel 2:** High-energy full-body action panel showing the swirling matte-black nano-weave wrapping seamlessly across the torso, shoulders, and legs of the young man from CHAR-YoungMan, morphing him into the man in dark armor from CHAR-ManInDarkArmor while his face remains completely uncovered; narrator box reads "The microscopic materials began assembling immediately."  
+**Panel 3:** Close-up on the chest and collar of the man in dark armor from CHAR-ManInDarkArmor as the final matte-black nano-plates lock seamlessly into place with a bright flash along the glowing golden seams; SFX reads "CLICK-LOCK!".
+
+# FINAL IMAGE PROMPT — PAGE 654
+
+Use - sheet reference CHAR-YoungMan, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 654) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — crisp cool-white overhead vault spotlights energized by bright molten-gold nano-assembly flashes wrapping around the protagonist across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) transitions cleanly via flowing matte-black nano-particles into CHAR-ManInDarkArmor (the man in dark armor) using Base sheet appearance. Panel 1: Dynamic medium shot inside the circular armor vault as streams of matte-black microscopic nano-particles lift off the central pedestal and rush up the outstretched arm of the young man from CHAR-YoungMan, trailing thin ribbons of molten-gold light; SFX reads "SHHHK-WHIRR!". Panel 2: High-energy full-body panel showing the swirling matte-black nano-weave wrapping seamlessly across the torso, shoulders, and legs, transforming the young man from CHAR-YoungMan into the man in dark armor from CHAR-ManInDarkArmor while leaving his face uncovered; narrator box reads "The microscopic materials began assembling immediately." Panel 3: Close-up on the chest and collar of the man in dark armor from CHAR-ManInDarkArmor as the final matte-black nano-plates lock smoothly into place with a bright flash along the golden seams; SFX reads "CLICK-LOCK!". Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "654" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 655 — Weightless Perfect Fit
+
+**Scene:** Armor Display Vault — Testing the Fit  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Armor Display Vault  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (matte-black nano-armor with molten-gold lines, maskless, testing flexibility)  
+**Panels on this page:** 3  
+**Story part:** Part 655  
+**Exact source excerpt:**
+
+> The armor fits perfectly to every muscle curve, and the weight is almost imperceptible.
+
+**Page description:** Now clad completely in the sleek matte-black nano-armor, he flexes his shoulders and hands, marveling at its second-skin contour and near-weightless feel.
+
+**Panel 1:** Full-body hero shot of the man in dark armor from CHAR-ManInDarkArmor standing powerfully beside the now-empty glowing pedestal inside the [Armor Display Vault], the matte-black suit clinging cleanly to every athletic contour with subtle golden circuit seams; narrator box reads "The armor molded perfectly to every muscle curve..."  
+**Panel 2:** Close-up on the man in dark armor from CHAR-ManInDarkArmor flexing his gloved black-and-gold fingers and rolling his shoulder effortlessly, zero stiffness or bulk anywhere on the joints.  
+**Panel 3:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor nodding in quiet satisfaction as he feels the suit's featherlight balance; narrator box reads "...its weight almost imperceptible."
+
+# FINAL IMAGE PROMPT — PAGE 655
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 655) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — crisp cool-white overhead circular lighting and pale-cyan pedestal glow highlighting the matte-black surface and subtle golden lines of the man in dark armor from CHAR-ManInDarkArmor across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Full-body hero shot of the man in dark armor from CHAR-ManInDarkArmor standing powerfully beside the now-empty glowing pedestal inside the circular armor vault, the matte-black suit clinging cleanly to every athletic contour with subtle golden seams; narrator box reads "The armor molded perfectly to every muscle curve..." Panel 2: Close-up on the man in dark armor from CHAR-ManInDarkArmor flexing his armored fingers and rolling his shoulder effortlessly with complete freedom of movement. Panel 3: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor nodding in quiet satisfaction; narrator box reads "...its weight almost imperceptible." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "655" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 656 — Mirror in the Glass
+
+**Scene:** Armor Display Vault — Checking His Reflection  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Armor Display Vault (by floor-to-ceiling observation window)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (studying his reflection calmly)  
+**Panels on this page:** 3  
+**Story part:** Part 656  
+**Exact source excerpt:**
+
+> Xiao Han stood in front of the floor-to-ceiling window, looking at himself in the mirror.
+
+**Page description:** Stepping over to the towering floor-to-ceiling observation glass, the man in dark armor inspects his own mirror-like reflection against the twilight sky.
+
+**Panel 1:** Wide shot inside the [Armor Display Vault] showing the man in dark armor from CHAR-ManInDarkArmor walking over to stand squarely in front of the towering reflective floor-to-ceiling observation window looking out over the twilight skyline.  
+**Panel 2:** Over-the-shoulder medium shot capturing the sharp, mirror-clear reflection of the man in dark armor from CHAR-ManInDarkArmor on the darkened glass pane, framed against distant glittering city towers; narrator box reads "Standing before the floor-to-ceiling glass, he studied his reflection."  
+**Panel 3:** Close-up on his reflected eyes in the glass, calm and composed as faint golden light glints along the dark collar of his suit.
+
+# FINAL IMAGE PROMPT — PAGE 656
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 656) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — cool-white interior vault light reflecting crisply off the dark glass pane against the deep twilight skyline outside across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Wide shot inside the circular armor vault showing the man in dark armor from CHAR-ManInDarkArmor walking over to stand squarely in front of the towering reflective floor-to-ceiling window overlooking the twilight skyline. Panel 2: Over-the-shoulder medium shot capturing the sharp mirror-like reflection of the man in dark armor from CHAR-ManInDarkArmor on the darkened glass pane against distant glittering city lights; narrator box reads "Standing before the floor-to-ceiling glass, he studied his reflection." Panel 3: Close-up on his reflected eyes in the glass, calm and composed as faint golden light glints along the dark collar of his armor. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "656" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 657 — Majestic Silhouette
+
+**Scene:** Armor Display Vault — Black and Gold Presence  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Armor Display Vault  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (standing tall, majestic presence)  
+**Panels on this page:** 3  
+**Story part:** Part 657  
+**Exact source excerpt:**
+
+> The black color makes his already tall figure even more majestic, and the golden lines are faintly visible under the light.
+
+**Page description:** Framed by the vault's crisp lighting, the pure black armor accentuates his tall, commanding stature while its golden lines glimmer subtly along his frame.
+
+**Panel 1:** Dramatic low-angle full-body portrait of the man in dark armor from CHAR-ManInDarkArmor standing before the towering glass wall of the [Armor Display Vault], his tall silhouette looking imposing and regal in matte black; narrator box reads "The deep black made his tall frame look even more majestic..."  
+**Panel 2:** Medium detail shot across his chest and shoulders as overhead vault light glides across the matte surface, revealing the faint, refined golden circuit lines shimmering softly beneath the finish; narrator box reads "...with golden lines faintly visible beneath the light."  
+**Panel 3:** Three-quarter side shot of the man in dark armor from CHAR-ManInDarkArmor turning slightly away from the glass, radiating effortless authority.
+
+# FINAL IMAGE PROMPT — PAGE 657
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 657) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — crisp cool-white overhead rim lighting paired with deep twilight glass backdrop, making the subtle golden armor lines gleam softly across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Dramatic low-angle full-body portrait of the man in dark armor from CHAR-ManInDarkArmor standing before the towering glass wall of the circular armor vault, his tall silhouette looking imposing and regal in matte black; narrator box reads "The deep black made his tall frame look even more majestic..." Panel 2: Medium detail shot across his chest and shoulders as overhead vault light glides across the matte surface, revealing faint golden circuit lines shimmering softly; narrator box reads "...with golden lines faintly visible beneath the light." Panel 3: Three-quarter side shot of the man in dark armor from CHAR-ManInDarkArmor turning slightly away from the glass, radiating effortless authority. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "657" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 658 — Dangerous Charm
+
+**Scene:** Armor Display Vault — Maskless Design  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BeardedMan -> Armor Display Vault  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (unmasked face fully exposed, sharp poised expression); CHAR-BeardedMan -> Base sheet (admiring his handiwork)  
+**Panels on this page:** 3  
+**Story part:** Part 658  
+**Exact source excerpt:**
+
+> The design without a mask makes his entire face exposed, which adds a dangerous charm.
+
+**Page description:** With no helmet or mask obscuring his features, his exposed face contrasts strikingly with the dark collar of the armor, projecting a cool, dangerous charisma.
+
+**Panel 1:** Striking close-up portrait of the man in dark armor from CHAR-ManInDarkArmor inside the [Armor Display Vault], the sculpted matte-black high collar framing his completely exposed face and faintly luminous eyes; narrator box reads "Left completely maskless, his exposed face lent the armor a dangerous charm."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan crossing his arms near the control rail, nodding with unmistakable designer satisfaction at how well the finished suit looks.  
+**Panel 3:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor turning his gaze back toward the bearded inventor with a curious half-smile.
+
+# FINAL IMAGE PROMPT — PAGE 658
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 658) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — crisp cool-white overhead vault spotlights and deep twilight window contrast across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Striking close-up portrait of the man in dark armor from CHAR-ManInDarkArmor inside the circular armor vault, the sculpted matte-black collar framing his completely exposed face and faintly luminous eyes; narrator box reads "Left completely maskless, his exposed face lent the armor a dangerous charm." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan crossing his arms near the control rail, nodding with designer satisfaction. Panel 3: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor turning his gaze back toward the bearded inventor with a curious half-smile. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "658" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 659 — Why Black?
+
+**Scene:** Armor Display Vault — Color Choice  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BeardedMan -> Armor Display Vault  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (curious); CHAR-BeardedMan -> Base sheet (shrugging casually)  
+**Panels on this page:** 3  
+**Story part:** Part 659  
+**Exact source excerpt:**
+
+> "Why is it black?"
+> Xiao Han asked.
+> Tony shrugged.
+
+**Page description:** Glancing down at the dark finish, the man in dark armor asks why the inventor chose black, prompting an easygoing shrug.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor glancing down at his matte-black forearm and back up inside the [Armor Display Vault]; speech bubble reads "Why is it black?"  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan lifting both shoulders in an effortless, amused shrug beside the glass control rail.  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan holding up one finger as he prepares to tick off his reasons with a mischievous grin.
+
+# FINAL IMAGE PROMPT — PAGE 659
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 659) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — crisp cool-white circular ceiling lights and pale-cyan floor accents across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor glancing down at his matte-black forearm and back up inside the circular armor vault; speech bubble reads "Why is it black?" Panel 2: Medium shot of the bearded man from CHAR-BeardedMan lifting both shoulders in an effortless, amused shrug beside the glass control rail. Panel 3: Close-up on the bearded man from CHAR-BeardedMan holding up one finger with a mischievous grin as he prepares to explain. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "659" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 660 — No Red Cape
+
+**Scene:** Armor Display Vault — First Two Reasons  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan, CHAR-ManInDarkArmor -> Armor Display Vault  
+**Active character states:** CHAR-BeardedMan -> Base sheet (counting reasons on his fingers, playful); CHAR-ManInDarkArmor -> Base sheet (listening with wry amusement)  
+**Panels on this page:** 3  
+**Story part:** Part 660  
+**Exact source excerpt:**
+
+> "First, you're not the kind of Boy Scout who wears a red cape.
+> Second, I noticed you like black.
+
+**Page description:** Counting on his fingers, the bearded inventor jokes that his guest is no red-caped Boy Scout—and that he clearly favors black anyway.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan holding up one finger with a playful smirk inside the [Armor Display Vault]; speech bubble reads "First, you're not the kind of Boy Scout who wears a red cape."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan raising a second finger while gesturing toward the matte-black silhouette of the man in dark armor from CHAR-ManInDarkArmor; speech bubble reads "Second, I noticed you like black."  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor letting out a quiet, amused half-smile, silently acknowledging the point.
+
+# FINAL IMAGE PROMPT — PAGE 660
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 660) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: SLEEK ARMOR VAULT INTERIOR — crisp cool-white circular ceiling lights and pale-cyan floor accents across all panels. Panel Locations (Locked): Panel 1: Armor Display Vault; Panel 2: Armor Display Vault; Panel 3: Armor Display Vault (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan holding up one finger with a playful smirk inside the circular armor vault; speech bubble reads "First, you're not the kind of Boy Scout who wears a red cape." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan raising a second finger while gesturing toward the man in dark armor from CHAR-ManInDarkArmor; speech bubble reads "Second, I noticed you like black." Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor letting out a quiet, amused half-smile. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "660" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

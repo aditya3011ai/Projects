@@ -1,0 +1,546 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 35/49: Pages 681–700 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 681–700).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Queens Third Bank Plaza]` — Wide stone-columned city bank facade and paved plaza in Queens strewn with cracked concrete slabs, overturned white-and-blue patrol cars, crumpled barriers, and drifting dust under bright clear daylight.
+  - `[Adjacent Bank-District Rooftop]` — Flat gravel-and-tar commercial rooftop overlooking Queens Third Bank Plaza, rimmed by a low waist-high brick parapet wall and rooftop HVAC units under bright morning sunlight.
+  - `[Three-Meter Serum-Mutated Brute]` — Towering three-meter-tall monstrous humanoid brute with grotesquely swollen musculature tearing through ragged dark trousers, exposed striated crimson-red muscle fibers rippling beneath stretched cracked skin, feverish amber eyes, and massive fists.
+  - `[White-and-Blue Patrol Cruiser]` — Standard city police sedan painted white with bold blue side stripes, dented fender, and roof-mounted red-and-blue emergency lightbar.
+
+---
+
+# PAGE 681 — Floating in the Sunlight
+
+**Scene:** Queens Third Bank Plaza — Clearing Dust Reveal  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Queens Third Bank Plaza (hovering mid-air)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (hovering calmly in matte-black armor gleaming in bright sunlight)  
+**Panels on this page:** 3  
+**Story part:** Part 681  
+**Exact source excerpt:**
+
+> The dust cleared, and a tall figure floated in the air, its black armor glowing coldly in the sunlight.
+
+**Page description:** As the cloud of pulverized steel dust parts in the morning breeze, the tall figure in matte-black armor hovers effortlessly in mid-air, gleaming coldly in the bright sunlight.
+
+**Panel 1:** Wide atmospheric shot in [Queens Third Bank Plaza] as the swirling cloud of grey metallic dust parts in the bright morning breeze, revealing a tall commanding silhouette suspended effortlessly two meters above the cracked pavement.  
+**Panel 2:** Dramatic low-angle full-body hero shot of the man in dark armor from CHAR-ManInDarkArmor hovering calmly in mid-air against the bright blue sky, his matte-black nano-armor and subtle molten-gold circuit lines gleaming coldly in the direct sunlight; narrator box reads "As the dust cleared, a tall figure floated in mid-air, his black armor gleaming coldly in the sunlight."  
+**Panel 3:** Close-up on the maskless, composed face of the man in dark armor from CHAR-ManInDarkArmor looking calmly down toward the wrecked plaza below.
+
+# FINAL IMAGE PROMPT — PAGE 681
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 681) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp direct morning sunlight glinting coldly off the matte-black armor of the man in dark armor from CHAR-ManInDarkArmor against a bright blue Queens sky across all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Wide atmospheric shot in the wrecked stone-columned bank plaza as a swirling cloud of grey metallic dust parts in the morning breeze, revealing a tall silhouette suspended effortlessly above the cracked pavement. Panel 2: Dramatic low-angle full-body hero shot of the man in dark armor from CHAR-ManInDarkArmor hovering calmly in mid-air against the bright sky, his matte-black nano-armor and subtle golden seams gleaming coldly in the direct sunlight; narrator box reads "As the dust cleared, a tall figure floated in mid-air, his black armor gleaming coldly in the sunlight." Panel 3: Close-up on the maskless, composed face of the man in dark armor from CHAR-ManInDarkArmor looking calmly down toward the plaza below. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "681" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 682 — Stand Back, Kid
+
+**Scene:** Queens Third Bank Plaza — Commanding Arrival  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-TeenageBoy -> Queens Third Bank Plaza  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (hovering, calm authority); CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask (wide-eyed awe)  
+**Panels on this page:** 3  
+**Story part:** Part 682  
+**Exact source excerpt:**
+
+> "Stand back, kid."
+> Xiao Han said in a low and powerful voice.
+> Peter's eyes widened.
+
+**Page description:** Speaking in a calm, resonant voice from mid-air, the man in dark armor orders the young vigilante to step back, leaving the masked teen staring upward in awe.
+
+**Panel 1:** Low-angle medium shot of the man in dark armor from CHAR-ManInDarkArmor hovering effortlessly above the cracked pavement of [Queens Third Bank Plaza], glancing down over his shoulder with quiet authority; speech bubble reads "Stand back, kid."  
+**Panel 2:** Medium shot from above showing the teenage boy from CHAR-TeenageBoy in his battle-damaged homemade red-and-blue vigilante suit craning his neck upward from the debris, completely awestruck.  
+**Panel 3:** Tight close-up on the red mask of the teenage boy from CHAR-TeenageBoy as his white-rimmed goggle lenses widen dramatically in pure amazement.
+
+# FINAL IMAGE PROMPT — PAGE 682
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 682) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight across the Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Low-angle medium shot of the man in dark armor from CHAR-ManInDarkArmor hovering effortlessly above the cracked bank plaza, glancing down over his shoulder with quiet authority; speech bubble reads "Stand back, kid." Panel 2: High-angle medium shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit craning his neck upward from the debris in awe. Panel 3: Tight close-up on the masked face of the teenage boy from CHAR-TeenageBoy as his white-rimmed goggle lenses widen dramatically in amazement. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "682" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 683 — Enthusiastic Introduction
+
+**Scene:** Queens Third Bank Plaza — Brief Exchange  
+**Characters used:** CHAR-TeenageBoy (the teenage boy), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-TeenageBoy, CHAR-ManInDarkArmor -> Queens Third Bank Plaza  
+**Active character states:** CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (excited, waving); CHAR-ManInDarkArmor -> Base sheet (calm, brief)  
+**Panels on this page:** 3  
+**Story part:** Part 683  
+**Exact source excerpt:**
+
+> "Whoa!
+> New here?
+> I'm Spider-Man, and you're…"
+> "Let's chat for a while."
+
+**Page description:** Excited to meet another costumed hero, the teenage vigilante tries to introduce himself on the spot, only for the man in dark armor to postpone introductions until after the fight.
+
+**Panel 1:** Medium shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit waving enthusiastically up at the hovering flyer in [Queens Third Bank Plaza]; speech bubble reads "Whoa! New here?"  
+**Panel 2:** Medium close-up of the teenage boy from CHAR-TeenageBoy pointing cheerfully at his own chest with both thumbs; speech bubble reads "I'm the web-slinger around here—and you're..."  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor turning his gaze steadily toward the roaring monster across the plaza; speech bubble reads "We can chat in a moment."
+
+# FINAL IMAGE PROMPT — PAGE 683
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 683) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight over the wrecked Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Medium shot of the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit waving enthusiastically upward in the wrecked bank plaza; speech bubble reads "Whoa! New here?" Panel 2: Medium close-up of the teenage boy from CHAR-TeenageBoy pointing cheerfully at his own chest with both thumbs; speech bubble reads "I'm the web-slinger around here—and you're..." Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor turning his gaze steadily toward the monster across the plaza; speech bubble reads "We can chat in a moment." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "683" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 684 — Clear the Kid Out
+
+**Scene:** Queens Third Bank Plaza — Locking Onto the Target  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (hovering, eyes locked on the brute)  
+**Panels on this page:** 3  
+**Story part:** Part 684  
+**Exact source excerpt:**
+
+> Xiao Han locked his eyes on the mutant.
+> "Tony, take this kid to a safe distance."
+
+**Page description:** Locking his gaze firmly onto the hulking mutated brute, the man in dark armor calls out to his arriving armored ally to move the teenager safely out of range.
+
+**Panel 1:** Tight close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor hovering in [Queens Third Bank Plaza], narrowing calmly as a faint golden focus glints in his pupils.  
+**Panel 2:** Medium wide shot across the cracked pavement showing the snarling [Three-Meter Serum-Mutated Brute] (towering three-meter monstrous humanoid with exposed striated crimson muscle fibers) crouching low in wary hostility.  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor hovering effortlessly as a bright red-and-gold streak descends through the bright morning sky behind him; speech bubble reads "Take this kid to a safe distance."
+
+# FINAL IMAGE PROMPT — PAGE 684
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 684) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight over the wrecked Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Tight close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor hovering in the bank plaza, narrowing calmly with a subtle golden glint. Panel 2: Medium wide shot across the cracked pavement showing the snarling three-meter mutated brute with exposed striated crimson muscle fibers crouching low in wary hostility. Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor hovering effortlessly as a bright crimson-and-gold armored streak descends through the morning sky behind him; speech bubble reads "Take this kid to a safe distance." Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "684" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 685 — Here Come the Professionals
+
+**Scene:** Queens Third Bank Plaza — Armored Arrival  
+**Characters used:** CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor), CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-ManInRedAndGoldArmor, CHAR-TeenageBoy -> Queens Third Bank Plaza  
+**Active character states:** CHAR-ManInRedAndGoldArmor -> Base sheet (landing with thruster flare); CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (startled)  
+**Panels on this page:** 3  
+**Story part:** Part 685  
+**Exact source excerpt:**
+
+> "Alright, Dark Knight," Tony landed next to Peter.
+> "Come on, PJs, here come the professionals."
+
+**Page description:** Touching down beside the surprised teen in a burst of golden repulsor dust, the man in red-and-gold armor quips that the professionals have arrived.
+
+**Panel 1:** Dynamic landing panel in [Queens Third Bank Plaza] as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor drops into a smooth three-point landing right beside the startled teenage boy from CHAR-TeenageBoy, kicking up a crisp ring of dust; SFX reads "THOOM!"; metallic speech bubble reads "Alright, Dark Guardian."  
+**Panel 2:** Medium two-shot as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor rises to full height and reaches smoothly toward the masked teenager's shoulder; metallic speech bubble reads "Come on, pajamas—here come the professionals."  
+**Panel 3:** Close-up on the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue suit blinking behind his white-rimmed goggles, caught completely off guard.
+
+# FINAL IMAGE PROMPT — PAGE 685
+
+Use - sheet reference CHAR-ManInRedAndGoldArmor, CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 685) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp morning sunlight glinting off polished crimson-and-gold metal armor across the Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) uses Base sheet appearance; CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Dynamic landing panel in the wrecked bank plaza as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor drops into a smooth landing right beside the startled teenage boy from CHAR-TeenageBoy, kicking up a ring of dust; SFX reads "THOOM!"; speech bubble reads "Alright, Dark Guardian." Panel 2: Medium two-shot as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor rises to full height and reaches smoothly toward the masked teenager's shoulder; speech bubble reads "Come on, pajamas—here come the professionals." Panel 3: Close-up on the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue suit blinking behind his white-rimmed goggles, caught off guard. Lettering rules: Include ONLY the exact quoted SFX and speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "685" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 686 — Airlift to the Rooftop
+
+**Scene:** Queens Third Bank Plaza to Adjacent Rooftop — Rapid Lift  
+**Characters used:** CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor), CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-ManInRedAndGoldArmor, CHAR-TeenageBoy -> Rising from Queens Third Bank Plaza onto Adjacent Bank-District Rooftop  
+**Active character states:** CHAR-ManInRedAndGoldArmor -> Base sheet (carrying teen with boot thrusters); CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (flailing slightly in surprise)  
+**Panels on this page:** 3  
+**Story part:** Part 686  
+**Exact source excerpt:**
+
+> Before Peter could react, Iron Man took him and flew him to the rooftop next to him.
+
+**Page description:** Before the teenage vigilante can even protest, the man in red-and-gold armor scoops him up and rockets swiftly onto the neighboring commercial rooftop.
+
+**Panel 1:** Action shot in [Queens Third Bank Plaza] as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor grips the teenage boy from CHAR-TeenageBoy cleanly under one arm and ignites his boot thrusters, lifting straight off the cracked pavement; SFX reads "FWOOSH!".  
+**Panel 2:** Dynamic mid-air shot against the bright blue sky as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor arcs upward toward the neighboring building while the teenage boy from CHAR-TeenageBoy dangles comically with legs kicking in surprise; narrator box reads "Before he could even react, the armored flyer whisked him up toward the next rooftop."  
+**Panel 3:** Wide shot of [Adjacent Bank-District Rooftop] (flat gravel-and-tar commercial rooftop overlooking Queens Third Bank Plaza, rimmed by a low waist-high brick parapet wall and rooftop HVAC units) as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor descends smoothly toward the roof gravel with the teen in tow.
+
+# FINAL IMAGE PROMPT — PAGE 686
+
+Use - sheet reference CHAR-ManInRedAndGoldArmor, CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 686) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp morning sunlight with bright white-blue thruster exhaust against a clear blue sky across all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Mid-Air Above Queens Third Bank Plaza; Panel 3: Adjacent Bank-District Rooftop (zero location bleed). Active Character State Overrides: CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) uses Base sheet appearance; CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Action shot in the wrecked bank plaza as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor grips the teenage boy from CHAR-TeenageBoy cleanly under one arm and ignites his boot thrusters, lifting straight off the pavement; SFX reads "FWOOSH!". Panel 2: Dynamic mid-air shot against the bright sky as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor arcs upward while the masked teenager dangles comically in surprise; narrator box reads "Before he could even react, the armored flyer whisked him up toward the next rooftop." Panel 3: Wide shot of a flat gravel-and-tar commercial rooftop rimmed by a low brick parapet wall and HVAC units overlooking the bank plaza as the armored flyer descends smoothly onto the roof. Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "686" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 687 — Strength Still Increasing
+
+**Scene:** Adjacent Bank-District Rooftop — Urgent Warning  
+**Characters used:** CHAR-TeenageBoy (the teenage boy), CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor)  
+**Active location(s):** CHAR-TeenageBoy, CHAR-ManInRedAndGoldArmor -> Adjacent Bank-District Rooftop  
+**Active character states:** CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (urgent, gesturing below); CHAR-ManInRedAndGoldArmor -> Base sheet (unruffled)  
+**Panels on this page:** 3  
+**Story part:** Part 687  
+**Exact source excerpt:**
+
+> "Wait!
+> That guy was injected with some kind of potion, and his strength is still increasing!"
+
+**Page description:** Urgently warning the armored flyer, the teenage vigilante explains that the monster below was injected with a strange serum and is still growing stronger by the second.
+
+**Panel 1:** Close-up on the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit twisting urgently in the grip of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor just above [Adjacent Bank-District Rooftop]; speech bubble reads "Wait!"  
+**Panel 2:** Medium two-shot as the teenage boy from CHAR-TeenageBoy points frantically down over the low brick parapet toward the plaza below; speech bubble reads "That guy was injected with some kind of potion, and his strength is still increasing!"  
+**Panel 3:** Close-up on the gleaming red-and-gold faceplate of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor, completely unbothered as his glowing white eye-slits glance down toward the plaza.
+
+# FINAL IMAGE PROMPT — PAGE 687
+
+Use - sheet reference CHAR-ManInRedAndGoldArmor, CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 687) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp morning sunlight across the commercial rooftop overlooking Queens in all panels. Panel Locations (Locked): Panel 1: Adjacent Bank-District Rooftop; Panel 2: Adjacent Bank-District Rooftop; Panel 3: Adjacent Bank-District Rooftop (zero location bleed). Active Character State Overrides: CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) uses Base sheet appearance; CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Close-up on the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit twisting urgently as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor brings him over the rooftop; speech bubble reads "Wait!" Panel 2: Medium two-shot as the teenage boy from CHAR-TeenageBoy points frantically down over the low brick parapet toward the plaza below; speech bubble reads "That guy was injected with some kind of potion, and his strength is still increasing!" Panel 3: Close-up on the gleaming red-and-gold faceplate of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor, completely unbothered as he glances down. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "687" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 688 — I Can Help!
+
+**Scene:** Adjacent Bank-District Rooftop — Touchdown  
+**Characters used:** CHAR-TeenageBoy (the teenage boy), CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor)  
+**Active location(s):** CHAR-TeenageBoy, CHAR-ManInRedAndGoldArmor -> Adjacent Bank-District Rooftop  
+**Active character states:** CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (eager, protesting); CHAR-ManInRedAndGoldArmor -> Base sheet (setting him down firmly)  
+**Panels on this page:** 3  
+**Story part:** Part 688  
+**Exact source excerpt:**
+
+> Peter struggled.
+> "I can help!"
+> Tony put him down.
+
+**Page description:** Squirming eagerly to rejoin the battle, the teenage vigilante insists he can help as the man in red-and-gold armor sets him firmly onto the gravel rooftop.
+
+**Panel 1:** Medium shot on [Adjacent Bank-District Rooftop] (flat gravel-and-tar rooftop with low brick parapet and HVAC units) as the teenage boy from CHAR-TeenageBoy squirms earnestly against the armored grip of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor; speech bubble reads "I can help!"  
+**Panel 2:** Medium wide shot as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor sets the teenage boy from CHAR-TeenageBoy squarely down onto both feet beside the brick parapet wall and steps back with hands casually on his hips.  
+**Panel 3:** Close-up on the teenage boy from CHAR-TeenageBoy catching his balance on the rooftop gravel, immediately rushing up to the parapet edge to peer down.
+
+# FINAL IMAGE PROMPT — PAGE 688
+
+Use - sheet reference CHAR-ManInRedAndGoldArmor, CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 688) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight over the commercial rooftop in all panels. Panel Locations (Locked): Panel 1: Adjacent Bank-District Rooftop; Panel 2: Adjacent Bank-District Rooftop; Panel 3: Adjacent Bank-District Rooftop (zero location bleed). Active Character State Overrides: CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) uses Base sheet appearance; CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Medium shot on the gravel-and-tar commercial rooftop as the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit squirms earnestly in the grip of the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor; speech bubble reads "I can help!" Panel 2: Medium wide shot as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor sets the teenage boy from CHAR-TeenageBoy firmly down onto both feet beside the low brick parapet wall. Panel 3: Close-up on the masked teenage boy from CHAR-TeenageBoy catching his balance and leaning over the parapet edge to look down. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "688" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 689 — Witness True Power
+
+**Scene:** Adjacent Bank-District Rooftop — Front-Row Seat  
+**Characters used:** CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor), CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-ManInRedAndGoldArmor, CHAR-TeenageBoy -> Adjacent Bank-District Rooftop  
+**Active character states:** CHAR-ManInRedAndGoldArmor -> Base sheet (relaxed, confident); CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (curious, leaning over parapet)  
+**Panels on this page:** 3  
+**Story part:** Part 689  
+**Exact source excerpt:**
+
+> "Just watch, kid.
+> Today you'll have the pleasure of witnessing true power."
+
+**Page description:** Resting an armored hand casually on the parapet beside the teen, the man in red-and-gold armor tells him to simply watch and witness true power.
+
+**Panel 1:** Medium two-shot on [Adjacent Bank-District Rooftop] as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor folds his arms casually beside the teenage boy from CHAR-TeenageBoy at the brick parapet; speech bubble reads "Just watch, kid."  
+**Panel 2:** Over-the-shoulder shot past both figures looking down from the rooftop onto [Queens Third Bank Plaza] far below, where the small matte-black figure hovers calmly before the towering crimson-muscled monster; speech bubble reads "Today you'll have the pleasure of witnessing true power."  
+**Panel 3:** Close-up on the teenage boy from CHAR-TeenageBoy gripping the brick ledge with both hands, his white-rimmed goggle lenses fixed intently downward.
+
+# FINAL IMAGE PROMPT — PAGE 689
+
+Use - sheet reference CHAR-ManInRedAndGoldArmor, CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 689) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight across the rooftop and down into the Queens bank plaza below in all panels. Panel Locations (Locked): Panel 1: Adjacent Bank-District Rooftop; Panel 2: Adjacent Bank-District Rooftop Overlooking Plaza; Panel 3: Adjacent Bank-District Rooftop (zero location bleed). Active Character State Overrides: CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) uses Base sheet appearance; CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Medium two-shot on the commercial rooftop as the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor folds his arms casually beside the teenage boy from CHAR-TeenageBoy at the low brick parapet; speech bubble reads "Just watch, kid." Panel 2: Over-the-shoulder shot past both figures looking down into the wrecked bank plaza far below, where a dark-armored figure hovers calmly before a towering crimson-muscled monster; speech bubble reads "Today you'll have the pleasure of witnessing true power." Panel 3: Close-up on the masked teenage boy from CHAR-TeenageBoy gripping the brick ledge intently, eyes locked downward. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "689" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 690 — Swelling With Primal Threat
+
+**Scene:** Queens Third Bank Plaza — Brute Escalation  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (hovering calmly, completely unfazed)  
+**Panels on this page:** 3  
+**Story part:** Part 690  
+**Exact source excerpt:**
+
+> Below, the mutant seemed to feel threatened and his muscles swelled further.
+
+**Page description:** Sensing an apex predator hovering silently before it, the mutated brute lets out a primal snarl as its crimson musculature swells even larger.
+
+**Panel 1:** Low-angle wide shot in [Queens Third Bank Plaza] as the [Three-Meter Serum-Mutated Brute] (towering three-meter monstrous humanoid with exposed striated crimson muscle fibers and ragged dark trousers) hunches forward in primal agitation, veins bulging along its shoulders; narrator box reads "Sensing an overwhelming threat, the mutant's muscles swelled even further."  
+**Panel 2:** Tight dramatic shot of the brute's colossal chest and forearms expanding violently with pulsing crimson fibers, cracking the asphalt beneath its bare stomping feet; SFX reads "CRACK! RRRGH!".  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor hovering calmly a dozen paces away, hands relaxed at his sides and expression completely serene.
+
+# FINAL IMAGE PROMPT — PAGE 690
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 690) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight casting sharp contrast across the wrecked Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Low-angle wide shot in the wrecked bank plaza as the towering three-meter mutated brute with exposed striated crimson muscle fibers hunches forward in primal agitation; narrator box reads "Sensing an overwhelming threat, the mutant's muscles swelled even further." Panel 2: Tight dramatic shot of the brute's colossal chest and forearms expanding violently, cracking the asphalt beneath its feet; SFX reads "CRACK! RRRGH!". Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor hovering calmly a dozen paces away, hands relaxed and expression completely serene. Lettering rules: Include ONLY the exact quoted narrator box and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "690" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 691 — Hurling the Patrol Car
+
+**Scene:** Queens Third Bank Plaza — Desperate Attack  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (hovering motionless)  
+**Panels on this page:** 3  
+**Story part:** Part 691  
+**Exact source excerpt:**
+
+> He grabbed a police car and smashed it at Xiao Han with all his might.
+
+**Page description:** Seizing a nearby patrol cruiser with both massive hands, the roaring brute hurls the two-ton vehicle straight at the hovering man in dark armor.
+
+**Panel 1:** Dynamic medium shot in [Queens Third Bank Plaza] as the [Three-Meter Serum-Mutated Brute] (towering three-meter monstrous humanoid with exposed striated crimson muscle fibers) digs its huge hands under the chassis of the [White-and-Blue Patrol Cruiser] (standard city police sedan painted white with bold blue side stripes and roof-mounted red-and-blue lightbar), ripping it clean off the asphalt; SFX reads "KRR-UNCH!".  
+**Panel 2:** High-energy wide action panel of the roaring brute swinging the entire [White-and-Blue Patrol Cruiser] forward and hurling it like a cannonball straight toward the hovering man in dark armor from CHAR-ManInDarkArmor; SFX reads "WHOOOOSH!".  
+**Panel 3:** Dramatic perspective shot looking past the hood of the hurtling [White-and-Blue Patrol Cruiser] rocketing directly at the motionless, calm silhouette of the man in dark armor from CHAR-ManInDarkArmor.
+
+# FINAL IMAGE PROMPT — PAGE 691
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 691) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight with dynamic action speed lines across the wrecked Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Dynamic medium shot in the wrecked bank plaza as the towering three-meter mutated brute with exposed striated crimson muscle fibers rips a white-and-blue city patrol cruiser clean off the asphalt; SFX reads "KRR-UNCH!". Panel 2: High-energy wide action panel of the roaring brute hurling the entire white-and-blue police sedan straight toward the hovering man in dark armor from CHAR-ManInDarkArmor; SFX reads "WHOOOOSH!". Panel 3: Dramatic perspective shot looking past the hurtling police car rocketing directly at the motionless, calm silhouette of the man in dark armor from CHAR-ManInDarkArmor. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "691" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 692 — One Light Breath
+
+**Scene:** Queens Third Bank Plaza — Arctic Exhale  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Queens Third Bank Plaza  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (motionless, exhaling sub-zero frost breath)  
+**Panels on this page:** 3  
+**Story part:** Part 692  
+**Exact source excerpt:**
+
+> Xiao Han didn't move at all, and at the moment when the police car was about to hit his face, he blew out a breath lightly.
+
+**Page description:** Without shifting a single millimeter, the man in dark armor waits until the flying patrol car is inches from his face—then gently exhales a crisp stream of arctic frost.
+
+**Panel 1:** Tense side-angle medium shot in [Queens Third Bank Plaza] showing the man in dark armor from CHAR-ManInDarkArmor hovering completely motionless as the crumpled front grille of the hurtling [White-and-Blue Patrol Cruiser] looms mere feet from his face; narrator box reads "He didn't move an inch."  
+**Panel 2:** Tight close-up on the calm, unblinking face of the man in dark armor from CHAR-ManInDarkArmor parting his lips slightly and drawing a gentle breath as shimmering pale-blue frost vapor condenses in the sunlit air before him.  
+**Panel 3:** Dynamic close-up as he exhales lightly, unleashing a concentrated shimmering cone of sub-zero pale-blue frost straight into the oncoming steel bumper; narrator box reads "At the exact instant before impact, he blew out a single light breath."
+
+# FINAL IMAGE PROMPT — PAGE 692
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 692) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp morning sunlight illuminated by a brilliant pale-cyan sub-zero frost mist erupting in Panel 3 across all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Tense side-angle medium shot in the wrecked bank plaza showing the man in dark armor from CHAR-ManInDarkArmor hovering completely motionless as the front grille of the hurtling white-and-blue patrol cruiser looms mere feet from his face; narrator box reads "He didn't move an inch." Panel 2: Tight close-up on the calm, unblinking face of the man in dark armor from CHAR-ManInDarkArmor parting his lips slightly as pale-blue frost vapor condenses before him. Panel 3: Dynamic close-up as he exhales lightly, unleashing a concentrated shimmering cone of sub-zero pale-blue frost straight into the oncoming steel bumper; narrator box reads "At the exact instant before impact, he blew out a single light breath." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "692" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 693 — Frozen and Shattered
+
+**Scene:** Queens Third Bank Plaza — Crystalline Ice Burst  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Queens Third Bank Plaza  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (hovering serenely amid glittering ice shards)  
+**Panels on this page:** 3  
+**Story part:** Part 693  
+**Exact source excerpt:**
+
+> call!
+> The police car was instantly frozen into ice and then shattered into countless ice crystals.
+
+**Page description:** Swept in a gale of sub-zero mist, the flying patrol car flash-freezes solid in mid-air and explodes harmlessly into a dazzling shower of sparkling ice crystals.
+
+**Panel 1:** Sweeping wide action panel in [Queens Third Bank Plaza] as a torrent of crystalline pale-blue frost engulfs the entire airborne [White-and-Blue Patrol Cruiser], encasing every inch of steel and glass in jagged translucent blue-white ice in a split second; bold SFX reads "WHOOOOSH! KRR-FREEZE!".  
+**Panel 2:** Spectacular impact shot as the flash-frozen police car fractures instantaneously in mid-air, shattering into thousands of glittering diamond-like ice crystals spraying across the bright sunlit plaza; SFX reads "SHATTER!"; narrator box reads "Frozen solid in an instant, the patrol car burst into countless sparkling ice crystals."  
+**Panel 3:** Majestic medium shot of the man in dark armor from CHAR-ManInDarkArmor hovering completely untouched amidst the drifting curtain of shimmering sunlit ice dust.
+
+# FINAL IMAGE PROMPT — PAGE 693
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 693) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — dazzling morning sunlight refracting rainbow-bright glints through thousands of airborne pale-blue ice crystals across the Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Sweeping wide action panel in the wrecked bank plaza as a torrent of crystalline pale-blue frost engulfs the airborne white-and-blue patrol cruiser, encasing it solid in jagged translucent ice; SFX reads "WHOOOOSH! KRR-FREEZE!". Panel 2: Spectacular impact shot as the flash-frozen patrol car fractures instantaneously in mid-air into thousands of glittering ice crystals; SFX reads "SHATTER!"; narrator box reads "Frozen solid in an instant, the patrol car burst into countless sparkling ice crystals." Panel 3: Majestic medium shot of the man in dark armor from CHAR-ManInDarkArmor hovering completely untouched amidst the drifting curtain of shimmering sunlit ice dust. Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "693" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 694 — Primal Fear
+
+**Scene:** Queens Third Bank Plaza — The Monster Hesitates  
+**Characters used:** None  
+**Active location(s):** Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** None (unsheeted brute recoiling in fear)  
+**Panels on this page:** 3  
+**Story part:** Part 694  
+**Exact source excerpt:**
+
+> The mutant froze and instinctively took a step back.
+
+**Page description:** Showered with cold mist and glittering ice fragments, the raging monster freezes dead in its tracks and instinctively retreats a heavy step back.
+
+**Panel 1:** Close-up on the face of the [Three-Meter Serum-Mutated Brute] (towering three-meter monstrous humanoid with exposed striated crimson muscle fibers and feverish amber eyes) in [Queens Third Bank Plaza] as sparkling frost dust drifts past its snout, its furious snarl freezing into raw primal alarm.  
+**Panel 2:** Low-angle shot of the brute's colossal bare foot scraping backward across the cracked concrete pavement amid scattered ice shards; SFX reads "SKRAPE—".  
+**Panel 3:** Medium wide shot of the [Three-Meter Serum-Mutated Brute] hunched defensively a full step back, its bulging arms raised warily as icy mist curls around its ankles; narrator box reads "For the first time, the monster froze—and instinctively stepped back."
+
+# FINAL IMAGE PROMPT — PAGE 694
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 694) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp morning sunlight illuminating lingering pale-blue frost mist and glittering ice shards across the Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Panel 1: Close-up on the face of the towering three-meter mutated brute with exposed striated crimson muscle fibers and feverish amber eyes in the wrecked bank plaza as sparkling frost dust drifts past, its snarl freezing into raw primal alarm. Panel 2: Low-angle shot of the brute's massive foot scraping backward across cracked concrete amid scattered ice shards; SFX reads "SKRAPE—". Panel 3: Medium wide shot of the three-meter mutated brute hunched defensively a full step back, massive arms raised warily as icy mist curls around its ankles; narrator box reads "For the first time, the monster froze—and instinctively stepped back." Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "694" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 695 — It's Over
+
+**Scene:** Queens Third Bank Plaza — Quiet Verdict  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Queens Third Bank Plaza  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (calm, poised to finish)  
+**Panels on this page:** 3  
+**Story part:** Part 695  
+**Exact source excerpt:**
+
+> "It's over."
+> Xiao Han said, his voice was not loud but it spread throughout the entire block.
+
+**Page description:** Lowering his boots softly toward the frost-dusted plaza, the man in dark armor utters two quiet words that resonate clearly across the entire silent block.
+
+**Panel 1:** Close-up on the composed, maskless face of the man in dark armor from CHAR-ManInDarkArmor hovering in [Queens Third Bank Plaza], faint molten-gold lines glinting along his black collar; crisp speech bubble reads "It's over."  
+**Panel 2:** High-angle wide shot stretching across the entire sunlit city block around [Queens Third Bank Plaza], showing police officers behind barricades and distant onlookers falling completely hushed; narrator box reads "His voice wasn't loud, yet it carried clearly across the entire block."  
+**Panel 3:** Tight low-angle shot of the man in dark armor from CHAR-ManInDarkArmor leaning forward subtly in mid-air as the air around his shoulders ripples with pent-up supersonic speed.
+
+# FINAL IMAGE PROMPT — PAGE 695
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 695) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight across the hushed Queens bank plaza and surrounding city block in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza & Surrounding Block; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up on the composed, maskless face of the man in dark armor from CHAR-ManInDarkArmor hovering in the bank plaza, faint golden lines glinting along his black collar; speech bubble reads "It's over." Panel 2: High-angle wide shot stretching across the sunlit city block around the wrecked bank plaza, showing distant police officers behind barricades hushed in silence; narrator box reads "His voice wasn't loud, yet it carried clearly across the entire block." Panel 3: Tight low-angle shot of the man in dark armor from CHAR-ManInDarkArmor leaning forward subtly in mid-air as the air ripples with pent-up supersonic velocity. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "695" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 696 — Faster Than Sight
+
+**Scene:** Queens Third Bank Plaza & Adjacent Rooftop — Supersonic Blur  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-TeenageBoy (the teenage boy)  
+**Active location(s):** CHAR-ManInDarkArmor, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza; CHAR-TeenageBoy -> Adjacent Bank-District Rooftop  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (supersonic blur/afterimage); CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (eyes wide in shock)  
+**Panels on this page:** 3  
+**Story part:** Part 696  
+**Exact source excerpt:**
+
+> He instantly moved in front of the mutant, so fast that even Peter's enhanced eyesight only saw an afterimage.
+
+**Page description:** Vanishing in a razor-sharp dark-and-gold afterimage, the man in dark armor closes the distance instantaneously—too fast even for the teenage vigilante's enhanced vision to track.
+
+**Panel 1:** Dynamic speed-line action panel in [Queens Third Bank Plaza] where the hovering man in dark armor from CHAR-ManInDarkArmor leaves a fading black-and-gold afterimage behind him as a razor-sharp sonic air cone snaps straight across the plaza; SFX reads "ZZZIP—BOOM!".  
+**Panel 2:** Quick cutaway close-up on [Adjacent Bank-District Rooftop] showing the teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue suit blinking behind widened white-rimmed goggles in disbelief; narrator box reads "So fast that even his enhanced eyesight caught only a fading afterimage."  
+**Panel 3:** Dramatic low-angle shot back in [Queens Third Bank Plaza] showing the man in dark armor from CHAR-ManInDarkArmor already standing effortlessly right in front of the startled, frozen [Three-Meter Serum-Mutated Brute] before the monster can even blink.
+
+# FINAL IMAGE PROMPT — PAGE 696
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 696) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp morning sunlight with razor-sharp golden-black speed blur across the Queens bank plaza and neighboring rooftop in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Adjacent Bank-District Rooftop; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: Dynamic speed-line action panel in the wrecked bank plaza where the man in dark armor from CHAR-ManInDarkArmor leaves a fading dark-and-gold afterimage behind him as a sonic air cone snaps straight across the plaza; SFX reads "ZZZIP—BOOM!". Panel 2: Quick cutaway close-up on the commercial rooftop showing the masked teenage boy from CHAR-TeenageBoy blinking behind widened white-rimmed goggles in disbelief; narrator box reads "So fast that even his enhanced eyesight caught only a fading afterimage." Panel 3: Dramatic low-angle shot back in the bank plaza showing the man in dark armor from CHAR-ManInDarkArmor already standing effortlessly right in front of the startled three-meter mutated brute with exposed crimson muscle fibers before it can blink. Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "696" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 697 — One Precise Strike
+
+**Scene:** Queens Third Bank Plaza — Effortless Knife-Hand Chop  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (mid-motion delivering a calm knife-hand chop)  
+**Panels on this page:** 3  
+**Story part:** Part 697  
+**Exact source excerpt:**
+
+> A knife strike gently chopped the mutant's neck.
+
+**Page description:** Rising effortlessly to shoulder height beside the towering brute, the man in dark armor delivers a single, seemingly gentle knife-hand chop to the side of its massive neck.
+
+**Panel 1:** Dynamic medium action shot in [Queens Third Bank Plaza] as the man in dark armor from CHAR-ManInDarkArmor glides effortlessly upward to the towering shoulder level of the [Three-Meter Serum-Mutated Brute] (three-meter monstrous humanoid with exposed striated crimson muscle fibers), raising his flat armored right hand in a clean martial-arts knife-hand pose.  
+**Panel 2:** Crisp high-impact close-up as the edge of the matte-black gloved hand of the man in dark armor from CHAR-ManInDarkArmor sweeps cleanly against the side of the brute's thick neck with a bright golden-white kinetic ring; narrator box reads "One seemingly gentle knife-hand strike landed squarely against the mutant's neck."  
+**Panel 3:** Tight shot of the brute's colossal frame jolting rigidly as the shockwave ripples cleanly through its shoulders.
+
+# FINAL IMAGE PROMPT — PAGE 697
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 697) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight accented by a sharp golden-white kinetic impact ring in Panel 2 across all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Dynamic medium action shot in the wrecked bank plaza as the man in dark armor from CHAR-ManInDarkArmor glides effortlessly up to shoulder level beside the towering three-meter mutated brute with exposed striated crimson muscle fibers, raising his flat armored right hand in a clean martial-arts knife-hand pose. Panel 2: Crisp high-impact close-up as the edge of the matte-black armored hand of the man in dark armor from CHAR-ManInDarkArmor strikes cleanly against the side of the brute's thick neck with a bright kinetic shockwave ring (clean PG-13 comic martial-arts impact); narrator box reads "One seemingly gentle knife-hand strike landed squarely against the mutant's neck." Panel 3: Tight shot of the brute's colossal shoulders jolting rigidly from the precise impact. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "697" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 698 — Crisp Impact
+
+**Scene:** Queens Third Bank Plaza — The Sound of Defeat  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (lowering his hand calmly)  
+**Panels on this page:** 3  
+**Story part:** Part 698  
+**Exact source excerpt:**
+
+> Click!
+
+**Page description:** A single crisp, unmistakable snapping impact rings out across the quiet plaza as the brute's combat strength drains out in an instant.
+
+**Panel 1:** Stylized high-contrast impact frame in [Queens Third Bank Plaza] capturing the exact split-second shockwave radiating outward from the contact point behind the massive silhouette of the [Three-Meter Serum-Mutated Brute]; sharp bold comic SFX reads "CLICK!".  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor gracefully lowering his right hand and drifting back a pace with complete serenity.  
+**Panel 3:** Close-up on the towering [Three-Meter Serum-Mutated Brute] swaying lifelessly forward as all the fierce tension drains out of its bulging arms.
+
+# FINAL IMAGE PROMPT — PAGE 698
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 698) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight with high-contrast kinetic flash in Panel 1 across all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Stylized high-contrast impact frame in the wrecked bank plaza capturing a crisp radial shockwave bursting outward behind the silhouette of the towering three-meter mutated brute (clean PG-13 comic action); bold SFX reads "CLICK!". Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor gracefully lowering his right hand and drifting back a pace with complete serenity. Panel 3: Close-up on the towering three-meter mutated brute with exposed striated crimson muscle fibers swaying forward as all tension drains from its limbs. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "698" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 699 — Down With a Thunderous Crash
+
+**Scene:** Queens Third Bank Plaza — Instant Knockout  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor, Three-Meter Serum-Mutated Brute -> Queens Third Bank Plaza  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (standing calmly beside the fallen giant)  
+**Panels on this page:** 3  
+**Story part:** Part 699  
+**Exact source excerpt:**
+
+> The sound of broken bones could be clearly heard, the mutant's eyes rolled back, and he fell to the ground with a bang.
+
+**Page description:** Eyes rolling back completely, the massive three-meter monster topples face-first onto the cracked plaza pavement in a thunderous plume of dust.
+
+**Panel 1:** Close-up on the face of the [Three-Meter Serum-Mutated Brute] (towering three-meter monstrous humanoid with exposed striated crimson muscle fibers) in [Queens Third Bank Plaza] as its feverish amber eyes roll completely white and its jaw goes slack.  
+**Panel 2:** Wide high-impact shot of the colossal [Three-Meter Serum-Mutated Brute] crashing face-first onto the cracked concrete plaza, sending up a billowing ring of dust and pebbles; huge bold SFX reads "THOOOOM!".  
+**Panel 3:** Calm low-angle shot of the man in dark armor from CHAR-ManInDarkArmor touching his boots lightly down onto the cracked pavement right beside the unconscious giant, not a speck of dust on his matte-black suit; narrator box reads "Its eyes rolled back, and the towering mutant crashed unconscious to the pavement."
+
+# FINAL IMAGE PROMPT — PAGE 699
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 699) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight cutting through a fresh rising ring of concrete dust across the Queens bank plaza in all panels. Panel Locations (Locked): Panel 1: Queens Third Bank Plaza; Panel 2: Queens Third Bank Plaza; Panel 3: Queens Third Bank Plaza (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up on the face of the three-meter mutated brute with exposed striated crimson muscle fibers in the wrecked bank plaza as its eyes roll back white and its jaw goes slack. Panel 2: Wide high-impact shot of the massive three-meter mutated brute crashing face-first onto the cracked concrete pavement, sending up a billowing ring of dust; bold SFX reads "THOOOOM!". Panel 3: Calm low-angle shot of the man in dark armor from CHAR-ManInDarkArmor touching down lightly onto the pavement right beside the unconscious giant, completely spotless; narrator box reads "Its eyes rolled back, and the towering mutant crashed unconscious to the pavement." Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "699" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 700 — Under Three Seconds
+
+**Scene:** Adjacent Bank-District Rooftop — Stunned Disbelief  
+**Characters used:** CHAR-TeenageBoy (the teenage boy), CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor)  
+**Active location(s):** CHAR-TeenageBoy, CHAR-ManInRedAndGoldArmor -> Adjacent Bank-District Rooftop  
+**Active character states:** CHAR-TeenageBoy -> State Override: Damaged homemade red-and-blue vigilante suit and goggle mask (jaw dropped in shock); CHAR-ManInRedAndGoldArmor -> Base sheet (amused posture)  
+**Panels on this page:** 3  
+**Story part:** Part 700  
+**Exact source excerpt:**
+
+> The entire battle process takes no more than three seconds.
+> "Is this...is this all?"
+> Peter opened his mouth wide.
+
+**Page description:** Watching from the rooftop after a fight that lasted less than three seconds, the teenage vigilante stares down in utter, jaw-dropped disbelief.
+
+**Panel 1:** High-angle establishing shot looking down from [Adjacent Bank-District Rooftop] onto the silent, settling dust of [Queens Third Bank Plaza] where the dark-armored figure stands calmly over the downed monster; narrator box reads "The entire battle lasted less than three seconds."  
+**Panel 2:** Close-up on the masked teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit at the rooftop brick parapet, his white-rimmed goggle lenses stretched wide and the lower fabric of his mask visibly gaping in jaw-dropped shock; speech bubble reads "Is this... is this all?!"  
+**Panel 3:** Medium two-shot on [Adjacent Bank-District Rooftop] showing the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor standing casually beside the stunned teenager, tilting his helmet slightly with silent amusement.
+
+# FINAL IMAGE PROMPT — PAGE 700
+
+Use - sheet reference CHAR-ManInRedAndGoldArmor, CHAR-TeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 700) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CLEAR DAYLIGHT — crisp natural morning sunlight over the commercial rooftop and bank plaza below in all panels. Panel Locations (Locked): Panel 1: Adjacent Bank-District Rooftop Overlooking Plaza; Panel 2: Adjacent Bank-District Rooftop; Panel 3: Adjacent Bank-District Rooftop (zero location bleed). Active Character State Overrides: CHAR-ManInRedAndGoldArmor (the man in red-and-gold armor) uses Base sheet appearance; CHAR-TeenageBoy (the teenage boy) wears his battle-damaged homemade red-and-blue vigilante suit and white-rimmed goggle mask. Panel 1: High-angle shot looking down from the rooftop onto the settling dust of the wrecked bank plaza where a solitary dark-armored figure stands calmly over the unconscious three-meter brute; narrator box reads "The entire battle lasted less than three seconds." Panel 2: Close-up on the masked teenage boy from CHAR-TeenageBoy in his damaged homemade red-and-blue vigilante suit at the brick parapet, goggle lenses stretched wide in jaw-dropped shock; speech bubble reads "Is this... is this all?!" Panel 3: Medium two-shot on the rooftop showing the man in red-and-gold armor from CHAR-ManInRedAndGoldArmor standing casually beside the stunned teenager, tilting his helmet in quiet amusement. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "700" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

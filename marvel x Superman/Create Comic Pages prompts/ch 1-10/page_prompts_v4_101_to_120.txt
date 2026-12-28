@@ -1,0 +1,541 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 6/49: Pages 101–120 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 101–120 covering the 60-second self-destruct order, confronting the fanatic commander, bursting through bedrock to the mountain surface, flash-freezing the core reactor, Chapter 2 opening, inspecting the Serum Project database in the main control room, and the System's explanation of his arrival).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Lab Subject Garment]` — Plain pale-grey sleeveless cotton-blend pullover tunic and matching knee-length trousers, clean and unbranded, with simple flat seams.
+  - `[Thin Blue Lab Coat]` — Lightweight pale slate-blue long-sleeved laboratory coat with clean flat lapels and unbranded matte fabric, worn open over the plain pale-grey lab tunic and trousers.
+  - `[Surviving Base Commander]` — Middle-aged stern-faced Caucasian male military officer with slicked-back grey-streaked dark hair, wearing a dust-scuffed dark-charcoal double-breasted officer uniform with silver shoulder epaulets and a small stylized crimson geometric crest lapel pin, holding a steel service pistol.
+  - `[Core Reactor Chamber]` — Deep subterranean cylindrical vault housing a massive glowing orange-amber fusion core reactor column ringed by heavy steel cooling conduits and pulsing crimson warning lights.
+  - `[Main Control Room Terminal]` — Wide curved dark-steel database workstation inside Alpha Station's frosted control room with tall illuminated blue-cyan holographic data monitors displaying archived medical and incident files.
+  - `[System Holographic Interface]` — Crisp translucent cyan-and-gold geometric floating HUD frame with clean corner brackets and luminous data lines visible only to the protagonist.
+
+---
+
+# PAGE 101 — No Escape Allowed
+
+**Scene:** Deep Subterranean Control Bunker — Cold Remote Command  
+**Characters used:** None (unsheeted bunker technicians only)  
+**Active location(s):** Deep Underground Reactor Control Room  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 101  
+**Exact source excerpt:**
+
+> We can't let the experiment escape!"
+
+**Page description:** Over the crackling encrypted link, the remote superior insists the escaped test subject must be erased at any cost as the bunker's reactor purge keys are unlocked.
+
+**Panel 1:** Close-up on the red-lit encrypted intercom grille inside the deep subterranean bunker crackling with static; jagged radio speech bubble reads "We can't let the experiment escape!"  
+**Panel 2:** Medium shot of a hesitant young technician in dark charcoal uniform staring uneasily at the twin crimson purge keyholes on the reactor control desk.  
+**Panel 3:** Wide dramatic cutaway down into the `[Core Reactor Chamber]` (deep cylindrical vault housing a massive glowing orange-amber fusion core column ringed by heavy steel conduits) as warning sirens flash across the reactor casing.
+
+# FINAL IMAGE PROMPT — PAGE 101
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 101) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED DEEP SUBTERRANEAN BUNKER — dark industrial shadows illuminated by urgent crimson warning strobes and intense amber-orange reactor core light across all panels. Panel Locations (Locked): Panel 1: Deep Bunker Radio Intercom; Panel 2: Deep Underground Reactor Control Room; Panel 3: Deep Underground Core Reactor Chamber (zero location bleed). Recurring Locked Objects: Massive glowing orange-amber cylindrical fusion core reactor column ringed by heavy steel cooling conduits inside a deep subterranean vault. Panel 1: Close-up on a dark-steel intercom speaker pulsing red; jagged radio bubble reads "We can't let the experiment escape!" Panel 2: Medium shot of a tense uniformed technician hesitating before twin red purge keyholes on the steel console. Panel 3: Wide vertical shot of the massive glowing orange-amber fusion reactor core deep inside its steel vault as red warning beacons flash. Lettering rules: Include ONLY the exact quoted radio speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "101" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 102 — Sixty-Second Countdown
+
+**Scene:** Deep Subterranean Control Bunker — Sacrificing Their Own  
+**Characters used:** None (unsheeted bunker technicians only)  
+**Active location(s):** Deep Underground Reactor Control Room  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 102  
+**Exact source excerpt:**
+
+> "But sir, we still have people in the base!"
+> "Execute the order!
+> Countdown 60 seconds!"
+
+**Page description:** When the bunker technician protests that their own personnel are still trapped inside, the remote commander ruthlessly overrides him and locks in a sixty-second core meltdown.
+
+**Panel 1:** Medium close-up of the panicked bunker technician gripping the console handset with wide eyes; speech bubble reads "But sir, we still have people in the base!"  
+**Panel 2:** Tight close-up on the crimson radio speaker crackling furiously as the technician reluctantly turns the dual steel purge keys; jagged radio bubble reads "Execute the order! Countdown sixty seconds!"  
+**Panel 3:** Bold close-up on the towering overhead reactor digital display flashing blazing red numerals `00:60` as the fusion core below roars brighter in volatile white-orange energy.
+
+# FINAL IMAGE PROMPT — PAGE 102
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 102) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED DEEP SUBTERRANEAN BUNKER — intense crimson emergency light and flaring white-orange reactor brilliance across all panels. Panel Locations (Locked): Panel 1: Deep Underground Reactor Control Room; Panel 2: Deep Underground Reactor Console Key-Lock; Panel 3: Deep Underground Core Reactor Chamber Display (zero location bleed). Recurring Locked Objects: Massive glowing orange-amber fusion core reactor column ringed by heavy steel conduits. Panel 1: Medium close-up of the horrified young uniformed technician clutching the radio handset; speech bubble reads "But sir, we still have people in the base!" Panel 2: Tight close-up of gloved hands turning the twin crimson purge keys while the speaker crackles; jagged radio bubble reads "Execute the order! Countdown sixty seconds!" Panel 3: Dramatic shot of the massive overhead red digital timer flashing "00:60" above the furiously surging reactor core. Lettering rules: Include ONLY the exact quoted speech bubbles and timer display above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "102" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 103 — Killing Your Own People
+
+**Scene:** Alpha Station Central Hall — Confronting the Commander  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Central Hall rubble floor  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, calm disdain  
+**Panels on this page:** 3  
+**Story part:** Part 103  
+**Exact source excerpt:**
+
+> Xiao Han shook his head and instantly flew in front of the commander: "You even killed your own people?"
+
+**Page description:** Shaking his head in cool disgust, the young man blurs forward in an instant and stands right over the downed commander, questioning their cold willingness to sacrifice their own men.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan shaking his head slightly with quiet disdain as faint golden daylight filters down through the ruined ceiling.  
+**Panel 2:** Dynamic speed-streak medium shot as the young man from CHAR-YoungMan zips effortlessly across the rubble in a blink, his open `[Thin Blue Lab Coat]` snapping cleanly as he halts inches before the startled `[Surviving Base Commander]`.  
+**Panel 3:** Over-the-shoulder shot past the trembling commander looking up at the calm, imposing young man from CHAR-YoungMan gazing down at him; speech bubble reads "You'd even kill your own people?"
+
+# FINAL IMAGE PROMPT — PAGE 103
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 103) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RUINED CENTRAL HALL OPEN TO NATURAL DAYLIGHT — shafts of crisp afternoon daylight cutting through light drifting rubble dust across all panels. Panel Locations (Locked): Panel 1: Central Hall Rubble Floor; Panel 2: Central Hall Rubble Floor; Panel 3: Central Hall Rubble Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Unsheeted Cast & Objects: Dust-scuffed middle-aged male commander with slicked-back grey-streaked dark hair in a dark-charcoal double-breasted officer uniform with silver epaulets and small crimson geometric crest lapel pin. Panel 1: Close-up of the young man from CHAR-YoungMan shaking his head in quiet disgust. Panel 2: Crisp motion-blur shot as he glides instantly across the rubble to halt directly before the startled commander. Panel 3: Over-the-shoulder low-angle shot looking up at the young man from CHAR-YoungMan gazing coolly down at the officer; speech bubble reads "You'd even kill your own people?" Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "103" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 104 — Fanatical Laughter
+
+**Scene:** Alpha Station Central Hall — The Commander's Madness  
+**Characters used:** None (unsheeted surviving base commander only)  
+**Active location(s):** Alpha Station Central Hall rubble floor  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 104  
+**Exact source excerpt:**
+
+> "For the great cause of Hydra, sacrifice is necessary!"
+> The commander laughed maniacally.
+
+**Page description:** Abandoning all fear in fanatical zeal, the downed commander throws his head back and bursts into unhinged, wild laughter.
+
+**Panel 1:** Medium close-up on the `[Surviving Base Commander]` sitting on the rubble, his terrified eyes suddenly twisting into wild fanatical fervor as he glares upward; jagged speech bubble reads "For our great cause, sacrifice is necessary!"  
+**Panel 2:** Dramatic tilted close-up of the `[Surviving Base Commander]` throwing his head back and laughing maniacally, veins standing out on his neck as his dropped pistol lies ignored in the concrete dust; wild speech bubble reads "HAHAHAHAHA!"  
+**Panel 3:** High-angle shot of the laughing officer framed against the shuddering cracked concrete floor as deep seismic rumbles begin vibrating from the reactor far below.
+
+# FINAL IMAGE PROMPT — PAGE 104
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 104) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RUINED CENTRAL HALL OPEN TO NATURAL DAYLIGHT — stark natural daylight contrasting with deep shadows and pulsing red emergency reflections from below across all panels. Panel Locations (Locked): Panel 1: Central Hall Rubble Floor; Panel 2: Central Hall Rubble Floor; Panel 3: Central Hall Rubble Floor (zero location bleed). Recurring Locked Unsheeted Cast & Objects: Dust-scuffed middle-aged male commander with slicked-back grey-streaked dark hair in a dark-charcoal double-breasted officer uniform with silver epaulets and small crimson geometric crest lapel pin. Panel 1: Medium close-up of the commander glaring upward with fanatical zeal; speech bubble reads "For our great cause, sacrifice is necessary!" Panel 2: Tilted dramatic close-up of him throwing his head back in unhinged, maniacal laughter; speech bubble reads "HAHAHAHAHA!" Panel 3: High-angle shot of the laughing officer on the vibrating cracked rubble floor as pebbles bounce from tremors below. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "104" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 105 — Five Kilometers Razed
+
+**Scene:** Alpha Station Central Hall — The Doomsday Threat  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Alpha Station Central Hall rubble floor  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, unimpressed and composed  
+**Panels on this page:** 3  
+**Story part:** Part 105  
+**Exact source excerpt:**
+
+> "You can't escape.
+> Everything within five kilometers will be razed to the ground!
+
+**Page description:** Gasping between wild laughs, the commander boasts that the impending reactor blast will obliterate everything within a five-kilometer radius—leaving zero chance of escape.
+
+**Panel 1:** Close-up on the wild-eyed `[Surviving Base Commander]` pointing shakily upward at the hovering-ready young man with triumphant malice; speech bubble reads "You can't escape! Everything within five kilometers will be razed to the ground!"  
+**Panel 2:** Dramatic wide shot of the entire Central Hall floor trembling harder as orange thermal vents blow steam upward through cracked grates in the lower levels.  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan looking down at the raving officer with completely calm, mildly bored composure, arms hanging relaxed at his sides.
+
+# FINAL IMAGE PROMPT — PAGE 105
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 105) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RUINED CENTRAL HALL OPEN TO NATURAL DAYLIGHT — bright daylight from the shattered roof mixed with rising orange reactor steam glow from below across all panels. Panel Locations (Locked): Panel 1: Central Hall Rubble Floor; Panel 2: Underground Central Hall Wide Tremor View; Panel 3: Central Hall Rubble Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Unsheeted Cast & Objects: Dust-scuffed middle-aged male commander in dark-charcoal double-breasted officer uniform with silver epaulets and small crimson geometric crest lapel pin. Panel 1: Close-up on the manic commander pointing upward triumphantly; speech bubble reads "You can't escape! Everything within five kilometers will be razed to the ground!" Panel 2: Wide shot of the trembling hall as hot orange-lit steam jets erupt from lower floor vents. Panel 3: Medium close-up of the young man from CHAR-YoungMan gazing down at him with serene, unimpressed calm. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "105" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 106 — Fanatic's Final Cry
+
+**Scene:** Alpha Station Central Hall — Last Shout of Zealotry  
+**Characters used:** None (unsheeted surviving base commander only)  
+**Active location(s):** Alpha Station Central Hall rubble floor  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 106  
+**Exact source excerpt:**
+
+> Long live Hydra!"
+
+**Page description:** Raising both fists skyward amid the crumbling rubble, the fanatic officer screams his final salute to his secret organization as the underground countdown ticks toward zero.
+
+**Panel 1:** Low-angle dramatic medium shot of the `[Surviving Base Commander]` kneeling amid falling pebbles and raising both clenched fists skyward in a fanatical salute; bold jagged speech bubble reads "LONG LIVE THE SYNDICATE!"  
+**Panel 2:** Quick cutaway close-up down in the `[Core Reactor Chamber]` as the digital red timer ticks swiftly down to `00:12` while blinding orange plasma arcs crackle along the core column.  
+**Panel 3:** Wide shot of the ruined Central Hall as the floor fractures wider under the booming subterranean roar.
+
+# FINAL IMAGE PROMPT — PAGE 106
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 106) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RUINED CENTRAL HALL OPEN TO NATURAL DAYLIGHT (Panels 1 & 3) paired with BLAZING ORANGE-RED REACTOR CORE GLOW (Panel 2). Panel Locations (Locked): Panel 1: Central Hall Rubble Floor; Panel 2: Deep Underground Core Reactor Chamber; Panel 3: Central Hall Wide Ruined Floor (zero location bleed). Recurring Locked Unsheeted Cast & Objects: Dust-scuffed middle-aged male commander in dark-charcoal double-breasted officer uniform with silver epaulets; massive glowing orange-amber fusion core reactor column. Panel 1: Low-angle medium shot of the kneeling commander throwing both fists skyward in fanatical zeal; bold speech bubble reads "LONG LIVE THE SYNDICATE!" Panel 2: Cutaway close-up of the roaring fusion reactor core with the red timer flashing "00:12". Panel 3: Wide shot of the shaking Central Hall as deep cracks race across the concrete deck. Lettering rules: Include ONLY the exact quoted speech bubble and timer display above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "106" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 107 — Punching Through the Mountain
+
+**Scene:** Alpha Station to Upstate Mountain Surface — Soaring Skyward  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** Central Hall -> Hundreds of Meters of Mountain Bedrock -> Snow-Dusted Pine Mountain Surface  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, rocketing straight into the bright blue sky  
+**Panels on this page:** 3  
+**Story part:** Part 107  
+**Exact source excerpt:**
+
+> Xiao Han sighed, suddenly soared into the sky, and directly crashed through hundreds of meters thick rock layer to the surface.
+
+**Page description:** Letting out a quiet sigh, the young man rockets straight upward like a meteor, smashing cleanly through hundreds of meters of solid mountain bedrock to burst out into the crisp winter sky.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan exhaling a calm, mildly exasperated sigh before tilting his eyes straight upward toward the mountain cap.  
+**Panel 2:** Dynamic upward-thrust cutaway panel showing the young man from CHAR-YoungMan boring straight up through hundreds of meters of layered solid granite bedrock in a blazing white sonic shockwave tunnel; booming SFX reads "KRA-BOOOOOM!"  
+**Panel 3:** Sweeping wide exterior aerial shot of the snow-dusted Upstate New York pine mountainside as a geyser of shattered rock and white snow erupts skyward, the young man from CHAR-YoungMan soaring cleanly out into the crisp sunlit blue sky with his `[Thin Blue Lab Coat]` streaming behind him.
+
+# FINAL IMAGE PROMPT — PAGE 107
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 107) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RUINED HALL TO CRISP WINTER DAYTIME EXTERIOR — bright natural daylight exploding cleanly into open sunlit winter sky over snow-dusted pine mountains in Panel 3. Panel Locations (Locked): Panel 1: Central Hall Rubble Floor; Panel 2: Vertical Mountain Bedrock Cutaway; Panel 3: Upstate New York Snow-Dusted Pine Mountain Surface Sky (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, rocketing effortlessly skyward (preserving exact face and hair from CHAR-YoungMan). Panel 1: Close-up of the young man from CHAR-YoungMan letting out a quiet, calm sigh before looking straight up. Panel 2: Dynamic cutaway panel of him punching straight through hundreds of meters of thick granite rock in a roaring white shock-cone; SFX reads "KRA-BOOOOOM!" Panel 3: Wide aerial shot of the snowy pine mountainside erupting in rock and snow plumes as he shoots high into the crisp sunlit winter sky. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "107" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 108 — Locking Onto the Core
+
+**Scene:** Sky Above Upstate Mountain — Preparing Absolute-Zero Breath  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> High in the bright winter sky above the breached mountain shaft  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, hovering aloft, drawing in a massive breath  
+**Panels on this page:** 3  
+**Story part:** Part 108  
+**Exact source excerpt:**
+
+> His eyes locked onto the core reactor of the underground base and he took a deep breath.
+> Freezing Breath!
+
+**Page description:** Hovering steadily above the smoking crater he just carved into the mountain, the young man locks his piercing gaze straight down onto the subterranean fusion reactor and draws in a titanic breath.
+
+**Panel 1:** Stylized X-ray downward POV peering straight down the deep smoking rock shaft through translucent bedrock straight onto the furiously glowing orange `[Core Reactor Chamber]` deep below.  
+**Panel 2:** Heroic medium close-up of the young man from CHAR-YoungMan hovering high in the sunlit winter sky, chest expanding deeply as swirling vortex ribbons of cold mountain air rush inward toward his mouth while his `[Thin Blue Lab Coat]` billows briskly.  
+**Panel 3:** Dynamic action shot as the young man from CHAR-YoungMan angles downward over the gaping mountain shaft and unleashes a colossal, blinding torrent of shimmering white-and-ice-blue arctic vapor straight into the earth; bold comic caption/SFX reads "FREEZING BREATH! FWHOOOOOOOSH!!"
+
+# FINAL IMAGE PROMPT — PAGE 108
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 108) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CRISP WINTER DAYTIME EXTERIOR — bright golden winter sunlight in an open blue sky paired with radiant cyan-white arctic frost brilliance in Panel 3. Panel Locations (Locked): Panel 1: X-Ray POV Down Into Core Reactor Chamber; Panel 2: Open Winter Sky Above Mountain Crater; Panel 3: Open Winter Sky Above Mountain Crater (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, hovering high in the sky (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Glowing orange-amber subterranean fusion core reactor visible via X-ray in Panel 1. Panel 1: Downward X-ray POV locking squarely onto the overheating orange fusion reactor far beneath the rock shaft. Panel 2: Heroic medium close-up of the hovering young man from CHAR-YoungMan drawing in a tremendous breath as swirling air currents funnel toward his mouth. Panel 3: Dramatic action shot of him unleashing a towering blinding column of crystalline white-and-blue frost straight down into the mountain shaft; bold SFX reads "FWHOOOOOOOSH!!" Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "108" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 109 — Freezing the Core Reactor
+
+**Scene:** Mountain Shaft to Deep Core Reactor Chamber — Absolute Zero Torrent  
+**Characters used:** None (reactor core and subterranean shaft environment)  
+**Active location(s):** Vertical Rock Shaft -> Deep Underground `[Core Reactor Chamber]`  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 109  
+**Exact source excerpt:**
+
+> The absolute zero cold current rushed into the ground through the channel, instantly freezing the entire reactor.
+
+**Page description:** A roaring glacial pillar of absolute-zero frost plunges down the vertical rock channel and crashes straight over the overheating fusion core, freezing the raging reactor solid in a heartbeat.
+
+**Panel 1:** Dramatic vertical cutaway panel showing the blazing cyan-white hurricane of absolute-zero frost plunging straight down the jagged granite shaft into the heart of the underground base, coating every rock wall in gleaming crystal ice.  
+**Panel 2:** High-impact wide shot inside the `[Core Reactor Chamber]` as the torrential frost wave slams directly into the blazing orange fusion core column, extinguishing the fiery glow beneath an explosive burst of jagged crystalline blue ice; loud SFX reads "KRAAAAK-SHHH!"  
+**Panel 3:** Tight close-up on the towering reactor core now completely entombed inside a massive, razor-sharp glacier of solid translucent cyan ice, all volatile energy dead silent.
+
+# FINAL IMAGE PROMPT — PAGE 109
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 109) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DEEP SUBTERRANEAN VAULT — violent orange reactor light instantly snuffed out and replaced by dazzling glacial ice-blue crystalline light across Panels 2–3. Panel Locations (Locked): Panel 1: Vertical Bedrock Channel Cutaway; Panel 2: Deep Underground Core Reactor Chamber; Panel 3: Deep Underground Core Reactor Chamber Frozen Close-Up (zero location bleed). Recurring Locked Objects: Massive cylindrical fusion core reactor column ringed by heavy steel conduits inside its subterranean vault, instantly encased in thick translucent blue crystal ice. Panel 1: Vertical cutaway of an absolute-zero frost cyclone rushing down the granite shaft into the subterranean base. Panel 2: Dramatic shot inside the reactor vault as the glacial torrent collides with the glowing orange core, encasing it instantly in jagged blue ice; SFX reads "KRAAAAK-SHHH!" Panel 3: Close-up on the silent, completely frozen fusion reactor entombed inside solid glittering crystal ice. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "109" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 110 — A Giant Ice Sculpture
+
+**Scene:** Alpha Station Underground Base — Self-Destruct Terminated  
+**Characters used:** None (frozen subterranean base environment)  
+**Active location(s):** Deep Bunker Reactor Display -> Entire Underground Alpha Station Complex  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 110  
+**Exact source excerpt:**
+
+> The self-destruction program was forcibly terminated just as it was activated, and the base turned into a giant ice sculpture.
+
+**Page description:** The red countdown timer freezes dead at `00:01` beneath a crust of frost as the entire subterranean fortress transforms into a breathtaking, silent palace of blue ice.
+
+**Panel 1:** Close-up on the frosted red digital reactor countdown screen frozen solid at `00:01`, its red glow flickering out completely beneath creeping crystalline frost patterns.  
+**Panel 2:** Sweeping wide cutaway shot of the entire multi-level underground Alpha Station facility—corridors, central hall, labs, and reactor vault—completely encased in glistening translucent blue glaciers and hanging icicles like a colossal frozen sculpture.  
+**Panel 3:** Wide exterior shot of the snow-covered Upstate New York mountainside crater venting a soft, peaceful plume of cold white mist into the crisp sunlit winter sky.
+
+# FINAL IMAGE PROMPT — PAGE 110
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 110) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: FROZEN SUBTERRANEAN BASE (Panels 1–2) transitioning cleanly to CRISP SUNLIT WINTER DAYTIME EXTERIOR (Panel 3). Panel Locations (Locked): Panel 1: Deep Bunker Frozen Countdown Screen; Panel 2: Cutaway of Entire Frozen Underground Base; Panel 3: Upstate New York Snowy Mountain Crater Exterior (zero location bleed). Panel 1: Close-up of the reactor countdown display frozen dead at "00:01" beneath crystalline blue frost. Panel 2: Sweeping cutaway of the entire multi-story subterranean base turned into a glittering silent palace of blue ice and icicles. Panel 3: Wide sunlit winter exterior of the snowy pine mountain crater gently exhaling cold white mist into the clear blue sky. Lettering rules: Include ONLY the exact quoted timer numerals "00:01" above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "110" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 111 — Chapter 2 Opening
+
+**Scene:** Open Winter Sky Above Upstate New York — Chapter 2 Title Beat  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> High in the bright sunlit winter sky above the snowy pine mountains  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, sovereign midair stance  
+**Panels on this page:** 3  
+**Story part:** Part 111  
+**Exact source excerpt:**
+
+> Chapter 2 I do whatever I want!
+
+**Page description:** Opening Chapter 2 with a bold, sweeping title sequence as the newly awakened young man floats freely in the endless sunlit sky above the snow-capped northern peaks.
+
+**Panel 1:** Sweeping panoramic sky panel of brilliant golden winter sunlight streaming across towering white clouds and snow-dusted pine mountain ridges far below; top styled title banner reads "CHAPTER 2: I DO WHATEVER I WANT!"  
+**Panel 2:** Dynamic heroic medium full shot of the young man from CHAR-YoungMan hovering effortlessly in the open sunlit blue sky, arms relaxed at his sides while his open `[Thin Blue Lab Coat]` flutters briskly in the high-altitude breeze.  
+**Panel 3:** Confident close-up on the young man from CHAR-YoungMan's sunlit face, dark hair tousled lightly by the crisp wind, eyes bright with exhilarating freedom.
+
+# FINAL IMAGE PROMPT — PAGE 111
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 111) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CRISP WINTER DAYTIME — brilliant golden natural sunlight pouring across a clear azure sky and bright white clouds across all panels. Panel Locations (Locked): Panel 1: Open Winter Sky Over Pine Mountains; Panel 2: Open Winter Sky Midair; Panel 3: Open Winter Sky Close-Up (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, hovering freely in the sunlit wind (preserving exact face and hair from CHAR-YoungMan). Panel 1: Sweeping panoramic sky shot over sunlit snow-dusted mountain ridges; styled top title banner reads "CHAPTER 2: I DO WHATEVER I WANT!" Panel 2: Heroic medium full shot of the young man from CHAR-YoungMan floating effortlessly in the blue sky as his open thin blue lab coat billows in the wind. Panel 3: Sunlit close-up on his wind-tousled, exhilaratingly free expression. Lettering rules: Include ONLY the exact quoted chapter title banner above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "111" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 112 — Looking Down at the Frozen Base
+
+**Scene:** Sky Above Upstate Mountain — Surveying the Ruins  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> High in the sunlit winter sky overlooking the breached mountain base  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, hovering calmly  
+**Panels on this page:** 3  
+**Story part:** Part 112  
+**Exact source excerpt:**
+
+> Xiao Han was suspended high in the air, looking at the Hydra base below him.
+
+**Page description:** Suspended serenely high above the mountain ridge, the young man gazes down at the smoking, frost-rimmed scar of the secret subterranean base far below.
+
+**Panel 1:** High-altitude wide shot from slightly behind the young man from CHAR-YoungMan hovering gracefully in the sunlit sky, looking straight down at the tiny frost-rimmed crater carved into the vast pine-covered mountainside far beneath him.  
+**Panel 2:** Distant aerial POV shot down at the ruined hillside bunker perimeter, cracked concrete gates, and the massive frost-glazed hole plunging into the frozen base below.  
+**Panel 3:** Medium close-up on the young man from CHAR-YoungMan floating motionless in the gentle wind, expression calm and reflective as golden daylight warms his cheek.
+
+# FINAL IMAGE PROMPT — PAGE 112
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 112) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CRISP WINTER DAYTIME — clear golden sunlight across open blue sky and snow-dusted pine forests across all panels. Panel Locations (Locked): Panel 1: High Altitude Sky Above Upstate Mountain; Panel 2: Aerial POV of Ruined Mountainside Base; Panel 3: High Altitude Sky Midair (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers, floating calmly (preserving exact face and hair from CHAR-YoungMan). Panel 1: Wide over-the-shoulder aerial shot of the young man from CHAR-YoungMan suspended high above the pine mountain and the frost-rimmed crater below. Panel 2: High aerial POV showing the ruined hillside bunker entrance and steaming ice-glazed mountain breach. Panel 3: Medium close-up on his calm, thoughtful sunlit face floating effortlessly in the sky. Lettering rules: No speech bubbles, captions, or labels. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "112" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 113 — Razed With a Single Breath
+
+**Scene:** Sky Above Upstate Mountain — Weighing His Immense Power  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> High in the sunlit winter sky above the ruined base  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, calm mastery  
+**Panels on this page:** 3  
+**Story part:** Part 113  
+**Exact source excerpt:**
+
+> With his current strength, he could raze this place to the ground with just a breath.
+
+**Page description:** Hovering above the entire mountain fortress, the young man reflects quietly that with his current power, a single casual breath would reduce the entire complex to flat dust.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan hovering effortlessly in the bright sky, hands tucked loosely behind his back as he gazes down at the dwarfed mountainside base; narrator box reads "With his current strength..."  
+**Panel 2:** Stylized visual-imagination panel tinted in crisp golden-white showing a tremendous hurricane blast wave flattening the mountainside bunker and pine ridge to level dust in an instant; narrator box reads "...he could raze this entire fortress to the ground with a single breath."  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan's calm, restrained expression as he holds back for a moment, pausing in midair.
+
+# FINAL IMAGE PROMPT — PAGE 113
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 113) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CRISP WINTER DAYTIME — clear golden daylight across Panels 1 and 3, bright stylized wind-blast golden-white wash in Panel 2. Panel Locations (Locked): Panel 1: High Altitude Sky Above Upstate Mountain; Panel 2: Stylized Hypothetical Destruction View; Panel 3: High Altitude Sky Midair (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Panel 1: Medium shot of the young man from CHAR-YoungMan hovering serenely with hands relaxed behind his back; narrator box reads "With his current strength..." Panel 2: Stylized bright comic visualization of a colossal hurricane breath flattening the entire mountain fortress to rubble; narrator box reads "...he could raze this entire fortress to the ground with a single breath." Panel 3: Close-up on his calm, thoughtful face pausing midair. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "113" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 114 — A Sudden Thought
+
+**Scene:** Sky Above Upstate Mountain — Diving Back Down  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> High sky diving back down into the breached mountain shaft  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, diving swiftly downward  
+**Panels on this page:** 3  
+**Story part:** Part 114  
+**Exact source excerpt:**
+
+> But he suddenly thought of something and flew downwards.
+
+**Page description:** Suddenly remembering an unanswered question—how he ended up inside that laboratory in the first place—the young man pivots smoothly and dives back down into the frozen base.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan blinking in sudden realization, brows rising slightly as an important thought strikes him.  
+**Panel 2:** Graceful midair medium shot as he angles his body cleanly downward against the bright sunlit clouds, his open `[Thin Blue Lab Coat]` flaring sharply behind him.  
+**Panel 3:** Dynamic high-angle wide shot tracking the young man from CHAR-YoungMan streaking smoothly down into the gaping frost-rimmed mountain crater like a swift blue-white comet.
+
+# FINAL IMAGE PROMPT — PAGE 114
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 114) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CRISP WINTER DAYTIME — clear sunlit blue sky and crisp shadows across the snowy mountain slopes in all panels. Panel Locations (Locked): Panel 1: High Altitude Sky Midair; Panel 2: High Altitude Sky Midair; Panel 3: Diving Toward Mountain Crater Exterior (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Panel 1: Close-up on the young man from CHAR-YoungMan's face lighting up with a sudden thought. Panel 2: Graceful dynamic medium shot as he pivots headfirst downward in midair, open blue lab coat trailing sharply behind him. Panel 3: High-angle wide shot of him diving smoothly back into the frost-rimmed mountain breach. Lettering rules: No speech bubbles, captions, or labels. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "114" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 115 — The Serum Project Database
+
+**Scene:** Alpha Station Main Control Room — Accessing the Records  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Frosted Main Control Room at `[Main Control Room Terminal]`  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, calm and focused  
+**Panels on this page:** 3  
+**Story part:** Part 115  
+**Exact source excerpt:**
+
+> He landed in the base's main control room and found the database of the "Serum Project".
+
+**Page description:** Touching down inside the frosted main control room, the young man brushes frost off the main terminal and pulls up the classified "Serum Project" database.
+
+**Panel 1:** Wide shot of Alpha Station's dimly lit, frost-rimmed main control room as the young man from CHAR-YoungMan lands lightly before the curved dark-steel `[Main Control Room Terminal]`, his `[Thin Blue Lab Coat]` settling smoothly.  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan tapping the glowing glass keyboard on the `[Main Control Room Terminal]`, waking up the tall illuminated blue-cyan data monitors.  
+**Panel 3:** Tight close-up on the central glowing cyan monitor displaying a clean classified archive folder header reading `"SERUM PROJECT — DATABASE"` surrounded by rows of numbered subject files.
+
+# FINAL IMAGE PROMPT — PAGE 115
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 115) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: FROZEN UNDERGROUND MAIN CONTROL ROOM — dim glacial ambient shadows illuminated brightly by crisp blue-cyan computer monitor glow across all panels. Panel Locations (Locked): Panel 1: Alpha Station Frosted Main Control Room; Panel 2: Main Control Room Terminal; Panel 3: Main Control Room Database Screen (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Wide curved dark-steel main control room database terminal with tall glowing blue-cyan data monitors dusted with light frost. Panel 1: Wide shot of the young man from CHAR-YoungMan touching down quietly in the frosted control room before the curved workstation. Panel 2: Medium close-up of him tapping the illuminated console to wake the cyan monitors. Panel 3: Tight close-up on the central screen opening a classified folder labeled "SERUM PROJECT — DATABASE" with clean file rows. Lettering rules: Include ONLY the exact quoted screen header above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "115" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 116 — Randomly Selected
+
+**Scene:** Alpha Station Main Control Room — Reading His Own File  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Frosted Main Control Room at `[Main Control Room Terminal]`  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, mildly surprised  
+**Panels on this page:** 3  
+**Story part:** Part 116  
+**Exact source excerpt:**
+
+> After a quick look, Xiao Han discovered that he was randomly selected.
+
+**Page description:** Scanning rapidly through the glowing digital dossier at superhuman reading speed, the young man discovers his intake log lists him as nothing more than a random acquisition.
+
+**Panel 1:** Over-the-shoulder medium shot of the young man from CHAR-YoungMan scrolling rapidly through cascading blue-cyan file pages on the `[Main Control Room Terminal]`, screen reflections racing across his focused eyes.  
+**Panel 2:** Close-up on the central glowing cyan monitor highlighting a clean intake entry card reading `SUBJECT #73 // ACQUISITION: RANDOM SELECTION` beside a silhouette intake diagram.  
+**Panel 3:** Medium close-up on the young man from CHAR-YoungMan blinking slightly with a dry, incredulous frown; narrator box reads "After a quick scan, he discovered he had simply been selected at random."
+
+# FINAL IMAGE PROMPT — PAGE 116
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 116) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: FROZEN UNDERGROUND MAIN CONTROL ROOM — cool glacial shadows lit cleanly by bright blue-cyan monitor screens across all panels. Panel Locations (Locked): Panel 1: Main Control Room Terminal; Panel 2: Main Control Room Database Screen; Panel 3: Main Control Room Terminal (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Curved dark-steel main control room workstation with glowing blue-cyan monitors. Panel 1: Over-the-shoulder shot of the young man from CHAR-YoungMan scrolling swiftly through glowing database pages. Panel 2: Close-up on the cyan monitor highlighting a file entry reading "SUBJECT #73 // ACQUISITION: RANDOM SELECTION". Panel 3: Medium close-up of him blinking in dry disbelief; narrator box reads "After a quick scan, he discovered he had simply been selected at random." Lettering rules: Include ONLY the exact quoted screen label and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "116" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 117 — Pulled From a Car Accident
+
+**Scene:** Alpha Station Main Control Room — Intake Footage & Report  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Main Control Room Terminal (displaying framed security/intake still strictly inside the monitor screen)  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, thoughtful frown  
+**Panels on this page:** 3  
+**Story part:** Part 117  
+**Exact source excerpt:**
+
+> Hydra found his body at the scene of a car accident, but for some reason he still showed signs of life, so they brought him back as an experimental subject.
+
+**Page description:** The digital dossier reveals an intake photo from a rainy night traffic crash—secret operatives found his body still showing faint vital signs and quietly hauled him away as an unlisted test subject.
+
+**Panel 1:** Close-up strictly inside the glowing cyan monitor frame of the `[Main Control Room Terminal]`, showing a grainy rainy-night street intake still of a dented car beside wet asphalt and two dark-coated recovery operatives checking a portable scanner (strictly framed inside the monitor bezel); narrator box reads "Operatives had found his body at the scene of a car accident..."  
+**Panel 2:** Tight close-up inside the secondary monitor window showing a faint green pulse line flickering steadily on a medical intake chart; narrator box reads "...and because he inexplicably still showed signs of life, they took him straight to the lab."  
+**Panel 3:** Medium close-up back in the frosted control room on the young man from CHAR-YoungMan leaning one hand on the edge of the console, eyes narrowed in quiet confusion.
+
+# FINAL IMAGE PROMPT — PAGE 117
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 117) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: FROZEN UNDERGROUND MAIN CONTROL ROOM — cool dark room illuminated strictly by glowing blue-cyan monitor displays across all panels (incident footage strictly contained inside monitor screens). Panel Locations (Locked): Panel 1: Main Control Room Monitor Screen (Framed Footage); Panel 2: Main Control Room Secondary Monitor Screen; Panel 3: Alpha Station Frosted Main Control Room (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Curved dark-steel main control room workstation with glowing cyan monitors. Panel 1: Close-up framed strictly inside the cyan computer monitor showing a grainy rainy-night crash intake photo with dark-coated agents holding a scanner; narrator box reads "Operatives had found his body at the scene of a car accident..." Panel 2: Close-up framed inside the adjacent monitor showing a faint steady green pulse line on an intake graph; narrator box reads "...and because he inexplicably still showed signs of life, they took him straight to the lab." Panel 3: Medium close-up of the young man from CHAR-YoungMan resting a hand on the frosted console edge, frowning thoughtfully. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "117" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 118 — Just Unlucky?
+
+**Scene:** Alpha Station Main Control Room — Dry Disbelief  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Frosted Main Control Room  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, wry perplexed expression  
+**Panels on this page:** 3  
+**Story part:** Part 118  
+**Exact source excerpt:**
+
+> "So... I'm just unlucky?
+
+**Page description:** Stepping back slightly from the glowing monitor, the young man rubs the back of his neck in dry disbelief at the sheer absurdity of his origin story.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan standing before the glowing blue `[Main Control Room Terminal]`, turning slightly away from the screen with a perplexed half-sigh.  
+**Panel 2:** Medium close-up of him raising one hand to rub the back of his neck while staring sidelong at the glowing crash report; speech bubble reads "So... I'm just unlucky?"  
+**Panel 3:** Close-up on the flickering cyan light reflecting off his puzzled, squinting eyes in the quiet frozen control room.
+
+# FINAL IMAGE PROMPT — PAGE 118
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 118) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: FROZEN UNDERGROUND MAIN CONTROL ROOM — cool dim frosted room lit softly by cyan computer screen glow across all panels. Panel Locations (Locked): Panel 1: Alpha Station Frosted Main Control Room; Panel 2: Alpha Station Frosted Main Control Room; Panel 3: Alpha Station Frosted Main Control Room (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Curved dark-steel main control room workstation with glowing blue-cyan monitors. Panel 1: Medium shot of the young man from CHAR-YoungMan turning slightly from the glowing monitors with a bewildered sigh. Panel 2: Medium close-up of him rubbing the back of his neck dryly; speech bubble reads "So... I'm just unlucky?" Panel 3: Close-up on his puzzled eyes lit by crisp cyan reflections. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "118" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 119 — Host's Doubts Detected
+
+**Scene:** Alpha Station Main Control Room — The System Chimes In  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-SystemInterfaceVoice (the system interface voice - voice only)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Frosted Main Control Room  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, frowning thoughtfully  
+**Panels on this page:** 3  
+**Story part:** Part 119  
+**Exact source excerpt:**
+
+> A car accident brought me to the Marvel world?"
+> Xiao Han frowned.
+> [Ding!
+> Host's doubts detected.
+
+**Page description:** As the young man frowns over the ridiculous idea that a routine traffic accident threw him into a superhero universe, the system suddenly chimes back to life to clarify.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan frowning deeply beside the `[Main Control Room Terminal]`, arms loosely crossed; speech bubble reads "A simple car accident brought me into this superhero world?"  
+**Panel 2:** Crisp visual chime panel as a bright cyan-gold geometric ring ripples open directly in front of his eyes, cutting across the dimly lit frosted control room; glowing HUD box reads "[DING!]"  
+**Panel 3:** Close-up on the unfolding `[System Holographic Interface]` floating neatly before his intrigued gaze; HUD text reads "[HOST'S DOUBTS DETECTED.]"
+
+# FINAL IMAGE PROMPT — PAGE 119
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 119) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: FROZEN UNDERGROUND MAIN CONTROL ROOM — cool dim cyan monitor lighting sharply brightened by radiant cyan-and-gold floating HUD light in Panels 2–3. Panel Locations (Locked): Panel 1: Alpha Station Frosted Main Control Room; Panel 2: Alpha Station Frosted Main Control Room; Panel 3: Alpha Station Frosted Main Control Room (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Curved dark-steel main control room workstation; crisp translucent cyan-and-gold geometric floating HUD frame. Panel 1: Medium close-up of the young man from CHAR-YoungMan frowning with arms crossed; speech bubble reads "A simple car accident brought me into this superhero world?" Panel 2: Crisp glowing cyan-gold ring rippling open in front of him; HUD box reads "[DING!]" Panel 3: Close-up on the translucent cyan-and-gold floating HUD locking before his eyes; HUD text reads "[HOST'S DOUBTS DETECTED.]" Lettering rules: Include ONLY the exact quoted speech bubble and HUD texts above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "119" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 120 — Not Accidental
+
+**Scene:** Alpha Station Main Control Room — Additional Explanation  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-SystemInterfaceVoice (the system interface voice - voice only)  
+**Active location(s):** CHAR-YoungMan -> Alpha Station Frosted Main Control Room  
+**Active character states:** CHAR-YoungMan -> `[Thin Blue Lab Coat]` over `[Lab Subject Garment]`, attentive and curious  
+**Panels on this page:** 3  
+**Story part:** Part 120  
+**Exact source excerpt:**
+
+> Additional explanation: The host's selection is not accidental.
+
+**Page description:** The holographic interface expands into a shimmering geometric diagram, informing the young man that his selection was no mere accident.
+
+**Panel 1:** Close-up on the `[System Holographic Interface]` projecting an intricate spinning golden-cyan geometric web of branching timeline threads; HUD text reads "[ADDITIONAL EXPLANATION: THE HOST'S SELECTION IS NOT ACCIDENTAL.]"  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan stepping half a pace closer to the floating translucent display inside the quiet frosted control room, listening intently with raised eyebrows.  
+**Panel 3:** Tight close-up on the center node of the holographic timeline web pulsing softly with mysterious golden light.
+
+# FINAL IMAGE PROMPT — PAGE 120
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 120) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: FROZEN UNDERGROUND MAIN CONTROL ROOM — dim frosted interior warmly accented by radiant cyan-and-gold holographic projection light across all panels. Panel Locations (Locked): Panel 1: Holographic HUD Close-Up in Control Room; Panel 2: Alpha Station Frosted Main Control Room; Panel 3: Holographic Timeline Node Close-Up (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears the lightweight pale slate-blue long-sleeved lab coat open over his plain pale-grey sleeveless lab tunic and matching knee-length trousers (preserving exact face and hair from CHAR-YoungMan). Recurring Locked Objects: Translucent cyan-and-gold geometric floating HUD frame; frosted dark-steel control room monitors in background. Panel 1: Close-up on the glowing HUD displaying branching golden-cyan timeline lines; HUD text reads "[ADDITIONAL EXPLANATION: THE HOST'S SELECTION IS NOT ACCIDENTAL.]" Panel 2: Medium shot of the young man from CHAR-YoungMan leaning slightly forward to read the floating hologram with keen curiosity. Panel 3: Tight close-up on a glowing golden focal point pulsing at the center of the holographic web. Lettering rules: Include ONLY the exact quoted HUD text above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "120" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

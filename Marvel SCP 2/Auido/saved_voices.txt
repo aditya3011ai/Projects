@@ -1,0 +1,39 @@
+Saved Edge TTS Male Voices
+===========================
+
+[DEFAULT PICKS]
+---------------
+1. Default Narration Voice: en-US-AndrewNeural
+   - Style: Warm, Confident, Authentic, Honest
+
+2. Intro / Outro / Host Voice ("Me"): en-US-BrianNeural
+   - Style: Approachable, Casual, Sincere
+
+
+[OTHER SAVED VOICES (FOR LATER)]
+--------------------------------
+3. en-US-ChristopherNeural
+   - Style: News, Novel — Reliable, Authority
+   - Short sample: c:\Users\pc\Documents\Projects\Superman\Story\audio\voice_samples\sample_Christopher_Reliable_Authority.mp3
+
+4. en-US-GuyNeural
+   - Style: News, Novel — Passion
+   - Short sample: c:\Users\pc\Documents\Projects\Superman\Story\audio\voice_samples\sample_Guy_Passion.mp3
+
+5. en-US-EricNeural
+   - Style: News, Novel — Rational
+   - Short sample: c:\Users\pc\Documents\Projects\Superman\Story\audio\voice_samples\sample_Eric_Rational.mp3
+
+6. en-US-SteffanNeural
+   - Style: News, Novel — Rational
+   - Short sample: c:\Users\pc\Documents\Projects\Superman\Story\audio\voice_samples\sample_Steffan_Rational.mp3
+
+7. en-US-RogerNeural
+   - Style: News, Novel — Lively
+   - Short sample: c:\Users\pc\Documents\Projects\Superman\Story\audio\voice_samples\sample_Roger_Lively.mp3
+
+
+[MULTILINGUAL VARIANTS (OPTIONAL FOR FOREIGN NAMES)]
+-----------------------------------------------------
+- en-US-AndrewMultilingualNeural (Warm, Confident, Authentic, Honest — trained across multiple languages)
+- en-US-BrianMultilingualNeural (Approachable, Casual, Sincere — trained across multiple languages)

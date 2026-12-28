@@ -1,0 +1,531 @@
+# PAGE PLAN
+
+- **Selected page count:** 600 (Batch 28/30 of `ch 11-20`: Pages 541–560 — generated under Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `ch 11-20` source manifest (Pages 541–560).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Golden Amulet Pendant]` — Ornate antique brushed-gold circular eye-shaped talisman hanging on a braided leather-and-brass cord over the sternum of the bald robed woman from CHAR-BaldRobedWoman, housing a subtly glowing emerald-green faceted gem at its center.
+  - `[Brass Library Candelabras]` — Tall hammered-bronze floor candelabras and wrought-iron wall sconces holding thick cream beeswax pillars casting warm amber pools of light across carved wooden reading tables and leather spines.
+  - `[Gem-Inlaid Spatial Tomes]` — Heavy indigo-leather volumes inlaid with small faceted sapphire-blue gemstones along their embossed brass spines, stacked in the spatial-theory alcove; the pulled volume features dense hand-drawn geometric folding diagrams and ink calligraphy on aged ivory parchment.
+  - `[Brass Double-Finger Ring]` — Compact weathered antique-brass two-finger sling ring worn on the hand of mystic practitioners, etched with fine circular runes.
+
+---
+
+# PAGE 541 — Touching the Jeweled Tomes
+
+**Scene:** Ancient Mystic Sanctuary Library — Approaching the Nearest Shelf  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman -> Ancient Mystic Sanctuary Library  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (curious, brushing his fingertips gently across jeweled book spines); CHAR-BaldRobedWoman -> Base sheet (following a few steps behind)  
+**Panels on this page:** 3  
+**Story part:** Part 541  
+**Exact source excerpt:**
+
+> Xiao Han walked towards the nearest bookshelf and gently stroked his fingers over a row of heavy tomes inlaid with gemstones.
+
+**Page description:** Walking over to the nearest tall mahogany bookcase, the man in dark armor trails his fingertips lightly across a row of heavy leather volumes inlaid with glimmering gemstones.
+
+**Panel 1:** Medium-wide shot inside the candlelit library aisle as the man in dark armor from CHAR-ManInDarkArmor walks smoothly up to a towering dark-mahogany shelf beside a glowing `[Brass Library Candelabras]` stand while the bald robed woman from CHAR-BaldRobedWoman follows unhurriedly behind; no dialogue.  
+**Panel 2:** Atmospheric close-up on the hand of the man in dark armor from CHAR-ManInDarkArmor gently gliding his fingertips across the embossed leather spines of heavy ancient tomes set with small faceted amber, ruby, and sapphire gemstones catching warm candlelight; no dialogue.  
+**Panel 3:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor gazing thoughtfully at the jeweled bindings as he deduces the nature of the sanctuary's mystic craft; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 541
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 541) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — rich golden-amber beeswax candlelight glinting softly off faceted gemstones and brass clasps along dark mahogany shelves in all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance wearing an ornate antique brushed-gold circular eye-shaped talisman hanging on a braided leather-and-brass cord over her sternum housing a subtly glowing emerald-green faceted gem. Panel 1: Medium-wide shot inside the candlelit library aisle as the man in dark armor from CHAR-ManInDarkArmor walks up to a towering dark-mahogany shelf beside a hammered-bronze floor candelabra while the bald robed woman from CHAR-BaldRobedWoman follows unhurriedly behind; no dialogue. Panel 2: Atmospheric close-up on the hand of the man in dark armor from CHAR-ManInDarkArmor gently gliding his fingertips across the embossed leather spines of heavy ancient tomes inlaid with small faceted gemstones catching warm candlelight; no dialogue. Panel 3: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor gazing thoughtfully at the jeweled bindings; no dialogue. Lettering rules: Zero dialogue, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "541" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 542 — A Different Kind of Magic
+
+**Scene:** Ancient Mystic Sanctuary Library — Comparing Arcane Systems  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman -> Ancient Mystic Sanctuary Library  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (analytical, speaking calmly over his shoulder); CHAR-BaldRobedWoman -> Base sheet (pleasantly intrigued)  
+**Panels on this page:** 3  
+**Story part:** Part 542  
+**Exact source excerpt:**
+
+> "Your magic system is completely different from Asgard's.
+
+**Page description:** Glancing back at the bald robed woman, the man in dark armor remarks that her order's magic system operates on an entirely different foundation from that of the star-realm warriors.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor glancing calmly over his shoulder toward the bald robed woman from CHAR-BaldRobedWoman as his fingers rest lightly against the jeweled leather spines; speech bubble reads "Your magic system is completely different from the star-realm warriors'."  
+**Panel 2:** Medium shot of the bald robed woman from CHAR-BaldRobedWoman pausing in the warm golden corridor with a faint, appreciative smile, intrigued by his sharp observation; no dialogue.  
+**Panel 3:** Wide shot framing both figures in the quiet candlelit aisle between towering shelves of ancient tomes; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 542
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 542) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — warm amber beeswax candlelight and deep mahogany shadows across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance wearing the antique brushed-gold circular eye-shaped talisman pendant with an emerald gem. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor glancing calmly over his shoulder toward the bald robed woman from CHAR-BaldRobedWoman while his fingers rest lightly against jeweled leather book spines; speech bubble reads "Your magic system is completely different from the star-realm warriors'." Panel 2: Medium shot of the bald robed woman from CHAR-BaldRobedWoman pausing in the warm candlelit corridor with a faint appreciative smile; no dialogue. Panel 3: Wide shot framing both figures in the quiet candlelit aisle between towering shelves of ancient tomes; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "542" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 543 — Bloodline Power vs. Borrowed Dimensions
+
+**Scene:** Ancient Mystic Sanctuary Library — Dissecting the Source of Magic  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman -> Ancient Mystic Sanctuary Library  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (insightful, composed); CHAR-BaldRobedWoman -> Base sheet (quietly impressed)  
+**Panels on this page:** 3  
+**Story part:** Part 543  
+**Exact source excerpt:**
+
+> They rely on the divine power in their bloodlines, while you... borrow the power of the dimension."
+
+**Page description:** Cutting straight to the core principle, the man in dark armor notes that the star-realm warriors draw on innate divine bloodline power, whereas Earth's mystics borrow energy directly from other dimensions.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor walking slowly along the tall bookshelves in warm candlelight, speaking with effortless clarity; speech bubble reads "They rely on the divine power in their bloodlines..."  
+**Panel 2:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor turning his gaze directly to the bald robed woman from CHAR-BaldRobedWoman, his eyes sharp with insight; speech bubble reads "...while you borrow power from other dimensions."  
+**Panel 3:** Close-up on the bald robed woman from CHAR-BaldRobedWoman inclining her head slightly in quiet admiration at how swiftly he grasped the foundational truth of her art; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 543
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 543) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — rich golden beeswax candlelight illuminating the corridor and carved bookcases across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance wearing the antique brushed-gold circular eye-shaped talisman pendant with an emerald gem. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor walking slowly along the tall bookshelves in warm candlelight, speaking with effortless clarity; speech bubble reads "They rely on the divine power in their bloodlines..." Panel 2: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor turning his gaze directly to the bald robed woman from CHAR-BaldRobedWoman, his eyes sharp with insight; speech bubble reads "...while you borrow power from other dimensions." Panel 3: Close-up on the bald robed woman from CHAR-BaldRobedWoman inclining her head slightly in quiet admiration; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "543" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 544 — The Spatial Theory Alcove
+
+**Scene:** Ancient Mystic Sanctuary Library — Finding the Sapphire-Inlaid Volumes  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-StoutRobedMan (the stout robed man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-StoutRobedMan -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (walking purposefully to the sapphire-inlaid spatial section); CHAR-StoutRobedMan -> Base sheet (following at a cautious distance, surprised he found it unguided)  
+**Panels on this page:** 3  
+**Story part:** Part 544  
+**Exact source excerpt:**
+
+> Xiao Han continued walking towards the space theory area, his finger hovering above a row of sapphire-inlaid tomes.
+
+**Page description:** Navigating straight to the spatial theory section without needing a single direction, the man in dark armor pauses with his fingertips hovering above a row of sapphire-inlaid indigo volumes.
+
+**Panel 1:** Medium-wide shot of the man in dark armor from CHAR-ManInDarkArmor turning effortlessly into an arched wooden alcove marked by carved celestial-ring woodwork while the stout robed man from CHAR-StoutRobedMan trails a few steps behind looking startled; no dialogue.  
+**Panel 2:** Close-up on the fingertips of the man in dark armor from CHAR-ManInDarkArmor hovering inches above a neat row of `[Gem-Inlaid Spatial Tomes]`—heavy indigo-leather volumes set with faceted sapphire-blue gemstones along their embossed brass spines catching the warm candlelight; no dialogue.  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor pausing thoughtfully before the sapphire-inlaid shelf, eyes tracing the bindings with quiet precision; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 544
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-StoutRobedMan
+Create a full-colour 3:4 vertical comic page (Page 544) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — flickering amber candlelight from wall sconces glinting sharply off sapphire-blue spine gemstones across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-StoutRobedMan (the stout robed man) uses Base sheet appearance. Panel 1: Medium-wide shot of the man in dark armor from CHAR-ManInDarkArmor turning effortlessly into a carved spatial-theory alcove while the stout robed man from CHAR-StoutRobedMan trails a few steps behind looking surprised; no dialogue. Panel 2: Close-up on the fingertips of the man in dark armor from CHAR-ManInDarkArmor hovering above a neat row of heavy indigo-leather volumes inlaid with small faceted sapphire-blue gemstones along their embossed brass spines; no dialogue. Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor pausing thoughtfully before the sapphire-inlaid shelf; no dialogue. Lettering rules: Zero dialogue, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "544" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 545 — The Role of the Ring
+
+**Scene:** Ancient Mystic Sanctuary Library — Deducing the Medium  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (explaining his deduction calmly); CHAR-BaldRobedWoman -> Base sheet (wearing [Brass Double-Finger Ring] subtly at her belt/hand, listening)  
+**Panels on this page:** 3  
+**Story part:** Part 545  
+**Exact source excerpt:**
+
+> "Your magic is based on the borrowing and lending of dimensional energy, which explains why the hanging ring is needed as a medium."
+
+**Page description:** Continuing his deduction, the man in dark armor points out that borrowing dimensional energy explains why their order requires the brass double-finger sling ring as a channeling medium.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor speaking calmly beside the sapphire-inlaid shelves of `[Gem-Inlaid Spatial Tomes]`; speech bubble reads "Your magic is built on borrowing dimensional energy..."  
+**Panel 2:** Close-up on the antique `[Brass Double-Finger Ring]` clipped neatly at the sash of the bald robed woman from CHAR-BaldRobedWoman, its fine circular runes catching a glint of amber candlelight; continuation speech bubble reads "...which explains why that double ring is needed as a medium."  
+**Panel 3:** Medium shot of the bald robed woman from CHAR-BaldRobedWoman smiling softly in genuine approval, impressed by his effortless grasp of mystic mechanics; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 545
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 545) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — golden beeswax candlelight catching indigo leather, sapphire inlays, and antique brass across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance wearing the antique brushed-gold circular eye-shaped talisman pendant and a compact weathered antique-brass two-finger sling ring etched with fine circular runes clipped to her sash. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor speaking calmly beside the shelf of heavy indigo-leather volumes inlaid with sapphire-blue gemstones; speech bubble reads "Your magic is built on borrowing dimensional energy..." Panel 2: Close-up on the compact weathered antique-brass two-finger sling ring etched with fine circular runes clipped neatly at the sash of the bald robed woman from CHAR-BaldRobedWoman, catching warm amber candlelight; continuation speech bubble reads "...which explains why that double ring is needed as a medium." Panel 3: Medium shot of the bald robed woman from CHAR-BaldRobedWoman smiling softly in genuine approval; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "545" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 546 — Stunned by a Single Glance
+
+**Scene:** Ancient Mystic Sanctuary Library — The Librarian's Disbelief  
+**Characters used:** CHAR-StoutRobedMan (the stout robed man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-StoutRobedMan, CHAR-ManInDarkArmor -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-StoutRobedMan -> Base sheet (mouth dropping open in shock); CHAR-ManInDarkArmor -> Base sheet (already reaching for a volume)  
+**Panels on this page:** 3  
+**Story part:** Part 546  
+**Exact source excerpt:**
+
+> Wang opened his mouth in surprise: "You just glanced at the bookshelf classification..."
+
+**Page description:** His jaw dropping in astonishment, the stout robed librarian stammers out that the stranger deduced the core principles of their magic from nothing more than a single glance at the shelves.
+
+**Panel 1:** Close-up on the stout robed man from CHAR-StoutRobedMan staring wide-eyed with his mouth slightly agape in the warm candlelit alcove; speech bubble reads "You only glanced at the bookshelf classifications..."  
+**Panel 2:** Medium shot showing the stout robed man from CHAR-StoutRobedMan gesturing incredulously toward the towering shelves while looking at the man in dark armor from CHAR-ManInDarkArmor; no dialogue.  
+**Panel 3:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor already turning back toward the `[Gem-Inlaid Spatial Tomes]` with a calm, unbothered expression as he reaches smoothly for one thick volume; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 546
+
+Use - sheet reference CHAR-StoutRobedMan, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 546) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — rich golden-amber beeswax candlelight illuminating the spatial-theory alcove across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-StoutRobedMan (the stout robed man) uses Base sheet appearance; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up on the stout robed man from CHAR-StoutRobedMan staring wide-eyed with his mouth slightly agape in the candlelit alcove; speech bubble reads "You only glanced at the bookshelf classifications..." Panel 2: Medium shot showing the stout robed man from CHAR-StoutRobedMan gesturing incredulously toward the towering mahogany shelves; no dialogue. Panel 3: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor turning calmly toward the sapphire-inlaid indigo volumes and reaching for a thick tome; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "546" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 547 — Pulling Down Basic Space Principles
+
+**Scene:** Ancient Mystic Sanctuary Library — Opening the Spatial Tome  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (holding open a sapphire-inlaid spatial tome, flipping swiftly)  
+**Panels on this page:** 3  
+**Story part:** Part 547  
+**Exact source excerpt:**
+
+> Xiao Han had already taken down "Basic Space Principles" and was flipping through it quickly.
+
+**Page description:** Having already pulled down the thick indigo volume titled *Basic Space Principles*, the man in dark armor cracks it open and begins flipping rapidly through its parchment pages.
+
+**Panel 1:** Close-up on the hands of the man in dark armor from CHAR-ManInDarkArmor sliding one heavy indigo `[Gem-Inlaid Spatial Tomes]` volume smoothly off the mahogany shelf, its embossed brass cover label cleanly reading "BASIC SPACE PRINCIPLES"; no dialogue.  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor holding the heavy open tome in his left hand beneath a glowing `[Brass Library Candelabras]` stand while his right thumb begins flicking swiftly through the aged ivory pages; no dialogue.  
+**Panel 3:** Over-the-shoulder close-up of the open parchment pages filled with intricate hand-drawn geometric folding circles, dimensional coordinates, and crisp ink calligraphy catching the warm amber light; subtle SFX reads "FLIP—FLIP—".
+
+# FINAL IMAGE PROMPT — PAGE 547
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 547) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — golden beeswax candlelight illuminating the indigo leather binding and ivory parchment pages across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up on the hands of the man in dark armor from CHAR-ManInDarkArmor sliding a heavy indigo-leather volume inlaid with small sapphire-blue gemstones smoothly off the mahogany shelf, its embossed brass cover title reading "BASIC SPACE PRINCIPLES"; no dialogue. Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor holding the heavy open tome in his left hand beneath a hammered-bronze floor candelabra while his right hand begins flicking rapidly through the aged ivory pages; no dialogue. Panel 3: Over-the-shoulder close-up of the open parchment pages filled with dense hand-drawn geometric folding diagrams and ink calligraphy; crisp SFX reads "FLIP—FLIP—". Lettering rules: Include ONLY the exact quoted book title and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "547" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 548 — Superhuman Speed-Reading
+
+**Scene:** Ancient Mystic Sanctuary Library — Blur of Turning Pages  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-StoutRobedMan (the stout robed man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-StoutRobedMan -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (turning pages in a crisp motion blur with razor-sharp focus); CHAR-StoutRobedMan -> Base sheet (watching wide-eyed)  
+**Panels on this page:** 3  
+**Story part:** Part 548  
+**Exact source excerpt:**
+
+> His fingers turned the pages at a speed unattainable by humans, lingering on each page for no more than a second.
+
+**Page description:** His fingers become a crisp blur as he flips through the thick grimoire at impossible superhuman speed, absorbing every dense diagram and line of text in less than a second per page.
+
+**Panel 1:** Dynamic close-up on the open `[Gem-Inlaid Spatial Tomes]` volume as the fingers of the man in dark armor from CHAR-ManInDarkArmor riffle the thick parchment pages in a rapid motion-blurred fan, stirring tiny golden dust motes in the candlelight; crisp SFX reads "FSHHH-FSHHH-FSHHH!".  
+**Panel 2:** Tight close-up on the focused eyes of the man in dark armor from CHAR-ManInDarkArmor darting cleanly across the reflected parchment glow with calm, superhuman processing speed; narrator box reads "No human eye could follow—barely a fraction of a second per page."  
+**Panel 3:** Medium shot of the stout robed man from CHAR-StoutRobedMan staring from across the alcove, his eyebrows shooting up as the breeze from the rapidly flipping pages makes a nearby candle flame flicker; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 548
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-StoutRobedMan
+Create a full-colour 3:4 vertical comic page (Page 548) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — flickering amber candlelight dancing across rapidly turning ivory pages and nearby faces across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-StoutRobedMan (the stout robed man) uses Base sheet appearance. Panel 1: Dynamic close-up on the open sapphire-inlaid indigo tome as the fingers of the man in dark armor from CHAR-ManInDarkArmor riffle the thick parchment pages in a rapid motion-blurred fan, stirring tiny dust motes in the candlelight; crisp SFX reads "FSHHH-FSHHH-FSHHH!". Panel 2: Tight close-up on the focused eyes of the man in dark armor from CHAR-ManInDarkArmor darting cleanly across the reflected parchment glow; narrator box reads "No human eye could follow—barely a fraction of a second per page." Panel 3: Medium shot of the stout robed man from CHAR-StoutRobedMan staring from across the alcove as the breeze from the flipping pages makes a nearby beeswax candle flame flicker; no dialogue. Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "548" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 549 — Months of Study in Two Minutes
+
+**Scene:** Ancient Mystic Sanctuary Library — Total Photographic Retention  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (finishing the final pages effortlessly); CHAR-BaldRobedWoman -> Base sheet (watching calmly with quiet fascination)  
+**Panels on this page:** 3  
+**Story part:** Part 549  
+**Exact source excerpt:**
+
+> Classics that would take an ordinary person several months to study could be completely memorized in less than two minutes in his hands.
+
+**Page description:** A classic treatise that takes ordinary apprentices months of grueling study is completely absorbed and memorized in under two minutes in his hands.
+
+**Panel 1:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor flipping through the final quarter of the heavy `[Gem-Inlaid Spatial Tomes]` volume, his posture relaxed and completely unstrained beneath the warm golden candelabra light; narrator box reads "A classic requiring months of study for an ordinary apprentice..."  
+**Panel 2:** Stylized visual-mind overlay behind the profile of the man in dark armor from CHAR-ManInDarkArmor showing translucent glowing ivory pages, geometric portal runes, and spatial equations snapping neatly into crisp mental alignment; narrator box reads "...was memorized down to the last syllable in under two minutes."  
+**Panel 3:** Medium close-up of the bald robed woman from CHAR-BaldRobedWoman watching silently from a few paces away, her eyes gleaming with quiet fascination at the sheer speed of his mind; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 549
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 549) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — rich golden beeswax candlelight across all panels, accented by subtle translucent amber-gold mental diagrams floating softly behind the profile in Panel 2. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance wearing the antique brushed-gold circular eye-shaped talisman pendant with an emerald gem. Panel 1: Medium shot of the man in dark armor from CHAR-ManInDarkArmor flipping through the final pages of the heavy sapphire-inlaid indigo tome, relaxed beneath warm candelabra light; narrator box reads "A classic requiring months of study for an ordinary apprentice..." Panel 2: Close-up profile of the man in dark armor from CHAR-ManInDarkArmor in the candlelit alcove with subtle translucent golden mental projections of geometric portal diagrams and spatial equations aligning cleanly in the shadowy air behind him; narrator box reads "...was memorized down to the last syllable in under two minutes." Panel 3: Medium close-up of the bald robed woman from CHAR-BaldRobedWoman watching silently with quiet fascination; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "549" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 550 — Key Concepts Synthesized
+
+**Scene:** Ancient Mystic Sanctuary Library — Murmuring the Core Principles  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (deep in focused thought, turning the last page)  
+**Panels on this page:** 3  
+**Story part:** Part 550  
+**Exact source excerpt:**
+
+> "Space folding... Dimension positioning... Energy anchor point..."
+
+**Page description:** Turning the final parchment leaf, the man in dark armor murmurs the three pillars of portal craft aloud—space folding, dimensional positioning, and energy anchor points.
+
+**Panel 1:** Close-up on the hand of the man in dark armor from CHAR-ManInDarkArmor turning the final thick ivory page of the `[Gem-Inlaid Spatial Tomes]` volume, exposing an intricate circular spatial-anchor diagram; speech bubble reads "Space folding..."  
+**Panel 2:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor looking up slightly from the open book, his eyes tracking invisible coordinates in the candlelit air; speech bubble reads "Dimensional positioning..."  
+**Panel 3:** Tight close-up on his composed, analytical face illuminated by warm golden candle glow as the pieces lock together in his mind; speech bubble reads "Energy anchor points..."
+
+# FINAL IMAGE PROMPT — PAGE 550
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 550) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — rich golden-amber beeswax candlelight illuminating the open parchment diagram and his face across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up on the hand of the man in dark armor from CHAR-ManInDarkArmor turning the final thick ivory page of the sapphire-inlaid indigo tome, exposing an intricate circular spatial-anchor diagram; speech bubble reads "Space folding..." Panel 2: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor looking up slightly from the open book, eyes tracking invisible coordinates in the candlelit air; speech bubble reads "Dimensional positioning..." Panel 3: Tight close-up on his composed, analytical face illuminated by warm golden candle glow; speech bubble reads "Energy anchor points..." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "550" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 551 — Closing the Book
+
+**Scene:** Ancient Mystic Sanctuary Library — Contemplating a Live Test  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (closing the tome cleanly, eyes gleaming with thought); CHAR-BaldRobedWoman -> Base sheet (watching curiously)  
+**Panels on this page:** 3  
+**Story part:** Part 551  
+**Exact source excerpt:**
+
+> Xiao Han closed the book, his eyes gleaming with thought.
+
+**Page description:** Snapping the heavy sapphire-inlaid grimoire cleanly shut, the man in dark armor pauses with eyes gleaming thoughtfully as he decides to test the theory immediately.
+
+**Panel 1:** Close-up on the heavy indigo `[Gem-Inlaid Spatial Tomes]` volume closing smoothly between the hands of the man in dark armor from CHAR-ManInDarkArmor, sending a faint puff of golden dust drifting into the candlelight; crisp SFX reads "THUMP."  
+**Panel 2:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor tucking the closed tome neatly beneath his left arm, his dark eyes gleaming sharply with experimental curiosity; no dialogue.  
+**Panel 3:** Medium shot of the bald robed woman from CHAR-BaldRobedWoman watching with a subtle, knowing spark in her eyes as she guesses what he is about to attempt; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 551
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 551) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — warm amber beeswax candlelight illuminating drifting dust motes and both figures across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance wearing the antique brushed-gold circular eye-shaped talisman pendant with an emerald gem. Panel 1: Close-up on the heavy sapphire-inlaid indigo tome closing smoothly between the hands of the man in dark armor from CHAR-ManInDarkArmor, sending a faint puff of dust drifting into the candlelight; crisp SFX reads "THUMP." Panel 2: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor tucking the closed tome neatly beneath his left arm, his eyes gleaming sharply with experimental curiosity; no dialogue. Panel 3: Medium shot of the bald robed woman from CHAR-BaldRobedWoman watching with a subtle, knowing spark in her eyes; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "551" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 552 — Faint Sparks in the Air
+
+**Scene:** Ancient Mystic Sanctuary Library — First Attempt at Portal Weaving  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (raising his right hand, tracing a circular arc without a sling ring)  
+**Panels on this page:** 3  
+**Story part:** Part 552  
+**Exact source excerpt:**
+
+> He raised his right hand and tried to draw the trajectory of the portal as described in the book, but only a few faint sparks were stirred in the air and then dissipated.
+
+**Page description:** Raising his bare right hand, the man in dark armor traces the portal trajectory described in the book—stirring only a handful of delicate golden sparks that flicker briefly and fade away.
+
+**Panel 1:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor raising his right hand gracefully in the candlelit alcove, sweeping his fingers through a precise circular arc in the empty air; no dialogue.  
+**Panel 2:** Close-up on his moving fingertips as a few tiny, delicate golden-orange sparks crackle briefly to life along his hand's circular trail—promising yet far too fragile to hold; subtle SFX reads "tzzzt...".  
+**Panel 3:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor watching the last few tiny amber embers drift downward and vanish into the shadows, his brow furrowing slightly in thoughtful analysis; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 552
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 552) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — golden beeswax candlelight accented briefly by tiny crackling orange-gold sparks in Panel 2 before fading back to quiet amber shadows in Panel 3. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Medium shot of the man in dark armor from CHAR-ManInDarkArmor raising his bare right hand gracefully in the candlelit alcove, sweeping his fingers through a precise circular arc in empty air; no dialogue. Panel 2: Close-up on his moving fingertips as a handful of tiny, delicate golden-orange sparks crackle briefly to life along the circular trail and begin to fizzle out; subtle SFX reads "tzzzt...". Panel 3: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor watching the last few tiny embers drift downward and vanish into the shadows, thoughtful and analytical; no dialogue. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "552" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 553 — Laws of Magic
+
+**Scene:** Ancient Mystic Sanctuary Library — Gentle Teasing  
+**Characters used:** CHAR-BaldRobedWoman (the bald robed woman), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BaldRobedWoman, CHAR-ManInDarkArmor -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-BaldRobedWoman -> Base sheet (subtle, amused smile); CHAR-ManInDarkArmor -> Base sheet (unbothered, lowering his hand)  
+**Panels on this page:** 3  
+**Story part:** Part 553  
+**Exact source excerpt:**
+
+> The corners of Master Ancient One's mouth rose slightly: "It seems that even a superman needs to abide by the basic laws of magic."
+
+**Page description:** A faint, amused smile curves the bald robed woman's lips as she dryly remarks that even a superhuman must respect the fundamental laws of magic.
+
+**Panel 1:** Close-up on the bald robed woman from CHAR-BaldRobedWoman as the corners of her mouth lift in a subtle, warmly amused smile in the amber candlelight; speech bubble reads "It seems that even a superhuman must abide by the basic laws of magic."  
+**Panel 2:** Medium two-shot showing the bald robed woman from CHAR-BaldRobedWoman standing serenely with hands folded while the man in dark armor from CHAR-ManInDarkArmor lowers his right hand calmly, completely unfazed; no dialogue.  
+**Panel 3:** Close-up on the face of the man in dark armor from CHAR-ManInDarkArmor offering a faint, easygoing smile in return; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 553
+
+Use - sheet reference CHAR-BaldRobedWoman, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 553) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — rich golden-amber beeswax candlelight illuminating the alcove across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance wearing the antique brushed-gold circular eye-shaped talisman pendant with an emerald gem; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up on the bald robed woman from CHAR-BaldRobedWoman as the corners of her mouth lift in a subtle, warmly amused smile in the amber candlelight; speech bubble reads "It seems that even a superhuman must abide by the basic laws of magic." Panel 2: Medium two-shot showing the bald robed woman from CHAR-BaldRobedWoman standing serenely with hands folded while the man in dark armor from CHAR-ManInDarkArmor lowers his right hand calmly; no dialogue. Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor offering a faint, easygoing smile in return; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "553" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 554 — Just Testing a Theory
+
+**Scene:** Ancient Mystic Sanctuary Library — Returning the Tome  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (relaxed, unbothered, sliding the book back); CHAR-BaldRobedWoman -> Base sheet (attentive)  
+**Panels on this page:** 3  
+**Story part:** Part 554  
+**Exact source excerpt:**
+
+> Xiao Han didn't take it as an offense: "I'm just testing a theory."
+
+**Page description:** Taking her gentle teasing completely in stride, the man in dark armor slides the sapphire-inlaid volume neatly back onto the shelf, explaining he was simply testing a hypothesis.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor shrugging lightly with an easy, unbothered expression; speech bubble reads "I'm just testing a theory."  
+**Panel 2:** Close-up on his hand sliding the heavy indigo `[Gem-Inlaid Spatial Tomes]` volume smoothly back into its exact spot among the sapphire-inlaid books; no dialogue.  
+**Panel 3:** Medium shot of the bald robed woman from CHAR-BaldRobedWoman tilting her head slightly in curiosity, waiting to hear his conclusion; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 554
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 554) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — golden beeswax candlelight illuminating the alcove shelves and both figures across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance wearing the antique brushed-gold circular eye-shaped talisman pendant with an emerald gem. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor shrugging lightly with an easy, unbothered expression; speech bubble reads "I'm just testing a theory." Panel 2: Close-up on his hand sliding the heavy sapphire-inlaid indigo tome smoothly back into its exact spot on the mahogany shelf; no dialogue. Panel 3: Medium shot of the bald robed woman from CHAR-BaldRobedWoman tilting her head slightly in quiet curiosity; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "554" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 555 — Stored Inside His Mind
+
+**Scene:** Ancient Mystic Sanctuary Library — Tapping His Temple  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman), CHAR-StoutRobedMan (the stout robed man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman, CHAR-StoutRobedMan -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (tapping his temple calmly); CHAR-BaldRobedWoman -> Base sheet (intrigued); CHAR-StoutRobedMan -> Base sheet (startled)  
+**Panels on this page:** 3  
+**Story part:** Part 555  
+**Exact source excerpt:**
+
+> He pointed to his temple and said, "I have memorized all the knowledge here, but I currently lack the energy channel to cast spells.
+
+**Page description:** Tapping two fingers lightly against his temple, the man in dark armor calmly explains that he has already memorized the entire volume—he merely lacks the proper energy channel to cast the spell yet.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor tapping his index finger lightly against his temple with calm confidence; speech bubble reads "I've already memorized all the knowledge in that book..."  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor gesturing briefly at his empty palm, where the faint sparks vanished moments earlier; speech bubble reads "...I just don't have the energy channel to cast spells yet."  
+**Panel 3:** Medium two-shot of the bald robed woman from CHAR-BaldRobedWoman listening with sharp interest while, behind her, the stout robed man from CHAR-StoutRobedMan freezes in absolute disbelief; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 555
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman, CHAR-StoutRobedMan
+Create a full-colour 3:4 vertical comic page (Page 555) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — rich golden-amber beeswax candlelight illuminating the alcove across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance wearing the antique brushed-gold circular eye-shaped talisman pendant with an emerald gem; CHAR-StoutRobedMan (the stout robed man) uses Base sheet appearance. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor tapping his index finger lightly against his temple with calm confidence; speech bubble reads "I've already memorized all the knowledge in that book..." Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor glancing at his empty open palm; speech bubble reads "...I just don't have the energy channel to cast spells yet." Panel 3: Medium two-shot of the bald robed woman from CHAR-BaldRobedWoman listening with sharp interest while the stout robed man from CHAR-StoutRobedMan freezes behind her in shock; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "555" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 556 — Himself as the Medium
+
+**Scene:** Ancient Mystic Sanctuary Library — A Radical Idea  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (calm, visionary); CHAR-BaldRobedWoman -> Base sheet (deeply intrigued)  
+**Panels on this page:** 3  
+**Story part:** Part 556  
+**Exact source excerpt:**
+
+> I will consider using the energy in my body as a medium to perform magic when I return."
+
+**Page description:** Casually proposing a radical idea, the man in dark armor says he plans to experiment with using the immense energy inside his own body as a substitute medium once he returns home.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor resting one hand lightly over his dark-and-gold armored chest, speaking as if proposing a routine science experiment; speech bubble reads "Once I return, I'll try using the energy inside my own body as the medium to cast magic."  
+**Panel 2:** Close-up on the bald robed woman from CHAR-BaldRobedWoman as her eyes widen fractionally in genuine fascination—considering a path no sorcerer has ever walked; no dialogue.  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor turning away calmly from the spatial shelf as candle flames glow softly around his silhouette; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 556
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 556) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — rich golden beeswax candlelight catching the gold trim of dark armor and saffron robes across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance wearing the antique brushed-gold circular eye-shaped talisman pendant with an emerald gem. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor resting one hand lightly over his dark-and-gold armored chest, speaking calmly; speech bubble reads "Once I return, I'll try using the energy inside my own body as the medium to cast magic." Panel 2: Close-up on the bald robed woman from CHAR-BaldRobedWoman as her eyes widen fractionally in genuine fascination; no dialogue. Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor turning calmly from the spatial shelf amid warm flickering candlelight; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "556" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 557 — From Wariness to Pure Shock
+
+**Scene:** Ancient Mystic Sanctuary Library — The Librarian's Realization  
+**Characters used:** CHAR-StoutRobedMan (the stout robed man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-StoutRobedMan, CHAR-ManInDarkArmor -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-StoutRobedMan -> Base sheet (utterly stunned, wariness completely replaced by shock); CHAR-ManInDarkArmor -> Base sheet (composed)  
+**Panels on this page:** 3  
+**Story part:** Part 557  
+**Exact source excerpt:**
+
+> Wang's expression went from wariness to pure shock.
+
+**Page description:** All lingering suspicion vanishes from the stout robed librarian's face, replaced entirely by wide-eyed, speechless astonishment.
+
+**Panel 1:** Close-up on the face of the stout robed man from CHAR-StoutRobedMan as his guarded frown completely collapses into wide-eyed, jaw-slack astonishment in the warm candlelit alcove; narrator box reads "His wariness melted instantly into pure shock."  
+**Panel 2:** Medium shot of the stout robed man from CHAR-StoutRobedMan glancing rapidly from the thick indigo `[Gem-Inlaid Spatial Tomes]` volume back on the shelf to the calm figure of the man in dark armor from CHAR-ManInDarkArmor; no dialogue.  
+**Panel 3:** Medium shot of the stout robed man from CHAR-StoutRobedMan taking half a step closer, his hands rising slightly in disbelief as he struggles to process what he just witnessed; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 557
+
+Use - sheet reference CHAR-StoutRobedMan, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 557) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — golden beeswax candlelight highlighting expressive shadows across the librarian's face in all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-StoutRobedMan (the stout robed man) uses Base sheet appearance; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up on the face of the stout robed man from CHAR-StoutRobedMan as his guarded expression completely collapses into wide-eyed astonishment; narrator box reads "His wariness melted instantly into pure shock." Panel 2: Medium shot of the stout robed man from CHAR-StoutRobedMan glancing rapidly from the thick sapphire-inlaid indigo tome on the shelf to the calm figure of the man in dark armor from CHAR-ManInDarkArmor; no dialogue. Panel 3: Medium shot of the stout robed man from CHAR-StoutRobedMan taking half a step closer with hands raised slightly in disbelief; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "557" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 558 — Memorized the Entire Book?
+
+**Scene:** Ancient Mystic Sanctuary Library — Disbelieving Question  
+**Characters used:** CHAR-StoutRobedMan (the stout robed man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-StoutRobedMan, CHAR-ManInDarkArmor -> Ancient Mystic Sanctuary Library (Spatial Theory Alcove)  
+**Active character states:** CHAR-StoutRobedMan -> Base sheet (stammering in shock, pointing at the thick tome); CHAR-ManInDarkArmor -> Base sheet (calm, lightly amused)  
+**Panels on this page:** 3  
+**Story part:** Part 558  
+**Exact source excerpt:**
+
+> "You...you memorized the entire book?"
+
+**Page description:** Pointing incredulously at the thick sapphire-inlaid treatise back on the shelf, the stout robed librarian stammers out whether he truly memorized the entire book in two minutes.
+
+**Panel 1:** Medium close-up of the stout robed man from CHAR-StoutRobedMan pointing a slightly trembling finger toward the thick `[Gem-Inlaid Spatial Tomes]` volume on the shelf; speech bubble reads "You... you memorized the entire book?!"  
+**Panel 2:** Close-up on the thick, dense indigo-leather spine of the spatial treatise sitting back on the mahogany shelf, emphasizing its hundreds of pages of complex arcane theory; no dialogue.  
+**Panel 3:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor glancing back at the librarian with a calm, faintly amused half-smile; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 558
+
+Use - sheet reference CHAR-StoutRobedMan, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 558) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — golden amber beeswax candlelight illuminating the alcove across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-StoutRobedMan (the stout robed man) uses Base sheet appearance; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Medium close-up of the stout robed man from CHAR-StoutRobedMan pointing incredulously toward the thick sapphire-inlaid indigo tome on the mahogany shelf; speech bubble reads "You... you memorized the entire book?!" Panel 2: Close-up on the thick embossed indigo-leather spine inlaid with sapphire gemstones sitting on the shelf; no dialogue. Panel 3: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor glancing back at the librarian with a calm, faintly amused half-smile; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "558" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 559 — More Than Just One
+
+**Scene:** Ancient Mystic Sanctuary Library — Just Getting Started  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-StoutRobedMan (the stout robed man), CHAR-BaldRobedWoman (the bald robed woman)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-StoutRobedMan, CHAR-BaldRobedWoman -> Ancient Mystic Sanctuary Library  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (casual, confident); CHAR-StoutRobedMan -> Base sheet (even more stunned); CHAR-BaldRobedWoman -> Base sheet (serene, amused)  
+**Panels on this page:** 3  
+**Story part:** Part 559  
+**Exact source excerpt:**
+
+> "There's more than just this one."
+
+**Page description:** Answering casually that he's nowhere near done with just one book, the man in dark armor leaves the librarian reeling while the bald robed woman watches with quiet amusement.
+
+**Panel 1:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor speaking casually over his shoulder with an effortless, unhurried smile; speech bubble reads "There's more than just this one."  
+**Panel 2:** Medium two-shot showing the stout robed man from CHAR-StoutRobedMan blinking rapidly in renewed disbelief beside the bald robed woman from CHAR-BaldRobedWoman, who wears a gentle, knowing smile; no dialogue.  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor stepping smoothly out of the spatial alcove back into the grand candlelit aisle; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 559
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-StoutRobedMan, CHAR-BaldRobedWoman
+Create a full-colour 3:4 vertical comic page (Page 559) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — rich golden beeswax candlelight across the alcove and main library aisle in all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-StoutRobedMan (the stout robed man) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance wearing the antique brushed-gold circular eye-shaped talisman pendant with an emerald gem. Panel 1: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor speaking casually over his shoulder with an effortless smile; speech bubble reads "There's more than just this one." Panel 2: Medium two-shot showing the stout robed man from CHAR-StoutRobedMan blinking in renewed disbelief beside the bald robed woman from CHAR-BaldRobedWoman, who wears a gentle knowing smile; no dialogue. Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor stepping smoothly out of the spatial alcove back into the grand candlelit aisle; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "559" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 560 — Moving to the Next Bookshelf
+
+**Scene:** Ancient Mystic Sanctuary Library — Continuing the Study Tour  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-BaldRobedWoman (the bald robed woman), CHAR-StoutRobedMan (the stout robed man)  
+**Active location(s):** CHAR-ManInDarkArmor, CHAR-BaldRobedWoman, CHAR-StoutRobedMan -> Ancient Mystic Sanctuary Library  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (striding calmly to the next towering bookcase); CHAR-BaldRobedWoman -> Base sheet (following serenely); CHAR-StoutRobedMan -> Base sheet (hurrying along behind, still amazed)  
+**Panels on this page:** 3  
+**Story part:** Part 560  
+**Exact source excerpt:**
+
+> Xiao Han walked to the next bookshelf.
+
+**Page description:** Without slowing down, the man in dark armor strides purposefully down the candlelit corridor to the next towering mahogany bookcase as the mystic master and librarian trail behind.
+
+**Panel 1:** Wide shot down the lofty candlelit library corridor as the man in dark armor from CHAR-ManInDarkArmor walks smoothly past a tall glowing `[Brass Library Candelabras]` stand toward the next massive dark-mahogany bookcase; no dialogue.  
+**Panel 2:** Medium shot from behind showing the bald robed woman from CHAR-BaldRobedWoman strolling serenely behind him while the stout robed man from CHAR-StoutRobedMan hurries slightly to keep pace, still shaking his head in quiet amazement; no dialogue.  
+**Panel 3:** Medium close-up of the man in dark armor from CHAR-ManInDarkArmor pausing before a fresh towering wall of crimson-, emerald-, and obsidian-bound mystic volumes, eyes already scanning the spines; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 560
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BaldRobedWoman, CHAR-StoutRobedMan
+Create a full-colour 3:4 vertical comic page (Page 560) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM CANDLELIT SANCTUARY INTERIOR — rich golden-amber beeswax candlelight illuminating the grand library corridor and towering shelves across all panels. Panel Locations (Locked): Panel 1: Ancient Mystic Sanctuary Library; Panel 2: Ancient Mystic Sanctuary Library; Panel 3: Ancient Mystic Sanctuary Library (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BaldRobedWoman (the bald robed woman) uses Base sheet appearance wearing the antique brushed-gold circular eye-shaped talisman pendant with an emerald gem; CHAR-StoutRobedMan (the stout robed man) uses Base sheet appearance. Panel 1: Wide shot down the lofty candlelit library corridor as the man in dark armor from CHAR-ManInDarkArmor walks smoothly past a tall hammered-bronze floor candelabra toward the next massive mahogany bookcase; no dialogue. Panel 2: Medium shot showing the bald robed woman from CHAR-BaldRobedWoman strolling serenely behind him while the stout robed man from CHAR-StoutRobedMan hurries slightly to keep pace in quiet amazement; no dialogue. Panel 3: Medium close-up of the man in dark armor from CHAR-ManInDarkArmor pausing before a towering wall of crimson-, emerald-, and obsidian-bound mystic volumes, eyes already scanning the spines; no dialogue. Lettering rules: Zero dialogue, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "560" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

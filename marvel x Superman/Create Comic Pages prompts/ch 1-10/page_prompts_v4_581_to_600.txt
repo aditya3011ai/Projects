@@ -1,0 +1,543 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 30/49: Pages 581–600 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 581–600).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[High-Tech Private Laboratory]` — Sleek circular subterranean workshop with gleaming brushed-steel workbenches, glass walls, articulated robotic assembly arms, bright cool-white overhead workshop lighting, and floating cyan holographic diagnostic screens.
+  - `[Pure Black Emblem Armor]` — Empty, sleek, form-fitting full-body armor suspended upright on an illuminated assembly gantry in the center of the lab; crafted from an ultra-matte light-absorbing pure-black alloy with zero surface glare, open sculpted high-collar neckline (no helmet), and a single clean minimalist brushed-gold S-shaped geometric emblem centered on the chest.
+  - `[Glowing Chest Reactor]` — Circular brushed-titanium miniature energy core recessed into the center of the bearded man's chest, emitting a steady soft pale cyan-blue glow beneath his dark workshop shirt.
+  - `[Espresso Mug]` — Small sleek matte-white ceramic espresso cup resting on the brushed-steel workbench.
+  - `[Solar Core Golden Ocean]` — Vast radiant interior of the sun filled with flowing, silk-like streams and luminous vortices of incandescent golden plasma.
+
+---
+
+# PAGE 581 — Every Expression Visible
+
+**Scene:** High-Tech Private Laboratory — Designing for Presence  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Private Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet in dark rolled-sleeve workshop shirt with Glowing Chest Reactor, dark circles under eyes, artistic pride  
+**Panels on this page:** 3  
+**Story part:** Part 581  
+**Exact source excerpt:**
+
+> I want his expression to be clearly seen."
+
+**Page description:** Smiling with an artist's flair, the bearded man explains why he removed the helmet—he wants the wearer's face and expression to remain completely unobstructed.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan leaning slightly toward the open-collared holographic armor projection in the High-Tech Private Laboratory, tired eyes gleaming with theatrical satisfaction; speech bubble reads "I want his expression to be clearly seen."  
+**Panel 2:** Medium shot of the translucent cyan 3D armor hologram rotating smoothly with its open sculpted high collar, showing clean aerodynamic shoulders and zero facial cover; no dialogue.  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan tapping a glowing "EXECUTE" hologram button with a brisk flick of his finger; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 581
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 581) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — crisp cool-white overhead workshop lights paired with glowing cyan-and-gold holographic projections across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory; Panel 2: High-Tech Private Laboratory; Panel 3: High-Tech Private Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark rolled-sleeve workshop shirt with glowing pale cyan-blue circular chest core and tired dark circles under his eyes. Panel 1: Close-up on the bearded man from CHAR-BeardedMan leaning toward a floating cyan armor hologram in his sleek high-tech laboratory, tired eyes gleaming with artistic satisfaction; speech bubble reads "I want his expression to be clearly seen." Panel 2: Medium shot of the rotating translucent cyan 3D armor wireframe featuring an open sculpted high collar and zero helmet or faceplate; no dialogue. Panel 3: Medium shot of the bearded man from CHAR-BeardedMan tapping a floating glowing confirmation button in midair with a confident flick of his finger; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "581" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 582 — Robotic Arms at Work
+
+**Scene:** High-Tech Private Laboratory — Precision Fabrication  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Private Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet in dark rolled-sleeve workshop shirt with Glowing Chest Reactor, dark circles under eyes  
+**Panels on this page:** 3  
+**Story part:** Part 582  
+**Exact source excerpt:**
+
+> The robotic arm immediately executed the command, adjusting the details of the pure black armor suspended in the center.
+
+**Page description:** Whirring smoothly into motion, the lab's articulated robotic arms descend upon the suspended pure-black armor in the center of the room to sculpt its final contours.
+
+**Panel 1:** Wide shot of the center of the High-Tech Private Laboratory as two gleaming articulated robotic arms swing cleanly into position around the Pure Black Emblem Armor suspended upright on its central illuminated gantry; narrator box reads "The robotic arms immediately executed the command..."  
+**Panel 2:** Detailed close-up of a precision laser-guided robotic manipulator adjusting the contoured seam along the matte-black chestplate of the Pure Black Emblem Armor with microscopic sparks; narrator box reads "...refining the details of the pure black armor suspended at the center."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan watching the robotic assembly with arms lightly folded and a pleased nod; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 582
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 582) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — crisp cool-white overhead workshop lighting and subtle cyan gantry under-lighting across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory; Panel 2: High-Tech Private Laboratory Assembly Gantry; Panel 3: High-Tech Private Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark rolled-sleeve workshop shirt with glowing pale cyan-blue circular chest core and tired dark circles under his eyes. Panel 1: Wide shot of the circular high-tech laboratory as two gleaming articulated robotic assembly arms swing smoothly around an empty, sleek, form-fitting ultra-matte pure-black full-body armor with an open collar suspended upright on a central lit gantry; narrator box reads "The robotic arms immediately executed the command..." Panel 2: Close-up on a precision laser-tipped robotic claw micro-adjusting the sculpted seam of the light-absorbing matte-black chestplate with tiny crisp golden sparks; narrator box reads "...refining the details of the pure black armor suspended at the center." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan watching the precision work with arms folded and a quiet nod; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "582" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 583 — Light-Absorbing Darkness
+
+**Scene:** High-Tech Private Laboratory — Zero Surface Reflection  
+**Characters used:** None  
+**Active location(s):** Environment/Object only -> Central Assembly Gantry in High-Tech Private Laboratory  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 583  
+**Exact source excerpt:**
+
+> There was no reflection on the surface of the armor, as if it could absorb all the light around it.
+
+**Page description:** Bathed directly beneath blinding workshop spotlights, the suspended armor casts back not a single glint of glare—its ultra-matte black finish drinks in every ray of surrounding light.
+
+**Panel 1:** Striking low-angle full shot of the empty Pure Black Emblem Armor suspended upright under direct overhead white spotlights in the High-Tech Private Laboratory, its ultra-matte obsidian silhouette standing out like a crisp cutout of pure void; narrator box reads "Not a single reflection glinted off the armor's surface..."  
+**Panel 2:** Extreme close-up sweeping across the curved shoulder pauldron and gauntlet of the Pure Black Emblem Armor—velvety light-absorbing matte black with zero specular highlight, framed against gleaming chrome gantry clamps behind it; narrator box reads "...as if it absorbed every ray of light around it."  
+**Panel 3:** Medium shot from the back-three-quarter angle highlighting the sleek, sculptural musculature of the matte-black suit suspended silently in the bright lab; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 583
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 583) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — sharp bright overhead white spotlights contrasting dramatically against the zero-reflection light-absorbing matte-black armor across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory Assembly Gantry; Panel 2: High-Tech Private Laboratory Assembly Gantry; Panel 3: High-Tech Private Laboratory Assembly Gantry (zero location bleed). Active Character State Overrides: No characters visible (empty armor only). Panel 1: Striking low-angle full shot of the empty, sleek, form-fitting ultra-matte pure-black full-body armor with an open collar suspended upright beneath bright overhead laboratory spotlights, showing zero surface glare; narrator box reads "Not a single reflection glinted off the armor's surface..." Panel 2: Extreme close-up across the sculpted shoulder and forearm of the ultra-matte black armor, velvety pure darkness absorbing all light in sharp contrast to the shiny chrome gantry clamps behind it; narrator box reads "...as if it absorbed every ray of light around it." Panel 3: Medium three-quarter view of the sleek matte-black armor hanging motionless in the brightly lit workshop; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "583" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 584 — The Golden S-Shaped Emblem
+
+**Scene:** High-Tech Private Laboratory — Breaking the Darkness  
+**Characters used:** None  
+**Active location(s):** Environment/Object only -> Central Assembly Gantry in High-Tech Private Laboratory  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 584  
+**Exact source excerpt:**
+
+> Only a simple golden S-shaped emblem on the chest broke the pure darkness.
+
+**Page description:** Amid the unbroken void of matte-black alloy, only a single minimalist brushed-gold S-shaped emblem across the chest catches the light with unmistakable regal power.
+
+**Panel 1:** Dramatic front-facing medium shot of the chest of the suspended Pure Black Emblem Armor inside the High-Tech Private Laboratory: a single clean minimalist brushed-gold S-shaped geometric emblem gleams sharply across the light-absorbing obsidian chestplate; narrator box reads "Only a simple golden S-shaped emblem on the chest..."  
+**Panel 2:** Extreme close-up on the minimalist brushed-gold S-shaped geometric crest set flush into the velvety pure-black alloy, catching a crisp diagonal gleam of warm golden light; narrator box reads "...broke the pure darkness."  
+**Panel 3:** Iconic full-length vertical shot of the completed empty Pure Black Emblem Armor hanging majestically at the center of the gleaming white-and-glass workshop; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 584
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 584) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — crisp cool-white overhead workshop lighting catching a singular sharp warm-gold glint off the chest emblem across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory Assembly Gantry; Panel 2: High-Tech Private Laboratory Assembly Gantry; Panel 3: High-Tech Private Laboratory Assembly Gantry (zero location bleed). Active Character State Overrides: No characters visible (empty armor only). Panel 1: Dramatic front-facing medium shot of the suspended ultra-matte pure-black armor's chestplate displaying a single minimalist brushed-gold S-shaped geometric crest gleaming sharply against the light-absorbing darkness; narrator box reads "Only a simple golden S-shaped emblem on the chest..." Panel 2: Extreme close-up on the crisp minimalist brushed-gold S-shaped geometric emblem set cleanly into the velvety matte-black alloy, catching a single sharp streak of warm light; narrator box reads "...broke the pure darkness." Panel 3: Iconic full-length vertical shot of the finished empty ultra-matte pure-black armor with open collar and golden chest emblem suspended silently at the center of the sleek laboratory; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "584" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 585 — Thirty Hours Straight
+
+**Scene:** High-Tech Private Laboratory — AI Reminder  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Private Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet in dark rolled-sleeve workshop shirt with Glowing Chest Reactor, dark circles under eyes  
+**Panels on this page:** 3  
+**Story part:** Part 585  
+**Exact source excerpt:**
+
+> "Sir, you've been working for over 30 hours straight," Jarvis reminded him.
+
+**Page description:** As the armor nears completion, the lab's AI assistant chimes in politely to remind its exhausted creator that he has been working nonstop for over thirty hours.
+
+**Panel 1:** Close-up on a glowing translucent amber-cyan AI waveform ring pulsing beside a floating digital fatigue-timer display on the glass wall of the High-Tech Private Laboratory; sleek electronic voice caption reads "Sir, you've been working for over 30 hours straight."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan stretching his neck lightly beside the brushed-steel workbench, completely unfazed by the warning as he eyes the suspended Pure Black Emblem Armor; no dialogue.  
+**Panel 3:** Close-up on the bearded man's hand reaching for the small matte-white Espresso Mug steaming faintly beside a rack of precision tools; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 585
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 585) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — crisp cool-white overhead workshop lighting and warm amber-cyan hologram accents across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory; Panel 2: High-Tech Private Laboratory; Panel 3: High-Tech Private Laboratory Workbench (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark rolled-sleeve workshop shirt with glowing pale cyan-blue circular chest core and tired dark circles under his eyes. Panel 1: Close-up on a glowing amber-cyan geometric AI waveform ring pulsing beside a translucent wall display inside the sleek high-tech laboratory; sleek electronic AI voice caption reads "Sir, you've been working for over 30 hours straight." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan stretching his neck casually beside his workbench while admiring the suspended matte-black armor; no dialogue. Panel 3: Close-up on the hand of the bearded man from CHAR-BeardedMan reaching for a small matte-white ceramic espresso mug steaming faintly on the brushed-steel bench; no dialogue. Lettering rules: Include ONLY the exact quoted AI voice caption above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "585" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 586 — The Twelfth Warning and Espresso
+
+**Scene:** High-Tech Private Laboratory — Fueling Up  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Private Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet in dark rolled-sleeve workshop shirt with Glowing Chest Reactor, dark circles under eyes, sipping espresso  
+**Panels on this page:** 3  
+**Story part:** Part 586  
+**Exact source excerpt:**
+
+> "This is Miss Potts's 12th warning."
+> Tony took a sip of his espresso.
+
+**Page description:** Ignoring the AI's deadpan report that this marks the twelfth urgent warning from upstairs, the bearded man calmly takes a restorative sip of dark espresso.
+
+**Panel 1:** Close-up on a small glowing translucent alert tile popping up on the lab console displaying a neat row of twelve tiny red notification dots; sleek electronic voice caption reads "This is her 12th warning."  
+**Panel 2:** Medium close-up of the bearded man from CHAR-BeardedMan raising the small matte-white Espresso Mug unhurriedly to his lips and taking a slow, appreciative sip; narrator box reads "He took a calm sip of his espresso."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan lowering the Espresso Mug with a wry, caffeinated smirk, completely immune to nagging when inspiration strikes; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 586
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 586) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — crisp cool-white overhead workshop lighting and subtle amber-cyan holographic accents across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory Console; Panel 2: High-Tech Private Laboratory; Panel 3: High-Tech Private Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark rolled-sleeve workshop shirt with glowing pale cyan-blue circular chest core and tired dark circles under his eyes. Panel 1: Close-up on a translucent holographic notification panel displaying twelve neat glowing red alert dots on the lab console; sleek electronic AI voice caption reads "This is her 12th warning." Panel 2: Medium close-up of the bearded man from CHAR-BeardedMan calmly lifting a small matte-white ceramic espresso mug to his lips for a sip; narrator box reads "He took a calm sip of his espresso." Panel 3: Close-up on the bearded man from CHAR-BeardedMan lowering the espresso mug with a wry, unbothered smirk; no dialogue. Lettering rules: Include ONLY the exact quoted AI voice caption and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "586" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 587 — Finishing This Artwork
+
+**Scene:** High-Tech Private Laboratory — Touching the Armor  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Private Laboratory beside the Pure Black Emblem Armor  
+**Active character states:** CHAR-BeardedMan -> Base sheet in dark rolled-sleeve workshop shirt with Glowing Chest Reactor, dark circles under eyes, proud craftsman's touch  
+**Panels on this page:** 3  
+**Story part:** Part 587  
+**Exact source excerpt:**
+
+> "Tell her to wait until I finish this artwork."
+> He ran his hand over the surface of the armor.
+
+**Page description:** Brushing off the warnings until his masterpiece is done, the bearded man steps up to the gantry and glides his palm admiringly over the velvety light-absorbing surface of the armor.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan setting the Espresso Mug down on the bench and walking over toward the suspended Pure Black Emblem Armor in the center of the High-Tech Private Laboratory; speech bubble reads "Tell her to wait until I finish this artwork."  
+**Panel 2:** Close-up on the hand of the bearded man from CHAR-BeardedMan gliding gently over the sleek, light-absorbing matte-black chest and shoulder plate beside the minimalist golden S-shaped emblem; narrator box reads "He ran his hand smoothly over the surface of the armor."  
+**Panel 3:** Medium close-up of the bearded man from CHAR-BeardedMan gazing closely at the seamless craftsmanship with genuine pride gleaming in his tired eyes; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 587
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 587) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — crisp cool-white overhead workshop lighting contrasting with the light-absorbing matte-black armor and its golden chest crest across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory; Panel 2: High-Tech Private Laboratory Assembly Gantry; Panel 3: High-Tech Private Laboratory Assembly Gantry (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark rolled-sleeve workshop shirt with glowing pale cyan-blue circular chest core and tired dark circles under his eyes. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan setting his white espresso mug on the workbench and striding toward the suspended ultra-matte pure-black armor; speech bubble reads "Tell her to wait until I finish this artwork." Panel 2: Close-up on the hand of the bearded man from CHAR-BeardedMan gliding admiringly across the velvety zero-reflection matte-black chestplate beside the minimalist brushed-gold S-shaped emblem; narrator box reads "He ran his hand smoothly over the surface of the armor." Panel 3: Medium close-up of the bearded man from CHAR-BeardedMan inspecting the seamless matte-black alloy with quiet pride in his eyes; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "587" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 588 — 99.2% Bio-Field Compatibility
+
+**Scene:** High-Tech Private Laboratory — Alloy Test Results  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Private Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet in dark rolled-sleeve workshop shirt with Glowing Chest Reactor, dark circles under eyes  
+**Panels on this page:** 3  
+**Story part:** Part 588  
+**Exact source excerpt:**
+
+> "What were the results of the alloy replacement layer test?"
+> "Compatibility with Mr. Xiao's biofield is 99.2%," Jarvis replied.
+
+**Page description:** Asking about the latest alloy layer diagnostics, the bearded man listens as his AI displays an extraordinary 99.2% compatibility rating with the visitor's bio-force field.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan glancing up toward the floating holographic data screens beside the Pure Black Emblem Armor; speech bubble reads "What were the results of the alloy replacement layer test?"  
+**Panel 2:** Close-up on a sleek glowing cyan holographic diagnostic chart depicting a golden bio-field wave syncing seamlessly with a black alloy lattice beside a bright "99.2%" compatibility readout; sleek electronic voice caption reads "Bio-field compatibility is 99.2%."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan raising an approving eyebrow as the cyan diagnostic light reflects across his face; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 588
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 588) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — crisp cool-white workshop lighting paired with glowing cyan-and-gold holographic telemetry across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory; Panel 2: High-Tech Private Laboratory Holographic Display; Panel 3: High-Tech Private Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark rolled-sleeve workshop shirt with glowing pale cyan-blue circular chest core and tired dark circles under his eyes. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan glancing up toward the floating diagnostic screens beside the suspended matte-black armor; speech bubble reads "What were the results of the alloy replacement layer test?" Panel 2: Close-up on a translucent cyan holographic display showing a golden wave-form harmonizing smoothly with a dark hexagonal alloy mesh and a crisp "99.2%" metric; sleek electronic AI voice caption reads "Bio-field compatibility is 99.2%." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan raising one approving eyebrow in the cyan hologram light; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble, AI voice caption, and "99.2%" readout above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "588" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 589 — Only Fifteen Percent Defense
+
+**Scene:** High-Tech Private Laboratory — Defensive Caveat  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Private Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet in dark rolled-sleeve workshop shirt with Glowing Chest Reactor, dark circles under eyes  
+**Panels on this page:** 3  
+**Story part:** Part 589  
+**Exact source excerpt:**
+
+> "But its defense is only 15% of that of the Mark 3."
+
+**Page description:** The AI promptly adds a cautionary caveat: structurally, the ultra-lightweight black alloy offers only fifteen percent of the durability of a standard combat exo-suit.
+
+**Panel 1:** Close-up on the translucent cyan holographic comparison chart shifting to amber: a tall full bar for the standard red-and-gold combat exo-suit stands beside a short 15% durability bar for the sleek black suit; sleek electronic voice caption reads "However, its defense is only 15% of the standard combat exo-suit."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan standing beside the suspended Pure Black Emblem Armor, listening to the technical caveat without a shred of concern; no dialogue.  
+**Panel 3:** Close-up on the corner of the bearded man's mouth curling upward into an amused, knowing grin; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 589
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 589) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — crisp cool-white workshop lighting paired with glowing cyan and amber holographic bar graphs across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory Holographic Display; Panel 2: High-Tech Private Laboratory; Panel 3: High-Tech Private Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark rolled-sleeve workshop shirt with glowing pale cyan-blue circular chest core and tired dark circles under his eyes. Panel 1: Close-up on a translucent holographic comparison chart showing a full 100% durability bar beside a short glowing amber "15%" bar; sleek electronic AI voice caption reads "However, its defense is only 15% of the standard combat exo-suit." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan standing relaxed beside the suspended matte-black armor, completely unconcerned by the low defense metric; no dialogue. Panel 3: Close-up on the bearded man from CHAR-BeardedMan as an amused, knowing smirk curls across his mouth; no dialogue. Lettering rules: Include ONLY the exact quoted AI voice caption and "15%" bar marker above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "589" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 590 — Invincible Anyway
+
+**Scene:** High-Tech Private Laboratory — Laughing Off the Specs  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Private Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet in dark rolled-sleeve workshop shirt with Glowing Chest Reactor, dark circles under eyes, broad amused grin  
+**Panels on this page:** 3  
+**Story part:** Part 590  
+**Exact source excerpt:**
+
+> Tony grinned.
+> "That's enough.
+> Even the heat can't kill that guy anyway.
+
+**Page description:** Grinning widely, the bearded man waves away the defense metric—someone who shrugs off extreme heat and flies into space doesn't need metal plates to stay alive.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan grinning broadly in the High-Tech Private Laboratory, waving one hand casually at the glowing 15% durability chart; speech bubble reads "That's plenty."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan leaning casually against the edge of the steel workbench, shaking his head with an amused chuckle; speech bubble reads "Even extreme heat can't kill that guy anyway."  
+**Panel 3:** Medium shot of the suspended Pure Black Emblem Armor gleaming softly in the center of the lab, its minimalist golden S-shaped chest emblem catching the bright overhead light; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 590
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 590) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — crisp cool-white overhead workshop lighting and faint cyan hologram light across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory; Panel 2: High-Tech Private Laboratory; Panel 3: High-Tech Private Laboratory Assembly Gantry (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark rolled-sleeve workshop shirt with glowing pale cyan-blue circular chest core and tired dark circles under his eyes. Panel 1: Close-up on the bearded man from CHAR-BeardedMan grinning widely while waving one hand dismissively toward the floating chart; speech bubble reads "That's plenty." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan leaning casually against his brushed-steel workbench with a lighthearted chuckle; speech bubble reads "Even extreme heat can't kill that guy anyway." Panel 3: Medium shot of the empty ultra-matte pure-black armor suspended on the central gantry, its minimalist brushed-gold S-shaped chest emblem glinting crisply; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "590" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 591 — Purely for Style
+
+**Scene:** High-Tech Private Laboratory — Stepping Back to Admire  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Private Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet in dark rolled-sleeve workshop shirt with Glowing Chest Reactor, dark circles under eyes, hands on hips admiring his creation  
+**Panels on this page:** 3  
+**Story part:** Part 591  
+**Exact source excerpt:**
+
+> This armor is purely for appearance."
+> He took two steps back to admire his work.
+
+**Page description:** Declaring boldly that the suit is crafted purely for style and presence, the bearded man takes two steps back across the lab floor to admire his finished creation.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan pointing a casual finger toward the Pure Black Emblem Armor with a shameless, proud grin; speech bubble reads "This armor is purely for appearance."  
+**Panel 2:** Wide shot across the High-Tech Private Laboratory as the bearded man from CHAR-BeardedMan takes two relaxed steps backward, resting his hands on his hips while gazing up at the suspended Pure Black Emblem Armor; narrator box reads "He took two steps back to admire his work."  
+**Panel 3:** Low-angle hero shot from the bearded man's perspective looking up at the towering, immaculate silhouette of the empty Pure Black Emblem Armor bathed in dramatic white workshop spotlights; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 591
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 591) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — crisp overhead white spotlights framing the matte-black armor dramatically against the bright glass-and-steel workshop across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory; Panel 2: High-Tech Private Laboratory; Panel 3: High-Tech Private Laboratory Assembly Gantry (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark rolled-sleeve workshop shirt with glowing pale cyan-blue circular chest core and tired dark circles under his eyes. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan gesturing proudly toward the armor with a confident grin; speech bubble reads "This armor is purely for appearance." Panel 2: Wide shot inside the sleek circular high-tech laboratory showing the bearded man from CHAR-BeardedMan stepping back two paces with hands on his hips to admire the suspended ultra-matte pure-black armor; narrator box reads "He took two steps back to admire his work." Panel 3: Dramatic low-angle hero view of the empty ultra-matte pure-black armor with open collar and minimalist brushed-gold S-shaped chest crest suspended beneath bright white spotlights; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "591" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 592 — Worthy of His Presence
+
+**Scene:** High-Tech Private Laboratory — Powerful, Mysterious, Unstoppable  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Private Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet in dark rolled-sleeve workshop shirt with Glowing Chest Reactor, dark circles under eyes, admiring awe  
+**Panels on this page:** 3  
+**Story part:** Part 592  
+**Exact source excerpt:**
+
+> "The color black is worthy of Superman's temperament.
+> It is powerful, mysterious, and unstoppable."
+
+**Page description:** Admiring the light-absorbing obsidian silhouette, the bearded man muses that only pure black matches such an overwhelming, mysterious, unstoppable presence.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan gazing up at the Pure Black Emblem Armor with genuine artistic reverence; speech bubble reads "The color black is worthy of his presence."  
+**Panel 2:** Dramatic close-up sweeping vertically up the suspended Pure Black Emblem Armor from its sleek matte-black waist and ribs to the gleaming minimalist golden S-shaped chest crest; speech bubble from off-panel reads "It is powerful, mysterious..."  
+**Panel 3:** Wide shot of the bearded man from CHAR-BeardedMan standing in quiet satisfaction before the immaculate dark suit glowing faintly along the gantry rim; speech bubble reads "...and unstoppable."
+
+# FINAL IMAGE PROMPT — PAGE 592
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 592) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — dramatic white top-lighting illuminating the workshop and contrasting sharply with the pure light-absorbing black armor across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory; Panel 2: High-Tech Private Laboratory Assembly Gantry; Panel 3: High-Tech Private Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark rolled-sleeve workshop shirt with glowing pale cyan-blue circular chest core and tired dark circles under his eyes. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan gazing upward at his finished armor with genuine pride; speech bubble reads "The color black is worthy of his presence." Panel 2: Dramatic close-up sweeping up the sleek sculpted torso of the empty ultra-matte pure-black armor to the sharp minimalist brushed-gold S-shaped chest emblem; speech bubble reads "It is powerful, mysterious..." Panel 3: Wide shot of the bearded man from CHAR-BeardedMan standing satisfied before the suspended matte-black armor in the gleaming laboratory; speech bubble reads "...and unstoppable." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "592" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 593 — Practical AI Logic
+
+**Scene:** High-Tech Private Laboratory — Questioning the Need  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Private Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet in dark rolled-sleeve workshop shirt with Glowing Chest Reactor, dark circles under eyes  
+**Panels on this page:** 3  
+**Story part:** Part 593  
+**Exact source excerpt:**
+
+> "Sir, according to analysis, Mr. Xiao's defenses don't seem to require armor.
+
+**Page description:** Ever the logical pragmatist, the AI assistant gently points out that all available data indicates the superhuman visitor doesn't actually need armor at all.
+
+**Panel 1:** Close-up on the pulsing amber-cyan AI audio waveform ring glowing softly beside a floating biomechanical durability chart in the High-Tech Private Laboratory; sleek electronic voice caption reads "Sir, according to analysis, his natural defenses do not appear to require armor."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan tilting his head slightly with an amused, mock-offended expression as he glances up toward the ceiling speakers; no dialogue.  
+**Panel 3:** Close-up on a small articulated robotic arm on the side of the workbench tilting its optical sensor lens inquisitively toward the suspended Pure Black Emblem Armor; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 593
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 593) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — crisp cool-white workshop lighting paired with glowing amber-cyan holographic waveforms across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory; Panel 2: High-Tech Private Laboratory; Panel 3: High-Tech Private Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark rolled-sleeve workshop shirt with glowing pale cyan-blue circular chest core and tired dark circles under his eyes. Panel 1: Close-up on a pulsing amber-cyan geometric AI waveform ring hovering beside a floating analytical telemetry chart; sleek electronic AI voice caption reads "Sir, according to analysis, his natural defenses do not appear to require armor." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan tilting his head with an amused, playful look toward the ceiling speakers; no dialogue. Panel 3: Close-up on an articulated mechanical workshop arm tilting its small camera lens curiously toward the suspended matte-black armor; no dialogue. Lettering rules: Include ONLY the exact quoted AI voice caption above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "593" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 594 — A Man's Pure Happiness
+
+**Scene:** High-Tech Private Laboratory — Craftsmanship Over Logic  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Private Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet in dark rolled-sleeve workshop shirt with Glowing Chest Reactor, dark circles under eyes, cheerful grin  
+**Panels on this page:** 3  
+**Story part:** Part 594  
+**Exact source excerpt:**
+
+> We build armor, but he may not need it."
+> "Jarvis, you don't understand.
+> This is a man's happiness."
+
+**Page description:** When the AI finishes pointing out that their new guest might never even need the armor, the bearded man laughs warmly—building cool armor is simply pure joy.
+
+**Panel 1:** Close-up on the glowing amber-cyan AI waveform ring pulsing calmly on the glass console inside the High-Tech Private Laboratory; sleek electronic voice caption reads "We build armor, yet he may have no need for it."  
+**Panel 2:** Medium close-up of the bearded man from CHAR-BeardedMan wagging one finger playfully toward the ceiling with a bright, carefree laugh; speech bubble reads "You just don't understand."  
+**Panel 3:** Wide comedic-warm shot of the bearded man from CHAR-BeardedMan gesturing grandly with both hands toward the sleek suspended Pure Black Emblem Armor like a proud artist unveiling a sculpture; speech bubble reads "This is a man's pure happiness."
+
+# FINAL IMAGE PROMPT — PAGE 594
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 594) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — crisp cool-white overhead workshop lighting and warm amber-cyan hologram glow across all panels. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory; Panel 2: High-Tech Private Laboratory; Panel 3: High-Tech Private Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark rolled-sleeve workshop shirt with glowing pale cyan-blue circular chest core and tired dark circles under his eyes. Panel 1: Close-up on a glowing amber-cyan geometric AI waveform ring pulsing calmly on the glass console; sleek electronic AI voice caption reads "We build armor, yet he may have no need for it." Panel 2: Medium close-up of the bearded man from CHAR-BeardedMan wagging one finger playfully with a warm, amused laugh; speech bubble reads "You just don't understand." Panel 3: Wide cheerful shot of the bearded man from CHAR-BeardedMan presenting the suspended ultra-matte pure-black armor with both hands open like a proud sculptor; speech bubble reads "This is a man's pure happiness." Lettering rules: Include ONLY the exact quoted AI voice caption and speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "594" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 595 — A Little Surprise in Return
+
+**Scene:** High-Tech Private Laboratory — Returning the Favor  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Private Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet in dark rolled-sleeve workshop shirt with Glowing Chest Reactor, dark circles under eyes, grateful mischievous smile  
+**Panels on this page:** 3  
+**Story part:** Part 595  
+**Exact source excerpt:**
+
+> Tony glanced at the armor and murmured.
+> "He gave us a welcome gift, so we have to give him a little surprise."
+
+**Page description:** Glancing fondly back at the matte-black suit, the bearded man murmurs that since their guest saved his life with a welcome gift, it's only fair to repay him with a surprise of their own.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan glancing softly over at the Pure Black Emblem Armor while lightly touching his own clean, healthy Glowing Chest Reactor; narrator box reads "He glanced at the armor and murmured softly..."  
+**Panel 2:** Close-up on the bearded man from CHAR-BeardedMan smiling with genuine warmth and cheeky anticipation; speech bubble reads "He gave us a welcome gift—so we owe him a little surprise."  
+**Panel 3:** Wide parting shot of the sleek High-Tech Private Laboratory as the central spotlight dims softly onto the immaculate suspended Pure Black Emblem Armor waiting silently for its owner; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 595
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 595) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT CONTINUOUS LABORATORY LIGHTING — crisp cool-white workshop lighting softening into a dramatic central spotlight on the armor in Panel 3. Panel Locations (Locked): Panel 1: High-Tech Private Laboratory; Panel 2: High-Tech Private Laboratory; Panel 3: High-Tech Private Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet in a dark rolled-sleeve workshop shirt with glowing pale cyan-blue circular chest core and tired dark circles under his eyes. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan glancing fondly at the matte-black armor while lightly touching his cleanly glowing pale cyan-blue circular chest core; narrator box reads "He glanced at the armor and murmured softly..." Panel 2: Close-up on the bearded man from CHAR-BeardedMan wearing a warm, mischievous smile; speech bubble reads "He gave us a welcome gift—so we owe him a little surprise." Panel 3: Wide parting shot of the circular high-tech laboratory as a single clean spotlight illuminates the waiting empty ultra-matte pure-black armor with its minimalist golden S-shaped emblem; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "595" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 596 — Awakening Deep in the Sun
+
+**Scene:** Deep in the Sun — Opening His Eyes  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Solar Core Golden Ocean (deep inside the sun)  
+**Active character states:** CHAR-YoungMan -> Fitted matte-black tactical combat uniform, perfected radiant aura, eyes opening cleanly with subtle golden gleam  
+**Panels on this page:** 3  
+**Story part:** Part 596  
+**Exact source excerpt:**
+
+> Deep in the Sun
+> When the system prompt sound finally sounded, Xiao Han opened his eyes.
+
+**Page description:** Cutting back to the heart of the sun, the final system chime rings out as the evolved young man slowly opens his eyes inside the blazing golden ocean.
+
+**Panel 1:** Sweeping wide establishing shot of the luminous Solar Core Golden Ocean swirling in majestic golden-white currents; styled location label reads "DEEP IN THE SUN".  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan hovering serenely at the center of the golden currents as a soft concentric cyan-and-gold system chime wave ripples outward around him; narrator box reads "When the final system chime sounded..."  
+**Panel 3:** Crisp extreme close-up on the face of the young man from CHAR-YoungMan as his eyes open smoothly, dark irises gleaming with serene, crystalline golden clarity; narrator box reads "...he slowly opened his eyes."
+
+# FINAL IMAGE PROMPT — PAGE 596
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 596) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DEEP SOLAR INTERIOR — warm radiant liquid-gold and white-amber stellar glow illuminating the young man from CHAR-YoungMan across all panels. Panel Locations (Locked): Panel 1: Solar Core Golden Ocean; Panel 2: Solar Core Golden Ocean; Panel 3: Solar Core Golden Ocean (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a sleek fitted matte-black tactical combat uniform with a calm perfected golden aura and subtle crystalline golden gleam in his eyes while preserving his exact facial likeness from CHAR-YoungMan. Panel 1: Sweeping wide establishing shot of the blazing golden plasma ocean deep inside the sun; clean location label reads "DEEP IN THE SUN". Panel 2: Medium shot of the young man from CHAR-YoungMan floating serenely amid glowing golden currents as a delicate translucent cyan-gold chime ripple expands around him; narrator box reads "When the final system chime sounded..." Panel 3: Crisp extreme close-up on the eyes of the young man from CHAR-YoungMan opening cleanly with calm, crystalline golden clarity; narrator box reads "...he slowly opened his eyes." Lettering rules: Include ONLY the exact quoted location label and narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "596" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 597 — Seeing Clearly Inside a Star
+
+**Scene:** Deep in the Sun — Unclouded Vision  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Solar Core Golden Ocean  
+**Active character states:** CHAR-YoungMan -> Fitted matte-black tactical combat uniform, calm amazed expression  
+**Panels on this page:** 3  
+**Story part:** Part 597  
+**Exact source excerpt:**
+
+> He was surprised to find that he could see things normally inside the sun.
+
+**Page description:** Blinking once in quiet amazement, the young man realizes the blinding glare no longer obscures his sight—he can see inside the heart of the sun as clearly as daylight.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan blinking in mild surprise, completely unbothered by the incandescent environment around him; narrator box reads "He was surprised to find..."  
+**Panel 2:** Wide POV shot looking out through the Solar Core Golden Ocean where every swirling eddy, shimmering thermal layer, and glowing plasma filament appears crystal clear and sharply defined instead of blinding white-out; narrator box reads "...that he could see everything clearly inside the sun."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan turning his head slowly from side to side, taking in the breathtaking clarity of the stellar interior; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 597
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 597) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DEEP SOLAR INTERIOR — crystal-clear, sharply resolved liquid-gold and luminous amber-white stellar lighting across all panels. Panel Locations (Locked): Panel 1: Solar Core Golden Ocean; Panel 2: Solar Core Golden Ocean; Panel 3: Solar Core Golden Ocean (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a sleek fitted matte-black tactical combat uniform with a subtle perfected golden aura while preserving his exact facial likeness from CHAR-YoungMan. Panel 1: Close-up on the young man from CHAR-YoungMan blinking in quiet surprise, gazing comfortably into the radiant golden sea; narrator box reads "He was surprised to find..." Panel 2: Wide crystal-clear POV shot through the golden solar interior revealing sharply defined luminous eddies, silk-like plasma strata, and intricate glowing energy currents; narrator box reads "...that he could see everything clearly inside the sun." Panel 3: Medium shot of the young man from CHAR-YoungMan looking slowly around the breathtaking stellar interior with calm wonder; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "597" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 598 — Gentle Streams of Plasma
+
+**Scene:** Deep in the Sun — Reading Every Energy Flow  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Solar Core Golden Ocean  
+**Active character states:** CHAR-YoungMan -> Fitted matte-black tactical combat uniform, serene transcendent gaze  
+**Panels on this page:** 3  
+**Story part:** Part 598  
+**Exact source excerpt:**
+
+> The violent plasmas now looked like gentle streams in his eyes, and he could clearly distinguish the trajectory of each energy flow.
+
+**Page description:** Through his newly evolved perception, the violent solar plasma looks like tranquil golden rivers, every single energy trajectory unfolding visibly before his eyes.
+
+**Panel 1:** Sweeping artistic wide shot of the Solar Core Golden Ocean transformed visually into graceful, translucent ribbons and gentle flowing streams of glowing golden light drifting past the young man from CHAR-YoungMan; narrator box reads "The violent plasma now looked like gentle streams in his eyes..."  
+**Panel 2:** Close-up on the eyes of the young man from CHAR-YoungMan as delicate luminous golden vector-like flow lines trace every energy trajectory cleanly across his vision; narrator box reads "...allowing him to distinguish the exact trajectory of every energy flow."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan floating effortlessly amid the graceful ribbons of solar light like a conductor standing before a cosmic symphony; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 598
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 598) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DEEP SOLAR INTERIOR — graceful, translucent golden-amber streams and luminous silky light filaments across all panels. Panel Locations (Locked): Panel 1: Solar Core Golden Ocean; Panel 2: Solar Core Golden Ocean; Panel 3: Solar Core Golden Ocean (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a sleek fitted matte-black tactical combat uniform with a subtle golden aura while preserving his exact facial likeness from CHAR-YoungMan. Panel 1: Sweeping artistic wide shot showing the solar plasma appearing as tranquil, silky glowing golden streams drifting gracefully around the young man from CHAR-YoungMan; narrator box reads "The violent plasma now looked like gentle streams in his eyes..." Panel 2: Close-up on the focused eyes of the young man from CHAR-YoungMan reflecting delicate glowing trajectories of flowing golden energy currents; narrator box reads "...allowing him to distinguish the exact trajectory of every energy flow." Panel 3: Medium shot of the young man from CHAR-YoungMan floating effortlessly among the graceful ribbons of light; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "598" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 599 — The Sun's Perspective
+
+**Scene:** Deep in the Sun — Cosmic Wonder  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Solar Core Golden Ocean  
+**Active character states:** CHAR-YoungMan -> Fitted matte-black tactical combat uniform, awed quiet smile  
+**Panels on this page:** 3  
+**Story part:** Part 599  
+**Exact source excerpt:**
+
+> "Is this the sun's perspective?"
+
+**Page description:** Floating calmly amid the glowing symphony of stellar currents, the young man wonders aloud if he is witnessing the universe from the sun's own perspective.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan gazing outward with quiet wonder as silky streams of golden energy drift peacefully past his cheek; thought bubble reads "Is this... the sun's perspective?"  
+**Panel 2:** Wide panoramic view inside the Solar Core Golden Ocean showing colossal concentric rivers of luminous golden energy spiraling harmoniously in three dimensions; no dialogue.  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan spotting a dense, slowly spinning golden vortex of pure plasma energy drifting right in front of him; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 599
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 599) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DEEP SOLAR INTERIOR — tranquil radiant liquid-gold and soft white-gold stellar light across all panels. Panel Locations (Locked): Panel 1: Solar Core Golden Ocean; Panel 2: Solar Core Golden Ocean; Panel 3: Solar Core Golden Ocean (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a sleek fitted matte-black tactical combat uniform with a subtle perfected golden aura while preserving his exact facial likeness from CHAR-YoungMan. Panel 1: Close-up on the young man from CHAR-YoungMan gazing in quiet awe as silky golden energy streams float past his profile; thought bubble reads "Is this... the sun's perspective?" Panel 2: Wide breathtaking vista inside the solar interior revealing vast harmonious concentric rivers of luminous gold energy spiraling through space; no dialogue. Panel 3: Medium shot of the young man from CHAR-YoungMan noticing a compact, slowly spinning golden vortex of incandescent plasma hovering right before him; no dialogue. Lettering rules: Include ONLY the exact quoted thought bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "599" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 600 — Touching a Vortex of Energy
+
+**Scene:** Deep in the Sun — Reaching Out  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Solar Core Golden Ocean  
+**Active character states:** CHAR-YoungMan -> Fitted matte-black tactical combat uniform, gentle outstretched hand  
+**Panels on this page:** 3  
+**Story part:** Part 600  
+**Exact source excerpt:**
+
+> Xiao Han stretched out his hand and gently touched a vortex of energy.
+
+**Page description:** Driven by quiet curiosity, the young man extends his hand forward and gently presses his fingertips against a swirling vortex of incandescent solar energy.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan extending his right arm smoothly toward the luminous spinning vortex of golden plasma hovering in front of him inside the Solar Core Golden Ocean; narrator box reads "He stretched out his hand..."  
+**Panel 2:** Dramatic close-up as the fingertips of the young man from CHAR-YoungMan make gentle contact with the spiraling outer rim of the incandescent golden energy vortex, sending delicate white-gold ripples fanning across the swirl; narrator box reads "...and gently touched a vortex of energy."  
+**Panel 3:** Extreme close-up on the young man's calm, curious eyes widening slightly as the swirling solar vortex suddenly responds to his touch; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 600
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 600) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: DEEP SOLAR INTERIOR — luminous liquid-gold and crisp white-gold ripple illumination radiating from the energy vortex across all panels. Panel Locations (Locked): Panel 1: Solar Core Golden Ocean; Panel 2: Solar Core Golden Ocean; Panel 3: Solar Core Golden Ocean (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a sleek fitted matte-black tactical combat uniform with a subtle golden aura while preserving his exact facial likeness from CHAR-YoungMan. Panel 1: Medium shot of the young man from CHAR-YoungMan reaching his right hand smoothly toward a glowing spinning vortex of golden plasma inside the solar core; narrator box reads "He stretched out his hand..." Panel 2: Dramatic close-up of his fingertips gently touching the incandescent spinning golden vortex, sending crisp white-gold ripples pulsing across the plasma swirl; narrator box reads "...and gently touched a vortex of energy." Panel 3: Extreme close-up on the eyes of the young man from CHAR-YoungMan widening slightly in fascination as the vortex responds to his touch; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "600" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

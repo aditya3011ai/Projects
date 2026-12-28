@@ -1,0 +1,18 @@
+Process @[SOURCE_FILE_PATH] and output everything into @[OUTPUT_FOLDER_PATH]:
+
+1. Split the story into 10-chapter batch folders named `ch 1-10`, `ch 11-20`, `ch 21-30`, and so on (matching the final chapter number at the end, e.g. `ch 151-159`).
+2. Inside each batch folder, create:
+   - One full batch file named `ch X-Y.txt`
+   - Split part files named `ch X-Y_Part-1.txt`, `ch X-Y_Part-2.txt`, etc., each with a strict maximum of 24,000 characters.
+3. Format every output file for clean Text-to-Speech (TTS) narration:
+   - Unwrap all hard mid-sentence line breaks so no word or sentence is ever cut off mid-line.
+   - Put each complete sentence on its own clean line (protecting abbreviations like `Mr.`, `Mrs.`, `Dr.`, `p.m.`, `a.m.`).
+   - Split part files only at complete line/sentence boundaries—never mid-word or mid-sentence.
+   - Remove dots inside dotted organization acronyms (e.g., `S.H.I.E.L.D.` -> `SHIELD`, `H.Y.D.R.A.` -> `HYDRA`) so TTS reads them naturally as words instead of letter-by-letter.
+   - Remove non-story author notes and messages (e.g., Patreon plugs, apology notes, chapter update messages, polls).
+   - Check for spelling mistakes in famous character names and ask me first—list the correct name vs. the wrong spellings and ask whether to replace them before changing anything.
+4. Handle chapter headings cleanly:
+   - Detect `Chapter` headings case-insensitively regardless of punctuation (`.`, `,`, `:`, or none), while ignoring inline mentions like `from chapter X`.
+   - Include any opening text before the first detected heading as Chapter 1 so no story text is ever dropped.
+   - **Remove all chapter headings** (e.g., `Chapter 1`, `Chapter 2: ...`, etc.) from every generated output file (`ch X-Y.txt` and `ch X-Y_Part-*.txt`) after splitting into the batch folders and files, so TTS reads the story seamlessly without announcing chapter titles (keep the original master source file untouched).
+   - Verify total chapters, part count, zero remaining chapter headings in the output files, and max character count (<= 24,000) after generating.

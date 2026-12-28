@@ -1,0 +1,539 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 12/49: Pages 221–240 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 221–240).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Abandoned Concrete Factory Building]` — Massive weathered three-story grey reinforced-concrete industrial warehouse (~8,000 tons) with shattered rows of grid windows, rust-streaked roof vents, and exposed steel rebar stubs along its cracked foundation.
+  - `[Abandoned Chemical Plant Ruins]` — Desolate sunlit industrial wasteland on the outskirts of New York with cracked concrete courtyards, rusted vats, collapsed walls, and tall wild weeds.
+  - `[Translucent Cyan Ability HUD]` — Crisp semi-transparent pale-cyan holographic interface screen floating cleanly in mid-air before the young man, framed by thin geometric gold-and-cyan corner brackets.
+  - `[Atlantic Ocean Horizon]` — Vast sunlit expanse of deep sapphire-blue Atlantic Ocean waves sparkling far below wispy white high-altitude clouds under a brilliant noon sky.
+  - `[Distant Rocky Hillside]` — Uninhabited sun-baked rocky hill rising beyond the abandoned industrial outskirts, covered in pale-grey granite ledges, scrub brush, and scattered pine trees.
+
+---
+
+# PAGE 221 — One Hand on Concrete
+
+**Scene:** Abandoned Chemical Plant Ruins — Approaching the Concrete Warehouse  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Base of the abandoned concrete factory building in the industrial ruins  
+**Active character states:** CHAR-YoungMan -> Base sheet (modern casual outfit, calm focused posture)  
+**Panels on this page:** 3  
+**Story part:** Part 221  
+**Exact source excerpt:**
+
+> He walked over to an abandoned concrete building and pressed one hand against the wall.
+
+**Page description:** Stepping right up to the weathered three-story concrete factory building, the young man calmly presses a single open palm against the cold, rough foundation wall.
+
+**Panel 1:** Wide low-angle shot of the young man from CHAR-YoungMan walking calmly across the cracked courtyard up to the towering weathered wall of the [Abandoned Concrete Factory Building] (massive three-story grey reinforced-concrete industrial warehouse with shattered grid windows).  
+**Panel 2:** Medium side shot of the young man from CHAR-YoungMan standing casually with one foot braced lightly and extending his right palm squarely against the rough grey concrete wall; narrator box reads "He walked up to an abandoned concrete building..."  
+**Panel 3:** Tight close-up on the open palm of the young man from CHAR-YoungMan resting flat against the grainy concrete surface as tiny dust flecks settle around his fingertips; narrator box reads "...and pressed one hand flat against the wall."
+
+# FINAL IMAGE PROMPT — PAGE 221
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 221) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright crisp noon sun casting stark shadows along the concrete wall across all panels. Panel Locations (Locked): Panel 1: Base of Abandoned Concrete Factory Building; Panel 2: Base of Abandoned Concrete Factory Building; Panel 3: Base of Abandoned Concrete Factory Building (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Massive weathered three-story grey reinforced-concrete industrial warehouse with shattered grid windows and cracked foundation amid sunlit ruins. Panel 1: Wide low-angle shot of the young man from CHAR-YoungMan walking calmly up to the massive three-story concrete factory building. Panel 2: Medium side shot of the young man from CHAR-YoungMan standing relaxed and placing one open palm squarely against the rough concrete wall; narrator box reads "He walked up to an abandoned concrete building..." Panel 3: Tight close-up of his palm pressing flat against the textured grey concrete as dust settles; narrator box reads "...and pressed one hand flat against the wall." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "221" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 222 — Enveloping the Whole Structure
+
+**Scene:** Abandoned Chemical Plant Ruins — Expanding the Bio-Force Field  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Base of the abandoned concrete factory building  
+**Active character states:** CHAR-YoungMan -> Base sheet (translucent pale-cyan bio-force field radiating smoothly outward from his palm)  
+**Panels on this page:** 3  
+**Story part:** Part 222  
+**Exact source excerpt:**
+
+> The bio-force field expanded, enveloping the entire building structure.
+
+**Page description:** From his single palm resting on the concrete, a shimmering translucent pale-cyan bio-force field ripples rapidly outward, racing across walls, pillars, and roof until the entire three-story structure is encased as one cohesive mass.
+
+**Panel 1:** Close-up on the hand of the young man from CHAR-YoungMan pressed against the concrete as luminous pale-cyan geometric force-field ripples blossom outward from his palm across the wall; crisp SFX reads "VMMMM...".  
+**Panel 2:** Dynamic upward-angled medium-wide shot showing the shimmering gossamer pale-cyan bio-force veil sweeping rapidly up all three stories, wrapping cleanly around the shattered window frames, roof vents, and concrete corners; narrator box reads "His bio-force field expanded outward..."  
+**Panel 3:** Wide establishing shot of the entire [Abandoned Concrete Factory Building] now faintly outlined in a unified, delicate pale-cyan translucent aura while the young man from CHAR-YoungMan stands tiny and calm at its base; narrator box reads "...enveloping the entire structure in one unbroken shell."
+
+# FINAL IMAGE PROMPT — PAGE 222
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 222) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon daylight accented by a delicate shimmering pale-cyan bio-force energy veil spreading across the building in all panels. Panel Locations (Locked): Panel 1: Base of Abandoned Concrete Factory Building; Panel 2: Exterior Wall of Abandoned Concrete Factory Building; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance with pale-cyan bio-force ripples radiating from his right palm. Recurring Locked Locations: Massive weathered three-story grey reinforced-concrete industrial warehouse with shattered grid windows. Panel 1: Close-up on the palm of the young man from CHAR-YoungMan pressing the concrete as luminous pale-cyan force-field ripples bloom outward; SFX reads "VMMMM...". Panel 2: Dynamic upward shot showing the translucent pale-cyan bio-force veil racing swiftly up all three concrete stories and across the roof; narrator box reads "His bio-force field expanded outward..." Panel 3: Wide shot of the entire massive three-story concrete factory building softly encased in a unified pale-cyan aura with the young man from CHAR-YoungMan standing calmly at its base; narrator box reads "...enveloping the entire structure in one unbroken shell." Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "222" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 223 — A Gentle Upward Lift
+
+**Scene:** Abandoned Chemical Plant Ruins — Breaking the Foundation Free  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Base of the abandoned concrete factory building  
+**Active character states:** CHAR-YoungMan -> Base sheet (relaxed, effortless upward lift with one hand)  
+**Panels on this page:** 3  
+**Story part:** Part 223  
+**Exact source excerpt:**
+
+> Then, he gently lifted it.
+
+**Page description:** Without even bracing his stance or straining a muscle, the young man simply raises his arm smoothly upward as the foundation seams of the colossal warehouse begin to separate from the earth.
+
+**Panel 1:** Close-up on the calm, unstrained face of the young man from CHAR-YoungMan looking upward slightly as his lips curve into a faint smile; narrator box reads "Then, he gently lifted."  
+**Panel 2:** Low-angle ground-level detail shot along the concrete foundation seam of the [Abandoned Concrete Factory Building] as a crisp hairline crack splits cleanly along the earth and exposed steel rebar begins to stretch taut beneath the pale-cyan bio-force shimmer; SFX reads "CRRRK...".  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan smoothly lifting his single right arm upward with zero effort, his other hand resting casually in his pocket as the colossal concrete wall rises clear of the dirt.
+
+# FINAL IMAGE PROMPT — PAGE 223
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 223) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon daylight with rising dust motes and faint pale-cyan bio-force edge glow across all panels. Panel Locations (Locked): Panel 1: Base of Abandoned Concrete Factory Building; Panel 2: Foundation Seam of Abandoned Concrete Factory Building; Panel 3: Base of Abandoned Concrete Factory Building (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Massive weathered three-story grey reinforced-concrete industrial warehouse enveloped in a faint pale-cyan bio-force shimmer. Panel 1: Close-up on the calm, unstrained face of the young man from CHAR-YoungMan with a light smile; narrator box reads "Then, he gently lifted." Panel 2: Ground-level close-up along the warehouse foundation as concrete separates cleanly from the earth and rebar stretches taut; SFX reads "CRRRK...". Panel 3: Medium shot of the young man from CHAR-YoungMan lifting his single right arm smoothly upward with one hand in his pocket as the towering concrete wall rises off the ground. Lettering rules: Include ONLY the exact quoted narrator box and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "223" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 224 — Lifting an Entire Building One-Handed
+
+**Scene:** Abandoned Chemical Plant Ruins — Colossal Feat of Strength  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Open courtyard beneath the suspended concrete factory building  
+**Active character states:** CHAR-YoungMan -> Base sheet (standing casually beneath the colossal floating structure, supporting it with one raised hand)  
+**Panels on this page:** 3  
+**Story part:** Part 224  
+**Exact source excerpt:**
+
+> boom!
+> He lifted the entire building with one hand.
+
+**Page description:** With a deep subterranean boom as the foundation breaks clean, the entire three-story concrete factory building hangs suspended several meters in the air—held aloft effortlessly on the young man's single outstretched hand.
+
+**Panel 1:** Dramatic ground-level action shot as a sharp ring of grey dust bursts outward from the uprooted foundation pit while the massive concrete floor slab tears cleanly clear of the earth; bold comic SFX reads "BOOM!".  
+**Panel 2:** Iconic breathtaking wide low-angle splash-style panel showing the young man from CHAR-YoungMan standing casually on the cracked courtyard with his left hand in his pocket and his single right arm raised straight up, effortlessly holding the entire massive three-story [Abandoned Concrete Factory Building] several meters off the ground, wrapped in a faint pale-cyan bio-force sheen against the bright noon sky; narrator box reads "He lifted the entire building with one hand."  
+**Panel 3:** Close-up on the soles of his sneakers planted lightly on the uncracked concrete courtyard—not even denting the pavement beneath him thanks to his precise bio-force control.
+
+# FINAL IMAGE PROMPT — PAGE 224
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 224) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — dramatic stark noon shadow cast across the courtyard by the airborne three-story building, crisp blue sky above across all panels. Panel Locations (Locked): Panel 1: Uprooted Foundation Pit in Chemical Plant Ruins; Panel 2: Abandoned Chemical Plant Ruins Courtyard; Panel 3: Abandoned Chemical Plant Ruins Courtyard Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Massive weathered three-story grey reinforced-concrete industrial warehouse wrapped in faint pale-cyan bio-force sheen. Panel 1: Ground-level action shot of a sharp dust ring bursting outward as the massive warehouse slab tears cleanly free from the foundation pit; bold SFX reads "BOOM!". Panel 2: Iconic breathtaking wide low-angle shot of the young man from CHAR-YoungMan standing casually with one hand in his pocket and one arm raised straight overhead, effortlessly balancing the entire massive three-story concrete factory building several meters in mid-air against the noon sky; narrator box reads "He lifted the entire building with one hand." Panel 3: Close-up on his sneakers resting lightly on uncracked courtyard concrete beneath him. Lettering rules: Include ONLY the exact quoted narrator box and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "224" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 225 — Not a Single Pebble Falls
+
+**Scene:** Abandoned Chemical Plant Ruins — Pinpoint Bio-Force Precision  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Beneath the airborne concrete factory building  
+**Active character states:** CHAR-YoungMan -> Base sheet (calm upward gaze, complete mastery)  
+**Panels on this page:** 3  
+**Story part:** Part 225  
+**Exact source excerpt:**
+
+> The steel bars made a harsh twisting sound, but under his precise control of the bio-force field, not a single piece of rubble fell.
+
+**Page description:** Though severed steel rebar groans harshly along the underside of the floating warehouse, the young man's razor-sharp bio-force control holds every fractured brick and loose pebble frozen safely in place.
+
+**Panel 1:** Tight close-up on the exposed, twisted steel rebar rods dangling beneath the uprooted concrete slab of the airborne [Abandoned Concrete Factory Building], vibrating sharply as faint pale-cyan energy threads lock them steady; metallic SFX reads "SCREEECH!".  
+**Panel 2:** Medium-wide detail shot along a weathered upper ledge of the hovering building where loose concrete chunks and cracked masonry hover motionless right against the wall inside the delicate pale-cyan bio-force skin; narrator box reads "Steel rebar groaned harshly, yet under his bio-force field's precision..."  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan gazing calmly upward at the suspended underside of the building with complete, effortless poise; narrator box reads "...not a single piece of rubble fell."
+
+# FINAL IMAGE PROMPT — PAGE 225
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 225) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — cool shade beneath the hovering concrete building contrasted with bright noon sky around its edges and faint pale-cyan bio-force glow across all panels. Panel Locations (Locked): Panel 1: Underside of Airborne Concrete Factory Building; Panel 2: Upper Wall Ledge of Airborne Concrete Factory Building; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Massive weathered three-story grey reinforced-concrete industrial warehouse hovering in mid-air wrapped in faint pale-cyan bio-force sheen. Panel 1: Tight close-up on twisted steel rebar rods vibrating along the uprooted underside of the airborne building; metallic SFX reads "SCREEECH!". Panel 2: Medium detail shot showing loose masonry and cracked bricks held motionless against the hovering wall by the delicate translucent cyan field; narrator box reads "Steel rebar groaned harshly, yet under his bio-force field's precision..." Panel 3: Medium close-up of the young man from CHAR-YoungMan gazing calmly up at the floating structure; narrator box reads "...not a single piece of rubble fell." Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "225" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 226 — Eight Thousand Tons, Zero Strain
+
+**Scene:** Abandoned Chemical Plant Ruins — Estimating the Weight  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Beneath the airborne concrete factory building  
+**Active character states:** CHAR-YoungMan -> Base sheet (bouncing the colossal building slightly on one hand like a basketball)  
+**Panels on this page:** 3  
+**Story part:** Part 226  
+**Exact source excerpt:**
+
+> "The weight is about 8000 tons, no pressure at all."
+
+**Page description:** Casually gauging the heft of the hovering 8,000-ton concrete warehouse as if it were an empty cardboard box, the young man remarks lightly that he feels no pressure whatsoever.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan subtly giving his raised right hand a tiny effortless upward test-heft, shifting the colossal [Abandoned Concrete Factory Building] a few inches higher as if weighing a paperback; speech bubble reads "Roughly eight thousand tons..."  
+**Panel 2:** High-angle wide shot looking down over the entire hovering concrete roof of the [Abandoned Concrete Factory Building] casting a massive rectangular shadow across the weeds and ruins below.  
+**Panel 3:** Close-up on the relaxed, unbothered smile of the young man from CHAR-YoungMan beneath the giant shadow; speech bubble reads "...and zero pressure at all."
+
+# FINAL IMAGE PROMPT — PAGE 226
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 226) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon sun blazing over the hovering warehouse roof while casting cool shadow across the courtyard below in all panels. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: High Aerial View Over Airborne Concrete Factory Building; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Massive weathered three-story grey reinforced-concrete industrial warehouse hovering in mid-air wrapped in faint pale-cyan bio-force sheen. Panel 1: Medium shot of the young man from CHAR-YoungMan casually test-hefting the massive concrete building with one raised hand; speech bubble reads "Roughly eight thousand tons..." Panel 2: High-angle wide shot over the hovering warehouse roof casting a huge rectangular shadow across the desolate ruins below. Panel 3: Close-up on the relaxed, smiling face of the young man from CHAR-YoungMan; speech bubble reads "...and zero pressure at all." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "226" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 227 — Feeling It Firsthand
+
+**Scene:** Abandoned Chemical Plant Ruins — Confirming Real-World Strength  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Beneath the airborne concrete factory building  
+**Active character states:** CHAR-YoungMan -> Base sheet (grounded, satisfied reflection)  
+**Panels on this page:** 3  
+**Story part:** Part 227  
+**Exact source excerpt:**
+
+> Xiao Han said to himself.
+> Although the system has clearly stated the strength, he would not feel at ease unless he tried it himself.
+
+**Page description:** Holding the massive structure effortlessly aloft, the young man reflects that numbers on a glowing interface are one thing—feeling that impossible power firsthand in his own muscles brings true peace of mind.
+
+**Panel 1:** Side-angle medium shot of the young man from CHAR-YoungMan standing calm and steady beneath the massive hovering slab of the [Abandoned Concrete Factory Building], one arm effortlessly extended upward; narrator box reads "Even though the system had clearly listed his strength..."  
+**Panel 2:** Close-up on his relaxed forearm and steady palm supporting the immense concrete edge with a faint pale-cyan shimmer around his fingers.  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan's eyes glowing with quiet, grounded certainty; narrator box reads "...he wouldn't truly feel at ease until he tested it with his own hands."
+
+# FINAL IMAGE PROMPT — PAGE 227
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 227) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — cool shade beneath the suspended warehouse framed by dazzling midday sun around the ruins across all panels. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Underside Contact Point of Airborne Factory Building; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Massive weathered three-story grey reinforced-concrete industrial warehouse hovering in mid-air wrapped in faint pale-cyan bio-force sheen. Panel 1: Side-angle medium shot of the young man from CHAR-YoungMan holding the colossal hovering warehouse effortlessly on one raised hand; narrator box reads "Even though the system had clearly listed his strength..." Panel 2: Close-up on his calm, steady palm and wrist glowing faintly with pale-cyan bio-force energy beneath the concrete slab. Panel 3: Close-up on the grounded, satisfied expression of the young man from CHAR-YoungMan; narrator box reads "...he wouldn't truly feel at ease until he tested it with his own hands." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "227" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 228 — Limit: Not Reached
+
+**Scene:** Abandoned Chemical Plant Ruins — System Strength Log  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Beneath the airborne concrete factory building  
+**Active character states:** CHAR-YoungMan -> Base sheet (glancing calmly at the floating system notification)  
+**Panels on this page:** 3  
+**Story part:** Part 228  
+**Exact source excerpt:**
+
+> [Strength test completed, current weightlifting limit: not reached]
+
+**Page description:** A crisp translucent system notification chimes beside his cheek, confirming the strength benchmark is complete—without even coming close to his actual lifting limit.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan still holding the hovering concrete building aloft with one arm while a compact [Translucent Cyan Ability HUD] pop-up materializes cleanly beside his shoulder; crisp chime SFX reads "DING!".  
+**Panel 2:** Tight close-up on the floating cyan notification box reading "STRENGTH TEST COMPLETED — CURRENT LIFTING LIMIT: NOT REACHED" beside a barely-nudged green strain meter sitting at 0.8%.  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan chuckling softly at the microscopic meter reading before preparing to set the building down.
+
+# FINAL IMAGE PROMPT — PAGE 228
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 228) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — cool building shade paired with bright noon sunlight background and crisp pale-cyan HUD glow across all panels. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Floating Cyan Ability HUD Pop-Up; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Objects: Crisp semi-transparent pale-cyan holographic notification framed by thin gold-and-cyan brackets. Panel 1: Medium close-up of the young man from CHAR-YoungMan casually holding up the concrete building edge as a sleek cyan notification pops up beside him; SFX reads "DING!". Panel 2: Tight close-up on the floating cyan HUD box reading "STRENGTH TEST COMPLETED — CURRENT LIFTING LIMIT: NOT REACHED" beside a tiny strain bar barely above zero. Panel 3: Close-up on the young man from CHAR-YoungMan smiling amusedly at the notification. Lettering rules: Include ONLY the exact quoted HUD readout and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "228" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 229 — Feather-Light Touchdown
+
+**Scene:** Abandoned Chemical Plant Ruins — Setting the Building Back Down  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Base of the abandoned concrete factory building  
+**Active character states:** CHAR-YoungMan -> Base sheet (lowering the building gently, dusting off his palm)  
+**Panels on this page:** 3  
+**Story part:** Part 229  
+**Exact source excerpt:**
+
+> He gently put the building back into place, and the ground didn't even noticeably shake.
+
+**Page description:** Lowering the 8,000-ton structure back into its exact foundation footprint with surgical gentleness, the young man releases his bio-force field—leaving even a nearby puddle completely ripple-free.
+
+**Panel 1:** Wide shot of the young man from CHAR-YoungMan smoothly lowering his single arm as the colossal [Abandoned Concrete Factory Building] descends silently back into its exact foundation slot, pale-cyan aura fading softly away; narrator box reads "He set the massive building gently back into place..."  
+**Panel 2:** Tight ground-level close-up on a small rainwater puddle and a slender wild weed sitting inches from the concrete foundation seam—the water surface remains glassy and completely undisturbed as the warehouse settles flush; quiet SFX reads "THUM...".  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan stepping back smoothly and brushing light concrete dust from his palms with a satisfied smile; narrator box reads "...and the ground didn't even noticeably shake."
+
+# FINAL IMAGE PROMPT — PAGE 229
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 229) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright crisp noon sunlight across the restored courtyard and quiet puddle reflections in all panels. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Foundation Seam of Abandoned Concrete Factory Building; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Massive weathered three-story grey reinforced-concrete industrial warehouse settled cleanly back onto its foundation. Panel 1: Wide shot of the young man from CHAR-YoungMan lowering his arm smoothly as the massive three-story concrete building settles softly back into place while its faint cyan sheen fades; narrator box reads "He set the massive building gently back into place..." Panel 2: Ground-level close-up on a glassy undisturbed puddle and wild weed inches from the reseated concrete foundation; quiet SFX reads "THUM...". Panel 3: Medium shot of the young man from CHAR-YoungMan stepping back and dusting off his hands calmly; narrator box reads "...and the ground didn't even noticeably shake." Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "229" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 230 — Ready for Launch
+
+**Scene:** Abandoned Chemical Plant Ruins — Preparing the Speed Test  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Open concrete clearing of the abandoned chemical plant ruins  
+**Active character states:** CHAR-YoungMan -> Base sheet (crouched lightly in a launch stance, coiled kinetic tension)  
+**Panels on this page:** 3  
+**Story part:** Part 230  
+**Exact source excerpt:**
+
+> "Next is speed."
+> Xiao Han took a deep breath, bent his legs slightly, and then.
+
+**Page description:** Stepping back into the open clearing under the wide blue sky, the young man announces the speed test, draws a deep breath, and sinks into a coiled launch crouch.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan stepping out into the open center of the [Abandoned Chemical Plant Ruins] courtyard, tilting his head toward the bright eastern horizon; speech bubble reads "Next is speed."  
+**Panel 2:** Tight side-profile close-up of the young man from CHAR-YoungMan drawing a deep, focused breath as air currents stir lightly across his hair and collar; narrator box reads "He drew a deep breath, bent his knees slightly..."  
+**Panel 3:** Dynamic low-angle action-anticipation shot of the young man from CHAR-YoungMan crouched lightly on the cracked concrete courtyard, eyes locked skyward as subtle concentric air pressure ripples shimmer around his shoes; narrator box reads "...and then—"
+
+# FINAL IMAGE PROMPT — PAGE 230
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 230) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright crisp noon sun and deep blue sky over the industrial ruins across all panels. Panel Locations (Locked): Panel 1: Abandoned Chemical Plant Ruins Courtyard; Panel 2: Abandoned Chemical Plant Ruins Courtyard; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Desolate sunlit industrial courtyard with cracked concrete and distant ruined walls. Panel 1: Medium close-up of the young man from CHAR-YoungMan standing in the open clearing gazing toward the eastern horizon; speech bubble reads "Next is speed." Panel 2: Tight side-profile close-up of the young man from CHAR-YoungMan drawing a deep breath as wind stirs his hair; narrator box reads "He drew a deep breath, bent his knees slightly..." Panel 3: Dynamic low-angle shot of the young man from CHAR-YoungMan crouched lightly in a coiled takeoff stance as subtle pressure ripples gather around his shoes; narrator box reads "...and then—" Lettering rules: Include ONLY the exact quoted speech bubble and narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "230" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 231 — Sonic Boom Ignition
+
+**Scene:** Abandoned Chemical Plant Ruins — Hypersonic Takeoff  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Launching into the midday sky directly above the abandoned chemical plant ruins  
+**Active character states:** CHAR-YoungMan -> Base sheet (blazing upward inside a white conical vapor shockwave)  
+**Panels on this page:** 3  
+**Story part:** Part 231  
+**Exact source excerpt:**
+
+> boom!
+> The sonic boom cloud exploded and his figure disappeared in an instant.
+
+**Page description:** In a thunderous detonation of compressed white vapor, a massive sonic boom cone erupts above the deserted ruins as the young man vanishes into a razor-straight streak across the noon sky.
+
+**Panel 1:** Explosive wide low-angle action panel over the [Abandoned Chemical Plant Ruins] as a colossal white conical sonic boom vapor cloud blooms violently in mid-air, shockwave rings flattening the tall weeds below; massive jagged comic SFX reads "BOOM!".  
+**Panel 2:** Dynamic high-speed vertical streak panel capturing a brief crisp silhouette of the young man from CHAR-YoungMan rocketing cleanly through a piercing halo of compressed white cloud vapor into the upper blue sky; narrator box reads "A sonic boom cloud erupted..."  
+**Panel 3:** Quiet wide shot of the empty, dust-swirling concrete courtyard a split second later, with only a fading straight white contrail arrowing far out over the eastern horizon; narrator box reads "...and his figure vanished in an instant."
+
+# FINAL IMAGE PROMPT — PAGE 231
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 231) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — dazzling bright blue noon sky pierced by stark sunlit white sonic vapor cones across all panels. Panel Locations (Locked): Panel 1: Sky Directly Above Abandoned Chemical Plant Ruins; Panel 2: High Midday Sky Ascent; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance in Panel 2. Panel 1: Explosive wide low-angle shot of a massive white conical sonic boom vapor cloud erupting above the deserted concrete ruins as shockwaves flatten the weeds below; bold SFX reads "BOOM!". Panel 2: Dynamic vertical action shot capturing the young man from CHAR-YoungMan streaking upward at blistering speed through a white halo of compressed vapor; narrator box reads "A sonic boom cloud erupted..." Panel 3: Wide shot of the empty swirling courtyard below a lone straight white contrail fading toward the eastern horizon; narrator box reads "...and his figure vanished in an instant." Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "231" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 232 — Nineteen Seconds to the Atlantic
+
+**Scene:** High Above the Atlantic Ocean — Hovering Over Open Sea  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Floating calmly in mid-air high above the sunlit Atlantic Ocean  
+**Active character states:** CHAR-YoungMan -> Base sheet (standing weightlessly in the sky, hair and clothes gently ruffled by high-altitude wind)  
+**Panels on this page:** 3  
+**Story part:** Part 232  
+**Exact source excerpt:**
+
+> 19 seconds later, he was standing above the Atlantic Ocean, overlooking the sea below.
+
+**Page description:** Just nineteen seconds later, the young man brakes effortlessly to a complete standstill high above the endless sparkling blue expanse of the Atlantic Ocean.
+
+**Panel 1:** Sweeping high-altitude wide shot of the young man from CHAR-YoungMan halting smoothly in mid-air amidst drifting white cirrus clouds as a final wisp of flight vapor dissipates behind him; styled time caption reads "19 SECONDS LATER".  
+**Panel 2:** Breathtaking bird's-eye panoramic shot from behind the young man from CHAR-YoungMan standing effortlessly upright in the open sky, overlooking the vast sparkling [Atlantic Ocean Horizon] (endless sapphire-blue waves glittering under midday sun, not a trace of land in sight); narrator box reads "He stood high above the Atlantic Ocean, gazing down at the endless sea."  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan hovering completely still in the crisp salty ocean breeze, looking down at the distant whitecaps far below.
+
+# FINAL IMAGE PROMPT — PAGE 232
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 232) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY HIGH-ALTITUDE SUNLIGHT — brilliant crisp midday sunlight over deep sapphire Atlantic waters and bright white clouds across all panels. Panel Locations (Locked): Panel 1: High-Altitude Sky Above Atlantic Ocean; Panel 2: High-Altitude Sky Above Atlantic Ocean; Panel 3: High-Altitude Sky Above Atlantic Ocean (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance, hair and casual clothes lightly ruffled by high-altitude breeze. Recurring Locked Locations: Vast sunlit expanse of deep sapphire-blue Atlantic Ocean waves sparkling far below wispy white clouds under a clear noon sky. Panel 1: Wide high-altitude shot of the young man from CHAR-YoungMan halting cleanly amidst white clouds as a thin flight trail fades; styled caption reads "19 SECONDS LATER". Panel 2: Breathtaking panoramic shot from behind the young man from CHAR-YoungMan standing upright in mid-air overlooking the endless sparkling sapphire Atlantic Ocean far below; narrator box reads "He stood high above the Atlantic Ocean, gazing down at the endless sea." Panel 3: Medium shot of the young man from CHAR-YoungMan hovering serenely in the bright ocean sky, looking down toward the distant waves. Lettering rules: Include ONLY the exact quoted caption and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "232" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 233 — Stunned by His Own Speed
+
+**Scene:** High Above the Atlantic Ocean — Moment of Awe  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Hovering high above the Atlantic Ocean  
+**Active character states:** CHAR-YoungMan -> Base sheet (genuinely stunned, slightly wide-eyed in disbelief)  
+**Panels on this page:** 3  
+**Story part:** Part 233  
+**Exact source excerpt:**
+
+> "Too fast."
+> Xiao Han was in a daze.
+
+**Page description:** Glancing back toward the distant invisible coastline he left mere seconds ago, the young man hovers in a brief, awestruck daze—even he hadn't expected to cross hundreds of miles that effortlessly.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan hovering above the sparkling [Atlantic Ocean Horizon], blinking slowly in genuine astonishment as he gazes back westward toward the distant empty horizon; soft speech bubble reads "Way too fast..."  
+**Panel 2:** Wide horizon POV showing nothing but endless sunlit blue ocean and drifting white clouds stretching cleanly to the curved horizon in every direction.  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan letting out a quiet, dazed breath as wind tugs playfully at his dark hair; narrator box reads "For a moment, even he was left in a daze."
+
+# FINAL IMAGE PROMPT — PAGE 233
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 233) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY HIGH-ALTITUDE SUNLIGHT — brilliant open midday sun and crisp sky-blue atmosphere over the Atlantic across all panels. Panel Locations (Locked): Panel 1: High-Altitude Sky Above Atlantic Ocean; Panel 2: Endless Atlantic Ocean Horizon; Panel 3: High-Altitude Sky Above Atlantic Ocean (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Vast sunlit expanse of deep sapphire-blue Atlantic Ocean waves beneath white clouds. Panel 1: Medium close-up of the young man from CHAR-YoungMan hovering mid-air, blinking in stunned awe as he looks back westward; speech bubble reads "Way too fast..." Panel 2: Wide open POV of endless sparkling sapphire ocean and clouds stretching to the horizon. Panel 3: Close-up on the dazed, amazed expression of the young man from CHAR-YoungMan with wind rustling his hair; narrator box reads "For a moment, even he was left in a daze." Lettering rules: Include ONLY the exact quoted speech bubble and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "233" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 234 — Clocked at Mach 180
+
+**Scene:** High Above the Atlantic Ocean — Speed Telemetry  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Hovering high above the Atlantic Ocean  
+**Active character states:** CHAR-YoungMan -> Base sheet (curious, consulting the floating HUD)  
+**Panels on this page:** 3  
+**Story part:** Part 234  
+**Exact source excerpt:**
+
+> "System, calculate my speed just now."
+> [Speed test results: approximately Mach 180.]
+
+**Page description:** Shaking off his momentary daze, the young man asks the system to clock his flight—and a crisp holographic readout flashes back: roughly Mach 180.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan hovering comfortably above the [Atlantic Ocean Horizon] with clouds drifting past behind him; speech bubble reads "System, calculate my speed just now."  
+**Panel 2:** Close-up on the floating [Translucent Cyan Ability HUD] materializing cleanly against the bright blue sky, showing a glowing trajectory curve and crisp readout reading "SPEED TEST RESULT: APPROXIMATELY MACH 180".  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan raising his eyebrows in pleased amusement as the cyan numbers reflect across his eyes.
+
+# FINAL IMAGE PROMPT — PAGE 234
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 234) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY HIGH-ALTITUDE SUNLIGHT — bright sky-blue midday light over the Atlantic accented by crisp luminous cyan HUD graphics in Panels 2–3. Panel Locations (Locked): Panel 1: High-Altitude Sky Above Atlantic Ocean; Panel 2: Floating Cyan Ability HUD Above Atlantic Ocean; Panel 3: High-Altitude Sky Above Atlantic Ocean (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Objects: Crisp semi-transparent pale-cyan holographic interface screen framed by thin geometric gold-and-cyan corner brackets. Panel 1: Medium shot of the young man from CHAR-YoungMan hovering mid-air above the sparkling ocean; speech bubble reads "System, calculate my speed just now." Panel 2: Close-up on the floating cyan HUD against the blue sky reading "SPEED TEST RESULT: APPROXIMATELY MACH 180". Panel 3: Close-up on the young man from CHAR-YoungMan smiling in pleased surprise as the cyan readout reflects in his eyes. Lettering rules: Include ONLY the exact quoted speech bubble and HUD readout above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "234" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 235 — Satellite Detection Warning
+
+**Scene:** High Above the Atlantic Ocean — System Advisory  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Hovering high above the Atlantic Ocean  
+**Active character states:** CHAR-YoungMan -> Base sheet (attentive, reading the amber advisory)  
+**Panels on this page:** 3  
+**Story part:** Part 235  
+**Exact source excerpt:**
+
+> [Warning: High-speed movement will produce sonic booms and thermal radiation, which may be detected by satellites, but the host does not need to worry.
+
+**Page description:** An amber system advisory flashes beneath the Mach 180 readout, noting that unshielded hypersonic flight creates sonic booms and thermal trails visible to orbital satellites—before adding that there's no need to worry.
+
+**Panel 1:** Close-up on the amber advisory line inside the [Translucent Cyan Ability HUD] displaying a small satellite icon beside text reading "WARNING: HIGH-SPEED FLIGHT GENERATES SONIC BOOMS & THERMAL RADIATION DETECTABLE BY SATELLITES — NO NEED TO WORRY".  
+**Panel 2:** Stylized translucent HUD graphic showing a fiery thermal flight streak tracked by a tiny wireframe orbital satellite icon.  
+**Panel 3:** Medium close-up on the young man from CHAR-YoungMan hovering above the bright Atlantic clouds, tilting his head slightly in curiosity as he reads the reassuring disclaimer.
+
+# FINAL IMAGE PROMPT — PAGE 235
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 235) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY HIGH-ALTITUDE SUNLIGHT — bright noon sky over the Atlantic paired with luminous cyan-and-amber HUD accents across all panels. Panel Locations (Locked): Panel 1: Floating Cyan Ability HUD Above Atlantic Ocean; Panel 2: Floating Cyan Ability HUD Graphic; Panel 3: High-Altitude Sky Above Atlantic Ocean (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Objects: Crisp semi-transparent pale-cyan holographic interface screen framed by thin geometric gold-and-cyan corner brackets. Panel 1: Close-up on the floating cyan HUD showing an amber warning line reading "WARNING: HIGH-SPEED FLIGHT GENERATES SONIC BOOMS & THERMAL RADIATION DETECTABLE BY SATELLITES — NO NEED TO WORRY". Panel 2: Stylized wireframe graphic inside the HUD illustrating a thermal flight streak beneath a tiny orbital satellite icon. Panel 3: Medium close-up of the young man from CHAR-YoungMan hovering above white clouds, tilting his head curiously. Lettering rules: Include ONLY the exact quoted HUD readout above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "235" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 236 — Silent Stealth Flight
+
+**Scene:** High Above the Atlantic Ocean — Bio-Force Acoustic Dampening  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Hovering high above the Atlantic Ocean  
+**Active character states:** CHAR-YoungMan -> Base sheet (sleek translucent pale-cyan aerodynamic bio-force shell shimmering softly around him)  
+**Panels on this page:** 3  
+**Story part:** Part 236  
+**Exact source excerpt:**
+
+> The bio-force field can control it so that no sound is emitted.]
+
+**Page description:** Reading that his bio-force field can seamlessly bend airflow to silence both shockwaves and heat signatures, the young man wraps himself in a sleek, whisper-quiet aerodynamic sheen.
+
+**Panel 1:** Close-up on the concluding HUD line reading "BIO-FORCE FIELD CAN SUPPRESS SHOCKWAVES SO NO SOUND IS EMITTED."  
+**Panel 2:** Dynamic medium shot of the young man from CHAR-YoungMan hovering in the bright Atlantic sky as a razor-smooth, gossamer pale-cyan aerodynamic bio-force veil streamlines around his body, parting the high-altitude wind silently.  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan giving a sleek, satisfied smirk as the HUD vanishes cleanly into sunlight.
+
+# FINAL IMAGE PROMPT — PAGE 236
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 236) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY HIGH-ALTITUDE SUNLIGHT — dazzling noon sky over the Atlantic accented by sleek translucent pale-cyan bio-force flow lines in Panels 1–2. Panel Locations (Locked): Panel 1: Floating Cyan Ability HUD Above Atlantic Ocean; Panel 2: High-Altitude Sky Above Atlantic Ocean; Panel 3: High-Altitude Sky Above Atlantic Ocean (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance wrapped in a sleek translucent pale-cyan aerodynamic bio-force veil in Panel 2. Recurring Locked Objects: Crisp semi-transparent pale-cyan holographic interface screen framed by thin geometric gold-and-cyan corner brackets. Panel 1: Close-up on the floating cyan HUD line reading "BIO-FORCE FIELD CAN SUPPRESS SHOCKWAVES SO NO SOUND IS EMITTED." Panel 2: Dynamic medium shot of the young man from CHAR-YoungMan hovering mid-air as a smooth pale-cyan aerodynamic bio-force veil streamlines silently around his silhouette. Panel 3: Close-up on his satisfied smirk as the HUD fades cleanly away. Lettering rules: Include ONLY the exact quoted HUD readout above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "236" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 237 — Silent Return to the Suburbs
+
+**Scene:** High Above the Atlantic -> Returning to the Abandoned Chemical Plant Ruins  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> High-altitude Atlantic sky in Panel 1; Streaking silently over coastline in Panel 2; Touching down in the abandoned chemical plant ruins in Panel 3  
+**Active character states:** CHAR-YoungMan -> Base sheet (sleek silent flight back to the New York suburbs)  
+**Panels on this page:** 3  
+**Story part:** Part 237  
+**Exact source excerpt:**
+
+> Xiao Han nodded, adjusted his posture, and quickly returned to the suburbs of New York.
+
+**Page description:** Nodding once, the young man shifts smoothly into a horizontal flight posture and streaks silently back across the sunlit sky—touching down lightly in the deserted New York suburbs without even disturbing the dust.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan nodding calmly above the [Atlantic Ocean Horizon] and banking smoothly into a streamlined horizontal flight stance facing west.  
+**Panel 2:** Sweeping high-altitude wide shot of a faint, silent translucent blue slipstream arcing effortlessly across sunlit white clouds toward the distant New York coastline—zero sonic boom, zero smoke trail; narrator box reads "Adjusting his posture, he streaked silently back toward the New York suburbs."  
+**Panel 3:** Low-angle medium shot of the young man from CHAR-YoungMan touching down feather-light on both feet back inside the sunlit courtyard of the [Abandoned Chemical Plant Ruins].
+
+# FINAL IMAGE PROMPT — PAGE 237
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 237) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon sky over the Atlantic in Panels 1–2 transitioning smoothly to bright noon sunlight over the concrete industrial ruins in Panel 3. Panel Locations (Locked): Panel 1: High-Altitude Sky Above Atlantic Ocean; Panel 2: High-Altitude Sky Approaching New York Coastline; Panel 3: Abandoned Chemical Plant Ruins Courtyard (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Desolate sunlit industrial courtyard with cracked concrete and distant ruined walls. Panel 1: Medium shot of the young man from CHAR-YoungMan nodding and banking smoothly into a streamlined flight posture above the ocean clouds. Panel 2: Wide aerial shot of a whisper-quiet translucent blue slipstream slicing cleanly across the sunlit sky toward the distant coastline; narrator box reads "Adjusting his posture, he streaked silently back toward the New York suburbs." Panel 3: Low-angle medium shot of the young man from CHAR-YoungMan landing feather-light back in the sunlit courtyard of the abandoned chemical plant ruins. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "237" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 238 — Next Up: Fire and Ice
+
+**Scene:** Abandoned Chemical Plant Ruins — Preparing Heat Vision & Freezing Breath  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Edge of the abandoned chemical plant ruins facing the distant rocky hill  
+**Active character states:** CHAR-YoungMan -> Base sheet (poised, hands relaxed at his sides)  
+**Panels on this page:** 3  
+**Story part:** Part 238  
+**Exact source excerpt:**
+
+> "Testing heat vision and freeze breath."
+
+**Page description:** Walking to the open perimeter of the ruined plant, the young man faces a barren rocky hillside in the distance and prepares to test his twin elemental powers: heat vision and freezing breath.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan stepping out to the broken concrete perimeter of the [Abandoned Chemical Plant Ruins], looking out across empty scrubland; speech bubble reads "Now for heat vision and freezing breath."  
+**Panel 2:** Wide establishing shot of the [Distant Rocky Hillside] (uninhabited sun-baked rocky hill with pale-grey granite ledges, scrub brush, and scattered pine trees) rising quietly beyond the industrial wasteland under the bright noon sky.  
+**Panel 3:** Close-up on the calm, focused face of the young man from CHAR-YoungMan locking onto a bare granite outcrop on the distant hillside.
+
+# FINAL IMAGE PROMPT — PAGE 238
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 238) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright crisp noon sun illuminating the concrete ruins and distant pale-grey rocky hill across all panels. Panel Locations (Locked): Panel 1: Perimeter of Abandoned Chemical Plant Ruins; Panel 2: Distant Rocky Hillside; Panel 3: Perimeter of Abandoned Chemical Plant Ruins (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Recurring Locked Locations: Uninhabited sun-baked rocky hill with pale-grey granite ledges, scrub brush, and scattered pine trees beyond the ruins. Panel 1: Medium shot of the young man from CHAR-YoungMan standing at the edge of the ruined concrete yard gazing across open ground; speech bubble reads "Now for heat vision and freezing breath." Panel 2: Wide shot of the uninhabited sun-baked rocky hill with granite ledges rising in the distance under a clear blue noon sky. Panel 3: Close-up on the focused face of the young man from CHAR-YoungMan sighting a bare granite face on the hill. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "238" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 239 — Igniting the Heat Beams
+
+**Scene:** Abandoned Chemical Plant Ruins — Focusing Heat Vision  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Perimeter of the abandoned chemical plant ruins facing the distant rocky hill  
+**Active character states:** CHAR-YoungMan -> Base sheet (eyes blazing intensely crimson with shimmering heat haze)  
+**Panels on this page:** 3  
+**Story part:** Part 239  
+**Exact source excerpt:**
+
+> He looked at a hill in the distance, his eyes slightly focused.
+> Noisy!
+
+**Page description:** Fixing his gaze steadily on the distant granite ridge, his irises ignite with searing crimson light as a sharp crackle of superheated air splits the quiet afternoon.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan narrowing his eyes slightly toward the [Distant Rocky Hillside] as faint heat shimmer warps the air right in front of his brow; narrator box reads "He fixed his gaze on the distant hill and focused slightly."  
+**Panel 2:** Extreme close-up on the eyes of the young man from CHAR-YoungMan flaring brilliant molten-crimson with bright white-hot pinhole cores inside his pupils.  
+**Panel 3:** Dynamic side-angle burst shot as two razor-sharp crimson energy lances erupt forward from his eyes, scorching the midday air with a crisp high-energy crackle; sharp SFX reads "ZZZING!".
+
+# FINAL IMAGE PROMPT — PAGE 239
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 239) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon daylight dramatically slashed by intense white-hot crimson heat-vision glare in Panels 2–3. Panel Locations (Locked): Panel 1: Perimeter of Abandoned Chemical Plant Ruins; Panel 2: Perimeter of Abandoned Chemical Plant Ruins; Panel 3: Perimeter of Abandoned Chemical Plant Ruins (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance, with eyes blazing molten-crimson and firing razor-thin crimson heat beams in Panels 2–3. Panel 1: Medium close-up of the young man from CHAR-YoungMan narrowing his eyes toward the distant hill as subtle heat haze shimmers before his face; narrator box reads "He fixed his gaze on the distant hill and focused slightly." Panel 2: Extreme close-up on his eyes flaring brilliant molten-crimson with white-hot pinhole cores. Panel 3: Dynamic side-angle shot of two razor-thin crimson heat beams lancing out from his eyes through the sunlit air; crisp SFX reads "ZZZING!". Lettering rules: Include ONLY the exact quoted narrator box and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "239" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 240 — Slicing Rock Into Magma
+
+**Scene:** Distant Rocky Hillside — Surgical Heat Vision Impact  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Perimeter of abandoned chemical plant ruins in Panel 1; Distant Rocky Hillside in Panels 2–3  
+**Active character states:** CHAR-YoungMan -> Base sheet (firing hair-thin crimson beams with pinpoint precision)  
+**Panels on this page:** 3  
+**Story part:** Part 240  
+**Exact source excerpt:**
+
+> Two red lights as thin as hair shot out, cutting through the mountain precisely, and the rocks melted silently into magma.
+
+**Page description:** Crossing the distance in an instant, the two hair-thin crimson beams slice effortlessly through the granite hillside, turning solid mountain rock into glowing rivers of silent molten magma.
+
+**Panel 1:** Sweeping wide shot from behind the young man from CHAR-YoungMan as two impossibly thin, razor-straight crimson laser filaments stretch cleanly across the sunlit clearing straight into the face of the [Distant Rocky Hillside]; narrator box reads "Two hair-thin crimson beams lanced across the distance..."  
+**Panel 2:** Dynamic close-up on the pale-grey granite cliff of the [Distant Rocky Hillside] as the twin red filaments carve a surgical glowing trench straight through solid rock without an explosion, melting stone instantly into incandescent orange-yellow magma.  
+**Panel 3:** Medium shot of the glowing molten rock oozing silently down the carved granite cleft in bright liquid orange streams while thin white heat-wisps rise into the blue sky; narrator box reads "...carving through the hillside and melting solid stone silently into magma."
+
+# FINAL IMAGE PROMPT — PAGE 240
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 240) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: CLEAR MIDDAY SUNLIGHT — bright noon sun across the ruins and rocky hillside, dramatically lit by incandescent crimson beams and glowing orange molten magma across all panels. Panel Locations (Locked): Panel 1: Perimeter of Abandoned Chemical Plant Ruins Looking Toward Hillside; Panel 2: Granite Cliff of Distant Rocky Hillside; Panel 3: Molten Rock Cleft on Distant Rocky Hillside (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance in Panel 1. Recurring Locked Locations: Uninhabited sun-baked rocky hill with pale-grey granite ledges and scrub brush. Panel 1: Wide shot from behind the young man from CHAR-YoungMan as two hair-thin crimson laser filaments stretch straight into the distant rocky hillside; narrator box reads "Two hair-thin crimson beams lanced across the distance..." Panel 2: Dramatic close-up on the granite cliff face as the twin crimson beams slice cleanly through stone, liquefying it into bright incandescent orange magma. Panel 3: Medium shot of glowing orange molten magma trickling silently down the carved granite groove with rising heat wisps; narrator box reads "...carving through the hillside and melting solid stone silently into magma." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "240" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

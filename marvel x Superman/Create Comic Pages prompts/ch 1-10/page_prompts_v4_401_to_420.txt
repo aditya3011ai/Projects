@@ -1,0 +1,539 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 21/49: Pages 401–420 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` (Pages 401–420).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Tailored Dark Charcoal Suit]` — Well-tailored dark charcoal-grey two-piece suit jacket and matching trousers worn over a crisp white collared dress shirt with the top button open, no tie, and polished black leather dress shoes.
+  - `[Experimental Arc Generator]` — Waist-high cylindrical brushed-steel and thick curved glass prototype energy generator mounted on a dark alloy lab pedestal, housing glowing copper-wound toroidal coils and a pulsing cyan plasma core.
+  - `[Nearby R&D Engineer]` — Young male laboratory engineer with short brown hair wearing a clean white knee-length lab coat over a grey shirt, dark trousers, and holding a slim aluminum clipboard.
+  - `[Technical Director]` — Middle-aged balding senior male engineering director wearing silver-rimmed rectangular glasses, a crisp light-blue button-down shirt with rolled sleeves, dark lanyard ID badge, dark charcoal trousers, and carrying a thin glass tablet.
+  - `[Crystal Whiskey Glass]` — Heavy cut-crystal lowball tumbler glass containing two fingers of rich amber whiskey over a single clear ice cube.
+  - `[Miniature Thorium Reactor]` — Compact two-finger-sized cylindrical brushed-titanium micro-reactor core with precision dark-alloy end caps and a recessed central ring emitting a steady, brilliant sapphire-blue glow.
+
+---
+
+# PAGE 401 — Calculated Whisper
+
+**Scene:** Research & Development Exhibition Floor — Baiting the Staff  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, subtle knowing side-glance  
+**Panels on this page:** 3  
+**Story part:** Part 401  
+**Exact source excerpt:**
+
+> He whispered to himself, but made sure the engineer next to him could hear him.
+
+**Page description:** Speaking just loudly enough for the nearby lab engineer to catch every word, the young man waits calmly as his bait takes effect.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan in his `[Tailored Dark Charcoal Suit]` lowering his voice slightly while glancing out of the corner of his eye toward the `[Nearby R&D Engineer]` standing a few paces away beside the `[Experimental Arc Generator]`; narrator box reads "He murmured softly—just loud enough for the nearby engineer to hear."  
+**Panel 2:** Medium shot of the `[Nearby R&D Engineer]` (young male laboratory engineer with short brown hair in a clean white lab coat holding a slim aluminum clipboard) whipping his head around in startled disbelief, clutching his clipboard tightly; no dialogue.  
+**Panel 3:** Wide shot of the `[Nearby R&D Engineer]` hurrying a few steps back to whisper urgently to a stern senior supervisor down the aisle while the young man from CHAR-YoungMan waits calmly beside the humming `[Experimental Arc Generator]`; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 401
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 401) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp white overhead laboratory illumination paired with steady cyan-blue glow from the experimental arc generator across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket and matching trousers over a crisp white collared dress shirt with top button open, no tie, black dress shoes, and black hair slightly raised. Panel 1: Medium close-up of the young man from CHAR-YoungMan in his tailored dark charcoal-grey suit lowering his voice slightly while glancing out of the corner of his eye toward the nearby R&D engineer standing a few paces away beside the experimental arc generator (waist-high cylindrical brushed-steel and glass prototype energy generator with copper-wound toroidal coils and pulsing cyan plasma core); narrator box reads "He murmured softly—just loud enough for the nearby engineer to hear." Panel 2: Medium shot of the nearby R&D engineer (young male laboratory engineer with short brown hair wearing a clean white knee-length lab coat over a grey shirt and holding a slim aluminum clipboard) whipping his head around in startled disbelief; no dialogue. Panel 3: Wide shot of the nearby R&D engineer hurrying a few steps back to whisper urgently to a stern senior supervisor down the aisle while the young man from CHAR-YoungMan waits calmly beside the humming experimental arc generator; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "401" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 402 — The Director Steps In
+
+**Scene:** Research & Development Exhibition Floor — Technical Director's Defense  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, calm unruffled posture  
+**Panels on this page:** 3  
+**Story part:** Part 402  
+**Exact source excerpt:**
+
+> Sure enough, a technical director came over with a frown: "Sir, this equipment is the latest design of Stark Industries, there is no way it can have any problems."
+
+**Page description:** Right on cue, a frowning technical director strides over to defend the company's flagship prototype against the young stranger's critique.
+
+**Panel 1:** Medium-wide shot of the `[Technical Director]` (middle-aged balding senior male engineering director wearing silver-rimmed rectangular glasses, a crisp light-blue button-down shirt with rolled sleeves, dark lanyard ID badge, dark charcoal trousers, carrying a thin glass tablet) striding briskly up to the `[Experimental Arc Generator]` with a stern frown; narrator box reads "Sure enough, a technical director stepped over with a frown."  
+**Panel 2:** Medium close-up of the `[Technical Director]` gesturing defensively toward the glowing `[Experimental Arc Generator]` while eyeing the young man from CHAR-YoungMan with stiff professional pride; speech bubble reads "Sir, this equipment is our company's latest design—there's no way it has any problems."  
+**Panel 3:** Over-the-shoulder shot past the `[Technical Director]` showing the young man from CHAR-YoungMan standing completely relaxed in his `[Tailored Dark Charcoal Suit]`, meeting the director's glare with quiet amusement; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 402
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 402) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp white overhead ceiling lighting with cool cyan plasma glow from the prototype generator across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket and matching trousers over a crisp white collared dress shirt with top button open, no tie, black dress shoes, and black hair slightly raised. Panel 1: Medium-wide shot of the technical director (middle-aged balding senior male engineering director wearing silver-rimmed rectangular glasses, crisp light-blue button-down shirt with rolled sleeves, dark lanyard ID badge, dark charcoal trousers, carrying a thin glass tablet) striding briskly up to the experimental arc generator (waist-high cylindrical brushed-steel and glass prototype energy generator with copper-wound toroidal coils and pulsing cyan plasma core) with a stern frown; narrator box reads "Sure enough, a technical director stepped over with a frown." Panel 2: Medium close-up of the technical director gesturing defensively toward the glowing experimental arc generator while eyeing the young man from CHAR-YoungMan with stiff professional pride; speech bubble reads "Sir, this equipment is our company's latest design—there's no way it has any problems." Panel 3: Over-the-shoulder shot past the technical director showing the young man from CHAR-YoungMan standing completely relaxed in his tailored dark charcoal-grey suit, meeting the director's glare with quiet amusement; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "402" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 403 — Seventeen Percent More
+
+**Scene:** Research & Development Exhibition Floor — Precision Correction  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, calm scholarly poise  
+**Panels on this page:** 3  
+**Story part:** Part 403  
+**Exact source excerpt:**
+
+> Xiao Han raised his eyes and said calmly, "If the current distribution of the poloidal field coil is adjusted, the efficiency can be increased by 17%."
+
+**Page description:** Lifting his gaze calmly to meet the director's eyes, the young man delivers a razor-sharp technical correction that stops the engineer cold.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan slowly raising his dark eyes from the `[Experimental Arc Generator]` to face the `[Technical Director]` with effortless composure; speech bubble reads "If you adjust the current distribution of the poloidal field coil..."  
+**Panel 2:** Close-up showing the young man from CHAR-YoungMan casually indicating the glowing copper-wound magnetic ring inside the glass housing of the `[Experimental Arc Generator]` with two relaxed fingers; speech bubble reads "...efficiency can be increased by seventeen percent."  
+**Panel 3:** Close-up on the `[Technical Director]` (middle-aged balding senior engineer with silver-rimmed glasses and light-blue button-down shirt) freezing mid-breath as the precision of the number hits him; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 403
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 403) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp white overhead illumination and cool cyan glow from the experimental arc generator across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised. Panel 1: Medium close-up of the young man from CHAR-YoungMan slowly raising his dark eyes from the experimental arc generator to face the technical director with effortless composure; speech bubble reads "If you adjust the current distribution of the poloidal field coil..." Panel 2: Close-up showing the young man from CHAR-YoungMan casually indicating the glowing copper-wound magnetic ring inside the glass housing of the experimental arc generator (waist-high cylindrical brushed-steel and glass prototype energy generator with pulsing cyan plasma core) with two relaxed fingers; speech bubble reads "...efficiency can be increased by seventeen percent." Panel 3: Close-up on the technical director (middle-aged balding senior engineer wearing silver-rimmed rectangular glasses and a light-blue button-down shirt) freezing mid-breath as the precision of the number hits him; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "403" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 404 — Interrupted Retort
+
+**Scene:** Research & Development Exhibition Floor — A Familiar Voice Behind Them  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, expectant calm glance past the director  
+**Panels on this page:** 3  
+**Story part:** Part 404  
+**Exact source excerpt:**
+
+> The supervisor was stunned and was about to retort when a familiar voice came from behind him.
+
+**Page description:** Stunned by the precise physics claim, the technical director opens his mouth to snap back—only to be cut off by a cool, unmistakable voice speaking from right behind him.
+
+**Panel 1:** Medium close-up of the `[Technical Director]` (middle-aged balding senior engineer in silver-rimmed glasses and light-blue button-down shirt) blinking rapidly in stunned silence as he glances down at his thin glass tablet and back up; narrator box reads "The supervisor froze, stunned."  
+**Panel 2:** Medium shot of the `[Technical Director]` puffing out his chest and opening his mouth to deliver a sharp retort while pointing toward the `[Experimental Arc Generator]`; narrator box reads "He was just about to fire back..."  
+**Panel 3:** Medium shot looking past the `[Technical Director]`'s turning shoulder toward the young man from CHAR-YoungMan, whose calm gaze shifts smoothly past the director toward an approaching silhouette just behind him; narrator box reads "...when a familiar voice spoke from behind him."
+
+# FINAL IMAGE PROMPT — PAGE 404
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 404) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp white overhead laboratory lights and steady cyan glow from the prototype generator across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised. Panel 1: Medium close-up of the technical director (middle-aged balding senior engineer wearing silver-rimmed rectangular glasses, light-blue button-down shirt with rolled sleeves, dark lanyard ID badge) blinking rapidly in stunned silence as he glances down at his thin glass tablet and back up; narrator box reads "The supervisor froze, stunned." Panel 2: Medium shot of the technical director puffing out his chest and opening his mouth to deliver a sharp retort while pointing toward the experimental arc generator; narrator box reads "He was just about to fire back..." Panel 3: Medium shot looking past the technical director's turning shoulder toward the young man from CHAR-YoungMan, whose calm gaze shifts smoothly past the director toward an approaching suited silhouette just behind him; narrator box reads "...when a familiar voice spoke from behind him." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "404" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 405 — "Interesting, Keep Going"
+
+**Scene:** Research & Development Exhibition Floor — The Boss Intervenes  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, holding `[Crystal Whiskey Glass]`, intrigued half-smile  
+**Panels on this page:** 3  
+**Story part:** Part 405  
+**Exact source excerpt:**
+
+> "Interesting, keep going."
+
+**Page description:** A cool, amused voice slices through the tension as the bearded billionaire steps casually into view, encouraging the young stranger to continue.
+
+**Panel 1:** Close-up on a crisp dark suit sleeve lifting the `[Crystal Whiskey Glass]` (heavy cut-crystal lowball tumbler glass containing amber whiskey over a single clear ice cube) in an easy gesture from off-panel; speech bubble reads "Interesting. Keep going."  
+**Panel 2:** Medium shot of the `[Technical Director]` (middle-aged balding senior engineer in silver-rimmed glasses and light-blue shirt) stepping swiftly aside with a flustered, deferential posture as the bearded man from CHAR-BeardedMan strolls calmly forward; no dialogue.  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan meeting the eyes of the bearded man from CHAR-BeardedMan across the glowing cyan `[Experimental Arc Generator]`, the corners of his mouth lifting in subtle satisfaction; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 405
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 405) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp white overhead laboratory lights and steady cyan glow from the experimental arc generator across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Close-up on a dark tailored suit sleeve lifting the crystal whiskey glass (heavy cut-crystal lowball tumbler glass containing two fingers of rich amber whiskey over a single clear ice cube) in an easy gesture; speech bubble reads "Interesting. Keep going." Panel 2: Medium shot of the technical director (middle-aged balding senior engineer in silver-rimmed glasses and light-blue button-down shirt) stepping swiftly aside with a flustered, deferential posture as the bearded man from CHAR-BeardedMan strolls calmly forward holding his crystal whiskey glass; no dialogue. Panel 3: Medium close-up of the young man from CHAR-YoungMan meeting the gaze of the bearded man from CHAR-BeardedMan across the glowing cyan experimental arc generator, the corners of his mouth lifting in subtle satisfaction; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "405" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 406 — Appraising Gaze
+
+**Scene:** Research & Development Exhibition Floor — Face-to-Face Meeting  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, holding `[Crystal Whiskey Glass]`, intrigued sharp appraisal  
+**Panels on this page:** 3  
+**Story part:** Part 406  
+**Exact source excerpt:**
+
+> Tony Stark had been standing behind them at some point, holding a glass of whiskey in his hand, looking at Xiao Han with interest.
+
+**Page description:** Standing casually with a crystal glass of whiskey in hand, the bearded billionaire sizes up the young stranger from head to toe with unmistakable curiosity.
+
+**Panel 1:** Medium-wide two-shot on the gleaming R&D floor showing the bearded man from CHAR-BeardedMan standing effortlessly beside the `[Experimental Arc Generator]` holding his `[Crystal Whiskey Glass]`, facing the young man from CHAR-YoungMan while the `[Technical Director]` and `[Nearby R&D Engineer]` step respectfully into the background; narrator box reads "He had been standing right behind them, glass of whiskey in hand."  
+**Panel 2:** Medium close-up of the bearded man from CHAR-BeardedMan swirling the amber liquid gently inside his `[Crystal Whiskey Glass]`, studying the young man from CHAR-YoungMan with keen, playful interest; narrator box reads "Sizing up the unassuming stranger with genuine curiosity."  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan returning the billionaire's gaze steadily, completely unfazed by the famous inventor's presence; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 406
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 406) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp overhead laboratory illumination with warm amber reflections in the whiskey glass and cool cyan glow from the generator across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket and matching trousers over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium-wide two-shot on the gleaming R&D floor showing the bearded man from CHAR-BeardedMan standing effortlessly beside the experimental arc generator (waist-high cylindrical brushed-steel and glass prototype energy generator with copper-wound toroidal coils and pulsing cyan plasma core) holding his crystal whiskey glass (heavy cut-crystal lowball tumbler glass containing amber whiskey over a single clear ice cube), facing the young man from CHAR-YoungMan while the technical director and nearby R&D engineer step respectfully into the background; narrator box reads "He had been standing right behind them, glass of whiskey in hand." Panel 2: Medium close-up of the bearded man from CHAR-BeardedMan swirling the amber liquid gently inside his crystal whiskey glass, studying the young man from CHAR-YoungMan with keen, playful interest; narrator box reads "Sizing up the unassuming stranger with genuine curiosity." Panel 3: Medium close-up of the young man from CHAR-YoungMan returning the gaze steadily, completely unfazed; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "406" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 407 — A Raised Eyebrow
+
+**Scene:** Research & Development Exhibition Floor — Testing the Stranger  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, holding `[Crystal Whiskey Glass]`, skeptical raised eyebrow  
+**Panels on this page:** 3  
+**Story part:** Part 407  
+**Exact source excerpt:**
+
+> Tony raised an eyebrow.
+
+**Page description:** Taking a casual step closer to the experimental generator, the bearded billionaire raises an eyebrow, intrigued yet skeptical of the young visitor's credentials.
+
+**Panel 1:** Close-up on the face of the bearded man from CHAR-BeardedMan raising one eyebrow sharply with a wry, analytical glint in his eyes; no dialogue.  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan taking a slow step closer around the `[Experimental Arc Generator]`, resting his free hand lightly on the cool steel rim of the pedestal while holding his `[Crystal Whiskey Glass]` in the other; no dialogue.  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan standing poised opposite him in his `[Tailored Dark Charcoal Suit]`, patiently awaiting the inevitable question; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 407
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 407) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp white overhead laboratory lights and steady cyan glow from the experimental arc generator across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Close-up on the face of the bearded man from CHAR-BeardedMan raising one eyebrow sharply with a wry, analytical glint in his eyes; no dialogue. Panel 2: Medium shot of the bearded man from CHAR-BeardedMan taking a slow step closer around the experimental arc generator (waist-high cylindrical brushed-steel and glass prototype energy generator with copper-wound toroidal coils and pulsing cyan plasma core), resting his free hand lightly on the steel rim of the pedestal while holding his crystal whiskey glass in the other; no dialogue. Panel 3: Medium shot of the young man from CHAR-YoungMan standing poised opposite him in his tailored dark charcoal-grey suit, patiently awaiting the inevitable question; no dialogue. Lettering rules: Zero visible text, speech bubbles, captions, or SFX. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "407" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 408 — Checking Credentials
+
+**Scene:** Research & Development Exhibition Floor — Guessing His Pedigree  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, holding `[Crystal Whiskey Glass]`, playful probing smirk  
+**Panels on this page:** 3  
+**Story part:** Part 408  
+**Exact source excerpt:**
+
+> "Which lab are you from?
+> MIT?
+
+**Page description:** Assuming anyone who understands poloidal plasma physics must hail from an elite institution, the bearded billionaire casually probes for the young man's pedigree.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan tilting his head and gesturing lightly with his `[Crystal Whiskey Glass]` toward the young man from CHAR-YoungMan; speech bubble reads "Which lab are you from?"  
+**Panel 2:** Close-up on the bearded man from CHAR-BeardedMan flashing a quick knowing smirk as he names his own prestigious alma mater first; speech bubble reads "MIT?"  
+**Panel 3:** Medium shot of the young man from CHAR-YoungMan standing calmly with hands folded loosely in front of his dark charcoal suit, giving neither confirmation nor eagerness; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 408
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 408) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp white overhead illumination and cool cyan glow from the experimental arc generator across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan tilting his head and gesturing lightly with his crystal whiskey glass toward the young man from CHAR-YoungMan; speech bubble reads "Which lab are you from?" Panel 2: Close-up on the bearded man from CHAR-BeardedMan flashing a quick knowing smirk; speech bubble reads "MIT?" Panel 3: Medium shot of the young man from CHAR-YoungMan standing calmly with hands folded loosely in front of his tailored dark charcoal-grey suit, completely composed; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "408" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 409 — Independent Researcher
+
+**Scene:** Research & Development Exhibition Floor — Dismissive Scoff  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, holding `[Crystal Whiskey Glass]`, amused scoff  
+**Panels on this page:** 3  
+**Story part:** Part 409  
+**Exact source excerpt:**
+
+> CERN?"
+> Xiao Han shook his head: "Independent researcher."
+> Tony scoffed.
+
+**Page description:** When the young man calmly shakes his head and calls himself an independent researcher, the bearded billionaire lets out a dry, skeptical scoff.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan lifting his chin slightly as he tosses out Europe's premier physics center; speech bubble reads "CERN?"  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan shaking his head once with quiet dignity against the glowing cyan backdrop of the `[Experimental Arc Generator]`; speech bubble reads "Independent researcher."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan letting out an amused, disbelieving scoff as he takes a small sip from his `[Crystal Whiskey Glass]`; speech bubble reads "Heh."
+
+# FINAL IMAGE PROMPT — PAGE 409
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 409) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp white overhead laboratory lights and steady cyan glow from the experimental arc generator across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Close-up on the bearded man from CHAR-BeardedMan lifting his chin slightly; speech bubble reads "CERN?" Panel 2: Medium close-up of the young man from CHAR-YoungMan shaking his head once with quiet dignity against the glowing cyan backdrop of the experimental arc generator; speech bubble reads "Independent researcher." Panel 3: Close-up on the bearded man from CHAR-BeardedMan letting out an amused, disbelieving scoff as he takes a small sip from his crystal whiskey glass; speech bubble reads "Heh." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "409" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 410 — Doubt of a Genius
+
+**Scene:** Research & Development Exhibition Floor — Challenging the Claim  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, holding `[Crystal Whiskey Glass]`, teasingly skeptical  
+**Panels on this page:** 3  
+**Story part:** Part 410  
+**Exact source excerpt:**
+
+> "Come on, this level of plasma physics isn't something an autodidact can figure out."
+
+**Page description:** Unconvinced that anyone could master advanced plasma confinement on their own, the bearded billionaire calls the young man's bluff with trademark swagger.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan gesturing casually with his free hand toward the intricate glowing coils of the `[Experimental Arc Generator]` while smirking skeptically; speech bubble reads "Come on—this level of plasma physics..."  
+**Panel 2:** Medium close-up of the bearded man from CHAR-BeardedMan leaning slightly forward, eyes twinkling with playful challenge over the rim of his `[Crystal Whiskey Glass]`; speech bubble reads "...isn't something a self-taught hobbyist just figures out."  
+**Panel 3:** Close-up on the calm, unruffled face of the young man from CHAR-YoungMan as his hand shifts smoothly toward the inner lapel of his dark charcoal suit jacket; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 410
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 410) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp white overhead illumination and cool cyan plasma glow across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan gesturing casually with his free hand toward the intricate glowing coils of the experimental arc generator while smirking skeptically; speech bubble reads "Come on—this level of plasma physics..." Panel 2: Medium close-up of the bearded man from CHAR-BeardedMan leaning slightly forward, eyes twinkling with playful challenge over the rim of his crystal whiskey glass; speech bubble reads "...isn't something a self-taught hobbyist just figures out." Panel 3: Close-up on the calm, unruffled face of the young man from CHAR-YoungMan as his hand shifts smoothly toward the inner lapel of his tailored dark charcoal-grey suit jacket; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "410" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 411 — Reaching Into the Pocket
+
+**Scene:** Research & Development Exhibition Floor — Proof Over Words  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, holding `[Crystal Whiskey Glass]`, curious watchful expression  
+**Panels on this page:** 3  
+**Story part:** Part 411  
+**Exact source excerpt:**
+
+> Xiao Han did not argue, but took out a micro device from the inner pocket of his suit.
+
+**Page description:** Rather than wasting breath arguing, the young man calmly slips his hand inside his suit jacket and draws out a compact metallic micro-device.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan parting the dark charcoal lapel of his suit jacket with effortless poise, reaching smoothly into his inner breast pocket; narrator box reads "He didn't bother arguing."  
+**Panel 2:** Close-up on the hand of the young man from CHAR-YoungMan drawing a small metallic cylinder from inside his suit pocket, a faint crisp sapphire-blue gleam already peeking between his fingers; narrator box reads "Instead, he drew a compact device from his inner pocket."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan lowering his `[Crystal Whiskey Glass]` slightly as his eyes lock onto the emerging blue glow in the young man's palm; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 411
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 411) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING — crisp white overhead illumination with a striking new sapphire-blue glow emerging from the pocket device in Panels 2–3. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium shot of the young man from CHAR-YoungMan parting the dark charcoal lapel of his suit jacket with effortless poise, reaching smoothly into his inner breast pocket; narrator box reads "He didn't bother arguing." Panel 2: Close-up on the hand of the young man from CHAR-YoungMan drawing a small metallic cylinder from inside his suit pocket, a faint crisp sapphire-blue gleam already peeking between his fingers; narrator box reads "Instead, he drew a compact device from his inner pocket." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan lowering his crystal whiskey glass slightly as his eyes lock onto the emerging blue glow in the young man's palm; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "411" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 412 — The Sapphire Micro-Reactor
+
+**Scene:** Research & Development Exhibition Floor — Unveiling the Thorium Core  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, holding `[Miniature Thorium Reactor]`  
+**Panels on this page:** 3  
+**Story part:** Part 412  
+**Exact source excerpt:**
+
+> It was his homemade thorium-based reactor, only the size of two fingers, but emitting a steady blue light.
+
+**Page description:** Resting casually across the young man's palm, the two-finger-sized homemade thorium reactor radiates an extraordinarily pure, steady sapphire-blue light that puts the bulky lab prototype to shame.
+
+**Panel 1:** Dramatic macro close-up of the `[Miniature Thorium Reactor]` (compact two-finger-sized cylindrical brushed-titanium micro-reactor core with precision dark-alloy end caps and a recessed central ring emitting a steady, brilliant sapphire-blue glow) resting cleanly across the open palm of the young man from CHAR-YoungMan; narrator box reads "His homemade thorium-based micro-reactor..."  
+**Panel 2:** Medium-wide visual contrast shot framing the tiny glowing `[Miniature Thorium Reactor]` in the foreground against the much larger, slightly flickering `[Experimental Arc Generator]` standing on its pedestal behind it; narrator box reads "...barely the size of two fingers, yet radiating a rock-steady blue light."  
+**Panel 3:** Close-up on the calm face of the young man from CHAR-YoungMan bathed softly in crisp sapphire light from below as he holds the device out effortlessly; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 412
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 412) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING accented by the vivid, rock-steady sapphire-blue luminescence of the miniature thorium reactor across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised. Panel 1: Dramatic macro close-up of the miniature thorium reactor (compact two-finger-sized cylindrical brushed-titanium micro-reactor core with precision dark-alloy end caps and a recessed central ring emitting a steady, brilliant sapphire-blue glow) resting cleanly across the open palm of the young man from CHAR-YoungMan; narrator box reads "His homemade thorium-based micro-reactor..." Panel 2: Medium-wide visual contrast shot framing the tiny glowing miniature thorium reactor in the foreground against the much larger, slightly flickering experimental arc generator standing on its pedestal behind it; narrator box reads "...barely the size of two fingers, yet radiating a rock-steady blue light." Panel 3: Close-up on the calm face of the young man from CHAR-YoungMan bathed softly in crisp sapphire light from below as he holds the device out effortlessly; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "412" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 413 — Frozen Smile
+
+**Scene:** Research & Development Exhibition Floor — Shocking the Inventor  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, holding `[Miniature Thorium Reactor]`; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, holding `[Crystal Whiskey Glass]`, smile frozen in stunned realization  
+**Panels on this page:** 3  
+**Story part:** Part 413  
+**Exact source excerpt:**
+
+> Tony's smile froze.
+> "what is this?"
+> "Improved version of the Arc Reactor."
+
+**Page description:** The bearded billionaire's trademark cocky smile freezes solid the instant his eyes register the impossible miniaturization glowing before him.
+
+**Panel 1:** Close-up on the face of the bearded man from CHAR-BeardedMan as his playful smirk freezes dead in its tracks, bright sapphire light reflecting starkly across his stunned eyes; narrator box reads "His confident smile froze instantly."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan leaning forward involuntarily, his `[Crystal Whiskey Glass]` forgotten in his lowered hand as he stares down at the glowing `[Miniature Thorium Reactor]`; speech bubble reads "What is this?"  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan holding the glowing `[Miniature Thorium Reactor]` steady between them with complete nonchalance; speech bubble reads "An improved version of the Arc Reactor."
+
+# FINAL IMAGE PROMPT — PAGE 413
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 413) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING with crisp sapphire-blue under-lighting from the miniature thorium reactor across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Close-up on the face of the bearded man from CHAR-BeardedMan as his playful smirk freezes dead in its tracks, bright sapphire light reflecting starkly across his stunned eyes; narrator box reads "His confident smile froze instantly." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan leaning forward involuntarily, his crystal whiskey glass forgotten in his lowered hand as he stares down at the glowing miniature thorium reactor; speech bubble reads "What is this?" Panel 3: Medium close-up of the young man from CHAR-YoungMan holding the glowing miniature thorium reactor (compact two-finger-sized cylindrical brushed-titanium micro-reactor core with steady sapphire-blue ring glow) steady between them with complete nonchalance; speech bubble reads "An improved version of the Arc Reactor." Lettering rules: Include ONLY the exact quoted narrator box and speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "413" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 414 — Matter-of-Fact Delivery
+
+**Scene:** Research & Development Exhibition Floor — Calm Poise  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, intense focus  
+**Panels on this page:** 3  
+**Story part:** Part 414  
+**Exact source excerpt:**
+
+> Xiao Han said in a flat tone.
+
+**Page description:** Delivering the bombshell as casually as commenting on the weather, the young man lets the sheer simplicity of his tone amplify the billionaire's shock.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan speaking in a completely flat, matter-of-fact manner, devoid of boastfulness or hesitation; narrator box reads "He stated it in a completely flat tone."  
+**Panel 2:** Medium reaction shot of the `[Technical Director]` (middle-aged balding senior engineer in silver-rimmed glasses and light-blue button-down shirt) in the background, his jaw dropping slightly as he catches sight of the impossibly small sapphire core; no dialogue.  
+**Panel 3:** Two-shot across the `[Experimental Arc Generator]` as the bearded man from CHAR-BeardedMan sets his `[Crystal Whiskey Glass]` swiftly down onto the brushed-steel edge of the pedestal, all trace of casual banter gone; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 414
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 414) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING with vibrant sapphire-blue glow from the miniature thorium reactor across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Close-up on the young man from CHAR-YoungMan speaking in a completely flat, matter-of-fact manner, devoid of boastfulness; narrator box reads "He stated it in a completely flat tone." Panel 2: Medium reaction shot of the technical director (middle-aged balding senior engineer in silver-rimmed glasses and light-blue button-down shirt) in the background, his jaw dropping slightly as he catches sight of the tiny glowing sapphire core; no dialogue. Panel 3: Two-shot across the experimental arc generator as the bearded man from CHAR-BeardedMan sets his crystal whiskey glass swiftly down onto the brushed-steel edge of the pedestal, all trace of casual banter gone; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "414" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 415 — Impossible Specifications
+
+**Scene:** Research & Development Exhibition Floor — Dropping the Numbers  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, holding `[Miniature Thorium Reactor]`; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, riveted attention  
+**Panels on this page:** 3  
+**Story part:** Part 415  
+**Exact source excerpt:**
+
+> "Thorium fuel, with optimized magnetic field confinement, has increased its energy density by 2.7 times and extended its half-life by 400%."
+
+**Page description:** Calmly reciting the reactor's breakthrough specs—thorium fuel, optimized magnetic confinement, 2.7x energy density, and 400% half-life—the young man shatters the billionaire's assumptions.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan tilting the glowing `[Miniature Thorium Reactor]` slightly between his fingers so the clean sapphire ring catches the light; speech bubble reads "Thorium fuel with optimized magnetic field confinement."  
+**Panel 2:** Crisp stylized close-up of the `[Miniature Thorium Reactor]` glowing steadily in his hand with clean blue energy luminescence; speech bubble reads "Energy density is up 2.7 times, and half-life is extended by 400 percent."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan staring deadlocked at the tiny device, brows knitted tightly in stunned scientific disbelief; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 415
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 415) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING with crisp sapphire-blue glow illuminating both men's faces across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Medium close-up of the young man from CHAR-YoungMan tilting the glowing miniature thorium reactor (compact two-finger-sized cylindrical brushed-titanium micro-reactor core with precision dark-alloy end caps and steady sapphire-blue ring glow) slightly between his fingers; speech bubble reads "Thorium fuel with optimized magnetic field confinement." Panel 2: Crisp stylized close-up of the miniature thorium reactor glowing steadily in his hand with pure sapphire-blue energy luminescence; speech bubble reads "Energy density is up 2.7 times, and half-life is extended by 400 percent." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan staring deadlocked at the tiny device, brows knitted tightly in stunned scientific disbelief; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "415" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 416 — Constricted Pupils
+
+**Scene:** Research & Development Exhibition Floor — Shock Registers  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, intense narrowed focus  
+**Panels on this page:** 3  
+**Story part:** Part 416  
+**Exact source excerpt:**
+
+> Tony's pupils contracted slightly.
+
+**Page description:** Knowing firsthand how lethal and unstable palladium cores are—and how impossible thorium miniaturization has been—the billionaire's pupils contract sharply as the magnitude of this breakthrough sinks in.
+
+**Panel 1:** Extreme close-up on the eyes of the bearded man from CHAR-BeardedMan as his pupils contract sharply, reflecting the brilliant sapphire ring of the `[Miniature Thorium Reactor]` like twin pinpoints of blue fire; narrator box reads "His pupils contracted sharply."  
+**Panel 2:** Tight close-up on the bearded man from CHAR-BeardedMan's tense jaw and slightly parted lips as the implications race through his genius mind; no dialogue.  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan extending his right hand forward toward the glowing `[Miniature Thorium Reactor]` with urgent, focused precision; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 416
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 416) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING with dramatic sapphire-blue highlight reflections across the bearded man's face and eyes across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Extreme close-up on the eyes of the bearded man from CHAR-BeardedMan as his pupils contract sharply, reflecting the brilliant sapphire ring of the miniature thorium reactor; narrator box reads "His pupils contracted sharply." Panel 2: Tight close-up on the bearded man from CHAR-BeardedMan's tense jaw and slightly parted lips as the scientific implications hit him; no dialogue. Panel 3: Medium shot of the bearded man from CHAR-BeardedMan extending his right hand forward toward the glowing miniature thorium reactor with urgent, focused precision; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "416" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 417 — Fingertip Scan
+
+**Scene:** Research & Development Exhibition Floor — Alarming Telemetry  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, discreet metallic micro-sensor band on fingertip pulsing faint amber-cyan  
+**Panels on this page:** 3  
+**Story part:** Part 417  
+**Exact source excerpt:**
+
+> He reached out to take the device, and the sensor on his fingertip immediately detected an alarming reading.
+> "Jarvis, scan this."
+
+**Page description:** Taking the glowing cylinder carefully between his fingers, the billionaire's concealed fingertip micro-sensor instantly registers off-the-charts energy telemetry, prompting him to order an immediate AI scan.
+
+**Panel 1:** Close-up on the hand of the bearded man from CHAR-BeardedMan gently lifting the `[Miniature Thorium Reactor]` (compact two-finger-sized cylindrical brushed-titanium micro-reactor core with steady sapphire-blue ring glow) from the palm of the young man from CHAR-YoungMan; a tiny sleek metallic micro-sensor ring on the billionaire's fingertip flashes crisp amber-red upon contact; narrator box reads "The instant he took it, his fingertip micro-sensor spiked."  
+**Panel 2:** Extreme close-up on the bearded man from CHAR-BeardedMan holding the sapphire-glowing `[Miniature Thorium Reactor]` up to eye level, eyes wide as invisible telemetry feeds through his discreet earpiece; speech bubble reads "Scan this. Right now."  
+**Panel 3:** Medium shot showing a fine translucent cyan laser-grid scan wave sweeping briefly over the `[Miniature Thorium Reactor]` in the billionaire's fingers while the young man from CHAR-YoungMan watches with hands tucked calmly behind his back; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 417
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 417) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING with crisp sapphire-blue reactor glow and brief amber-cyan sensor scan highlights across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt and a discreet metallic micro-sensor ring on his right index fingertip. Panel 1: Close-up on the hand of the bearded man from CHAR-BeardedMan gently lifting the miniature thorium reactor (compact two-finger-sized cylindrical brushed-titanium micro-reactor core with steady sapphire-blue ring glow) from the palm of the young man from CHAR-YoungMan while his fingertip micro-sensor flashes crisp amber-red; narrator box reads "The instant he took it, his fingertip micro-sensor spiked." Panel 2: Extreme close-up on the bearded man from CHAR-BeardedMan holding the sapphire-glowing miniature thorium reactor up to eye level with intense focus; speech bubble reads "Scan this. Right now." Panel 3: Medium shot showing a fine translucent cyan scan wave sweeping briefly over the miniature thorium reactor in the billionaire's fingers while the young man from CHAR-YoungMan watches with hands tucked calmly behind his back; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "417" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 418 — AI Confirmation
+
+**Scene:** Research & Development Exhibition Floor — Superior Output Verified  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — heard only)  
+**Active location(s):** CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, holding `[Miniature Thorium Reactor]`, stunned realization  
+**Panels on this page:** 3  
+**Story part:** Part 418  
+**Exact source excerpt:**
+
+> The AI's voice rang out in his ears: "Sir, this device's energy output is indeed far superior to our latest models, and the radiation is reduced."
+
+**Page description:** Through his discreet earpiece, the billionaire's AI confirms the impossible: this pocket-sized thorium core outperforms his latest reactors with dramatically lower radiation.
+
+**Panel 1:** Close-up on the side profile and discreet metallic earpiece of the bearded man from CHAR-BeardedMan as a crisp jagged electronic speech bubble emanates cleanly from his ear; electronic bubble reads "Sir, this device's energy output far exceeds our latest models..."  
+**Panel 2:** Tight close-up on the `[Miniature Thorium Reactor]` spinning slowly between the billionaire's thumb and forefinger, its steady sapphire ring gleaming flawlessly without a single flicker; electronic bubble reads "...and its radiation signature is drastically reduced."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan slowly lifting his eyes from the glowing device, his playful facade completely gone; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 418
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 418) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING accented by cool sapphire-blue luminescence from the miniature thorium reactor across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt and a tiny discreet earpiece. Panel 1: Close-up on the side profile and discreet metallic earpiece of the bearded man from CHAR-BeardedMan as a crisp jagged electronic speech bubble emanates from his ear; electronic speech bubble reads "Sir, this device's energy output far exceeds our latest models..." Panel 2: Tight close-up on the miniature thorium reactor (compact two-finger-sized cylindrical brushed-titanium micro-reactor core with steady sapphire-blue ring glow) spinning slowly between the bearded man's thumb and forefinger; electronic speech bubble reads "...and its radiation signature is drastically reduced." Panel 3: Close-up on the bearded man from CHAR-BeardedMan slowly lifting his eyes from the glowing device, his playful facade completely gone; no dialogue. Lettering rules: Include ONLY the exact quoted electronic speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "418" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 419 — "Who Are You?"
+
+**Scene:** Research & Development Exhibition Floor — Sharp Interrogation  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, holding `[Miniature Thorium Reactor]`, razor-sharp intense gaze  
+**Panels on this page:** 3  
+**Story part:** Part 419  
+**Exact source excerpt:**
+
+> Tony stared at Xiao Han, his eyes changing from playful to sharp: "Who are you?"
+
+**Page description:** Shifting instantaneously from playful showman to razor-sharp strategist, the bearded billionaire locks onto the young man and demands to know who he really is.
+
+**Panel 1:** Extreme close-up on the eyes of the bearded man from CHAR-BeardedMan narrowing with sudden razor-sharp intensity as every trace of playfulness vanishes; narrator box reads "His gaze shifted from playful to razor-sharp."  
+**Panel 2:** Dramatic low-angle medium shot of the bearded man from CHAR-BeardedMan clutching the glowing `[Miniature Thorium Reactor]` firmly in one hand and locking eyes directly with the young man from CHAR-YoungMan; speech bubble reads "Who are you?"  
+**Panel 3:** Over-the-shoulder two-shot framing the tense standoff between the two men beside the humming `[Experimental Arc Generator]` while the R&D floor falls quiet around them; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 419
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 419) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING with high-contrast dramatic sapphire-blue rim glow from the miniature thorium reactor across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Extreme close-up on the eyes of the bearded man from CHAR-BeardedMan narrowing with sudden razor-sharp intensity; narrator box reads "His gaze shifted from playful to razor-sharp." Panel 2: Dramatic low-angle medium shot of the bearded man from CHAR-BeardedMan clutching the glowing miniature thorium reactor firmly in one hand and locking eyes directly with the young man from CHAR-YoungMan; speech bubble reads "Who are you?" Panel 3: Over-the-shoulder two-shot framing the tense standoff between the bearded man from CHAR-BeardedMan and the young man from CHAR-YoungMan beside the humming experimental arc generator while the R&D floor falls quiet around them; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "419" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 420 — The Energy Revolution
+
+**Scene:** Research & Development Exhibition Floor — Enigmatic Answer  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedMan -> Research & Development exhibition floor beside the `[Experimental Arc Generator]`  
+**Active character states:** CHAR-YoungMan -> State Override: `[Tailored Dark Charcoal Suit]`, black hair slightly raised, calm enigmatic smile; CHAR-BeardedMan -> State Override: Sharp tailored charcoal-black business suit, pale-blue open-collar shirt, holding `[Miniature Thorium Reactor]`  
+**Panels on this page:** 3  
+**Story part:** Part 420  
+**Exact source excerpt:**
+
+> Xiao Han smiled slightly: "A person who is interested in the energy revolution."
+
+**Page description:** Meeting the billionaire's piercing stare with a calm, enigmatic smile, the young man answers smoothly that he is simply someone interested in the energy revolution.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan curving his lips into a composed, understated smile, completely unbothered by the billionaire's intense scrutiny; speech bubble reads "Just someone interested in the energy revolution."  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan holding out his open palm politely toward the `[Miniature Thorium Reactor]` still glowing in the bearded man from CHAR-BeardedMan's fingers; no dialogue.  
+**Panel 3:** Medium two-shot of the bearded man from CHAR-BeardedMan staring silently back at the young man from CHAR-YoungMan, weighing the mystery behind the serene scholar's smile as the blue glow of both reactors illuminates the space between them; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 420
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 420) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT MODERN R&D LAB LIGHTING balanced with crisp sapphire-blue glow from the miniature thorium reactor and cyan glow from the experimental generator across all panels. Panel Locations (Locked): Panel 1: Research & Development Exhibition Floor; Panel 2: Research & Development Exhibition Floor; Panel 3: Research & Development Exhibition Floor (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) wears a well-tailored dark charcoal-grey two-piece suit jacket over a crisp white collared dress shirt with top button open, no tie, and black hair slightly raised; CHAR-BeardedMan (the bearded man) wears a sharp tailored charcoal-black business suit over a crisp pale-blue open-collar dress shirt. Panel 1: Close-up on the young man from CHAR-YoungMan curving his lips into a composed, understated smile; speech bubble reads "Just someone interested in the energy revolution." Panel 2: Medium shot of the young man from CHAR-YoungMan holding out his open palm politely toward the miniature thorium reactor still glowing in the fingers of the bearded man from CHAR-BeardedMan; no dialogue. Panel 3: Medium two-shot of the bearded man from CHAR-BeardedMan staring silently back at the young man from CHAR-YoungMan, weighing the mystery behind the serene smile as the blue glow illuminates the space between them; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "420" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

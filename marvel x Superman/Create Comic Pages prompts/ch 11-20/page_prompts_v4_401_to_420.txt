@@ -1,0 +1,536 @@
+# PAGE PLAN
+
+- **Selected page count:** 960 (Batch 21/48: Pages 401–420 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 11-20\ch 11-20.txt` (Pages 401–420 covering the exposing of the agency's deepest secrets, the silent bio-force field freezing the tactical guards, the glowing-eyed levitation warning, and the director's shaken retreat into silence).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[High-Tech Skyscraper Laboratory]` — Spacious circular high-rise engineering workshop with dark polished slate floors, curved brushed-steel workbenches, recessed central table scanner, glass equipment cases, steel elevator double doors along the inner wall, and massive floor-to-ceiling panoramic windows overlooking a sunlit city skyline.
+  - `[Two Tactical Agency Guards]` — Two unnamed athletic male tactical agents in matte-black armored body vests over dark navy combat uniforms, utility belts, earpieces, dark tactical boots, and matte-black rifles slung across their chests.
+  - `[Bio-Force Field Distortion]` — Subtle translucent shimmering pressure ripples and faint golden-white air refraction rings radiating outward from the man in dark armor, freezing dust motes in midair.
+
+---
+
+# PAGE 401 — Secret Cube Research
+
+**Scene:** High-Tech Skyscraper Laboratory — Turning the Tables  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory; CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (cold, incisive stare); CHAR-OneEyedMan -> Base sheet (stiffening subtly)  
+**Panels on this page:** 3  
+**Story part:** Part 401  
+**Exact source excerpt:**
+
+> "Do you mean to abide by the rules like you secretly researched the Cosmic Cube?
+
+**Page description:** The man in dark armor fires back with a razor-sharp question about the agency's secret energy-cube research, catching the one-eyed director completely off guard.
+
+**Panel 1:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor stepping slightly forward in the sunlit [High-Tech Skyscraper Laboratory], voice cutting like ice; speech bubble reads "Do you mean to abide by the rules like you secretly researched the glowing energy cube?"  
+**Panel 2:** Tight reaction close-up on the one-eyed man from CHAR-OneEyedMan, his single eye widening by a fraction of an inch as a flicker of genuine alarm crosses his weathered face.  
+**Panel 3:** Medium two-shot from the side showing the man in dark armor from CHAR-ManInDarkArmor smiling thinly while the one-eyed man from CHAR-OneEyedMan holds his posture rigid in sudden vigilance.
+
+# FINAL IMAGE PROMPT — PAGE 401
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 401) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT WITH SHARP DRAMATIC CONTRAST — golden afternoon sun streaming through the panoramic laboratory windows casting sharp shadows across both men in all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor stepping slightly forward in the sunlit high-rise engineering workshop, gaze cold and incisive; speech bubble reads "Do you mean to abide by the rules like you secretly researched the glowing energy cube?" Panel 2: Tight reaction close-up on the one-eyed man from CHAR-OneEyedMan, his single eye widening by a fraction of an inch as a flicker of genuine alarm crosses his weathered face. Panel 3: Medium two-shot from the side showing the man in dark armor from CHAR-ManInDarkArmor smiling thinly while the one-eyed man from CHAR-OneEyedMan holds his posture rigid in sudden vigilance. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "401" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 402 — Condoning Infiltration
+
+**Scene:** High-Tech Skyscraper Laboratory — Pressing the Wound  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory; CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (cool, relentless); CHAR-OneEyedMan -> Base sheet (single eye narrowing sharply)  
+**Panels on this page:** 3  
+**Story part:** Part 402  
+**Exact source excerpt:**
+
+> Or do you mean to abide by the rules like you condoned Hydra's infiltration?"
+> Fury's single eye narrowed slightly.
+
+**Page description:** Driving the verbal blade deeper, the man in dark armor exposes the secret hostile infiltration within the director's own agency, making the one-eyed man's gaze narrow dangerously.
+
+**Panel 1:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor tilting his head with cold irony in the [High-Tech Skyscraper Laboratory]; speech bubble reads "Or do you mean to abide by the rules like you condoned that secret faction's infiltration?"  
+**Panel 2:** Extreme close-up on the single eye of the one-eyed man from CHAR-OneEyedMan narrowing into a razor-thin slit of guarded tension.  
+**Panel 3:** Medium shot showing the [Two Tactical Agency Guards] behind the director exchanging an uneasy, stiff glance while keeping their hands poised near their slung rifles.
+
+# FINAL IMAGE PROMPT — PAGE 402
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 402) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT WITH HIGH-TENSION SHADOWS — slanted late-afternoon sunlight through the panoramic laboratory windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor tilting his head with cold irony in the high-rise engineering workshop; speech bubble reads "Or do you mean to abide by the rules like you condoned that secret faction's infiltration?" Panel 2: Extreme close-up on the single eye of the one-eyed man from CHAR-OneEyedMan narrowing into a razor-thin slit of guarded tension. Panel 3: Medium shot showing two unnamed tactical agents in matte-black armored body vests behind the director exchanging an uneasy, stiff glance while keeping their hands poised near their slung rifles. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "402" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 403 — Internal Affairs
+
+**Scene:** High-Tech Skyscraper Laboratory — Quiet Battle of Intel  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory; CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (tight-lipped, guarded); CHAR-ManInDarkArmor -> Base sheet (knowing, unhurried)  
+**Panels on this page:** 3  
+**Story part:** Part 403  
+**Exact source excerpt:**
+
+> "This is our internal affair."
+> "I know much more than you think, Director."
+
+**Page description:** The one-eyed director attempts to shut the topic down as an internal affair, only for the man in dark armor to reply smoothly that he knows far more than the director realizes.
+
+**Panel 1:** Medium close-up on the one-eyed man from CHAR-OneEyedMan standing rigid inside the [High-Tech Skyscraper Laboratory], voice clipped and defensive; speech bubble reads "This is our internal affair."  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor taking a slow, calm half-step closer with a quiet, knowing smile.  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor locking eyes directly with the director; speech bubble reads "I know much more than you think, Director."
+
+# FINAL IMAGE PROMPT — PAGE 403
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 403) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT — warm golden afternoon sun slanting through the panoramic laboratory windows with tight suspenseful shadows across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Medium close-up on the one-eyed man from CHAR-OneEyedMan standing rigid inside the high-rise engineering workshop, voice clipped and defensive; speech bubble reads "This is our internal affair." Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor taking a slow, calm half-step closer with a quiet, knowing smile. Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor locking eyes directly with the director; speech bubble reads "I know much more than you think, Director." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "403" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 404 — The Air Solidifies
+
+**Scene:** High-Tech Skyscraper Laboratory — Unfolding the Bio-Force Field  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory; CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory; CHAR-BeardedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (radiating silent invisible pressure); CHAR-OneEyedMan -> Base sheet (feeling sudden atmospheric weight); CHAR-BeardedMan -> Base sheet (glancing up in surprise)  
+**Panels on this page:** 3  
+**Story part:** Part 404  
+**Exact source excerpt:**
+
+> Xiao Han took a step forward, and the bio-force field unfolded silently, and the air in the entire laboratory seemed to solidify.
+
+**Page description:** Taking a single calm step forward, the man in dark armor silently expands his invisible bio-force field, causing shimmering pressure ripples to sweep outward until the very air in the laboratory feels heavy as solid glass.
+
+**Panel 1:** Low-angle close-up of the dark armored boot of the man in dark armor from CHAR-ManInDarkArmor stepping forward onto the polished slate floor of the [High-Tech Skyscraper Laboratory] as [Bio-Force Field Distortion] (subtle translucent shimmering pressure ripples and faint golden-white air refraction rings) radiates smoothly outward along the floor; low hum SFX reads "VMMMM...".  
+**Panel 2:** Dramatic wide shot of the entire [High-Tech Skyscraper Laboratory] showing faint translucent shimmering distortion waves sweeping outward from the man in dark armor from CHAR-ManInDarkArmor across the room, suspending airborne dust motes dead still in midair while the one-eyed man from CHAR-OneEyedMan, his [Two Tactical Agency Guards], and the bearded man from CHAR-BeardedMan all visibly feel the sudden crushing stillness.  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan blinking in startled awe as a stray sheet of paper on his workbench freezes flat beneath the silent atmospheric pressure.
+
+# FINAL IMAGE PROMPT — PAGE 404
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 404) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT WITH SHIMMERING BIO-FORCE REFRACTION — warm afternoon sunlight through the panoramic laboratory windows bent subtly by translucent golden-white pressure ripples across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Low-angle close-up of the dark armored boot of the man in dark armor from CHAR-ManInDarkArmor stepping forward onto the polished slate floor of the high-rise engineering workshop as subtle translucent shimmering pressure ripples and faint golden-white air refraction rings radiate smoothly outward; low hum SFX reads "VMMMM...". Panel 2: Dramatic wide shot of the entire spacious high-rise engineering workshop showing faint translucent shimmering distortion waves sweeping outward from the man in dark armor from CHAR-ManInDarkArmor, suspending airborne dust motes dead still in midair while the one-eyed man from CHAR-OneEyedMan, his two unnamed tactical agents in matte-black armored vests, and the bearded man from CHAR-BeardedMan all visibly feel the sudden crushing stillness. Panel 3: Close-up on the bearded man from CHAR-BeardedMan blinking in startled awe as the air around him grows palpably dense and motionless. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "404" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 405 — Listing the Classified Files
+
+**Scene:** High-Tech Skyscraper Laboratory — Naming Buried Secrets  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory; CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (calmly ticking off points); CHAR-OneEyedMan -> Base sheet (stiff, cold sweat forming)  
+**Panels on this page:** 3  
+**Story part:** Part 405  
+**Exact source excerpt:**
+
+> "For example, there's a Tesseract project that's being researched in secret, there's a Winter Soldier hiding in a Siberian base, and then there's..."
+
+**Page description:** Amid the suffocating stillness of the bio-force field, the man in dark armor calmly lists off the director's most tightly buried black-ops secrets one by one—leading up to one final trump card.
+
+**Panel 1:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor raising one gloved finger calmly inside the shimmering air of the [High-Tech Skyscraper Laboratory]; speech bubble reads "For example, there's a secret cube project being researched..."  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor raising a second finger with unhurried precision as [Bio-Force Field Distortion] ripples softly behind him; speech bubble reads "...a metal-armed assassin hiding in a Siberian base, and then there's..."  
+**Panel 3:** Tight close-up on the one-eyed man from CHAR-OneEyedMan, a faint bead of tension glistening at his temple as he braces for the final name.
+
+# FINAL IMAGE PROMPT — PAGE 405
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 405) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT WITH SHIMMERING PRESSURE HAZE — golden afternoon sunlight from the panoramic laboratory windows distorted slightly by faint translucent force-field ripples across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor raising one gloved finger calmly inside the shimmering air of the high-rise engineering workshop; speech bubble reads "For example, there's a secret cube project being researched...". Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor raising a second finger with unhurried precision as subtle translucent shimmering pressure ripples hover behind him; speech bubble reads "...a metal-armed assassin hiding in a Siberian base, and then there's...". Panel 3: Tight close-up on the one-eyed man from CHAR-OneEyedMan, a faint bead of sweat at his temple as he braces tensely for what comes next. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "405" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 406 — The Ultimate Trump Card
+
+**Scene:** High-Tech Skyscraper Laboratory — Dropping the Final Bombshell  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (slow, deliberate smirk)  
+**Panels on this page:** 3  
+**Story part:** Part 406  
+**Exact source excerpt:**
+
+> He drawled out his words: "Carol Danvers."
+
+**Page description:** Savoring the silence, the man in dark armor leans in slightly and drawls out the identity of the director's deepest, most closely guarded cosmic trump card.
+
+**Panel 1:** Close-up on the man in dark armor from CHAR-ManInDarkArmor pausing deliberately inside the [High-Tech Skyscraper Laboratory], lips curving into a slow, knowing smile.  
+**Panel 2:** Extreme close-up on the lower face and sharp eyes of the man in dark armor from CHAR-ManInDarkArmor as he drawls out the final revelation; slow, weighty speech bubble reads "Your star-powered ace out in deep space."  
+**Panel 3:** Wide quiet reaction shot across the sunlit [High-Tech Skyscraper Laboratory] capturing the dead silence that slams down across the room the instant the words leave his lips.
+
+# FINAL IMAGE PROMPT — PAGE 406
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 406) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT WITH HEAVY SUSPENSE CONTRAST — golden late-afternoon sunlight streaming through the panoramic laboratory windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Close-up on the man in dark armor from CHAR-ManInDarkArmor pausing deliberately inside the high-rise engineering workshop, lips curving into a slow, knowing smile. Panel 2: Extreme close-up on the lower face and sharp eyes of the man in dark armor from CHAR-ManInDarkArmor as he drawls out the final revelation; weighty speech bubble reads "Your star-powered ace out in deep space." Panel 3: Wide quiet reaction shot across the sunlit high-rise engineering workshop capturing the heavy, electric silence hanging in the air. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "406" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 407 — Instant Shift in Atmosphere
+
+**Scene:** High-Tech Skyscraper Laboratory — The Room Freezes Over  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-ManInDarkArmor (the man in dark armor), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory; CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory; CHAR-BeardedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (stunned rigid); CHAR-ManInDarkArmor -> Base sheet (composed); CHAR-BeardedMan -> Base sheet (curiously squinting)  
+**Panels on this page:** 3  
+**Story part:** Part 407  
+**Exact source excerpt:**
+
+> As soon as the name came out, the atmosphere in the room changed instantly.
+
+**Page description:** The instant that secret is spoken aloud, the entire mood of the laboratory snaps into razor-sharp danger—turning a bureaucratic confrontation into a full-blown crisis for the director.
+
+**Panel 1:** Dramatic wide horizontal-feel panel inside the [High-Tech Skyscraper Laboratory] showing the standoff frozen like a coiled spring between the man in dark armor from CHAR-ManInDarkArmor and the one-eyed man from CHAR-OneEyedMan, while the [Two Tactical Agency Guards] tense up sharply behind him; narrator box reads "The moment that name was spoken, the atmosphere in the room changed instantly."  
+**Panel 2:** Medium close-up on the bearded man from CHAR-BeardedMan glancing sharply from his armored friend to the stunned director, realizing a massive nerve was just struck.  
+**Panel 3:** Low-angle shot looking up at the one-eyed man from CHAR-OneEyedMan standing motionless in his long black trench coat, shadow falling heavily across his brow.
+
+# FINAL IMAGE PROMPT — PAGE 407
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 407) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT WITH SHARP TENSION SHADOWS — slanted afternoon sunlight through the panoramic laboratory glass creating dramatic shadows across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Dramatic wide panel inside the high-rise engineering workshop showing the standoff frozen like a coiled spring between the man in dark armor from CHAR-ManInDarkArmor and the one-eyed man from CHAR-OneEyedMan, while two unnamed tactical agents in matte-black armored body vests tense up sharply behind him; narrator box reads "The moment that name was spoken, the atmosphere in the room changed instantly." Panel 2: Medium close-up on the bearded man from CHAR-BeardedMan glancing sharply from his armored friend to the stunned director, realizing a massive nerve was just struck. Panel 3: Low-angle shot looking up at the one-eyed man from CHAR-OneEyedMan standing motionless in his long black trench coat, shadow falling heavily across his brow. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "407" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 408 — A Very Interesting Expression
+
+**Scene:** High-Tech Skyscraper Laboratory — The Director's Mask Cracks  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory; CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (rare, unmistakable shock and dread); CHAR-ManInDarkArmor -> Base sheet (quietly enjoying the reaction)  
+**Panels on this page:** 3  
+**Story part:** Part 408  
+**Exact source excerpt:**
+
+> Fury's expression instantly became extremely interesting.
+
+**Page description:** For the first time in years, the master spymaster's iron poker face fractures completely—a vivid mixture of shock, calculation, and quiet dread flickering across his weathered features.
+
+**Panel 1:** Tight dramatic close-up on the face of the one-eyed man from CHAR-OneEyedMan inside the [High-Tech Skyscraper Laboratory], his single eye wide with disbelief as his famously stoic composure visibly cracks; narrator box reads "The director's expression instantly became extremely interesting."  
+**Panel 2:** Detail close-up on the gloved hand of the one-eyed man from CHAR-OneEyedMan hovering involuntarily near the inner pocket of his long black trench coat before freezing mid-motion.  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor watching that tiny tell with a sharp, entertained gleam in his eyes.
+
+# FINAL IMAGE PROMPT — PAGE 408
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 408) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT — warm golden sun streaming through the panoramic laboratory windows with high-contrast close-up lighting across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Tight dramatic close-up on the face of the one-eyed man from CHAR-OneEyedMan inside the high-rise engineering workshop, his single eye wide with disbelief as his stoic composure visibly cracks; narrator box reads "The director's expression instantly became extremely interesting." Panel 2: Detail close-up on the hand of the one-eyed man from CHAR-OneEyedMan hovering involuntarily near the inner pocket of his long black trench coat before freezing mid-motion. Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor watching that tiny tell with a sharp, entertained gleam in his eyes. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "408" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 409 — Frozen Mid-Draw
+
+**Scene:** High-Tech Skyscraper Laboratory — The Guards Reach for Weapons  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (glancing sidelong in alarm)  
+**Panels on this page:** 3  
+**Story part:** Part 409  
+**Exact source excerpt:**
+
+> The two agents subconsciously reached for their weapons, but the next second they found themselves unable to move.
+
+**Page description:** Sensing their chief's sudden shock, the two tactical guards instinctively shift their hands toward their rifles—only to lock up dead in mid-motion, completely unable to move a single muscle.
+
+**Panel 1:** Dynamic medium shot of the [Two Tactical Agency Guards] (two unnamed athletic male tactical agents in matte-black armored body vests over dark navy combat uniforms) flanking the one-eyed man from CHAR-OneEyedMan in the [High-Tech Skyscraper Laboratory], their hands darting reflexively toward their rifle grips.  
+**Panel 2:** Tight close-up on the guards' gloved hands halting inches from the rifle triggers as [Bio-Force Field Distortion] (subtle translucent shimmering pressure ripples and faint golden-white air refraction rings) tightens visibly around their forearms like invisible glass; sharp freeze SFX reads "LOCK!".  
+**Panel 3:** Close-up on the wide, panicked eyes of one of the [Two Tactical Agency Guards] straining helplessly against the unseen restraint, beads of sweat breaking out on his brow.
+
+# FINAL IMAGE PROMPT — PAGE 409
+
+Use - sheet reference CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 409) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT WITH SHIMMERING BIO-FORCE RIPPLES — warm afternoon sunlight through the panoramic laboratory windows accented by faint golden-white force-field refraction rings around the frozen guards across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Dynamic medium shot of two unnamed athletic male tactical agents in matte-black armored body vests over dark navy combat uniforms flanking the one-eyed man from CHAR-OneEyedMan in the high-rise engineering workshop, their hands darting reflexively toward their rifle grips. Panel 2: Tight close-up on the guards' gloved hands halting inches from the rifle triggers as subtle translucent shimmering pressure ripples and faint golden-white air refraction rings tighten visibly around their forearms; crisp SFX reads "LOCK!". Panel 3: Close-up on the wide, panicked eyes of one of the unnamed tactical agents straining helplessly against the unseen restraint, beads of sweat breaking out on his brow. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "409" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 410 — Complete Control
+
+**Scene:** High-Tech Skyscraper Laboratory — Held by the Bio-Force Field  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory; CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (effortless dominance, hands relaxed at sides); CHAR-OneEyedMan -> Base sheet (glancing back at his frozen guards in shock)  
+**Panels on this page:** 3  
+**Story part:** Part 410  
+**Exact source excerpt:**
+
+> Xiao Han's bio-force field has completely controlled them.
+
+**Page description:** Without even lifting a finger, the man in dark armor holds both armed guards completely immobilized inside his invisible bio-force field while the director glances back at his paralyzed escort.
+
+**Panel 1:** Wide shot of the [High-Tech Skyscraper Laboratory] showing the [Two Tactical Agency Guards] frozen like statues mid-reach, faint translucent [Bio-Force Field Distortion] rings shimmering around their immobilized bodies while the one-eyed man from CHAR-OneEyedMan turns his head slightly to see them locked in place; narrator box reads "His bio-force field had completely immobilized them."  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor standing completely relaxed with his arms loose at his sides, not even breaking a sweat as he maintains total control over the room.  
+**Panel 3:** Close-up on the one-eyed man from CHAR-OneEyedMan slowly turning his gaze back forward, realizing brute force is utterly useless here.
+
+# FINAL IMAGE PROMPT — PAGE 410
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 410) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT WITH SHIMMERING BIO-FORCE RIPPLES — golden afternoon sun streaming through the panoramic laboratory windows with faint golden-white air refraction rings around the frozen guards across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Wide shot of the spacious high-rise engineering workshop showing two unnamed tactical agents in matte-black armored body vests frozen like statues mid-reach, faint translucent shimmering pressure ripples surrounding their immobilized bodies while the one-eyed man from CHAR-OneEyedMan turns his head slightly to see them locked in place; narrator box reads "His bio-force field had completely immobilized them." Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor standing completely relaxed with his arms loose at his sides, effortlessly maintaining total control over the room. Panel 3: Close-up on the one-eyed man from CHAR-OneEyedMan slowly turning his gaze back forward, realizing force is useless here. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "410" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 411 — Relax, Chief
+
+**Scene:** High-Tech Skyscraper Laboratory — Calm De-Escalation  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory; CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (calm, lightly reassuring gesture); CHAR-OneEyedMan -> Base sheet (wary, stiff)  
+**Panels on this page:** 3  
+**Story part:** Part 411  
+**Exact source excerpt:**
+
+> "Relax, Chief."
+> Xiao Han's voice returned to calm.
+> "I'm not interested in your little secrets.
+
+**Page description:** Letting his tone drop back to effortless calm, the man in dark armor tells the director to relax, assuring him he has zero interest in meddling with the agency's buried secrets.
+
+**Panel 1:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor raising one open palm calmly inside the [High-Tech Skyscraper Laboratory], his dangerous edge receding back into cool composure; speech bubble reads "Relax, Chief."  
+**Panel 2:** Medium two-shot across the sunlit workshop floor showing the man in dark armor from CHAR-ManInDarkArmor speaking casually while the one-eyed man from CHAR-OneEyedMan watches him with wary, unblinking caution; speech bubble reads "I'm not interested in your little secrets."  
+**Panel 3:** Close-up on the one-eyed man from CHAR-OneEyedMan tightening his lips, clearly waiting for the inevitable "but."
+
+# FINAL IMAGE PROMPT — PAGE 411
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 411) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT — warm golden sunlight streaming through the panoramic laboratory windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor raising one open palm calmly inside the high-rise engineering workshop, his dangerous edge receding back into cool composure; speech bubble reads "Relax, Chief." Panel 2: Medium two-shot across the sunlit workshop floor showing the man in dark armor from CHAR-ManInDarkArmor speaking casually while the one-eyed man from CHAR-OneEyedMan watches him with wary, unblinking caution; speech bubble reads "I'm not interested in your little secrets." Panel 3: Close-up on the one-eyed man from CHAR-OneEyedMan tightening his lips, clearly waiting for the inevitable warning. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "411" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 412 — The Warning
+
+**Scene:** High-Tech Skyscraper Laboratory — Drawing the Line  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory; CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (grave, steady gaze); CHAR-OneEyedMan -> Base sheet (tense, unyielding)  
+**Panels on this page:** 3  
+**Story part:** Part 412  
+**Exact source excerpt:**
+
+> But if you continue to interfere with my actions with this attitude."
+
+**Page description:** His calm tone turning quietly lethal, the man in dark armor draws an unmistakable boundary against any further interference from the agency.
+
+**Panel 1:** Low-angle medium shot of the man in dark armor from CHAR-ManInDarkArmor lowering his hand slowly in the [High-Tech Skyscraper Laboratory], shadows sharpening along the contours of his dark armor; speech bubble reads "But if you continue to interfere with my actions with this attitude..."  
+**Panel 2:** Tight close-up on the one-eyed man from CHAR-OneEyedMan holding his ground with grim resolve, refusing to flinch even as the air hums with latent power.  
+**Panel 3:** Close-up on the boots of the man in dark armor from CHAR-ManInDarkArmor beginning to lift half an inch off the polished slate floor as faint golden-white air ripples shimmer underneath his soles.
+
+# FINAL IMAGE PROMPT — PAGE 412
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 412) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT WITH RISING GOLDEN ENERGY SHIMMER — slanted afternoon sun through the panoramic laboratory windows accented by subtle golden-white levitation ripples in Panel 3. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Low-angle medium shot of the man in dark armor from CHAR-ManInDarkArmor lowering his hand slowly in the high-rise engineering workshop, shadows sharpening along the contours of his dark armor; speech bubble reads "But if you continue to interfere with my actions with this attitude...". Panel 2: Tight close-up on the one-eyed man from CHAR-OneEyedMan holding his ground with grim resolve, refusing to flinch. Panel 3: Close-up on the dark armored boots of the man in dark armor from CHAR-ManInDarkArmor beginning to lift half an inch off the polished slate floor as faint golden-white air ripples shimmer underneath his soles. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "412" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 413 — Wrath of a Titan
+
+**Scene:** High-Tech Skyscraper Laboratory — Levitating with Glowing Golden Eyes  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory (levitating midair); CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory; CHAR-BeardedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> State Override: Levitating two feet above the floor, eyes blazing with radiant golden light; CHAR-OneEyedMan -> Base sheet (looking up, shadowed); CHAR-BeardedMan -> Base sheet (awestruck)  
+**Panels on this page:** 3  
+**Story part:** Part 413  
+**Exact source excerpt:**
+
+> Xiao Han paused, his body floated up, his eyes lit up with golden light: "I don't mind letting SHIELD experience what Superman's anger is like."
+
+**Page description:** Rising effortlessly two feet into the air, the man in dark armor ignites his eyes with blazing golden radiance, delivering an unforgettable threat that floods the sunlit workshop with awe-inspiring power.
+
+**Panel 1:** Dramatic low-angle full shot of the man in dark armor from CHAR-ManInDarkArmor levitating effortlessly two feet above the polished slate floor of the [High-Tech Skyscraper Laboratory], shimmering [Bio-Force Field Distortion] rings swirling gently beneath him as his eyes ignite with brilliant golden light; low power SFX reads "FWOOM!".  
+**Panel 2:** Extreme close-up on the face of the man in dark armor from CHAR-ManInDarkArmor, both eyes blazing like twin miniature suns with radiant golden light illuminating his brow and armor collar; commanding speech bubble reads "I don't mind letting your agency experience what a titan's anger is like."  
+**Panel 3:** Medium reaction shot of the one-eyed man from CHAR-OneEyedMan tilting his head up against the golden glow bathing his face, while the bearded man from CHAR-BeardedMan watches in stunned silence from the side console.
+
+# FINAL IMAGE PROMPT — PAGE 413
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 413) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT DOMINATED BY RADIANT GOLDEN EYE-GLOW — warm sunlight through the panoramic laboratory windows overpowered by intense golden-amber radiance pouring from the levitating armored man's eyes across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) is levitating two feet above the floor with both eyes blazing with brilliant golden light; CHAR-BeardedMan (the bearded man) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Dramatic low-angle full shot of the man in dark armor from CHAR-ManInDarkArmor levitating effortlessly two feet above the polished slate floor of the high-rise engineering workshop, faint translucent shimmering pressure ripples swirling gently beneath him as his eyes ignite with brilliant golden light; low power SFX reads "FWOOM!". Panel 2: Extreme close-up on the face of the man in dark armor from CHAR-ManInDarkArmor, both eyes blazing with radiant golden light illuminating his brow and dark armor collar; commanding speech bubble reads "I don't mind letting your agency experience what a titan's anger is like." Panel 3: Medium reaction shot of the one-eyed man from CHAR-OneEyedMan tilting his head up against the golden glow bathing his face, while the bearded man from CHAR-BeardedMan watches in stunned silence from the side console. Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "413" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 414 — Invincible?
+
+**Scene:** High-Tech Skyscraper Laboratory — Defiant Stare  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory; CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory (levitating)  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (defiant, staring straight up); CHAR-ManInDarkArmor -> State Override: Levitating with glowing golden eyes fading slightly  
+**Panels on this page:** 3  
+**Story part:** Part 414  
+**Exact source excerpt:**
+
+> Fury stared at Xiao Han with his single eye: "You think you are invincible, don't you?
+
+**Page description:** Refusing to back down even beneath the blinding golden glare, the one-eyed director stares straight up into the levitating man's eyes and challenges his sense of invincibility.
+
+**Panel 1:** High-angle medium shot looking down from the levitating perspective onto the one-eyed man from CHAR-OneEyedMan standing defiant in the [High-Tech Skyscraper Laboratory], single eye locked steadily upward without blinking.  
+**Panel 2:** Tight close-up on the weathered, unyielding face of the one-eyed man from CHAR-OneEyedMan illuminated by fading golden light; speech bubble reads "You think you are invincible, don't you?"  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor hovering calmly above the polished slate floor, the golden blaze in his eyes dimming slowly as he considers the director's nerve.
+
+# FINAL IMAGE PROMPT — PAGE 414
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 414) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT WITH FADING GOLDEN EYE-GLOW — golden afternoon sun through the panoramic laboratory windows blended with dimming golden-amber glow from the levitating armored man across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) is levitating above the floor with fading golden eye-glow; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: High-angle medium shot looking down from above onto the one-eyed man from CHAR-OneEyedMan standing defiant in the high-rise engineering workshop, single eye locked steadily upward without blinking. Panel 2: Tight close-up on the weathered, unyielding face of the one-eyed man from CHAR-OneEyedMan illuminated by fading golden light; speech bubble reads "You think you are invincible, don't you?" Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor hovering calmly above the polished slate floor, the golden blaze in his eyes dimming slowly as he considers the director's nerve. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "414" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 415 — Not the Only Hero
+
+**Scene:** High-Tech Skyscraper Laboratory — The Director's Counter  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory; CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory (descending)  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (firm, warning gaze); CHAR-ManInDarkArmor -> Base sheet (descending smoothly, normal eyes restored)  
+**Panels on this page:** 3  
+**Story part:** Part 415  
+**Exact source excerpt:**
+
+> You are not the only superhero in the world."
+
+**Page description:** Standing tall in his black trench coat, the one-eyed director reminds the armored powerhouse that he is not the only superhuman protector on Earth.
+
+**Panel 1:** Low-angle medium shot of the one-eyed man from CHAR-OneEyedMan squaring his shoulders inside the [High-Tech Skyscraper Laboratory], voice steady and resolute; speech bubble reads "You are not the only superhero in the world."  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor floating smoothly downward toward the slate floor, the golden glow completely gone from his eyes as his expression shifts back to dry amusement.  
+**Panel 3:** Close-up on the one-eyed man from CHAR-OneEyedMan watching him descend, standing firm despite the silent pressure still holding his guards behind him.
+
+# FINAL IMAGE PROMPT — PAGE 415
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 415) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT LATE-AFTERNOON DAYLIGHT — warm golden afternoon sunlight streaming cleanly through the panoramic laboratory windows now that the golden eye-glow has vanished across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance (descending to the floor); CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Low-angle medium shot of the one-eyed man from CHAR-OneEyedMan squaring his shoulders inside the high-rise engineering workshop, voice steady and resolute; speech bubble reads "You are not the only superhero in the world." Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor floating smoothly downward toward the polished slate floor, his expression shifting back to dry amusement. Panel 3: Close-up on the one-eyed man from CHAR-OneEyedMan watching him descend, standing firm despite the silent pressure still holding his guards behind him. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "415" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 416 — Touching Down with a Shrug
+
+**Scene:** High-Tech Skyscraper Laboratory — Casual Admission  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (landing softly, casual shrug)  
+**Panels on this page:** 3  
+**Story part:** Part 416  
+**Exact source excerpt:**
+
+> Xiao Han landed on the ground and shrugged.
+> "Of course I'm not invincible.
+
+**Page description:** Settling silently back onto the polished slate floor, the man in dark armor gives an effortless shrug and candidly agrees that he isn't invincible.
+
+**Panel 1:** Low-angle close-up on the dark armored boots of the man in dark armor from CHAR-ManInDarkArmor touching down noiselessly onto the polished slate floor of the [High-Tech Skyscraper Laboratory]; soft landing SFX reads "TAP.".  
+**Panel 2:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor lifting both shoulders in a casual, relaxed shrug with palms half-open.  
+**Panel 3:** Close-up on the man in dark armor from CHAR-ManInDarkArmor smiling lightly with effortless honesty; speech bubble reads "Of course I'm not invincible."
+
+# FINAL IMAGE PROMPT — PAGE 416
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 416) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT LATE-AFTERNOON DAYLIGHT — warm golden sun streaming through the panoramic laboratory windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance. Panel 1: Low-angle close-up on the dark armored boots of the man in dark armor from CHAR-ManInDarkArmor touching down noiselessly onto the polished slate floor of the high-rise engineering workshop; soft landing SFX reads "TAP.". Panel 2: Medium shot of the man in dark armor from CHAR-ManInDarkArmor lifting both shoulders in a casual, relaxed shrug with palms half-open. Panel 3: Close-up on the man in dark armor from CHAR-ManInDarkArmor smiling lightly with effortless honesty; speech bubble reads "Of course I'm not invincible." Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "416" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 417 — Call Her Back If You Dare
+
+**Scene:** High-Tech Skyscraper Laboratory — Daring the Director  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory; CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (provocative smirk); CHAR-OneEyedMan -> Base sheet (visibly shaken)  
+**Panels on this page:** 3  
+**Story part:** Part 417  
+**Exact source excerpt:**
+
+> If you feel the need to call back Captain Marvel, the vigilante from outer space, you can try."
+
+**Page description:** With a fearless smirk, the man in dark armor openly invites the director to summon his cosmic vigilante back from deep space if he truly wants to test the odds.
+
+**Panel 1:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor gesturing lightly upward toward the sunlit sky beyond the panoramic windows of the [High-Tech Skyscraper Laboratory]; speech bubble reads "If you feel the need to call back your cosmic vigilante from outer space...".  
+**Panel 2:** Close-up on the man in dark armor from CHAR-ManInDarkArmor leaning slightly forward with a bold, challenging grin; speech bubble reads "...you can try."  
+**Panel 3:** Tight reaction close-up on the one-eyed man from CHAR-OneEyedMan freezing in stunned silence, visibly rattled that even her cosmic status is known in detail.
+
+# FINAL IMAGE PROMPT — PAGE 417
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 417) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT LATE-AFTERNOON DAYLIGHT — warm golden sun streaming through the panoramic laboratory windows across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Medium shot of the man in dark armor from CHAR-ManInDarkArmor gesturing lightly upward toward the sunlit sky beyond the panoramic windows of the high-rise engineering workshop; speech bubble reads "If you feel the need to call back your cosmic vigilante from outer space...". Panel 2: Close-up on the man in dark armor from CHAR-ManInDarkArmor leaning slightly forward with a bold, challenging grin; speech bubble reads "...you can try." Panel 3: Tight reaction close-up on the one-eyed man from CHAR-OneEyedMan freezing in stunned silence, visibly rattled that even his deepest cosmic contingency is known. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "417" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 418 — Photon Energy vs. Heat Vision
+
+**Scene:** High-Tech Skyscraper Laboratory — A Curious Comparison  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory; CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (faint crimson-gold glint in eyes, playful curiosity); CHAR-OneEyedMan -> Base sheet (grim silence)  
+**Panels on this page:** 3  
+**Story part:** Part 418  
+**Exact source excerpt:**
+
+> I'm curious whether her photon energy or my heat vision is more powerful."
+
+**Page description:** Tapping near his temple with a casual smile, the man in dark armor muses aloud about whether her photon energy or his own heat vision would prove stronger in a clash.
+
+**Panel 1:** Close-up on the man in dark armor from CHAR-ManInDarkArmor inside the [High-Tech Skyscraper Laboratory], a tiny spark of crimson-gold warmth flickering briefly inside his pupils as he smiles; speech bubble reads "I'm curious whether her photon energy or my heat vision is more powerful."  
+**Panel 2:** Medium-wide shot across the sunlit workshop showing the sheer contrast between the relaxed posture of the man in dark armor from CHAR-ManInDarkArmor and the stiff, cornered stance of the one-eyed man from CHAR-OneEyedMan.  
+**Panel 3:** Tight close-up on the single eye of the one-eyed man from CHAR-OneEyedMan darting rapidly as his mind races through how anyone on Earth could possibly know about photon energy.
+
+# FINAL IMAGE PROMPT — PAGE 418
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 418) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT LATE-AFTERNOON DAYLIGHT — warm golden sun streaming through the panoramic laboratory windows with a tiny crimson-gold glint in the armored man's eyes in Panel 1. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Close-up on the man in dark armor from CHAR-ManInDarkArmor inside the high-rise engineering workshop, a tiny spark of crimson-gold warmth flickering briefly inside his pupils as he smiles; speech bubble reads "I'm curious whether her photon energy or my heat vision is more powerful." Panel 2: Medium-wide shot across the sunlit workshop showing the sheer contrast between the relaxed posture of the man in dark armor from CHAR-ManInDarkArmor and the stiff, cornered stance of the one-eyed man from CHAR-OneEyedMan. Panel 3: Tight close-up on the single eye of the one-eyed man from CHAR-OneEyedMan darting rapidly as his mind races to fathom how anyone could know about photon energy. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "418" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 419 — How Do You Know All This?
+
+**Scene:** High-Tech Skyscraper Laboratory — The Spymaster Shaken  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (rapid breathing, visibly rattled)  
+**Panels on this page:** 3  
+**Story part:** Part 419  
+**Exact source excerpt:**
+
+> Fury's breathing became noticeably faster: "How on earth do you know all this?"
+
+**Page description:** His chest rising faster with sudden strain, the master of secrets finally breaks his own poker face to demand how on earth this stranger knows his most classified files.
+
+**Panel 1:** Medium close-up on the one-eyed man from CHAR-OneEyedMan inside the [High-Tech Skyscraper Laboratory], shoulders lifting slightly as his breathing turns visibly rapid and tight; subtle breath SFX reads "HFF...".  
+**Panel 2:** Tight dramatic close-up on the deeply shaken face of the one-eyed man from CHAR-OneEyedMan, brow furrowed in intense disbelief; speech bubble reads "How on earth do you know all this?"  
+**Panel 3:** Over-the-shoulder shot past the one-eyed man from CHAR-OneEyedMan looking at his [Two Tactical Agency Guards] still frozen helplessly behind him, underscoring his total loss of leverage.
+
+# FINAL IMAGE PROMPT — PAGE 419
+
+Use - sheet reference CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 419) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-AFTERNOON DAYLIGHT — warm golden sun streaming through the panoramic laboratory windows with tense dramatic shadows across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Medium close-up on the one-eyed man from CHAR-OneEyedMan inside the high-rise engineering workshop, shoulders lifting slightly as his breathing turns visibly rapid and tight; subtle breath SFX reads "HFF...". Panel 2: Tight dramatic close-up on the deeply shaken face of the one-eyed man from CHAR-OneEyedMan, brow furrowed in intense disbelief; speech bubble reads "How on earth do you know all this?" Panel 3: Over-the-shoulder shot past the one-eyed man from CHAR-OneEyedMan looking at two unnamed tactical agents in matte-black armored body vests still frozen helplessly behind him, underscoring his total loss of leverage. Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "419" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 420 — Turning His Back
+
+**Scene:** High-Tech Skyscraper Laboratory — Dismissing the Director  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Tech Skyscraper Laboratory (walking back to panoramic window); CHAR-OneEyedMan -> High-Tech Skyscraper Laboratory  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (dismissive smirk, turning his back); CHAR-OneEyedMan -> Base sheet (left staring at his back)  
+**Panels on this page:** 3  
+**Story part:** Part 420  
+**Exact source excerpt:**
+
+> "I suggest you read some Superman comics to learn about his abilities."
+> Xiao Han turned and walked to the window with his back to Fury.
+
+**Page description:** Offering a cryptic quip about reading comic books to learn about his powers, the man in dark armor casually turns his back on the stunned director and strolls back toward the sunlit panoramic windows.
+
+**Panel 1:** Medium close-up on the man in dark armor from CHAR-ManInDarkArmor tossing a playful, cryptic smirk over his shoulder in the [High-Tech Skyscraper Laboratory]; speech bubble reads "I suggest you read some comic books to learn about abilities like mine."  
+**Panel 2:** Medium-wide shot of the man in dark armor from CHAR-ManInDarkArmor turning his back completely on the one-eyed man from CHAR-OneEyedMan and strolling unhurriedly toward the bright floor-to-ceiling panoramic glass windows.  
+**Panel 3:** Silhouette-framed medium back shot of the man in dark armor from CHAR-ManInDarkArmor standing before the blazing late-afternoon metropolis skyline while the one-eyed man from CHAR-OneEyedMan stands silent in the foreground.
+
+# FINAL IMAGE PROMPT — PAGE 420
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 420) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: BRIGHT LATE-AFTERNOON DAYLIGHT — golden late-afternoon sun blazing behind the panoramic laboratory glass, backlighting the dark-armored figure across all panels. Panel Locations (Locked): Panel 1: High-Tech Skyscraper Laboratory; Panel 2: High-Tech Skyscraper Laboratory; Panel 3: High-Tech Skyscraper Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Medium close-up on the man in dark armor from CHAR-ManInDarkArmor tossing a playful, cryptic smirk over his shoulder in the high-rise engineering workshop; speech bubble reads "I suggest you read some comic books to learn about abilities like mine." Panel 2: Medium-wide shot of the man in dark armor from CHAR-ManInDarkArmor turning his back completely on the one-eyed man from CHAR-OneEyedMan and strolling unhurriedly toward the bright floor-to-ceiling panoramic glass windows. Panel 3: Silhouette-framed medium back shot of the man in dark armor from CHAR-ManInDarkArmor standing before the blazing late-afternoon metropolis skyline while the one-eyed man from CHAR-OneEyedMan stands silent in the foreground. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "420" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

@@ -1,0 +1,536 @@
+# PAGE PLAN
+
+- **Selected page count:** 1,240+ (Batch ch 11-20 — Pages 701–720 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 11-20\ch 11-20.txt` (Pages 701–720 covered from manifest `ch11_20_w6.json`).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[High-Tech Tower Laboratory]` — Sleek circular penthouse engineering lab with dark polished slate floors, curved glass holographic display rails, floor-to-ceiling French windows overlooking the glittering night skyline of Manhattan, and illuminated overhead gantry rails.
+  - `[Cluttered Engineering Workbench]` — Heavy brushed-titanium central workbench littered with machined metallic armor fragments, small glowing cyan cylindrical energy cores, precision tools, and a half-empty white coffee mug beneath the hovering golden-cyan holographic nanostructure lattice.
+  - `[Holographic Mutant Dossier Display]` — Tall translucent cyan-blue holographic search window hovering in mid-air inside the penthouse lab, showing fragmented encrypted news clippings, red "DATA LIMITED" status strips, and glowing web-trace network nodes.
+  - `[Deserted Brooklyn Industrial Park]` — Sprawling abandoned brick-and-corrugated-steel industrial yard in Brooklyn with rusted overhead crane girders, shattered factory windows, weed-cracked concrete asphalt, and a jagged pile of grey concrete rubble and loose gravel bathed in warm amber-orange late-sunset afterglow.
+  - `[Levitating Piece of Gravel]` — Small rough-edged grey concrete gravel stone (~3 cm wide) hovering silently a few centimeters above the open upturned palm of the quiet teenage boy from CHAR-QuietTeenageBoy, surrounded by a barely perceptible shimmering distortion ripple in the warm sunset air.
+
+---
+
+# PAGE 701 — A Black Stream of Light
+
+**Scene:** High-Tech Tower Laboratory — Instantaneous Departure  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Tower Laboratory; CHAR-ManInDarkArmor -> High-Tech Tower Laboratory exiting into New York Night Sky  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, left mid-sentence; CHAR-ManInDarkArmor -> Base sheet dark battle suit transforming into a sleek black-and-gold kinetic streak of light  
+**Panels on this page:** 3  
+**Story part:** Part 701  
+**Exact source excerpt:**
+
+> Tony wanted to ask something else, but Xiao Han had already turned into a black stream of light, passed through the glass window and disappeared into the night.
+
+**Page description:** Before the bearded man can get another question out, the man in dark armor turns into a sleek black streak of light, phases cleanly past the sliding penthouse window, and shoots away into the starry night sky.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan lifting one finger and opening his mouth to ask a follow-up question inside `[High-Tech Tower Laboratory]`; narrator box reads "He wanted to ask something else..."  
+**Panel 2:** Dynamic wide action panel as the man in dark armor from CHAR-ManInDarkArmor launches into a sleek black-and-gold kinetic stream of light, darting cleanly past the open penthouse glass window into the dark sky with a crisp wind trail; SFX reads "WHOOSH!" and narrator box reads "...but he had already turned into a black stream of light, passed through the glass window..."  
+**Panel 3:** Atmospheric wide nocturnal skyline view outside the tower showing the vanishing black-gold light streak shrinking to a speck above the glittering Manhattan skyscrapers; narrator box reads "...and disappeared into the night."
+
+# FINAL IMAGE PROMPT — PAGE 701
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 701) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB TO NEW YORK NIGHT SKY — cool cyan holographic glow inside the lab transitioning cleanly to the glittering golden-blue nocturnal Manhattan skyline outside across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory (Penthouse French Windows); Panel 3: New York City Night Skyline Exterior (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance blurred into a sleek dark-and-gold kinetic light streak in Panels 2–3. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan lifting one finger and opening his mouth to ask another question inside the penthouse lab; narrator box reads "He wanted to ask something else..." Panel 2: Dynamic wide action panel as the man in dark armor from CHAR-ManInDarkArmor launches into a sleek black-and-gold kinetic stream of light darting cleanly past the open penthouse glass window into the night; crisp SFX reads "WHOOSH!" and narrator box reads "...but he had already turned into a black stream of light, passed through the glass window..." Panel 3: Atmospheric wide nocturnal skyline view outside the skyscraper showing the vanishing black-gold streak shrinking above glittering Manhattan towers; narrator box reads "...and disappeared into the night." Lettering rules: Include ONLY the exact quoted narrator boxes and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "701" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 702 — Pulling the Mutant Files
+
+**Scene:** High-Tech Tower Laboratory — Querying the AI  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, tired dark circles under eyes, focused inquisitive expression  
+**Panels on this page:** 3  
+**Story part:** Part 702  
+**Exact source excerpt:**
+
+> "Jarvis," Tony stared at the direction Xiao Han left, "retrieve all the information about mutants, especially those who can manipulate magnetic fields."
+
+**Page description:** Staring out the tall glass windows into the empty night sky where his friend vanished, the bearded man instructs his AI assistant to retrieve every scrap of data on mutants—especially anyone who can manipulate magnetic fields.
+
+**Panel 1:** Medium rear three-quarter shot of the bearded man from CHAR-BeardedMan standing alone before the tall penthouse windows of `[High-Tech Tower Laboratory]`, staring into the dark starry sky where the streak disappeared; speech bubble reads "AI—"  
+**Panel 2:** Medium close-up of the bearded man from CHAR-BeardedMan silhouetted in profile against the glittering night skyline, his expression sharp and calculating; speech bubble reads "Retrieve all the information about mutants, especially those who can manipulate magnetic fields."  
+**Panel 3:** Close-up on a pulsing amber-cyan holographic voice-wave ring expanding into `[Holographic Mutant Dossier Display]` mid-air inside `[High-Tech Tower Laboratory]`; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 702
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 702) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — glittering nocturnal city lights through floor-to-ceiling windows paired with crisp cyan holographic search windows inside the dark penthouse lab across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (holographic display) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes, sharp and focused. Panel 1: Medium rear three-quarter shot of the bearded man from CHAR-BeardedMan standing alone before the tall penthouse windows staring into the starry sky; speech bubble reads "AI—" Panel 2: Medium close-up of the bearded man from CHAR-BeardedMan in profile against the glittering night skyline, expression sharp and calculating; speech bubble reads "Retrieve all the information about mutants, especially those who can manipulate magnetic fields." Panel 3: Close-up on a pulsing amber-cyan voice-wave ring expanding into a tall translucent cyan-blue holographic search window displaying fragmented encrypted clippings and glowing network nodes; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "702" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 703 — Retrieved, Sir
+
+**Scene:** High-Tech Tower Laboratory — Sparse Search Results  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, scanning sparse holographic screens  
+**Panels on this page:** 3  
+**Story part:** Part 703  
+**Exact source excerpt:**
+
+> "It has been retrieved, sir.
+
+**Page description:** The AI assistant promptly opens the retrieved holographic dossier windows in front of the bearded man, illuminating his face with fragmented files and redacted entries.
+
+**Panel 1:** Wide shot inside `[High-Tech Tower Laboratory]` as `[Holographic Mutant Dossier Display]` unfurls into three clean floating cyan holographic panes around the bearded man from CHAR-BeardedMan; angular electronic speech bubble reads "It has been retrieved, sir."  
+**Panel 2:** Close-up on the translucent cyan holographic files showing sparse blurred satellite photos, redacted black bars, and faint electromagnetic anomaly graphs; no dialogue.  
+**Panel 3:** Medium close-up of the bearded man from CHAR-BeardedMan stepping closer to scan the sparse holographic pages, his brow knitting slightly; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 703
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 703) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — crisp cyan holographic dossier glow illuminating the bearded man from CHAR-BeardedMan against the sleek dark penthouse laboratory across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory (holographic dossier); Panel 3: High-Tech Tower Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes. Panel 1: Wide shot inside the sleek circular penthouse lab as a tall translucent cyan-blue holographic search display unfurls into three floating panes around the bearded man from CHAR-BeardedMan; angular electronic speech bubble reads "It has been retrieved, sir." Panel 2: Close-up on the floating cyan holographic files showing sparse blurred satellite photos, redacted dark bars, and faint electromagnetic anomaly graphs; no dialogue. Panel 3: Medium close-up of the bearded man from CHAR-BeardedMan stepping closer to scan the sparse glowing pages, brow knitting slightly; no dialogue. Lettering rules: Include ONLY the exact quoted electronic speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "703" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 704 — Very Limited Information
+
+**Scene:** High-Tech Tower Laboratory — Redacted Trails  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, swiping through sparse data with a thoughtful frown  
+**Panels on this page:** 3  
+**Story part:** Part 704  
+**Exact source excerpt:**
+
+> But the information is very limited," Jarvis replied.
+
+**Page description:** As the bearded man swipes through the mostly redacted files, the AI confirms that verified intelligence on mutants is extremely limited.
+
+**Panel 1:** Close-up on `[Holographic Mutant Dossier Display]` flashing subtle red "DATA LIMITED" warning bars beside empty encrypted database directories inside `[High-Tech Tower Laboratory]`; angular electronic speech bubble reads "But the information is very limited."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan swiping one hand through the floating cyan panes, dismissing empty records one after another; no dialogue.  
+**Panel 3:** Close-up on a single glowing amber network-trace node pinging softly in the corner of `[Holographic Mutant Dossier Display]`, drawing the inventor's eye; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 704
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 704) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — cool cyan holographic dossier glow accented by subtle red status strips and a single warm amber trace node in Panel 3 across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory (holographic dossier); Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (holographic dossier) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes. Panel 1: Close-up on the translucent cyan-blue holographic search window showing subtle red status strips reading "DATA LIMITED" beside empty encrypted directories; angular electronic speech bubble reads "But the information is very limited." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan swiping one hand through the floating cyan panes inside the penthouse lab, dismissing empty records; no dialogue. Panel 3: Close-up on a single glowing amber network-trace node pinging softly in the corner of the cyan holographic display; no dialogue. Lettering rules: Include ONLY the exact quoted electronic speech bubble and "DATA LIMITED" screen strip above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "704" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 705 — A Potential Contact
+
+**Scene:** High-Tech Tower Laboratory — AI Suggestion  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, surprised intrigue  
+**Panels on this page:** 3  
+**Story part:** Part 705  
+**Exact source excerpt:**
+
+> "Do you need to contact Professor X?"
+
+**Page description:** Highlighting a faint encrypted communications trail leading to a secluded upstate academy, the AI asks whether he wishes to contact the mysterious telepathic dean.
+
+**Panel 1:** Close-up on `[Holographic Mutant Dossier Display]` zooming in on a glowing amber geolocation pin in wooded upstate New York linked to a clean wireframe silhouette of a historic manor school; angular electronic speech bubble reads "Do you need to contact the headmaster of the hidden academy?"  
+**Panel 2:** Medium close-up of the bearded man from CHAR-BeardedMan stopping his hand mid-swipe, blinking at the unexpected suggestion illuminating his face; no dialogue.  
+**Panel 3:** Tight close-up on the bearded man from CHAR-BeardedMan arching both eyebrows in sudden, amused surprise; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 705
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 705) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — crisp cyan holographic map glow and warm amber geolocation pin lighting the bearded man from CHAR-BeardedMan against the dimly lit penthouse lab across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory (holographic dossier); Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes. Panel 1: Close-up on the translucent cyan-blue holographic display zooming in on a glowing amber map pin in wooded upstate New York linked to a wireframe outline of a historic manor school; angular electronic speech bubble reads "Do you need to contact the headmaster of the hidden academy?" Panel 2: Medium close-up of the bearded man from CHAR-BeardedMan stopping his hand mid-swipe, blinking at the glowing map; no dialogue. Panel 3: Tight close-up on the bearded man from CHAR-BeardedMan arching both eyebrows in sudden surprise; no dialogue. Lettering rules: Include ONLY the exact quoted electronic speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "705" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 706 — Dean of the Mutant Academy?
+
+**Scene:** High-Tech Tower Laboratory — Surprised Recognition  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, surprised eyebrows raised, intrigued smirk  
+**Panels on this page:** 3  
+**Story part:** Part 706  
+**Exact source excerpt:**
+
+> Tony raised his eyebrows in surprise: "Professor X?
+> You mean the dean of the Mutant Academy?"
+
+**Page description:** Raising his eyebrows in surprise, the bearded man asks if the AI actually means the rumored dean of the private Mutant Academy.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan tapping the glowing wireframe manor icon on `[Holographic Mutant Dossier Display]` inside `[High-Tech Tower Laboratory]`, eyebrows high in surprise; speech bubble reads "The headmaster?"  
+**Panel 2:** Close-up on the bearded man from CHAR-BeardedMan squinting slightly with intrigued amusement as cyan light reflects in his eyes; speech bubble reads "You mean the dean of the Mutant Academy?"  
+**Panel 3:** Close-up on the pulsing amber-cyan AI voice-wave ring preparing a nuanced analytical reply beside the floating manor schematic; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 706
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 706) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — crisp cyan holographic glow and warm amber AI ring light inside the dark penthouse lab across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (holographic display) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes, surprised and intrigued. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan tapping the glowing wireframe manor icon on the cyan holographic display inside the penthouse lab, eyebrows raised; speech bubble reads "The headmaster?" Panel 2: Close-up on the bearded man from CHAR-BeardedMan squinting slightly with intrigued amusement as cyan light reflects in his eyes; speech bubble reads "You mean the dean of the Mutant Academy?" Panel 3: Close-up on the pulsing amber-cyan AI voice-wave ring beside the floating manor schematic; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "706" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 707 — Network Trace Analysis
+
+**Scene:** High-Tech Tower Laboratory — Identifying a Leader  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, impressed thoughtful nod  
+**Panels on this page:** 3  
+**Story part:** Part 707  
+**Exact source excerpt:**
+
+> "No, sir.
+> But based on the analysis of network traces, he is very likely one of the mutant leaders."
+
+**Page description:** Clarifying that no public title confirms it, the AI displays a web of encrypted digital traces pointing to the upstate manor as the hub of a major mutant leader.
+
+**Panel 1:** Close-up on `[Holographic Mutant Dossier Display]` projecting a glowing web of cyan-and-amber network trace arcs converging cleanly onto the upstate manor pin; angular electronic speech bubble reads "No, sir."  
+**Panel 2:** Medium shot of the glowing network-trace web hovering in front of the bearded man from CHAR-BeardedMan inside `[High-Tech Tower Laboratory]`; angular electronic speech bubble continuation reads "But based on the analysis of network traces, he is very likely one of the mutant leaders."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan nodding slowly with a sharp, appreciative smirk at his AI's detective work; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 707
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 707) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — glowing cyan and amber holographic network-trace web illuminating the bearded man from CHAR-BeardedMan against the sleek dark penthouse lab across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory (holographic display); Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with pronounced dark circles under his eyes. Panel 1: Close-up on the translucent cyan-blue holographic display projecting a glowing web of cyan and amber network-trace arcs converging onto an upstate map pin; angular electronic speech bubble reads "No, sir." Panel 2: Medium shot of the glowing network-trace web hovering before the bearded man from CHAR-BeardedMan inside the penthouse engineering lab; angular electronic speech bubble continuation reads "But based on the analysis of network traces, he is very likely one of the mutant leaders." Panel 3: Close-up on the bearded man from CHAR-BeardedMan nodding slowly with an appreciative smirk; no dialogue. Lettering rules: Include ONLY the exact quoted electronic speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "707" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 708 — Back to the Workbench
+
+**Scene:** High-Tech Tower Laboratory — Gleaming With Excitement  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, tired dark circles under eyes eclipsed by gleaming inventive excitement  
+**Panels on this page:** 3  
+**Story part:** Part 708  
+**Exact source excerpt:**
+
+> Tony walked back to the workbench, his eyes gleaming with excitement.
+
+**Page description:** Dismissing the mutant dossier for now, the bearded man strides briskly back to his central workbench, eyes gleaming with renewed excitement as he beholds the glowing golden-cyan nanostructure blueprint.
+
+**Panel 1:** Wide shot inside `[High-Tech Tower Laboratory]` as the bearded man from CHAR-BeardedMan sweeps `[Holographic Mutant Dossier Display]` cleanly aside and walks briskly back toward `[Cluttered Engineering Workbench]` where the radiant golden-cyan nanostructure hovers; narrator box reads "He walked back to the workbench..."  
+**Panel 2:** Medium close-up of the bearded man from CHAR-BeardedMan arriving at `[Cluttered Engineering Workbench]`, resting both hands firmly on the brushed-titanium edge as golden-cyan holographic light bathes his face; no dialogue.  
+**Panel 3:** Tight close-up on his eyes gleaming brightly with unstoppable inventive excitement, fatigue completely forgotten; narrator box reads "...his eyes gleaming with excitement."
+
+# FINAL IMAGE PROMPT — PAGE 708
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 708) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — radiant golden-cyan holographic light from the central workbench illuminating the bearded man from CHAR-BeardedMan against the dark Manhattan night skyline outside across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory (Workbench); Panel 3: High-Tech Tower Laboratory (Workbench) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with faint dark circles under his eyes, glowing with fierce excitement. Panel 1: Wide shot inside the circular penthouse lab as the bearded man from CHAR-BeardedMan sweeps the cyan dossier window aside and walks briskly back toward the cluttered titanium workbench where the radiant golden-cyan molecular lattice hovers; narrator box reads "He walked back to the workbench..." Panel 2: Medium close-up of the bearded man from CHAR-BeardedMan resting both hands firmly on the brushed-titanium workbench edge as golden-cyan light bathes his face; no dialogue. Panel 3: Tight close-up on his eyes gleaming brightly with inventive excitement; narrator box reads "...his eyes gleaming with excitement." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "708" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 709 — Completing the Nano Armor
+
+**Scene:** High-Tech Tower Laboratory — Priority One  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Tower Laboratory (Workbench)  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, bold ambitious grin  
+**Panels on this page:** 3  
+**Story part:** Part 709  
+**Exact source excerpt:**
+
+> "Wait a minute.
+> Let's finish the structure Xiao gave us first.
+> When the nano armor is completed..."
+
+**Page description:** Telling the AI to hold off on contacting anyone yet, the bearded man declares they will finish building the revolutionary nanostructure first—envisioning the unstoppable nano armor it will create.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan holding up one finger beside the spinning golden-cyan lattice above `[Cluttered Engineering Workbench]`; speech bubble reads "Wait a minute. Let's finish the structure he gave us first."  
+**Panel 2:** Dramatic close-up on the golden-cyan holographic lattice seamlessly morphing into a sleek, translucent holographic schematic of form-fitting next-generation nano-armor chest plating hovering above the titanium workbench; speech bubble reads "When the nano armor is completed..."  
+**Panel 3:** Low-angle medium shot of the bearded man from CHAR-BeardedMan standing proudly beside the glowing holographic armor blueprint, his grin sharp and unstoppable; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 709
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 709) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — brilliant golden-cyan holographic armor-blueprint light washing across the bearded man from CHAR-BeardedMan and the cluttered titanium workbench against the dark nocturnal skyline across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory (Workbench); Panel 2: High-Tech Tower Laboratory (Hologram Close-Up); Panel 3: High-Tech Tower Laboratory (Workbench) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with faint dark circles under his eyes, grinning ambitiously. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan holding up one finger beside the spinning golden-cyan molecular lattice above the titanium workbench; speech bubble reads "Wait a minute. Let's finish the structure he gave us first." Panel 2: Dramatic close-up on the golden-cyan holographic lattice seamlessly expanding into a sleek translucent 3D holographic schematic of next-generation nano-armor plating hovering above the desk; speech bubble reads "When the nano armor is completed..." Panel 3: Low-angle medium shot of the bearded man from CHAR-BeardedMan standing proudly beside the glowing holographic armor schematic with a bold grin; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "709" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 710 — Time to Meet the Mutants
+
+**Scene:** High-Tech Tower Laboratory — Confident Smile at the Night Sky  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> High-Tech Tower Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet casual workshop attire, confident charismatic smile  
+**Panels on this page:** 3  
+**Story part:** Part 710  
+**Exact source excerpt:**
+
+> He looked at the night sky outside the window, a confident smile on his face: "Maybe it's time for me to meet these mutants."
+
+**Page description:** Glancing up from his glowing nano-armor blueprint toward the starry Manhattan night sky, the bearded man flashes a confident smile and muses that it may soon be time for him to meet these mutants himself.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan lifting his gaze away from `[Cluttered Engineering Workbench]` toward the floor-to-ceiling windows of `[High-Tech Tower Laboratory]`, a bold confident smile curving his lips; narrator box reads "He looked at the night sky outside the window, a confident smile on his face."  
+**Panel 2:** Tight dramatic close-up on the bearded man from CHAR-BeardedMan framed by golden-cyan holographic bounce and distant glittering skyscrapers; speech bubble reads "Maybe it's time for me to meet these mutants."  
+**Panel 3:** Wide concluding shot of `[High-Tech Tower Laboratory]` receding smoothly outward through the tall glass penthouse window into the vast starry night above Manhattan; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 710
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 710) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE LAB — golden-cyan holographic glow inside the penthouse lab transitioning cleanly to the vast glittering nocturnal Manhattan skyline in Panel 3 across all panels. Panel Locations (Locked): Panel 1: High-Tech Tower Laboratory; Panel 2: High-Tech Tower Laboratory; Panel 3: High-Tech Tower Laboratory (wide view through glass into night skyline) (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet casual workshop attire with faint dark circles under his eyes and a confident charismatic smile. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan lifting his gaze away from the titanium workbench toward the floor-to-ceiling windows with a confident smile; narrator box reads "He looked at the night sky outside the window, a confident smile on his face." Panel 2: Tight dramatic close-up on the bearded man from CHAR-BeardedMan framed by golden-cyan holographic light and glittering skyscrapers; speech bubble reads "Maybe it's time for me to meet these mutants." Panel 3: Wide concluding shot pulling outward through the tall glass penthouse window showing the glowing lab set against the sprawling starry Manhattan night; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "710" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 711 — New York Aerial Panorama
+
+**Scene:** New York City — High-Altitude Transition  
+**Characters used:** None  
+**Active location(s):** Environment only -> High-altitude skies above New York City & Brooklyn bridges  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 711  
+**Exact source excerpt:**
+
+> new York
+
+**Page description:** Sweeping aerial establishing sequence gliding across the glowing bridges and sprawling boroughs of New York City high in the evening-to-night sky.
+
+**Panel 1:** Extreme wide aerial establishing shot soaring high above the dense illuminated grid of Manhattan skyscrapers, river crossings, and hazy twilight horizon; crisp styled location label reads "NEW YORK".  
+**Panel 2:** Sweeping high-altitude panorama gliding eastward across the glowing suspension cables of the East River bridges toward the brick rooftops and industrial waterfront of Brooklyn; no dialogue.  
+**Panel 3:** Atmospheric wide shot of the open sky a thousand meters above the sprawling metropolis, quiet and vast beneath drifting wisps of high cloud; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 711
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 711) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: HIGH-ALTITUDE DUSK-TO-NIGHT NEW YORK SKY — deep twilight-indigo sky with warm residual amber-violet glow along the western horizon and millions of sparkling city and bridge lights below across all panels. Panel Locations (Locked): Panel 1: New York City Aerial Panorama; Panel 2: East River Bridges Toward Brooklyn Aerial; Panel 3: High-Altitude Sky Above New York (zero location bleed). Active Character State Overrides: None visible. Panel 1: Extreme wide aerial establishing shot soaring high above the illuminated skyscraper grid of Manhattan and river crossings under a deep twilight-indigo sky; crisp styled location label reads "NEW YORK". Panel 2: Sweeping high-altitude panorama gliding across illuminated suspension bridges over the East River toward the brick neighborhoods and industrial waterfront of Brooklyn; no dialogue. Panel 3: Atmospheric wide shot of the open sky a thousand meters above the sprawling metropolis beneath drifting wisps of high cloud; no dialogue. Lettering rules: Include ONLY the exact quoted location label above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "711" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 712 — Super Hearing Radar Net
+
+**Scene:** High-Altitude Sky Above New York — Listening Across the World  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Altitude Sky Above New York (1,000 meters up)  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, hovering serenely with eyes half-closed in hyper-sensory focus  
+**Panels on this page:** 3  
+**Story part:** Part 712  
+**Exact source excerpt:**
+
+> Xiao Han was suspended a thousand meters in the air, his super hearing spreading out like an invisible radar net, capturing abnormal sounds around the world.
+
+**Page description:** Hovering motionless a thousand meters above New York City, the man in dark armor extends his super hearing outward like an invisible radar net, filtering the ambient roar of the world for abnormal sounds.
+
+**Panel 1:** Dramatic high-altitude wide shot of the man in dark armor from CHAR-ManInDarkArmor hovering effortlessly a thousand meters above the glittering grid of New York City, arms relaxed at his sides; narrator box reads "He was suspended a thousand meters in the air..."  
+**Panel 2:** Stylish medium wide shot of the man in dark armor from CHAR-ManInDarkArmor as concentric, ultra-delicate translucent pale-cyan acoustic ripple rings radiate outward from him across the evening sky like an invisible radar net; narrator box reads "...his super hearing spreading out like an invisible radar net..."  
+**Panel 3:** Tight close-up on the calm, focused profile of the man in dark armor from CHAR-ManInDarkArmor with his eyes half-closed in deep concentration as tiny faint sound-wave traces shimmer invisibly near his ear; narrator box reads "...capturing abnormal sounds around the world."
+
+# FINAL IMAGE PROMPT — PAGE 712
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 712) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: HIGH-ALTITUDE DUSK-TO-NIGHT NEW YORK SKY — deep twilight-indigo sky with warm distant horizon glow, sparkling city lights far below, and subtle translucent pale-cyan acoustic ripple rings in Panels 2–3 across all panels. Panel Locations (Locked): Panel 1: High-Altitude Sky Above New York; Panel 2: High-Altitude Sky Above New York; Panel 3: High-Altitude Sky Above New York (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance, hovering effortlessly in mid-air. Panel 1: Dramatic high-altitude wide shot of the man in dark armor from CHAR-ManInDarkArmor hovering effortlessly a thousand meters above the glittering grid of New York City; narrator box reads "He was suspended a thousand meters in the air..." Panel 2: Stylish medium wide shot of the man in dark armor from CHAR-ManInDarkArmor as concentric delicate translucent pale-cyan acoustic ripple rings radiate outward across the twilight sky like an invisible radar net; narrator box reads "...his super hearing spreading out like an invisible radar net..." Panel 3: Tight close-up on the calm focused profile of the man in dark armor from CHAR-ManInDarkArmor with eyes half-closed as subtle translucent sound-wave traces shimmer near his ear; narrator box reads "...capturing abnormal sounds around the world." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "712" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 713 — Three Voices Arguing Fiercely
+
+**Scene:** High-Altitude Sky Above New York — Picking Up a Signal  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Altitude Sky Above New York  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, eyes snapping open with sharp interest  
+**Panels on this page:** 3  
+**Story part:** Part 713  
+**Exact source excerpt:**
+
+> A minute ago, his super hearing picked up three voices arguing fiercely.
+
+**Page description:** Cutting cleanly through the city's white noise, his super hearing isolates a sharp cluster of three youthful voices arguing fiercely somewhere below—causing his eyes to snap open in focus.
+
+**Panel 1:** Extreme close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor snapping open sharply against the deep twilight sky as a distinct acoustic cue cuts through the background hum; narrator box reads "A minute ago, his super hearing picked up three voices arguing fiercely."  
+**Panel 2:** Stylized visual representation suspended in the twilight air beside his profile: three overlapping jagged translucent amber-white soundwave ribbons vibrating sharply against the softer cyan city hum; no dialogue.  
+**Panel 3:** Medium shot of the man in dark armor from CHAR-ManInDarkArmor tilting his head slightly downward toward the boroughs below, a faint knowing glint entering his gaze; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 713
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 713) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: HIGH-ALTITUDE DUSK-TO-NIGHT NEW YORK SKY — deep twilight-indigo sky with warm distant horizon glow and crisp translucent amber-white soundwave visuals in Panel 2 across all panels. Panel Locations (Locked): Panel 1: High-Altitude Sky Above New York; Panel 2: High-Altitude Sky Above New York; Panel 3: High-Altitude Sky Above New York (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Extreme close-up on the eyes of the man in dark armor from CHAR-ManInDarkArmor snapping open sharply against the deep twilight sky; narrator box reads "A minute ago, his super hearing picked up three voices arguing fiercely." Panel 2: Stylized visual suspended in the twilight air beside his profile showing three overlapping jagged translucent amber-white soundwave ribbons vibrating intensely against softer cyan ambient ripples; no dialogue. Panel 3: Medium shot of the man in dark armor from CHAR-ManInDarkArmor tilting his head slightly downward toward the sprawling city below with a faint knowing glint; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "713" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 714 — Locking Onto Brooklyn
+
+**Scene:** High-Altitude Sky Above New York — Pinpointing the Industrial Park  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor)  
+**Active location(s):** CHAR-ManInDarkArmor -> High-Altitude Sky Above New York looking down toward Brooklyn  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet dark battle suit, laser-focused targeting gaze  
+**Panels on this page:** 3  
+**Story part:** Part 714  
+**Exact source excerpt:**
+
+> He adjusted his hearing frequency and locked onto the source of the sound, a deserted industrial park in Brooklyn.
+
+**Page description:** Fine-tuning his hearing frequency to block out every distraction, the man in dark armor locks cleanly onto the source of the argument—a deserted industrial park on the edge of Brooklyn.
+
+**Panel 1:** Close-up on the man in dark armor from CHAR-ManInDarkArmor narrowing his eyes subtly in the high-altitude wind as the wide cyan acoustic net contracts sharply into a single focused directional beam pointing downward; narrator box reads "He adjusted his hearing frequency..."  
+**Panel 2:** High-angle aerial view plunging downward toward the outer edge of Brooklyn, highlighting the rusted roofs and empty yards of `[Deserted Brooklyn Industrial Park]` bathed in fading late-sunset light; narrator box reads "...and locked onto the source of the sound, a deserted industrial park in Brooklyn."  
+**Panel 3:** Dynamic wide shot of the man in dark armor from CHAR-ManInDarkArmor banking smoothly forward in mid-air, angling his body to descend silently toward the abandoned Brooklyn district; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 714
+
+Use - sheet reference CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 714) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: HIGH-ALTITUDE TWILIGHT TRANSITIONING TO BROOKLYN SUNSET AFTERGLOW — deep twilight-indigo sky in Panels 1 and 3 with warm fading amber-orange sunset glow illuminating the Brooklyn industrial district far below in Panel 2. Panel Locations (Locked): Panel 1: High-Altitude Sky Above New York; Panel 2: Aerial View Over Deserted Brooklyn Industrial Park; Panel 3: High-Altitude Sky Above New York (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet dark battle suit appearance. Panel 1: Close-up on the man in dark armor from CHAR-ManInDarkArmor narrowing his eyes in the high-altitude wind as translucent pale-cyan acoustic rings contract into a focused directional beam pointing downward; narrator box reads "He adjusted his hearing frequency..." Panel 2: High-angle aerial view plunging downward toward the outer edge of Brooklyn, pinpointing an abandoned brick-and-corrugated-steel industrial park with rusted crane girders and empty yards bathed in fading sunset glow; narrator box reads "...and locked onto the source of the sound, a deserted industrial park in Brooklyn." Panel 3: Dynamic wide shot of the man in dark armor from CHAR-ManInDarkArmor banking smoothly forward in mid-air to descend silently toward Brooklyn; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "714" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 715 — Abandoned Industrial Area
+
+**Scene:** Deserted Brooklyn Industrial Park — Establishing Shot  
+**Characters used:** None  
+**Active location(s):** Environment only -> `[Deserted Brooklyn Industrial Park]`  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 715  
+**Exact source excerpt:**
+
+> Abandoned industrial area
+
+**Page description:** Ground-level establishing shots introduce the desolate, quiet decay of the abandoned Brooklyn industrial park—crumbling brick warehouses, rusted steel cranes, and weed-choked concrete yards.
+
+**Panel 1:** Wide atmospheric ground-level establishing shot of `[Deserted Brooklyn Industrial Park]`, showcasing hulking weathered red-brick warehouses with shattered paned windows, rusted corrugated metal walls, and tall skeletal steel crane girders against a warm orange-amber sunset sky; styled location label reads "ABANDONED INDUSTRIAL AREA".  
+**Panel 2:** Medium-wide pan across a chain-link perimeter fence sagging beside rusted steel drums and overgrown wild weeds pushing through cracked grey concrete asphalt; no dialogue.  
+**Panel 3:** Low-angle dramatic view of an open, windswept concrete yard bordered by silent warehouse ruins and a large jagged pile of broken concrete rubble in the middle ground; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 715
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 715) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LATE-SUNSET AFTERGLOW — rich amber-orange and dusty rose low-angle setting sun raking across weathered brick, rusted steel, and cracked concrete with long cool slate-purple shadows across all panels. Panel Locations (Locked): Panel 1: Deserted Brooklyn Industrial Park Exterior; Panel 2: Deserted Brooklyn Industrial Park Fence Line; Panel 3: Deserted Brooklyn Industrial Park Open Yard (zero location bleed). Active Character State Overrides: None visible. Panel 1: Wide atmospheric ground-level establishing shot of a sprawling abandoned brick-and-corrugated-steel industrial yard in Brooklyn with rusted overhead crane girders and shattered factory windows against a warm amber-orange sunset sky; styled location label reads "ABANDONED INDUSTRIAL AREA". Panel 2: Medium-wide view of a sagging chain-link fence beside rusted drums and wild weeds pushing through cracked grey concrete asphalt; no dialogue. Panel 3: Low-angle dramatic view of an open windswept concrete yard bordered by silent warehouse ruins and a jagged pile of grey concrete rubble in the middle ground; no dialogue. Lettering rules: Include ONLY the exact quoted location label above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "715" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 716 — Afterglow of the Setting Sun
+
+**Scene:** Deserted Brooklyn Industrial Park — Golden Sunset Light  
+**Characters used:** None  
+**Active location(s):** Environment only -> `[Deserted Brooklyn Industrial Park]`  
+**Active character states:** None visible  
+**Panels on this page:** 3  
+**Story part:** Part 716  
+**Exact source excerpt:**
+
+> The afterglow of the setting sun shone on the open space.
+
+**Page description:** Low crimson-and-amber rays of the setting sun flood the open concrete clearing, stretching long melancholy shadows across the rubble and dust motes floating in the still air.
+
+**Panel 1:** Sweeping cinematic shot across `[Deserted Brooklyn Industrial Park]` as the low burning sun sinks behind distant warehouse smokestacks, bathing the open concrete clearing in molten amber and rose-gold light; narrator box reads "The afterglow of the setting sun shone on the open space."  
+**Panel 2:** Atmospheric close-up of warm golden-orange sunbeams streaming through a shattered factory window frame, illuminating drifting dust motes above scattered concrete gravel and rebar; no dialogue.  
+**Panel 3:** Low wide shot along the cracked asphalt of the open clearing showing three long, stretched dark shadows cast across the glowing orange ground from just off-panel; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 716
+
+Use - sheet reference None
+Create a full-colour 3:4 vertical comic page (Page 716) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LATE-SUNSET AFTERGLOW — molten amber, deep orange, and dusty rose sunset rays flooding the abandoned open space with long slate-violet shadows across all panels. Panel Locations (Locked): Panel 1: Deserted Brooklyn Industrial Park Open Yard; Panel 2: Deserted Brooklyn Industrial Park Warehouse Ruin; Panel 3: Deserted Brooklyn Industrial Park Open Yard (zero location bleed). Active Character State Overrides: None visible. Panel 1: Sweeping cinematic shot across the abandoned Brooklyn industrial yard as the low sun sinks behind distant smokestacks, bathing the open concrete clearing in molten amber and rose-gold light; narrator box reads "The afterglow of the setting sun shone on the open space." Panel 2: Atmospheric close-up of warm golden-orange sunbeams streaming through a shattered factory window frame, illuminating drifting dust motes above scattered gravel; no dialogue. Panel 3: Low wide shot along the cracked concrete clearing showing three long stretched dark shadows cast across the glowing orange ground from just off-panel; no dialogue. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "716" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 717 — Three Students Beside the Rubble
+
+**Scene:** Deserted Brooklyn Industrial Park — Solemn Gathering  
+**Characters used:** CHAR-QuietTeenageBoy (the quiet teenage boy), CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), CHAR-SmilingTeenageBoy (the smiling teenage boy)  
+**Active location(s):** CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> `[Deserted Brooklyn Industrial Park]`  
+**Active character states:** CHAR-QuietTeenageBoy -> Base sheet casual student clothing, visibly exhausted with dark circles under his eyes, withdrawn tension; CHAR-BespectacledTeenageBoy -> Base sheet casual student clothing, worried solemn frown; CHAR-SmilingTeenageBoy -> Base sheet casual student clothing, usual smile completely gone, grave expression  
+**Panels on this page:** 3  
+**Story part:** Part 717  
+**Exact source excerpt:**
+
+> Three college students stood beside a pile of rubble in a solemn atmosphere.
+
+**Page description:** In the warm amber light of the deserted yard, three college-age youths gather beside a jagged pile of concrete rubble, their body language heavy with fear, stress, and an oppressive, solemn atmosphere.
+
+**Panel 1:** Wide establishing three-shot inside `[Deserted Brooklyn Industrial Park]` showing the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy gathered beside the jagged pile of grey concrete rubble in the warm amber sunset glow; narrator box reads "Three college students stood beside a pile of rubble..."  
+**Panel 2:** Medium two-shot of the bespectacled teenage boy from CHAR-BespectacledTeenageBoy crossing his arms tightly with a worried frown beside the smiling teenage boy from CHAR-SmilingTeenageBoy, whose normally bright expression is completely sober and tense; narrator box reads "...in a solemn atmosphere."  
+**Panel 3:** Medium shot of the quiet teenage boy from CHAR-QuietTeenageBoy stepping slightly apart from the other two, lowering himself into a quiet crouch beside the scattered grey gravel on the cracked concrete; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 717
+
+Use - sheet reference CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 717) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LATE-SUNSET AFTERGLOW — rich amber-orange low sunlight illuminating the three youths and concrete rubble pile with long slate-violet shadows across the deserted Brooklyn industrial yard in all panels. Panel Locations (Locked): Panel 1: Deserted Brooklyn Industrial Park Open Yard; Panel 2: Deserted Brooklyn Industrial Park Open Yard; Panel 3: Deserted Brooklyn Industrial Park Open Yard (zero location bleed). Active Character State Overrides: CHAR-QuietTeenageBoy (the quiet teenage boy) wears Base sheet casual clothing with noticeable dark circles under his eyes and withdrawn exhaustion; CHAR-BespectacledTeenageBoy (the bespectacled teenage boy) wears Base sheet casual clothing with a worried solemn frown; CHAR-SmilingTeenageBoy (the smiling teenage boy) wears Base sheet casual clothing with his usual smile replaced by a grave tense expression. Panel 1: Wide establishing three-shot inside the deserted Brooklyn industrial yard showing the quiet teenage boy from CHAR-QuietTeenageBoy, the bespectacled teenage boy from CHAR-BespectacledTeenageBoy, and the smiling teenage boy from CHAR-SmilingTeenageBoy gathered beside a jagged pile of grey concrete rubble in warm amber sunset light; narrator box reads "Three college students stood beside a pile of rubble..." Panel 2: Medium two-shot of the bespectacled teenage boy from CHAR-BespectacledTeenageBoy crossing his arms with a worried frown beside the smiling teenage boy from CHAR-SmilingTeenageBoy, who looks unusually grave and tense; narrator box reads "...in a solemn atmosphere." Panel 3: Medium shot of the quiet teenage boy from CHAR-QuietTeenageBoy stepping slightly apart and lowering himself into a quiet crouch beside scattered grey gravel on the cracked concrete; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "717" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 718 — Fiddling With Levitating Gravel
+
+**Scene:** Deserted Brooklyn Industrial Park — Unconscious Telekinesis  
+**Characters used:** CHAR-QuietTeenageBoy (the quiet teenage boy)  
+**Active location(s):** CHAR-QuietTeenageBoy -> `[Deserted Brooklyn Industrial Park]`  
+**Active character states:** CHAR-QuietTeenageBoy -> Base sheet casual clothing, dark circles under his eyes, distracted brooding focus  
+**Panels on this page:** 3  
+**Story part:** Part 718  
+**Exact source excerpt:**
+
+> Andrew squatted on the ground, his fingers unconsciously fiddling with a piece of gravel, making it float a few centimeters above his palm, and then gently put it down.
+
+**Page description:** Squatting on the cracked concrete beside the rubble, the quiet teenage boy absently twitches his fingers, telekinetically levitating a small chunk of grey gravel a few centimeters above his palm before setting it softly back down.
+
+**Panel 1:** Medium side shot of the quiet teenage boy from CHAR-QuietTeenageBoy squatting low on the cracked concrete of `[Deserted Brooklyn Industrial Park]` beside the rubble pile, staring downward with his open palm held near the ground; narrator box reads "He squatted on the ground, his fingers unconsciously fiddling with a piece of gravel..."  
+**Panel 2:** Tight dramatic close-up on his upturned palm and slightly twitching fingers as `[Levitating Piece of Gravel]` hovers effortlessly a few centimeters above his skin, rimmed with a subtle shimmering distortion ripple in the warm sunset air; narrator box reads "...making it float a few centimeters above his palm..."  
+**Panel 3:** Close-up on `[Levitating Piece of Gravel]` settling gently back down onto the dusty concrete asphalt with a tiny puff of amber-lit dust as his fingers relax; narrator box reads "...and then gently put it down."
+
+# FINAL IMAGE PROMPT — PAGE 718
+
+Use - sheet reference CHAR-QuietTeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 718) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LATE-SUNSET AFTERGLOW — rich low-angle amber-orange sunset glow illuminating the crouching boy, concrete asphalt, and tiny floating stone with long cool shadows across all panels. Panel Locations (Locked): Panel 1: Deserted Brooklyn Industrial Park Open Yard; Panel 2: Deserted Brooklyn Industrial Park Open Yard; Panel 3: Deserted Brooklyn Industrial Park Open Yard (zero location bleed). Active Character State Overrides: CHAR-QuietTeenageBoy (the quiet teenage boy) wears Base sheet casual clothing with noticeable dark circles under his eyes and distracted brooding tension. Panel 1: Medium side shot of the quiet teenage boy from CHAR-QuietTeenageBoy squatting low on the cracked concrete of the deserted Brooklyn industrial yard beside a pile of rubble, staring down at his open palm; narrator box reads "He squatted on the ground, his fingers unconsciously fiddling with a piece of gravel..." Panel 2: Tight dramatic close-up on his upturned palm and slightly twitching fingers as a small rough-edged grey concrete gravel stone hovers silently a few centimeters above his palm, surrounded by a barely perceptible shimmering distortion ripple in the warm sunset air; narrator box reads "...making it float a few centimeters above his palm..." Panel 3: Close-up on the small grey gravel stone settling gently back down onto the dusty concrete with a tiny puff of amber-lit dust as his fingers relax; narrator box reads "...and then gently put it down." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "718" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 719 — Sleepless Exhaustion
+
+**Scene:** Deserted Brooklyn Industrial Park — Dark Circles Under His Eyes  
+**Characters used:** CHAR-QuietTeenageBoy (the quiet teenage boy), CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), CHAR-SmilingTeenageBoy (the smiling teenage boy)  
+**Active location(s):** CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy -> `[Deserted Brooklyn Industrial Park]`  
+**Active character states:** CHAR-QuietTeenageBoy -> Base sheet casual clothing, heavy dark circles under his eyes from chronic sleeplessness, haunted weary gaze; CHAR-BespectacledTeenageBoy & CHAR-SmilingTeenageBoy -> Base sheet casual clothing, exchanging uneasy concerned glances  
+**Panels on this page:** 3  
+**Story part:** Part 719  
+**Exact source excerpt:**
+
+> He had dark circles under his eyes, as if he hadn't slept well for a long time.
+
+**Page description:** As the warm sunset light catches the crouching youth's pale face, deep dark circles under his eyes reveal weeks of sleepless strain while his two friends exchange uneasy, worried glances behind him.
+
+**Panel 1:** Tight poignant close-up on the face of the quiet teenage boy from CHAR-QuietTeenageBoy looking up slightly from his crouch in `[Deserted Brooklyn Industrial Park]`, warm amber sunset light highlighting heavy dark circles under his tired, haunted eyes; narrator box reads "He had dark circles under his eyes..."  
+**Panel 2:** Close-up on his weary, slightly unfocused eyes reflecting the orange twilight sky, burdened by powers he barely understands; narrator box reads "...as if he hadn't slept well for a long time."  
+**Panel 3:** Medium shot behind him showing the bespectacled teenage boy from CHAR-BespectacledTeenageBoy and the smiling teenage boy from CHAR-SmilingTeenageBoy exchanging a quiet, deeply concerned glance beside the rusted warehouse wall; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 719
+
+Use - sheet reference CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 719) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LATE-SUNSET AFTERGLOW — low amber-orange sunlight casting dramatic warm highlights and deep slate-violet shadows across the deserted Brooklyn industrial yard in all panels. Panel Locations (Locked): Panel 1: Deserted Brooklyn Industrial Park Open Yard; Panel 2: Deserted Brooklyn Industrial Park Open Yard; Panel 3: Deserted Brooklyn Industrial Park Open Yard (zero location bleed). Active Character State Overrides: CHAR-QuietTeenageBoy (the quiet teenage boy) wears Base sheet casual clothing with heavy, prominent dark circles under his eyes and haunted sleepless exhaustion; CHAR-BespectacledTeenageBoy (the bespectacled teenage boy) wears Base sheet casual clothing, deeply worried; CHAR-SmilingTeenageBoy (the smiling teenage boy) wears Base sheet casual clothing with a serious concerned expression. Panel 1: Tight poignant close-up on the face of the quiet teenage boy from CHAR-QuietTeenageBoy looking up slightly from his crouch in the abandoned industrial yard, warm sunset light emphasizing heavy dark circles under his tired eyes; narrator box reads "He had dark circles under his eyes..." Panel 2: Close-up on his weary, burdened eyes reflecting the orange twilight sky; narrator box reads "...as if he hadn't slept well for a long time." Panel 3: Medium shot showing the bespectacled teenage boy from CHAR-BespectacledTeenageBoy and the smiling teenage boy from CHAR-SmilingTeenageBoy exchanging a quiet, deeply worried glance beside the rusted warehouse wall; no dialogue. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "719" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 720 — We Have to Find a Way
+
+**Scene:** Deserted Brooklyn Industrial Park — Urgent Resolve  
+**Characters used:** CHAR-BespectacledTeenageBoy (the bespectacled teenage boy), CHAR-SmilingTeenageBoy (the smiling teenage boy), CHAR-QuietTeenageBoy (the quiet teenage boy)  
+**Active location(s):** CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy, CHAR-QuietTeenageBoy -> `[Deserted Brooklyn Industrial Park]`  
+**Active character states:** CHAR-BespectacledTeenageBoy -> Base sheet casual clothing, earnest urgent determination; CHAR-SmilingTeenageBoy -> Base sheet casual clothing, grave supportive nod; CHAR-QuietTeenageBoy -> Base sheet casual clothing, heavy dark circles under his eyes, silent tension  
+**Panels on this page:** 3  
+**Story part:** Part 720  
+**Exact source excerpt:**
+
+> "We have to find a way."
+
+**Page description:** Breaking the heavy silence beside the rubble pile, the bespectacled teenage boy speaks with urgent determination—insisting they have to find a way to control what is happening to them—as the sunset fades over the abandoned yard.
+
+**Panel 1:** Medium close-up of the bespectacled teenage boy from CHAR-BespectacledTeenageBoy stepping half a pace closer inside `[Deserted Brooklyn Industrial Park]`, adjusting his glasses nervously with earnest resolve in his eyes; speech bubble reads "We have to find a way."  
+**Panel 2:** Medium shot of the quiet teenage boy from CHAR-QuietTeenageBoy remaining crouched beside the concrete rubble pile with heavy dark circles under his eyes while the smiling teenage boy from CHAR-SmilingTeenageBoy stands solemnly beside him, both weighed down by uncertainty; no dialogue.  
+**Panel 3:** High dramatic wide shot pulling upward above `[Deserted Brooklyn Industrial Park]` looking down at the three small figures standing beside the rubble pile in the fading amber sunset light, hinting at an unseen observer descending from the darkening sky above; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 720
+
+Use - sheet reference CHAR-QuietTeenageBoy, CHAR-BespectacledTeenageBoy, CHAR-SmilingTeenageBoy
+Create a full-colour 3:4 vertical comic page (Page 720) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM LATE-SUNSET AFTERGLOW — fading amber-orange sunset rays stretching long cool violet shadows across the deserted Brooklyn industrial yard as twilight deepens overhead across all panels. Panel Locations (Locked): Panel 1: Deserted Brooklyn Industrial Park Open Yard; Panel 2: Deserted Brooklyn Industrial Park Open Yard; Panel 3: Deserted Brooklyn Industrial Park Open Yard (high overhead view) (zero location bleed). Active Character State Overrides: CHAR-BespectacledTeenageBoy (the bespectacled teenage boy) wears Base sheet casual clothing with earnest worried determination; CHAR-SmilingTeenageBoy (the smiling teenage boy) wears Base sheet casual clothing with a grave expression; CHAR-QuietTeenageBoy (the quiet teenage boy) wears Base sheet casual clothing with heavy dark circles under his eyes and brooding tension. Panel 1: Medium close-up of the bespectacled teenage boy from CHAR-BespectacledTeenageBoy stepping slightly closer inside the abandoned Brooklyn industrial yard, adjusting his glasses with earnest resolve; speech bubble reads "We have to find a way." Panel 2: Medium shot of the quiet teenage boy from CHAR-QuietTeenageBoy remaining crouched beside the grey concrete rubble pile while the smiling teenage boy from CHAR-SmilingTeenageBoy stands solemnly beside him; no dialogue. Panel 3: High dramatic wide shot looking down from above the rusted crane girders at the three small youths gathered beside the rubble pile in the fading amber sunset light; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "720" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

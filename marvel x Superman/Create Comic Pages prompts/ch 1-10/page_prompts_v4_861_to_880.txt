@@ -1,0 +1,536 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 44/49: Pages 861–880 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` covering Pages 861–880 from the verified audio-derived pacing manifest.
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Penthouse High-Tech Laboratory]` — Spacious modern skyscraper penthouse workshop at night with polished dark-concrete floors, sleek brushed-steel workbenches, glowing pale-cyan holographic projection tables, a recessed illuminated glass armor bay along the far wall, sliding brushed-steel elevator doors, and floor-to-ceiling panoramic glass windows overlooking a glittering dark-blue metropolitan skyline.
+  - `[Cut-Crystal Whiskey Glass]` — Heavy lowball cut-crystal tumbler glass with geometric facets containing two fingers of amber whiskey and a single clear ice cube.
+  - `[Miniature Holo-Projector Disc]` — Palm-sized matte-gunmetal octagonal pocket projector disc with a recessed cyan lens emitter that casts crisp translucent pale-blue volumetric holograms upward above the lab table.
+  - `[Queens Bank Surveillance Mutant]` — Unnamed burly male bank robber seen strictly inside the pale-blue holographic surveillance footage, wearing a torn dark charcoal tactical vest over grey cargo pants, with jagged rocky-grey mutated forearms and faint amber cracks.
+
+---
+
+# PAGE 861 — A Low, Direct Warning
+
+**Scene:** Penthouse High-Tech Laboratory — Late-Night Confrontation Begins  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-OneEyedMan, CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (long dark trench coat, eyepatch, stern unyielding gaze); CHAR-BeardedMan -> Base sheet (casual dark evening shirt and slacks, uninjured, guardedly relaxed)  
+**Panels on this page:** 3  
+**Story part:** Part 861  
+**Exact source excerpt:**
+
+> Fury's voice was low and direct.
+
+**Page description:** Silence settles across the dimly lit penthouse workshop as the one-eyed man steps out of the shadows, fixing the bearded man with a heavy, direct stare.
+
+**Panel 1:** Wide atmospheric shot inside the [Penthouse High-Tech Laboratory] at night, showing the one-eyed man from CHAR-OneEyedMan standing firmly near the center floor facing the bearded man from CHAR-BeardedMan beside a brushed-steel workbench, panoramic city lights glittering through tall windows behind them.  
+**Panel 2:** Tight low-angle medium close-up on the one-eyed man from CHAR-OneEyedMan in his dark trench coat, jaw set and single eye locked forward with quiet authority; narrator box reads "His voice was low and direct."  
+**Panel 3:** Reverse over-the-shoulder close-up past the dark shoulder of the one-eyed man from CHAR-OneEyedMan onto the bearded man from CHAR-BeardedMan, whose casual half-smile tightens slightly as he senses the seriousness of the late-night visit.
+
+# FINAL IMAGE PROMPT — PAGE 861
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 861) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — deep midnight-blue metropolitan skyline glow through floor-to-ceiling glass windows mixed with cool cyan console light and warm recessed ceiling spotlights across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Recurring Locked Environment: Spacious modern skyscraper penthouse workshop at night with polished dark-concrete floors, brushed-steel workbenches, pale-cyan holographic tables, recessed illuminated glass armor bay along the far wall, and panoramic windows overlooking a glittering night skyline. Panel 1: Wide atmospheric shot inside the penthouse workshop showing the one-eyed man from CHAR-OneEyedMan standing firmly near the center floor facing the bearded man from CHAR-BeardedMan beside a brushed-steel workbench, city lights glittering behind them. Panel 2: Tight low-angle medium close-up on the one-eyed man from CHAR-OneEyedMan, jaw set and single eye locked forward with quiet authority; narrator box reads "His voice was low and direct." Panel 3: Reverse over-the-shoulder close-up past the dark coat shoulder of the one-eyed man from CHAR-OneEyedMan onto the bearded man from CHAR-BeardedMan, whose casual half-smile tightens slightly. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "861" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 862 — Your New Friend
+
+**Scene:** Penthouse High-Tech Laboratory — Naming the Reason for the Visit  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-OneEyedMan, CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (grave, commanding); CHAR-BeardedMan -> Base sheet (composed, eyebrows slightly raised)  
+**Panels on this page:** 3  
+**Story part:** Part 862  
+**Exact source excerpt:**
+
+> "We need to talk about your new friend."
+
+**Page description:** The one-eyed man cuts straight to the point, announcing that he is here to discuss the bearded man's mysterious new ally.
+
+**Panel 1:** Extreme close-up on the one-eyed man from CHAR-OneEyedMan's stern face, cool cyan reflection from a nearby monitor glinting along his cheekbone as he speaks; speech bubble reads "We need to talk..."  
+**Panel 2:** Medium two-shot inside the [Penthouse High-Tech Laboratory] from a side angle, the one-eyed man from CHAR-OneEyedMan standing tall with hands clasped behind his back while the bearded man from CHAR-BeardedMan listens across the central holographic table; speech bubble from the one-eyed man reads "...about your new friend."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan's eyes flickering calmly sideways toward the workbench, masking any surprise behind practiced composure.
+
+# FINAL IMAGE PROMPT — PAGE 862
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 862) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — deep midnight-blue skyline light through panoramic windows blended with cool cyan console glow and warm overhead spotlights across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Extreme close-up on the stern face of the one-eyed man from CHAR-OneEyedMan, cool cyan console light glinting along his cheekbone; speech bubble reads "We need to talk..." Panel 2: Medium side-angle two-shot inside the penthouse workshop showing the one-eyed man from CHAR-OneEyedMan standing tall with hands clasped behind his back facing the bearded man from CHAR-BeardedMan across the brushed-steel central table; speech bubble from the one-eyed man reads "...about your new friend." Panel 3: Close-up on the bearded man from CHAR-BeardedMan, eyes flickering calmly sideways with practiced composure. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "862" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 863 — Feigned Nonchalance
+
+**Scene:** Penthouse High-Tech Laboratory — Playing It Cool  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-OneEyedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (affected casual swagger); CHAR-OneEyedMan -> Base sheet (unimpressed)  
+**Panels on this page:** 3  
+**Story part:** Part 863  
+**Exact source excerpt:**
+
+> Tony leaned against the operating table, picked up a glass of whiskey, and pretended to be nonchalant.
+
+**Page description:** Refusing to be rattled, the bearded man casually leans back against his operating table and picks up a glass of amber whiskey.
+
+**Panel 1:** Medium wide shot inside the [Penthouse High-Tech Laboratory] showing the bearded man from CHAR-BeardedMan sauntering back to lean casually with one hip against the brushed-steel operating table while the one-eyed man from CHAR-OneEyedMan watches silently from the foreground edge.  
+**Panel 2:** Close-up on the bearded man from CHAR-BeardedMan's hand picking up the [Cut-Crystal Whiskey Glass] (heavy lowball cut-crystal tumbler with geometric facets, two fingers of amber whiskey and a single clear ice cube) from the metallic tabletop, warm amber liquid catching the overhead spotlight.  
+**Panel 3:** Medium close-up of the bearded man from CHAR-BeardedMan swirling the [Cut-Crystal Whiskey Glass] lazily with an exaggerated, breezy half-smile; narrator box reads "He leaned against the table, picked up a glass of whiskey, and played it cool."
+
+# FINAL IMAGE PROMPT — PAGE 863
+
+Use - sheet reference CHAR-BeardedMan, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 863) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — warm overhead spotlights gleaming off brushed steel and amber glass against cool cyan holographic light and dark-blue night skyline outside across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Recurring Locked Objects: Heavy lowball cut-crystal tumbler glass with geometric facets containing two fingers of amber whiskey and a single clear ice cube. Panel 1: Medium wide shot inside the penthouse workshop showing the bearded man from CHAR-BeardedMan leaning casually with one hip against the brushed-steel operating table while the one-eyed man from CHAR-OneEyedMan watches silently from the foreground edge. Panel 2: Close-up on the bearded man from CHAR-BeardedMan's hand lifting the heavy faceted cut-crystal tumbler glass with amber whiskey and a single ice cube from the metallic tabletop. Panel 3: Medium close-up of the bearded man from CHAR-BeardedMan swirling the faceted cut-crystal whiskey glass lazily with a breezy half-smile; narrator box reads "He leaned against the table, picked up a glass of whiskey, and played it cool." Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "863" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 864 — Clean Energy Tease
+
+**Scene:** Penthouse High-Tech Laboratory — Deflecting with Humor  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-OneEyedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (smirking, holding whiskey glass); CHAR-OneEyedMan -> Base sheet (stone-faced)  
+**Panels on this page:** 3  
+**Story part:** Part 864  
+**Exact source excerpt:**
+
+> "Nick, you came to my house in person so late at night, are you looking to invest in my clean energy project?"
+
+**Page description:** The bearded man raises his glass in a sarcastic toast, deflecting the late-night visit by joking that the visitor came to invest in his clean energy project.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan raising the [Cut-Crystal Whiskey Glass] slightly in mock hospitality, eyebrows arched playfully; speech bubble reads "Coming to my place in person this late at night..."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan gesturing casually toward the glowing cyan energy schematics floating faintly behind him in the [Penthouse High-Tech Laboratory], wearing a cheeky smirk; speech bubble reads "...are you looking to invest in my clean energy project?"  
+**Panel 3:** Close-up on the one-eyed man from CHAR-OneEyedMan completely unamused, standing motionless with a flat, piercing stare that ignores the joke entirely.
+
+# FINAL IMAGE PROMPT — PAGE 864
+
+Use - sheet reference CHAR-BeardedMan, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 864) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — warm spotlights balanced with pale-cyan holographic schematics and dark-blue metropolitan night sky through panoramic windows across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Recurring Locked Objects: Heavy lowball cut-crystal tumbler glass with geometric facets containing two fingers of amber whiskey and a single clear ice cube. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan raising the heavy faceted cut-crystal whiskey glass in mock hospitality with arched eyebrows; speech bubble reads "Coming to my place in person this late at night..." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan gesturing casually toward glowing cyan energy schematics floating behind him in the penthouse workshop with a cheeky smirk; speech bubble reads "...are you looking to invest in my clean energy project?" Panel 3: Close-up on the one-eyed man from CHAR-OneEyedMan completely unamused, standing motionless with a flat, piercing stare. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "864" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 865 — Striding to the Projector
+
+**Scene:** Penthouse High-Tech Laboratory — Ignoring the Banter  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-OneEyedMan, CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (purposeful stride, dark coat sweeping); CHAR-BeardedMan -> Base sheet (watching cautiously, holding whiskey glass)  
+**Panels on this page:** 3  
+**Story part:** Part 865  
+**Exact source excerpt:**
+
+> Fury ignored his teasing and walked straight to the central holographic projection area.
+
+**Page description:** Dismissing the joke without a word, the one-eyed man strides purposefully across the workshop floor straight to the central holographic projection platform.
+
+**Panel 1:** Dynamic low-angle tracking shot inside the [Penthouse High-Tech Laboratory] as the one-eyed man from CHAR-OneEyedMan walks past the bearded man from CHAR-BeardedMan, his long dark trench coat flaring subtly with each steady stride.  
+**Panel 2:** Medium wide shot of the one-eyed man from CHAR-OneEyedMan halting directly beside the sleek circular central holographic projection table, illuminated from below by faint cyan emitter strips; narrator box reads "Ignoring the teasing, he walked straight to the central holographic area."  
+**Panel 3:** Close-up on the one-eyed man from CHAR-OneEyedMan reaching smoothly into his dark trench coat pocket while the bearded man from CHAR-BeardedMan watches in the soft background focus, glass held still at chest height.
+
+# FINAL IMAGE PROMPT — PAGE 865
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 865) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — cool cyan glow from the central holographic table and dark-blue city lights outside balanced with warm overhead spots across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Recurring Locked Objects: Heavy lowball cut-crystal tumbler glass with geometric facets containing amber whiskey and ice. Panel 1: Dynamic low-angle tracking shot inside the penthouse workshop as the one-eyed man from CHAR-OneEyedMan strides past the bearded man from CHAR-BeardedMan, dark trench coat flaring subtly. Panel 2: Medium wide shot of the one-eyed man from CHAR-OneEyedMan halting beside the sleek central holographic projection table lit by faint cyan emitter strips; narrator box reads "Ignoring the teasing, he walked straight to the central holographic area." Panel 3: Close-up on the one-eyed man from CHAR-OneEyedMan reaching into his dark trench coat pocket while the bearded man from CHAR-BeardedMan watches warily in the background holding the faceted cut-crystal whiskey glass. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "865" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 866 — Bank Surveillance Footage
+
+**Scene:** Penthouse High-Tech Laboratory — Deploying the Holo-Projector  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-OneEyedMan, CHAR-BeardedMan -> Penthouse High-Tech Laboratory (surveillance footage strictly inside the holographic projection frame)  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (flicking projector onto table); CHAR-BeardedMan -> Base sheet (eyes drawn to hologram)  
+**Panels on this page:** 3  
+**Story part:** Part 866  
+**Exact source excerpt:**
+
+> He flicked his wrist, and a miniature projector fell onto the table, immediately displaying the surveillance footage of a Queens bank from a few hours ago.
+
+**Page description:** With a crisp flick of his wrist, the one-eyed man drops a miniature projector onto the table, snapping up bright blue holographic surveillance footage of a city bank from hours earlier.
+
+**Panel 1:** Close-up on the hand of the one-eyed man from CHAR-OneEyedMan flicking his wrist to toss the [Miniature Holo-Projector Disc] (palm-sized matte-gunmetal octagonal pocket projector disc with recessed cyan lens emitter) onto the brushed-steel central table; crisp comic SFX: `CLINK!`.  
+**Panel 2:** Medium shot of the [Miniature Holo-Projector Disc] resting on the tabletop as its cyan lens flares upward, projecting a crisp translucent pale-blue volumetric hologram screen suspended in midair showing grainy overhead security-camera footage of a marble bank lobby with cracked tiles and scattered debris; SFX: `VMMM—`.  
+**Panel 3:** Medium two-shot inside the [Penthouse High-Tech Laboratory] illuminated in bright cyan by the floating bank surveillance hologram between the one-eyed man from CHAR-OneEyedMan and the bearded man from CHAR-BeardedMan; narrator box reads "Surveillance footage from a neighborhood bank just hours ago."
+
+# FINAL IMAGE PROMPT — PAGE 866
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 866) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — bright pale-cyan volumetric hologram glow illuminating the dark workshop table and both men's faces against the dark-blue night skyline outside across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory (bank footage strictly inside floating holographic screen frame); Panel 3: Penthouse High-Tech Laboratory (bank footage strictly inside floating holographic screen frame) (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Recurring Locked Objects: Palm-sized matte-gunmetal octagonal pocket projector disc with recessed cyan lens emitter casting crisp pale-blue volumetric holograms. Panel 1: Close-up on the hand of the one-eyed man from CHAR-OneEyedMan flicking the matte-gunmetal octagonal projector disc onto the brushed-steel table; crisp SFX reads "CLINK!". Panel 2: Medium shot of the matte-gunmetal projector disc on the tabletop beaming up a translucent pale-blue floating holographic screen displaying overhead security-camera footage of a marble bank lobby with cracked floor tiles; SFX reads "VMMM—". Panel 3: Medium two-shot inside the penthouse workshop lit in bright cyan by the floating bank surveillance hologram between the one-eyed man from CHAR-OneEyedMan and the bearded man from CHAR-BeardedMan; narrator box reads "Surveillance footage from a neighborhood bank just hours ago." Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "866" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 867 — Effortless Takedown on Playback
+
+**Scene:** Penthouse High-Tech Laboratory — Reviewing the Bank Footage  
+**Characters used:** CHAR-ManInDarkArmor (the man in dark armor — strictly inside hologram), CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-OneEyedMan, CHAR-BeardedMan -> Penthouse High-Tech Laboratory; CHAR-ManInDarkArmor -> Strictly inside the floating pale-blue holographic surveillance screen  
+**Active character states:** CHAR-ManInDarkArmor -> Base sheet (black nano-armor, calm dominance, rendered as translucent pale-blue hologram footage); CHAR-OneEyedMan -> Base sheet (watching intently); CHAR-BeardedMan -> Base sheet (calmly watching)  
+**Panels on this page:** 3  
+**Story part:** Part 867  
+**Exact source excerpt:**
+
+> The whole process of Xiao Han, wearing black armor, easily subduing the mutant.
+
+**Page description:** The holographic playback replays the entire bank encounter as the man in dark armor effortlessly neutralizes the mutated robber.
+
+**Panel 1:** Close-up framing the floating pale-blue holographic screen suspended above the [Miniature Holo-Projector Disc] in the [Penthouse High-Tech Laboratory]: strictly inside the translucent hologram frame with security-camera scanlines, the man in dark armor from CHAR-ManInDarkArmor catches a lunging punch from the [Queens Bank Surveillance Mutant] (burly male robber in torn dark charcoal tactical vest and grey cargo pants with jagged rocky-grey mutated forearms) with a single effortless palm.  
+**Panel 2:** Medium shot of the hologram playback inside the screen frame showing the man in dark armor from CHAR-ManInDarkArmor casually knocking the [Queens Bank Surveillance Mutant] flat onto the bank floor with a controlled shockwave burst, while the dark-lit penthouse lab table edges frame the outside of the hologram.  
+**Panel 3:** Medium shot across the glowing cyan holographic projection in the [Penthouse High-Tech Laboratory], showing the pale-blue reflection of the paused footage dancing across the stern face of the one-eyed man from CHAR-OneEyedMan and the cool, unreadable face of the bearded man from CHAR-BeardedMan.
+
+# FINAL IMAGE PROMPT — PAGE 867
+
+Use - sheet reference CHAR-ManInDarkArmor, CHAR-OneEyedMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 867) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — bright pale-cyan hologram radiance casting scanline reflections across the dark workshop and both observers across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory (bank footage strictly inside floating holographic screen); Panel 2: Penthouse High-Tech Laboratory (bank footage strictly inside floating holographic screen); Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance rendered strictly as translucent pale-blue holographic security footage inside the floating screen; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Recurring Locked Objects & Unsheeted Cast: Palm-sized matte-gunmetal octagonal pocket projector disc; unnamed burly male robber strictly inside the hologram wearing a torn dark charcoal tactical vest and grey cargo pants with jagged rocky-grey mutated forearms. Panel 1: Close-up framing the floating pale-blue holographic screen above the metal projector disc in the dark workshop; strictly inside the scanlined hologram frame, the man in dark armor from CHAR-ManInDarkArmor effortlessly catches a lunging punch from the burly mutated robber with one open palm. Panel 2: Medium shot of the floating holographic screen framed by the dark workshop table edges; inside the hologram, the man in dark armor from CHAR-ManInDarkArmor casually drops the burly mutated robber flat onto the bank lobby floor with a controlled kinetic burst. Panel 3: Medium shot across the glowing cyan holographic projection in the penthouse workshop, pale-blue footage reflections illuminating the stern face of the one-eyed man from CHAR-OneEyedMan and the calm, unreadable face of the bearded man from CHAR-BeardedMan. Lettering rules: No speech bubbles, captions, or labels. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "867" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 868 — Demand for an Explanation
+
+**Scene:** Penthouse High-Tech Laboratory — Freezing the Frame  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor — strictly inside hologram)  
+**Active location(s):** CHAR-OneEyedMan, CHAR-BeardedMan -> Penthouse High-Tech Laboratory; CHAR-ManInDarkArmor -> Strictly inside paused holographic screen  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (commanding, sharp); CHAR-BeardedMan -> Base sheet (holding whiskey glass, composed); CHAR-ManInDarkArmor -> Base sheet (frozen inside pale-blue hologram)  
+**Panels on this page:** 3  
+**Story part:** Part 868  
+**Exact source excerpt:**
+
+> "Explain, Stark.
+
+**Page description:** Freezing the holographic footage on the armored figure, the one-eyed man turns sharply and demands an explanation.
+
+**Panel 1:** Close-up on the paused floating pale-blue holographic screen inside the [Penthouse High-Tech Laboratory], zoomed in on the silhouette and dark armored chest of the man in dark armor from CHAR-ManInDarkArmor framed by digital targeting brackets.  
+**Panel 2:** Sharp medium close-up of the one-eyed man from CHAR-OneEyedMan turning his head squarely toward the bearded man, single eye hard as flint beneath the cyan glow; speech bubble reads "Explain."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan standing calmly on the opposite side of the holographic table in the [Penthouse High-Tech Laboratory], raising his [Cut-Crystal Whiskey Glass] near his chin as he absorbs the demand without flinching.
+
+# FINAL IMAGE PROMPT — PAGE 868
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-BeardedMan, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 868) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — crisp pale-cyan hologram glow cutting through the shadowy modern workshop with warm recessed ceiling spots across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory (paused footage strictly inside floating hologram frame); Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance rendered strictly inside the paused pale-blue hologram frame. Recurring Locked Objects: Heavy lowball cut-crystal tumbler glass with geometric facets containing amber whiskey and ice. Panel 1: Close-up on the paused floating pale-blue holographic screen inside the dark workshop, zoomed in on the man in dark armor from CHAR-ManInDarkArmor framed by digital targeting brackets. Panel 2: Sharp medium close-up of the one-eyed man from CHAR-OneEyedMan turning squarely toward his host with a flint-hard stare beneath the cyan glow; speech bubble reads "Explain." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan standing calmly across the holographic table in the penthouse workshop, raising the faceted cut-crystal whiskey glass near his chin without flinching. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "868" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 869 — Your Armor, Supernatural Power
+
+**Scene:** Penthouse High-Tech Laboratory — Pressing the Question  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor — strictly inside hologram)  
+**Active location(s):** CHAR-OneEyedMan, CHAR-BeardedMan -> Penthouse High-Tech Laboratory; CHAR-ManInDarkArmor -> Strictly inside floating holographic screen  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (gesturing at hologram, insistent); CHAR-BeardedMan -> Base sheet (listening quietly); CHAR-ManInDarkArmor -> Base sheet (frozen inside pale-blue hologram)  
+**Panels on this page:** 3  
+**Story part:** Part 869  
+**Exact source excerpt:**
+
+> Who is this man wearing the armor you designed and possessing supernatural powers?
+
+**Page description:** Pointing at the frozen holographic image of the armored figure, the one-eyed man demands to know the identity of the superpowered stranger wearing custom-designed armor.
+
+**Panel 1:** Medium shot inside the [Penthouse High-Tech Laboratory] as the one-eyed man from CHAR-OneEyedMan gestures firmly toward the floating pale-blue holographic image of the man in dark armor from CHAR-ManInDarkArmor; speech bubble reads "Who is this man wearing armor you designed..."  
+**Panel 2:** Close-up on the holographic screen zooming onto the sleek dark nano-armor seams and glowing kinetic aura trails frozen around the man in dark armor from CHAR-ManInDarkArmor; speech bubble continuing from off-panel reads "...and possessing supernatural powers?"  
+**Panel 3:** Medium close-up on the bearded man from CHAR-BeardedMan tilting his head slightly, cool cyan light reflecting off his eyes as he weighs how much to reveal.
+
+# FINAL IMAGE PROMPT — PAGE 869
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-BeardedMan, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 869) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — bright pale-cyan holographic light illuminating the room against the midnight-blue city skyline outside across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory (figure strictly inside floating hologram); Panel 2: Penthouse High-Tech Laboratory (figure strictly inside floating hologram); Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance rendered strictly inside the pale-blue hologram screen. Panel 1: Medium shot inside the penthouse workshop as the one-eyed man from CHAR-OneEyedMan gestures firmly toward the floating pale-blue holographic image of the man in dark armor from CHAR-ManInDarkArmor; speech bubble reads "Who is this man wearing armor you designed..." Panel 2: Close-up on the floating holographic screen zooming onto the sleek dark armor plates and frozen kinetic trails around the man in dark armor from CHAR-ManInDarkArmor; speech bubble reads "...and possessing supernatural powers?" Panel 3: Medium close-up on the bearded man from CHAR-BeardedMan tilting his head slightly, cool cyan light reflecting in his eyes as he weighs his answer. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "869" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 870 — No Record in the Database
+
+**Scene:** Penthouse High-Tech Laboratory — Zero Intelligence Files  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-OneEyedMan, CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (leaning forward, dead serious); CHAR-BeardedMan -> Base sheet (unflustered)  
+**Panels on this page:** 3  
+**Story part:** Part 870  
+**Exact source excerpt:**
+
+> Don't tell me he's Superman."
+> Fury stared at Tony with his one eye.
+> "There's no record of him in the SHIELD database."
+
+**Page description:** Warning against any smart-aleck comic-book jokes, the one-eyed man locks his single eye onto the bearded man and reveals that his agency's entire database holds zero records of the stranger.
+
+**Panel 1:** Tight close-up on the one-eyed man from CHAR-OneEyedMan glaring intensely across the table, warning against jokes; speech bubble reads "Don't tell me he's some caped legend."  
+**Panel 2:** Dramatic horizontal close-up isolating the single piercing eye of the one-eyed man from CHAR-OneEyedMan reflected in the edge of the cyan holographic glass display, while behind the glass a glowing red `NO MATCH FOUND` biometric scan grid flashes faintly; narrator box reads "He stared straight through him with one unblinking eye."  
+**Panel 3:** Medium two-shot inside the [Penthouse High-Tech Laboratory] as the one-eyed man from CHAR-OneEyedMan leans slightly over the glowing table toward the bearded man from CHAR-BeardedMan; speech bubble from the one-eyed man reads "There's no record of him anywhere in our database."
+
+# FINAL IMAGE PROMPT — PAGE 870
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 870) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — sharp pale-cyan and subtle red alert hologram accents against dark workshop shadows and midnight-blue skyline lights across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Tight close-up on the one-eyed man from CHAR-OneEyedMan glaring intensely across the table; speech bubble reads "Don't tell me he's some caped legend." Panel 2: Dramatic close-up isolating the single piercing eye of the one-eyed man from CHAR-OneEyedMan beside a faint glowing red biometric scan grid reading "NO MATCH FOUND" on the holographic pane; narrator box reads "He stared straight through him with one unblinking eye." Panel 3: Medium two-shot inside the penthouse workshop as the one-eyed man from CHAR-OneEyedMan leans slightly over the glowing table toward the bearded man from CHAR-BeardedMan; speech bubble from the one-eyed man reads "There's no record of him anywhere in our database." Lettering rules: Include ONLY the exact quoted speech bubbles, narrator box, and "NO MATCH FOUND" hologram readout above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "870" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 871 — You Guessed It
+
+**Scene:** Penthouse High-Tech Laboratory — Dry Sarcastic Reply  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-ManInDarkArmor (the man in dark armor — strictly inside hologram)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory; CHAR-ManInDarkArmor -> Strictly inside floating holographic screen  
+**Active character states:** CHAR-BeardedMan -> Base sheet (taking a slow sip of whiskey, slyly deadpan); CHAR-ManInDarkArmor -> Base sheet (frozen inside pale-blue hologram)  
+**Panels on this page:** 3  
+**Story part:** Part 871  
+**Exact source excerpt:**
+
+> Tony took a sip of his drink and his eyes lingered on the screen for a moment: "You guessed it, he is Superman."
+
+**Page description:** Taking a deliberate sip of whiskey while his gaze lingers on the holographic display, the bearded man deadpans right back that the visitor guessed correctly.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan lifting the [Cut-Crystal Whiskey Glass] (heavy lowball cut-crystal tumbler with geometric facets and amber whiskey) to his lips and taking a slow, unhurried sip.  
+**Panel 2:** Over-the-shoulder medium shot behind the bearded man from CHAR-BeardedMan inside the [Penthouse High-Tech Laboratory] as his eyes linger thoughtfully on the glowing pale-blue holographic freeze-frame of the man in dark armor from CHAR-ManInDarkArmor.  
+**Panel 3:** Medium close-up on the bearded man from CHAR-BeardedMan lowering his glass with a dry, amused glint in his eyes; speech bubble reads "You guessed it. He really is a caped legend."
+
+# FINAL IMAGE PROMPT — PAGE 871
+
+Use - sheet reference CHAR-BeardedMan, CHAR-ManInDarkArmor
+Create a full-colour 3:4 vertical comic page (Page 871) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — warm overhead rim light and cool pale-cyan hologram reflections across the bearded man and the brushed-steel workshop across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory (figure strictly inside floating hologram); Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance; CHAR-ManInDarkArmor (the man in dark armor) uses Base sheet appearance rendered strictly inside the pale-blue hologram frame. Recurring Locked Objects: Heavy lowball cut-crystal tumbler glass with geometric facets containing amber whiskey and ice. Panel 1: Close-up on the bearded man from CHAR-BeardedMan raising the heavy faceted cut-crystal whiskey glass to his lips for a slow sip. Panel 2: Over-the-shoulder medium shot behind the bearded man from CHAR-BeardedMan in the penthouse workshop as his eyes linger on the glowing pale-blue holographic freeze-frame of the man in dark armor from CHAR-ManInDarkArmor. Panel 3: Medium close-up on the bearded man from CHAR-BeardedMan lowering the faceted whiskey glass with a dry, amused glint in his eyes; speech bubble reads "You guessed it. He really is a caped legend." Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "871" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 872 — Unmoved Silence
+
+**Scene:** Penthouse High-Tech Laboratory — Heavy Beat of Silence  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-OneEyedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (half-smile fading slightly); CHAR-OneEyedMan -> Base sheet (completely serious, unmoving)  
+**Panels on this page:** 3  
+**Story part:** Part 872  
+**Exact source excerpt:**
+
+> After a pause, Tony looked at Fury, who still had a serious expression on his face.
+
+**Page description:** The joke lands in total silence; after a beat, the bearded man looks up to see the one-eyed man's expression hasn't budged an inch.
+
+**Panel 1:** Wide quiet shot inside the [Penthouse High-Tech Laboratory] showing the heavy silence hanging between the bearded man from CHAR-BeardedMan and the one-eyed man from CHAR-OneEyedMan across the glowing cyan table, night skyline stretching behind the panoramic glass.  
+**Panel 2:** Medium close-up on the one-eyed man from CHAR-OneEyedMan standing completely motionless, expression carved from granite, untouched by the banter.  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan giving a tiny, reluctant sigh as he lowers his gaze slightly and prepares a smoother cover story; narrator box reads "After a beat, he looked back at that unyielding face."
+
+# FINAL IMAGE PROMPT — PAGE 872
+
+Use - sheet reference CHAR-BeardedMan, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 872) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — still, tense late-night ambiance with pale-cyan table glow, warm recessed ceiling spots, and midnight-blue skyline beyond the glass across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Panel 1: Wide quiet shot inside the penthouse workshop showing the heavy silence between the bearded man from CHAR-BeardedMan and the one-eyed man from CHAR-OneEyedMan across the glowing cyan table, night skyline behind the panoramic windows. Panel 2: Medium close-up on the one-eyed man from CHAR-OneEyedMan standing completely motionless with a granite-serious expression. Panel 3: Close-up on the bearded man from CHAR-BeardedMan giving a tiny reluctant sigh as he shifts gears; narrator box reads "After a beat, he looked back at that unyielding face." Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "872" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 873 — Trade Secret
+
+**Scene:** Penthouse High-Tech Laboratory — Corporate Deflection  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-OneEyedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (spreading one hand casually, holding glass in the other); CHAR-OneEyedMan -> Base sheet (skeptical)  
+**Panels on this page:** 3  
+**Story part:** Part 873  
+**Exact source excerpt:**
+
+> "Well, this is a trade secret, Nick.
+
+**Page description:** Shrugging with practiced corporate smoothness, the bearded man dismisses the mystery as a simple trade secret.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan shrugging one shoulder effortlessly, holding the [Cut-Crystal Whiskey Glass] in one hand and lifting his free palm in a dismissive wave; speech bubble reads "Well..."  
+**Panel 2:** Medium two-shot inside the [Penthouse High-Tech Laboratory] showing the bearded man from CHAR-BeardedMan leaning slightly forward with a slick, rehearsed smile toward the one-eyed man from CHAR-OneEyedMan; speech bubble from the bearded man reads "...that's a trade secret, Director."  
+**Panel 3:** Close-up on the one-eyed man from CHAR-OneEyedMan's single eye narrowing slightly in cold disbelief.
+
+# FINAL IMAGE PROMPT — PAGE 873
+
+Use - sheet reference CHAR-BeardedMan, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 873) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — cool pale-cyan table glow and warm overhead spotlights against the dark-blue city night skyline across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Recurring Locked Objects: Heavy lowball cut-crystal tumbler glass with geometric facets containing amber whiskey and ice. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan shrugging one shoulder effortlessly, holding the faceted cut-crystal whiskey glass in one hand and lifting his free palm; speech bubble reads "Well..." Panel 2: Medium two-shot inside the penthouse workshop showing the bearded man from CHAR-BeardedMan leaning slightly forward with a slick, rehearsed smile toward the one-eyed man from CHAR-OneEyedMan; speech bubble from the bearded man reads "...that's a trade secret, Director." Panel 3: Close-up on the one-eyed man from CHAR-OneEyedMan's single eye narrowing in cold disbelief. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "873" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 874 — Security Consultant
+
+**Scene:** Penthouse High-Tech Laboratory — The Cover Story  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-OneEyedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (breezy, dismissive); CHAR-OneEyedMan -> Base sheet (sharply incredulous)  
+**Panels on this page:** 3  
+**Story part:** Part 874  
+**Exact source excerpt:**
+
+> Stark Industries' new security consultant, that's all."
+> "Security advisor?"
+
+**Page description:** Calling the mysterious warrior merely his company's new security consultant, the bearded man draws a sharp, skeptical echo from the one-eyed man.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan gesturing casually with his free hand as if closing a routine business meeting; speech bubble reads "My company's new security consultant, that's all."  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan glancing down to swirl the amber liquid in his [Cut-Crystal Whiskey Glass] inside the [Penthouse High-Tech Laboratory], feigning total boredom with the topic.  
+**Panel 3:** Tight low-angle close-up on the one-eyed man from CHAR-OneEyedMan tilting his head slightly, jaw flexing with dry mockery; speech bubble reads "Security advisor?"
+
+# FINAL IMAGE PROMPT — PAGE 874
+
+Use - sheet reference CHAR-BeardedMan, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 874) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — pale-cyan console radiance and warm overhead spotlights across brushed steel and glass at night across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Recurring Locked Objects: Heavy lowball cut-crystal tumbler glass with geometric facets containing amber whiskey and ice. Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan gesturing casually with his free hand as if closing a routine business talk; speech bubble reads "My company's new security consultant, that's all." Panel 2: Medium shot of the bearded man from CHAR-BeardedMan glancing down to swirl the amber whiskey inside his faceted cut-crystal glass in the penthouse workshop, feigning boredom. Panel 3: Tight low-angle close-up on the one-eyed man from CHAR-OneEyedMan tilting his head with dry mockery; speech bubble reads "Security advisor?" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "874" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 875 — Switching to Energy Readings
+
+**Scene:** Penthouse High-Tech Laboratory — Revealing the Sensor Data  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-OneEyedMan, CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (sneering, swiping hologram); CHAR-BeardedMan -> Base sheet (watching the spiking graphs)  
+**Panels on this page:** 3  
+**Story part:** Part 875  
+**Exact source excerpt:**
+
+> Fury sneered, his finger running across the projection, and the screen switched to a set of energy readings.
+
+**Page description:** With a cold sneer, the one-eyed man swipes a finger through the holographic air, switching the bank footage to terrifyingly high kinetic and thermal energy readings.
+
+**Panel 1:** Close-up on the one-eyed man from CHAR-OneEyedMan letting out a cold, humorless sneer as his gloved fingers swipe decisively across the floating pale-blue hologram above the [Miniature Holo-Projector Disc]; SFX: `SHWIP!`.  
+**Panel 2:** Medium shot framing the floating holographic screen inside the [Penthouse High-Tech Laboratory] as the video flips into a dense glowing matrix of spiking crimson-and-cyan kinetic output waveforms, shockwave radius rings, and flashing warning bars.  
+**Panel 3:** Medium close-up on the bearded man from CHAR-BeardedMan illuminated by the shifting cyan-and-red sensor graphs, his eyes scanning the soaring telemetry curves with quiet recognition.
+
+# FINAL IMAGE PROMPT — PAGE 875
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 875) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — bright pale-cyan and crimson hologram telemetry lighting casting sharp graph reflections across the shadowy workshop across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory (telemetry strictly inside floating hologram); Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Recurring Locked Objects: Palm-sized matte-gunmetal octagonal pocket projector disc. Panel 1: Close-up on the one-eyed man from CHAR-OneEyedMan wearing a cold sneer as his fingers swipe decisively through the floating pale-blue hologram above the matte-gunmetal projector disc; SFX reads "SHWIP!". Panel 2: Medium shot framing the floating holographic screen inside the penthouse workshop as it switches to spiking crimson-and-cyan kinetic waveforms, shockwave radius diagrams, and flashing telemetry bars. Panel 3: Medium close-up on the bearded man from CHAR-BeardedMan lit by the cyan-and-red sensor graphs, eyes scanning the soaring curves in quiet recognition. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "875" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 876 — Power to Level a Tower
+
+**Scene:** Penthouse High-Tech Laboratory — Measuring a Casual Blow  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-OneEyedMan, CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (pointing at structural simulation); CHAR-BeardedMan -> Base sheet (still, eyes on the simulation)  
+**Panels on this page:** 3  
+**Story part:** Part 876  
+**Exact source excerpt:**
+
+> "This advisor's casual blow in battle is powerful enough to destroy Stark Tower.
+
+**Page description:** Highlighting a holographic structural-collapse simulation of the skyscraper, the one-eyed man warns that even one casual strike from this "advisor" could level the entire tower.
+
+**Panel 1:** Close-up on the floating holographic screen inside the [Penthouse High-Tech Laboratory] displaying a 3D cyan wireframe model of a sleek glass skyscraper with a pulsing red impact radius engulfing its entire foundation and upper floors.  
+**Panel 2:** Medium shot of the one-eyed man from CHAR-OneEyedMan tapping the edge of the glowing skyscraper simulation, voice cold and razor-sharp; speech bubble reads "One casual strike from this advisor carries enough force to level this entire tower."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan standing motionless beside the operating table, the red wireframe reflection flickering across his face as his casual facade begins to cool.
+
+# FINAL IMAGE PROMPT — PAGE 876
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 876) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — sharp cyan wireframe glow and pulsing crimson hazard hologram reflections against the dark midnight-blue city skyline outside across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory (skyscraper wireframe strictly inside floating hologram); Panel 2: Penthouse High-Tech Laboratory (skyscraper wireframe strictly inside floating hologram); Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Close-up on the floating holographic screen inside the dark workshop displaying a 3D cyan wireframe skyscraper engulfed by a pulsing red blast-radius dome. Panel 2: Medium shot of the one-eyed man from CHAR-OneEyedMan tapping the edge of the glowing skyscraper wireframe simulation; speech bubble reads "One casual strike from this advisor carries enough force to level this entire tower." Panel 3: Close-up on the bearded man from CHAR-BeardedMan standing motionless beside the operating table, red wireframe light flickering across his face as his casual facade cools. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "876" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 877 — Full Strength Unknown
+
+**Scene:** Penthouse High-Tech Laboratory — The Unthinkable Question  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-OneEyedMan, CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (grave, pressing); CHAR-BeardedMan -> Base sheet (silent, contemplative)  
+**Panels on this page:** 3  
+**Story part:** Part 877  
+**Exact source excerpt:**
+
+> What would happen if he used his full strength?"
+
+**Page description:** The one-eyed man lets the terrifying question hang in the air: if that was a casual blow, what happens when the stranger uses his full strength?
+
+**Panel 1:** Low-angle close-up on the one-eyed man from CHAR-OneEyedMan leaning slightly across the glowing crimson-and-cyan projection, shadows carving deep lines across his brow; speech bubble reads "What would happen if he used his full strength?"  
+**Panel 2:** Extreme close-up on the floating holographic waveform graph inside the [Penthouse High-Tech Laboratory] as a vertical red spike shoots straight off the top of the measurement scale into flashing `OVERFLOW` bars.  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan framed against the vast glittering New York skyline outside the panoramic windows, standing quietly with his whiskey glass lowered at his side as the weight of the question settles.
+
+# FINAL IMAGE PROMPT — PAGE 877
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 877) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — ominous crimson-and-cyan holographic glow contrasting with the dark-blue glittering metropolitan night skyline across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory (graph strictly inside floating hologram); Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Recurring Locked Objects: Heavy lowball cut-crystal tumbler glass with geometric facets containing amber whiskey and ice. Panel 1: Low-angle close-up on the one-eyed man from CHAR-OneEyedMan leaning across the glowing crimson-and-cyan projection with deep shadows across his brow; speech bubble reads "What would happen if he used his full strength?" Panel 2: Extreme close-up on the floating holographic waveform graph shooting straight past the top of its scale into flashing red bars labeled "OVERFLOW". Panel 3: Medium shot of the bearded man from CHAR-BeardedMan framed against the glittering night skyline beyond the panoramic windows, holding the faceted cut-crystal whiskey glass lowered at his side in quiet thought. Lettering rules: Include ONLY the exact quoted speech bubble and "OVERFLOW" hologram label above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "877" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 878 — Setting the Glass Down
+
+**Scene:** Penthouse High-Tech Laboratory — Dropping the Act  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-OneEyedMan (the one-eyed man)  
+**Active location(s):** CHAR-BeardedMan, CHAR-OneEyedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (cynical smile gone, sharp and serious); CHAR-OneEyedMan -> Base sheet (unblinking)  
+**Panels on this page:** 3  
+**Story part:** Part 878  
+**Exact source excerpt:**
+
+> Tony put down his glass, the cynical expression on his face gradually fading.
+> "So you're spying on me?"
+
+**Page description:** Setting his whiskey glass firmly onto the steel table, the bearded man drops his playful mask and confronts the visitor for spying on him.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan's hand setting the [Cut-Crystal Whiskey Glass] (heavy lowball cut-crystal tumbler with geometric facets and amber whiskey) down solidly onto the brushed-steel workbench; subtle SFX: `THK.`.  
+**Panel 2:** Tight close-up on the bearded man from CHAR-BeardedMan's face as his cynical half-smile fades completely into cool, razor-sharp focus; narrator box reads "The casual mask faded away."  
+**Panel 3:** Medium shot across the glowing table inside the [Penthouse High-Tech Laboratory] as the bearded man from CHAR-BeardedMan straightens up to face the one-eyed man from CHAR-OneEyedMan squarely; speech bubble from the bearded man reads "So you're spying on me?"
+
+# FINAL IMAGE PROMPT — PAGE 878
+
+Use - sheet reference CHAR-BeardedMan, CHAR-OneEyedMan
+Create a full-colour 3:4 vertical comic page (Page 878) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — crisp cool cyan table light and warm overhead spots carving sharp contrast across both men's faces at night across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance; CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance. Recurring Locked Objects: Heavy lowball cut-crystal tumbler glass with geometric facets containing amber whiskey and ice. Panel 1: Close-up on the bearded man from CHAR-BeardedMan's hand setting the heavy faceted cut-crystal whiskey glass down solidly onto the brushed-steel workbench; subtle SFX reads "THK.". Panel 2: Tight close-up on the bearded man from CHAR-BeardedMan's face as his cynical half-smile fades into cold, sharp focus; narrator box reads "The casual mask faded away." Panel 3: Medium shot across the glowing table inside the penthouse workshop as the bearded man from CHAR-BeardedMan straightens up to face the one-eyed man from CHAR-OneEyedMan squarely; speech bubble from the bearded man reads "So you're spying on me?" Lettering rules: Include ONLY the exact quoted SFX, narrator box, and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "878" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 879 — Closing the Distance
+
+**Scene:** Penthouse High-Tech Laboratory — Monitoring All Threats  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-OneEyedMan, CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (advancing a step, imposing); CHAR-BeardedMan -> Base sheet (standing ground)  
+**Panels on this page:** 3  
+**Story part:** Part 879  
+**Exact source excerpt:**
+
+> "We monitor all potential threats."
+> Fury took a step forward, and the distance between them suddenly shortened.
+
+**Page description:** Unapologetically stating that his agency monitors every potential threat, the one-eyed man steps forward, abruptly closing the space between them.
+
+**Panel 1:** Medium close-up on the one-eyed man from CHAR-OneEyedMan answering without the slightest apology, single eye locked dead ahead; speech bubble reads "We monitor all potential threats."  
+**Panel 2:** Low-angle action close-up on the heavy dark leather boot of the one-eyed man from CHAR-OneEyedMan stepping firmly forward across the polished dark-concrete workshop floor, dark trench coat hem sweeping into frame.  
+**Panel 3:** Tense side-profile medium two-shot inside the [Penthouse High-Tech Laboratory] showing the space between the one-eyed man from CHAR-OneEyedMan and the bearded man from CHAR-BeardedMan suddenly narrowed to just a few feet, pale-cyan light cutting vertically between them.
+
+# FINAL IMAGE PROMPT — PAGE 879
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 879) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — sharp dramatic rim lighting from the pale-cyan holographic table and dark-blue night skyline behind them across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Medium close-up on the one-eyed man from CHAR-OneEyedMan answering without apology, single eye locked straight ahead; speech bubble reads "We monitor all potential threats." Panel 2: Low-angle close-up on the dark leather boot of the one-eyed man from CHAR-OneEyedMan stepping firmly forward across the polished dark-concrete floor, trench coat hem sweeping into view. Panel 3: Tense side-profile medium two-shot inside the penthouse workshop showing the one-eyed man from CHAR-OneEyedMan and the bearded man from CHAR-BeardedMan now standing just a few feet apart with pale-cyan light slicing vertically between them. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "879" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 880 — Unknown Superpowered Beings
+
+**Scene:** Penthouse High-Tech Laboratory — The Pointed Accusation  
+**Characters used:** CHAR-OneEyedMan (the one-eyed man), CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-OneEyedMan, CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-OneEyedMan -> Base sheet (intimidating, unwavering); CHAR-BeardedMan -> Base sheet (tense, unyielding)  
+**Panels on this page:** 3  
+**Story part:** Part 880  
+**Exact source excerpt:**
+
+> "Especially when some billionaire suddenly starts working with unknown superpowered beings."
+
+**Page description:** Standing face-to-face, the one-eyed man drives home his pointed accusation about a billionaire secretly partnering with unknown superpowered beings.
+
+**Panel 1:** Tight over-the-shoulder shot past the bearded man from CHAR-BeardedMan onto the imposing face of the one-eyed man from CHAR-OneEyedMan, dark coat filling the frame; speech bubble reads "Especially when some billionaire suddenly starts working..."  
+**Panel 2:** Extreme close-up on the one-eyed man from CHAR-OneEyedMan's hard gaze illuminated by cool blue console light; speech bubble reads "...with unknown superpowered beings."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan staring straight back without blinking, jaw tightening as the confrontation reaches a boiling point inside the [Penthouse High-Tech Laboratory].
+
+# FINAL IMAGE PROMPT — PAGE 880
+
+Use - sheet reference CHAR-OneEyedMan, CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 880) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — high-contrast cool pale-cyan console glow and deep moody shadows against the glittering dark-blue night skyline across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-OneEyedMan (the one-eyed man) uses Base sheet appearance; CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Tight over-the-shoulder shot past the bearded man from CHAR-BeardedMan onto the imposing face of the one-eyed man from CHAR-OneEyedMan; speech bubble reads "Especially when some billionaire suddenly starts working..." Panel 2: Extreme close-up on the one-eyed man from CHAR-OneEyedMan's hard gaze lit by cool blue console light; speech bubble reads "...with unknown superpowered beings." Panel 3: Close-up on the bearded man from CHAR-BeardedMan staring straight back without blinking, jaw tightening inside the penthouse workshop. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "880" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

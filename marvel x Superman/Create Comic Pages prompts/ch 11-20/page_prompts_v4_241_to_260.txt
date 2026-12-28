@@ -1,0 +1,541 @@
+# PAGE PLAN
+
+- **Selected page count:** 120 pages in Worker 3 (Batch 1/6: Pages 241–260 — `ch 11-20` under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 11-20\ch 11-20.txt` (Pages 241–260).
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Ancient Forging Hammer]` — Heavy broad-headed star-iron blacksmith's hammer with weathered dark bronze bands, etched angular geometric runes along its flat faces, and a thick leather-wrapped hardwood handle.
+  - `[Star-Metal Forging Anvil & Hearth]` — Massive trapezoidal dark-grey forged-iron anvil bolted to a scorched basalt pedestal beside a roaring open stone forge hearth glowing with molten amber-gold embers.
+  - `[Forming Energy-Infused Blade]` — Broad unfinished silvery-grey star-metal blade blank resting on the anvil, glowing faintly along its hammered spine with fine translucent pale-gold energy veins.
+  - `[Golden Palace Throne Room]` — Monumental vaulted hall of polished honey-gold marble and tall fluted pillars rising toward a sunlit clerestory, with a raised stepped dais leading to an ornate high-backed golden throne and long crimson-and-gold ceremonial banners.
+
+---
+
+# PAGE 241 — Reluctant Permission
+
+**Scene:** Celestial Forge Workshop — The Master Blacksmith Agrees  
+**Characters used:** CHAR-GiantBeardedBlacksmith (the giant bearded blacksmith), CHAR-YoungMan (the young man), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-GiantBeardedBlacksmith, CHAR-YoungMan, CHAR-TallBeardedWarrior -> Stone-and-iron celestial forge workshop  
+**Active character states:** CHAR-GiantBeardedBlacksmith -> Base sheet (weathered smithing apron, soot-smudged hands, hesitant expression); CHAR-YoungMan -> Base sheet (calm confident demeanor); CHAR-TallBeardedWarrior -> Base sheet (observing nearby)  
+**Panels on this page:** 3  
+**Story part:** Part 241  
+**Exact source excerpt:**
+
+> Ai Cui hesitated for a moment, then finally nodded: "Okay, but don't waste the materials."
+
+**Page description:** The giant bearded blacksmith weighs the young man's request beside the glowing forge before finally nodding his reluctant consent with a stern warning not to waste precious star-metal.
+
+**Panel 1:** Close-up on the weathered face of the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith bathed in warm amber firelight from the open stone hearth, brows knitted in deep hesitation as he sizes up his visitor; no dialogue.  
+**Panel 2:** Medium two-shot across the `[Star-Metal Forging Anvil & Hearth]` showing the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith folding his massive arms and giving a slow, grudging nod toward the young man from CHAR-YoungMan, while the tall bearded warrior from CHAR-TallBeardedWarrior watches attentively from the background; speech bubble from CHAR-GiantBeardedBlacksmith reads "Alright, fine."  
+**Panel 3:** Over-the-shoulder shot past the young man from CHAR-YoungMan focusing on the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith pointing a thick soot-stained finger sternly toward the raw metal ingot beside the `[Ancient Forging Hammer]`; speech bubble from CHAR-GiantBeardedBlacksmith reads "Just don't waste the materials."
+
+# FINAL IMAGE PROMPT — PAGE 241
+
+Use - sheet reference CHAR-YoungMan, CHAR-TallBeardedWarrior, CHAR-GiantBeardedBlacksmith
+Create a full-colour 3:4 vertical comic page (Page 241) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM FORGE FIRELIGHT — rich molten amber-orange glow from the roaring stone hearth casting strong highlights and deep charcoal shadows across all panels. Panel Locations (Locked): Panel 1: Celestial Forge Workshop; Panel 2: Celestial Forge Workshop; Panel 3: Celestial Forge Workshop (zero location bleed). Active Character State Overrides: CHAR-GiantBeardedBlacksmith (the giant bearded blacksmith), CHAR-YoungMan (the young man), and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Panel 1: Close-up on the weathered face of the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith bathed in warm amber firelight from the open stone hearth, brows knitted in deep hesitation as he sizes up his visitor; no dialogue. Panel 2: Medium two-shot across a massive trapezoidal dark-grey forged-iron anvil bolted to a scorched basalt pedestal beside a roaring open stone forge hearth glowing with molten amber-gold embers, showing the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith folding his massive arms and giving a slow, grudging nod toward the young man from CHAR-YoungMan, while the tall bearded warrior from CHAR-TallBeardedWarrior watches attentively from the background; speech bubble from CHAR-GiantBeardedBlacksmith reads "Alright, fine." Panel 3: Over-the-shoulder shot past the young man from CHAR-YoungMan focusing on the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith pointing a thick soot-stained finger sternly toward the raw metal ingot beside a heavy broad-headed star-iron blacksmith's hammer with weathered dark bronze bands, etched angular geometric runes along its flat faces, and a thick leather-wrapped hardwood handle; speech bubble from CHAR-GiantBeardedBlacksmith reads "Just don't waste the materials." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "241" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 242 — Golden Flash of Insight
+
+**Scene:** Celestial Forge Workshop — Lifting the Forging Hammer  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Stone-and-iron celestial forge workshop  
+**Active character states:** CHAR-YoungMan -> Base sheet with a subtle luminous golden glint flashing inside his eyes  
+**Panels on this page:** 3  
+**Story part:** Part 242  
+**Exact source excerpt:**
+
+> Xiao Han picked up the forging hammer, and a golden light flashed in his eyes.
+
+**Page description:** Stepping up to the massive anvil, the young man effortlessly lifts the heavy forging hammer as a sharp golden gleam flashes across his focused eyes.
+
+**Panel 1:** Close-up on the hand of the young man from CHAR-YoungMan wrapping firmly around the leather-bound handle of the `[Ancient Forging Hammer]` resting atop the `[Star-Metal Forging Anvil & Hearth]`, embers drifting lazily through the air; no dialogue.  
+**Panel 2:** Dynamic low-angle medium shot of the young man from CHAR-YoungMan lifting the massive `[Ancient Forging Hammer]` effortlessly with one hand, balancing its immense weight calmly beside the glowing stone forge; no dialogue.  
+**Panel 3:** Extreme close-up on the focused eyes of the young man from CHAR-YoungMan as a crisp, radiant golden light flashes across his irises, analyzing the molecular grain of the heated metal; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 242
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 242) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM FORGE FIRELIGHT WITH GOLDEN EYE-GLOW — deep amber hearth illumination across the dark workshop contrasted by a sharp radiant gold gleam in Panel 3. Panel Locations (Locked): Panel 1: Celestial Forge Workshop; Panel 2: Celestial Forge Workshop; Panel 3: Celestial Forge Workshop (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance, with a brief luminous golden flash inside his irises in Panel 3. Panel 1: Close-up on the hand of the young man from CHAR-YoungMan wrapping firmly around the leather-bound handle of a heavy broad-headed star-iron blacksmith's hammer with weathered dark bronze bands, etched angular geometric runes along its flat faces, and a thick leather-wrapped hardwood handle resting atop a massive trapezoidal dark-grey forged-iron anvil bolted to a scorched basalt pedestal beside a roaring open stone forge hearth glowing with molten amber-gold embers, embers drifting lazily through the air; no dialogue. Panel 2: Dynamic low-angle medium shot of the young man from CHAR-YoungMan lifting the heavy broad-headed star-iron blacksmith's hammer effortlessly with one hand, balancing its immense weight calmly beside the glowing stone forge; no dialogue. Panel 3: Extreme close-up on the focused eyes of the young man from CHAR-YoungMan as a crisp, radiant golden light flashes across his irises; no dialogue. Lettering rules: Zero dialogue, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "242" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 243 — Finding the Rhythm
+
+**Scene:** Celestial Forge Workshop — First Strikes on the Anvil  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-GiantBeardedBlacksmith (the giant bearded blacksmith)  
+**Active location(s):** CHAR-YoungMan, CHAR-GiantBeardedBlacksmith -> Stone-and-iron celestial forge workshop  
+**Active character states:** CHAR-YoungMan -> Base sheet (concentrated, adapting rapidly); CHAR-GiantBeardedBlacksmith -> Base sheet (skeptical gaze shifting to curiosity)  
+**Panels on this page:** 3  
+**Story part:** Part 243  
+**Exact source excerpt:**
+
+> His movements were a little awkward at first, but soon became smooth.
+
+**Page description:** After an initially stiff, unpracticed first swing, the young man instantly adjusts his posture and wrist angle, transitioning into a fluid, effortless smithing cadence.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan taking a slightly stiff, tentative first swing with the `[Ancient Forging Hammer]` over the glowing ingot on the `[Star-Metal Forging Anvil & Hearth]`, sending a modest scatter of sparks; narrator box reads "At first, his movements looked slightly awkward...".  
+**Panel 2:** Medium close-up of the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith squinting critically at first, then tilting his head in sudden surprise as his eyes track the swift correction of the young man's stance; no dialogue.  
+**Panel 3:** Dynamic side-angle action shot of the young man from CHAR-YoungMan swinging the `[Ancient Forging Hammer]` in a clean, fluid arc with balanced shoulders and graceful motion lines, sparks sweeping in a tidy golden fan; narrator box reads "...but within moments, his strikes turned seamless and smooth."
+
+# FINAL IMAGE PROMPT — PAGE 243
+
+Use - sheet reference CHAR-YoungMan, CHAR-GiantBeardedBlacksmith
+Create a full-colour 3:4 vertical comic page (Page 243) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM FORGE FIRELIGHT — bright orange-gold spark trails and steady hearth glow illuminating the stone workshop across all panels. Panel Locations (Locked): Panel 1: Celestial Forge Workshop; Panel 2: Celestial Forge Workshop; Panel 3: Celestial Forge Workshop (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-GiantBeardedBlacksmith (the giant bearded blacksmith) use Base sheet appearances. Panel 1: Medium shot of the young man from CHAR-YoungMan taking a slightly stiff, tentative first swing with a heavy broad-headed star-iron blacksmith's hammer with weathered dark bronze bands, etched angular geometric runes along its flat faces, and a thick leather-wrapped hardwood handle over the glowing metal ingot on a massive trapezoidal dark-grey forged-iron anvil bolted to a scorched basalt pedestal beside a roaring open stone forge hearth glowing with molten amber-gold embers, sending a modest scatter of sparks; narrator box reads "At first, his movements looked slightly awkward...". Panel 2: Medium close-up of the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith squinting critically at first, then tilting his head in sudden surprise as his eyes track the swift correction of the young man's stance; no dialogue. Panel 3: Dynamic side-angle action shot of the young man from CHAR-YoungMan swinging the heavy broad-headed star-iron blacksmith's hammer in a clean, fluid arc with balanced shoulders and graceful motion lines, sparks sweeping in a tidy golden fan; narrator box reads "...but within moments, his strikes turned seamless and smooth." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "243" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 244 — Pinpoint Precision
+
+**Scene:** Celestial Forge Workshop — Controlled Force  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Stone-and-iron celestial forge workshop  
+**Active character states:** CHAR-YoungMan -> Base sheet (serene laser-like focus)  
+**Panels on this page:** 3  
+**Story part:** Part 244  
+**Exact source excerpt:**
+
+> What's even more amazing is that each of his hammer strikes was extremely precise and the force was controlled just right.
+
+**Page description:** Every single hammer blow lands on the exact millimeter required, delivering calibrated force that folds and compresses the heated star-metal without a single wasted motion.
+
+**Panel 1:** Tight high-angle close-up on the flat face of the `[Ancient Forging Hammer]` impacting the glowing red-hot metal on the `[Star-Metal Forging Anvil & Hearth]`, tiny crisp shock-ripples radiating evenly outward across the metal's surface; narrator box reads "Even more astonishing, every single strike landed with pinpoint precision...".  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan rotating the glowing metal with heavy iron tongs in his left hand while raising the `[Ancient Forging Hammer]` in his right, his face completely calm and unhurried beneath drifting sparks; no dialogue.  
+**Panel 3:** Dynamic split-motion detail shot showing three successive afterimage arcs of the `[Ancient Forging Hammer]` tapping three exact points along the tapered edge of the metal with perfectly measured force; narrator box reads "...and the force behind each blow was controlled to perfection."
+
+# FINAL IMAGE PROMPT — PAGE 244
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 244) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM FORGE FIRELIGHT — intense molten orange-gold radiance from the heated metal and hearth fire lighting the anvil and the young man's calm face across all panels. Panel Locations (Locked): Panel 1: Celestial Forge Workshop; Panel 2: Celestial Forge Workshop; Panel 3: Celestial Forge Workshop (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Tight high-angle close-up on the flat face of a heavy broad-headed star-iron blacksmith's hammer with weathered dark bronze bands, etched angular geometric runes along its flat faces, and a thick leather-wrapped hardwood handle impacting the glowing red-hot metal on a massive trapezoidal dark-grey forged-iron anvil bolted to a scorched basalt pedestal, tiny crisp shock-ripples radiating evenly outward across the metal's surface; narrator box reads "Even more astonishing, every single strike landed with pinpoint precision...". Panel 2: Medium close-up of the young man from CHAR-YoungMan rotating the glowing metal with heavy iron tongs in his left hand while raising the heavy broad-headed star-iron blacksmith's hammer in his right, his face completely calm and unhurried beneath drifting sparks; no dialogue. Panel 3: Dynamic split-motion detail shot showing three successive afterimage arcs of the heavy broad-headed star-iron blacksmith's hammer tapping three exact points along the tapered edge of the glowing metal with perfectly measured force; narrator box reads "...and the force behind each blow was controlled to perfection." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "244" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 245 — Energy Awakening in Steel
+
+**Scene:** Celestial Forge Workshop — The Blade Takes Shape  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Stone-and-iron celestial forge workshop  
+**Active character states:** CHAR-YoungMan -> Base sheet (rhythmic forging posture)  
+**Panels on this page:** 3  
+**Story part:** Part 245  
+**Exact source excerpt:**
+
+> clang!clang!clang!
+> The metal gradually took shape under his hammering, with a faint sense of energy flowing within it.
+
+**Page description:** Rhythmic metallic clangs echo through the workshop as the hammered star-metal lengthens into a sleek blade blank humming with faint golden internal energy.
+
+**Panel 1:** Dynamic wide action panel of the young man from CHAR-YoungMan driving the `[Ancient Forging Hammer]` down in rhythmic succession upon the `[Star-Metal Forging Anvil & Hearth]`, brilliant golden spark showers bursting across the stone chamber; bold metallic SFX reads "CLANG! CLANG! CLANG!".  
+**Panel 2:** Close-up on the `[Forming Energy-Infused Blade]` stretching cleanly into a balanced tapered silhouette atop the anvil as the hammering smooths its glowing bevels; narrator box reads "Under his hammer, the metal steadily took shape...".  
+**Panel 3:** Macro detail shot along the spine of the `[Forming Energy-Infused Blade]` showing delicate translucent pale-gold energy veins pulsing softly inside the forged alloy; narrator box reads "...with a faint current of energy beginning to flow within it."
+
+# FINAL IMAGE PROMPT — PAGE 245
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 245) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM FORGE FIRELIGHT WITH PALE-GOLD ENERGY GLOW — blazing amber sparks and hearth glow accented by faint luminous gold energy veins inside the forming blade. Panel Locations (Locked): Panel 1: Celestial Forge Workshop; Panel 2: Celestial Forge Workshop; Panel 3: Celestial Forge Workshop (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Dynamic wide action panel of the young man from CHAR-YoungMan driving a heavy broad-headed star-iron blacksmith's hammer with weathered dark bronze bands, etched angular geometric runes along its flat faces, and a thick leather-wrapped hardwood handle down in rhythmic succession upon a massive trapezoidal dark-grey forged-iron anvil bolted to a scorched basalt pedestal beside a roaring open stone forge hearth glowing with molten amber-gold embers, brilliant golden spark showers bursting across the stone chamber; bold metallic SFX reads "CLANG! CLANG! CLANG!". Panel 2: Close-up on a broad unfinished silvery-grey star-metal blade blank resting on the anvil, glowing faintly along its hammered spine with fine translucent pale-gold energy veins as it stretches cleanly into a balanced tapered silhouette; narrator box reads "Under his hammer, the metal steadily took shape...". Panel 3: Macro detail shot along the spine of the broad unfinished silvery-grey star-metal blade blank showing delicate translucent pale-gold energy veins pulsing softly inside the forged alloy; narrator box reads "...with a faint current of energy beginning to flow within it." Lettering rules: Include ONLY the exact quoted SFX and narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "245" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 246 — The Master Smith Stunned
+
+**Scene:** Celestial Forge Workshop — Disbelief  
+**Characters used:** CHAR-GiantBeardedBlacksmith (the giant bearded blacksmith)  
+**Active location(s):** CHAR-GiantBeardedBlacksmith -> Stone-and-iron celestial forge workshop  
+**Active character states:** CHAR-GiantBeardedBlacksmith -> Base sheet (wide-eyed, jaw dropped in utter disbelief)  
+**Panels on this page:** 3  
+**Story part:** Part 246  
+**Exact source excerpt:**
+
+> Aitri was stunned.
+> "This... This is impossible!
+
+**Page description:** The giant master blacksmith freezes in shock, staring wide-eyed at the glowing energy-infused blade forming before him and stammering that such mastery is impossible.
+
+**Panel 1:** Medium shot of the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith stumbling half a step backward, his massive hands lifting unconsciously as the golden shimmer of the `[Forming Energy-Infused Blade]` reflects across his face; no dialogue.  
+**Panel 2:** Tight close-up on the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith with eyes stretched wide and mouth agape inside his thick braided beard, completely dumbfounded; speech bubble from CHAR-GiantBeardedBlacksmith reads "This...".  
+**Panel 3:** Dramatic slightly tilted close-up of the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith leaning forward toward the anvil in sheer disbelief, forge embers drifting behind his broad shoulders; speech bubble from CHAR-GiantBeardedBlacksmith reads "This is impossible!"
+
+# FINAL IMAGE PROMPT — PAGE 246
+
+Use - sheet reference CHAR-GiantBeardedBlacksmith
+Create a full-colour 3:4 vertical comic page (Page 246) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM FORGE FIRELIGHT — rich amber-gold firelight and pale-gold blade shimmer illuminating the blacksmith's shocked face against dark smoky stone walls. Panel Locations (Locked): Panel 1: Celestial Forge Workshop; Panel 2: Celestial Forge Workshop; Panel 3: Celestial Forge Workshop (zero location bleed). Active Character State Overrides: CHAR-GiantBeardedBlacksmith (the giant bearded blacksmith) uses Base sheet appearance. Panel 1: Medium shot of the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith stumbling half a step backward, his massive hands lifting unconsciously as the pale-gold shimmer from the forge anvil reflects across his face; no dialogue. Panel 2: Tight close-up on the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith with eyes stretched wide and mouth agape inside his thick braided beard, completely dumbfounded; speech bubble from CHAR-GiantBeardedBlacksmith reads "This...". Panel 3: Dramatic slightly tilted close-up of the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith leaning forward toward the anvil in sheer disbelief, forge embers drifting behind his broad shoulders; speech bubble from CHAR-GiantBeardedBlacksmith reads "This is impossible!" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "246" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 247 — Decades of Mastery in Minutes
+
+**Scene:** Celestial Forge Workshop — Shocked Question  
+**Characters used:** CHAR-GiantBeardedBlacksmith (the giant bearded blacksmith), CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-GiantBeardedBlacksmith, CHAR-TallBeardedWarrior -> Stone-and-iron celestial forge workshop  
+**Active character states:** CHAR-GiantBeardedBlacksmith -> Base sheet (gesturing excitedly in disbelief); CHAR-TallBeardedWarrior -> Base sheet (stunned, staring intently)  
+**Panels on this page:** 3  
+**Story part:** Part 247  
+**Exact source excerpt:**
+
+> Even an Asgardian would need decades to master this technique!"
+> Thor was also shocked: "Xiao, who are you?"
+
+**Page description:** The giant blacksmith exclaims that even an immortal realm smith needs decades to learn such craftsmanship, prompting the equally stunned tall bearded warrior to ask who the young man truly is.
+
+**Panel 1:** Medium shot of the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith gesturing emphatically with both broad hands toward the anvil while shaking his head in awe; speech bubble from CHAR-GiantBeardedBlacksmith reads "Even a master of this realm would need decades to master this technique!"  
+**Panel 2:** Medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior stepping closer beside the stone pillar, his blue eyes wide with genuine astonishment as he gazes toward the forge; no dialogue.  
+**Panel 3:** Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior looking straight ahead with a mix of awe and intense curiosity illuminated by warm hearth glow; speech bubble from CHAR-TallBeardedWarrior reads "Just who are you?"
+
+# FINAL IMAGE PROMPT — PAGE 247
+
+Use - sheet reference CHAR-TallBeardedWarrior, CHAR-GiantBeardedBlacksmith
+Create a full-colour 3:4 vertical comic page (Page 247) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM FORGE FIRELIGHT — steady glowing orange hearth light and drifting embers casting warm rim highlights across both figures in the stone workshop. Panel Locations (Locked): Panel 1: Celestial Forge Workshop; Panel 2: Celestial Forge Workshop; Panel 3: Celestial Forge Workshop (zero location bleed). Active Character State Overrides: CHAR-GiantBeardedBlacksmith (the giant bearded blacksmith) and CHAR-TallBeardedWarrior (the tall bearded warrior) use Base sheet appearances. Panel 1: Medium shot of the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith gesturing emphatically with both broad hands toward the anvil while shaking his head in awe; speech bubble from CHAR-GiantBeardedBlacksmith reads "Even a master of this realm would need decades to master this technique!" Panel 2: Medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior stepping closer beside the stone pillar, his eyes wide with genuine astonishment as he gazes toward the forge; no dialogue. Panel 3: Close-up on the tall bearded warrior from CHAR-TallBeardedWarrior looking straight ahead with a mix of awe and intense curiosity illuminated by warm hearth glow; speech bubble from CHAR-TallBeardedWarrior reads "Just who are you?" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "247" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 248 — Inspecting the Forged Blade
+
+**Scene:** Celestial Forge Workshop — Quiet Appraisal  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Stone-and-iron celestial forge workshop  
+**Active character states:** CHAR-YoungMan -> Base sheet (calm, poised, admiring his handiwork)  
+**Panels on this page:** 3  
+**Story part:** Part 248  
+**Exact source excerpt:**
+
+> Xiao Han stopped and looked at the metal blade taking shape in his hand.
+
+**Page description:** The young man halts his hammering and lifts the newly shaped star-metal blade blank, quietly inspecting the faint golden energy humming along its freshly forged edge.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan lowering the `[Ancient Forging Hammer]` to his side and pausing beside the `[Star-Metal Forging Anvil & Hearth]` as wisps of heat-haze curl upward; no dialogue.  
+**Panel 2:** Close-up on the `[Forming Energy-Infused Blade]` lifted in the young man's gloved or bare hand (gripping its cooled tang), the silvery-grey forged metal gleaming with subtle pale-gold veins; no dialogue.  
+**Panel 3:** Medium close-up of the young man from CHAR-YoungMan tilting his head slightly as he studies the gleaming edge of the `[Forming Energy-Infused Blade]` with calm satisfaction; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 248
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 248) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM FORGE FIRELIGHT — glowing amber forge backdrop paired with cool silvery highlights and soft pale-gold shimmer along the blade. Panel Locations (Locked): Panel 1: Celestial Forge Workshop; Panel 2: Celestial Forge Workshop; Panel 3: Celestial Forge Workshop (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Medium shot of the young man from CHAR-YoungMan lowering a heavy broad-headed star-iron blacksmith's hammer with weathered dark bronze bands, etched angular geometric runes along its flat faces, and a thick leather-wrapped hardwood handle to his side and pausing beside a massive trapezoidal dark-grey forged-iron anvil bolted to a scorched basalt pedestal beside a roaring open stone forge hearth glowing with molten amber-gold embers as wisps of heat-haze curl upward; no dialogue. Panel 2: Close-up on a broad unfinished silvery-grey star-metal blade blank, glowing faintly along its hammered spine with fine translucent pale-gold energy veins, held up by its tang by the young man from CHAR-YoungMan; no dialogue. Panel 3: Medium close-up of the young man from CHAR-YoungMan tilting his head slightly as he studies the gleaming edge of the broad unfinished silvery-grey star-metal blade blank with calm satisfaction; no dialogue. Lettering rules: Zero dialogue, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "248" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 249 — A Learner and a Summons
+
+**Scene:** Celestial Forge Workshop — Golden Beam from Above  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-TallBeardedWarrior (the tall bearded warrior), CHAR-GiantBeardedBlacksmith (the giant bearded blacksmith)  
+**Active location(s):** CHAR-YoungMan, CHAR-TallBeardedWarrior, CHAR-GiantBeardedBlacksmith -> Stone-and-iron celestial forge workshop  
+**Active character states:** CHAR-YoungMan -> Base sheet (composed slight smile); CHAR-TallBeardedWarrior, CHAR-GiantBeardedBlacksmith -> Base sheet (startled by overhead golden light)  
+**Panels on this page:** 3  
+**Story part:** Part 249  
+**Exact source excerpt:**
+
+> He said calmly, "A learner."
+> At this moment, a golden light suddenly descended from the sky!
+
+**Page description:** The young man calmly answers that he is simply a learner, just as a radiant pillar of golden summoning light suddenly descends through the forge's open sky-arch from above.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan glancing calmly over his shoulder with a serene, understated half-smile; speech bubble from CHAR-YoungMan reads "A learner."  
+**Panel 2:** Dramatic wide vertical shot inside the celestial forge workshop as a brilliant pillar of radiant golden light suddenly streaks down from the open sky above, flooding the high stone rafters and casting crisp golden halos; radiant SFX reads "FWOOM!".  
+**Panel 3:** Medium group reaction shot of the young man from CHAR-YoungMan, the tall bearded warrior from CHAR-TallBeardedWarrior, and the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith shielding their eyes slightly as dazzling golden light washes across the forge floor; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 249
+
+Use - sheet reference CHAR-YoungMan, CHAR-TallBeardedWarrior, CHAR-GiantBeardedBlacksmith
+Create a full-colour 3:4 vertical comic page (Page 249) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: WARM FORGE FIRELIGHT INTERRUPTED BY BRILLIANT GOLDEN SKY-BEAM — hearth glow in Panel 1 suddenly overwhelmed by dazzling celestial gold illumination streaming from above in Panels 2–3. Panel Locations (Locked): Panel 1: Celestial Forge Workshop; Panel 2: Celestial Forge Workshop; Panel 3: Celestial Forge Workshop (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man), CHAR-TallBeardedWarrior (the tall bearded warrior), and CHAR-GiantBeardedBlacksmith (the giant bearded blacksmith) use Base sheet appearances. Panel 1: Close-up on the young man from CHAR-YoungMan glancing calmly over his shoulder with a serene, understated half-smile; speech bubble from CHAR-YoungMan reads "A learner." Panel 2: Dramatic wide vertical shot inside the celestial forge workshop as a brilliant pillar of radiant golden light suddenly streaks down from the open sky above, flooding the high stone rafters and casting crisp golden halos; radiant SFX reads "FWOOM!". Panel 3: Medium group reaction shot of the young man from CHAR-YoungMan, the tall bearded warrior from CHAR-TallBeardedWarrior, and the giant bearded blacksmith from CHAR-GiantBeardedBlacksmith looking up as dazzling golden light washes across the forge floor; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "249" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 250 — The King Awakens
+
+**Scene:** Celestial Forge Workshop — A Royal Summons  
+**Characters used:** CHAR-TallBeardedWarrior (the tall bearded warrior)  
+**Active location(s):** CHAR-TallBeardedWarrior -> Stone-and-iron celestial forge workshop  
+**Active character states:** CHAR-TallBeardedWarrior -> Base sheet (overjoyed, eyes lifted skyward)  
+**Panels on this page:** 3  
+**Story part:** Part 250  
+**Exact source excerpt:**
+
+> Thor looked up suddenly: "It's my father calling me!
+> He's awake!"
+
+**Page description:** Recognizing the golden beam immediately, the tall bearded warrior snaps his head upward with sudden relief and joy, proclaiming that his father has awakened and is summoning him.
+
+**Panel 1:** Low-angle medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior snapping his head upward toward the descending golden radiance, his crimson cape stirring in the sudden breeze; no dialogue.  
+**Panel 2:** Close-up on the face of the tall bearded warrior from CHAR-TallBeardedWarrior bathed in brilliant golden light, recognition flashing across his eyes; speech bubble from CHAR-TallBeardedWarrior reads "It's my father calling me!"  
+**Panel 3:** Dynamic medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior clenching his fist in pure relief and breaking into a bright, triumphant grin; speech bubble from CHAR-TallBeardedWarrior reads "He's awake!"
+
+# FINAL IMAGE PROMPT — PAGE 250
+
+Use - sheet reference CHAR-TallBeardedWarrior
+Create a full-colour 3:4 vertical comic page (Page 250) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN SUMMONS LIGHT IN FORGE — dazzling overhead gold beam illuminating the warrior's face and armor against the dark stone forge rafters. Panel Locations (Locked): Panel 1: Celestial Forge Workshop; Panel 2: Celestial Forge Workshop; Panel 3: Celestial Forge Workshop (zero location bleed). Active Character State Overrides: CHAR-TallBeardedWarrior (the tall bearded warrior) uses Base sheet appearance. Panel 1: Low-angle medium shot of the tall bearded warrior from CHAR-TallBeardedWarrior snapping his head upward toward the descending golden radiance, his crimson cape stirring in the sudden breeze; no dialogue. Panel 2: Close-up on the face of the tall bearded warrior from CHAR-TallBeardedWarrior bathed in brilliant golden light, recognition flashing across his eyes; speech bubble from CHAR-TallBeardedWarrior reads "It's my father calling me!" Panel 3: Dynamic medium close-up of the tall bearded warrior from CHAR-TallBeardedWarrior clenching his fist in pure relief and breaking into a bright, triumphant grin; speech bubble from CHAR-TallBeardedWarrior reads "He's awake!" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "250" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 251 — Setting Down the Hammer
+
+**Scene:** Celestial Forge Workshop — Answering the Call  
+**Characters used:** CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-YoungMan -> Stone-and-iron celestial forge workshop  
+**Active character states:** CHAR-YoungMan -> Base sheet (unruffled, perceptive)  
+**Panels on this page:** 3  
+**Story part:** Part 251  
+**Exact source excerpt:**
+
+> Xiao Han put down the forging hammer and looked up at the sky: "It seems that Odin wants to see me."
+
+**Page description:** Calmly placing the heavy forging hammer back onto the anvil, the young man gazes up into the golden beam, already knowing the realm's ruler wishes to meet him.
+
+**Panel 1:** Close-up on the young man from CHAR-YoungMan neatly setting the `[Ancient Forging Hammer]` down beside the `[Forming Energy-Infused Blade]` atop the `[Star-Metal Forging Anvil & Hearth]`; no dialogue.  
+**Panel 2:** Medium shot of the young man from CHAR-YoungMan stepping smoothly out from behind the anvil, lifting his gaze toward the towering golden pillar streaming through the forge roof; no dialogue.  
+**Panel 3:** Low-angle close-up on the calm, composed face of the young man from CHAR-YoungMan bathed in golden light from above; speech bubble from CHAR-YoungMan reads "It seems the king wants to see me."
+
+# FINAL IMAGE PROMPT — PAGE 251
+
+Use - sheet reference CHAR-YoungMan
+Create a full-colour 3:4 vertical comic page (Page 251) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: RADIANT GOLDEN SUMMONS LIGHT IN FORGE — luminous overhead golden illumination mixing with warm dying embers around the anvil. Panel Locations (Locked): Panel 1: Celestial Forge Workshop; Panel 2: Celestial Forge Workshop; Panel 3: Celestial Forge Workshop (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) uses Base sheet appearance. Panel 1: Close-up on the young man from CHAR-YoungMan neatly setting a heavy broad-headed star-iron blacksmith's hammer with weathered dark bronze bands, etched angular geometric runes along its flat faces, and a thick leather-wrapped hardwood handle down beside a broad unfinished silvery-grey star-metal blade blank glowing faintly along its hammered spine with fine translucent pale-gold energy veins atop a massive trapezoidal dark-grey forged-iron anvil; no dialogue. Panel 2: Medium shot of the young man from CHAR-YoungMan stepping smoothly out from behind the anvil, lifting his gaze toward the towering golden pillar streaming through the forge roof; no dialogue. Panel 3: Low-angle close-up on the calm, composed face of the young man from CHAR-YoungMan bathed in golden light from above; speech bubble from CHAR-YoungMan reads "It seems the king wants to see me." Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "251" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 252 — Entering the Golden Throne Room
+
+**Scene:** Golden Palace Throne Room — Audience with the King  
+**Characters used:** CHAR-BeardedOlderKing (the bearded older king), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedOlderKing, CHAR-YoungMan -> Golden Palace Throne Room  
+**Active character states:** CHAR-BeardedOlderKing -> Base sheet (regal gold-armored robes, eyepatch, seated upright with sovereign authority); CHAR-YoungMan -> Base sheet (calm upright stride)  
+**Panels on this page:** 3  
+**Story part:** Part 252  
+**Exact source excerpt:**
+
+> Asgard Throne Room
+> Odin sat upright on the throne, staring at Xiao Han who walked in with his one eye.
+
+**Page description:** The scene shifts to the monumental Golden Palace Throne Room where the bearded older king sits upright atop the stepped dais, fixing his single piercing eye upon the young man as he walks down the grand aisle.
+
+**Panel 1:** Extreme wide establishing shot of the `[Golden Palace Throne Room]`, soaring sunlit honey-gold pillars framing the long polished aisle as the young man from CHAR-YoungMan walks steadily toward the distant stepped dais; styled location label reads "GOLDEN PALACE THRONE ROOM".  
+**Panel 2:** High-regal medium shot of the bearded older king from CHAR-BeardedOlderKing sitting ramrod-straight upon his ornate high-backed golden throne, hands resting calmly on the gilded armrests, gazing down the hall; no dialogue.  
+**Panel 3:** Tense over-the-shoulder perspective from behind the young man from CHAR-YoungMan looking up the golden steps toward the bearded older king from CHAR-BeardedOlderKing staring squarely down at him with his single uncovered eye; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 252
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedOlderKing
+Create a full-colour 3:4 vertical comic page (Page 252) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MAJESTIC SUNLIT PALACE DAYTIME — warm shafts of golden sunlight streaming down through high clerestory windows across polished marble floors in all panels. Panel Locations (Locked): Panel 1: Golden Palace Throne Room; Panel 2: Golden Palace Throne Room; Panel 3: Golden Palace Throne Room (zero location bleed). Active Character State Overrides: CHAR-BeardedOlderKing (the bearded older king) and CHAR-YoungMan (the young man) use Base sheet appearances. Panel 1: Extreme wide establishing shot of a monumental vaulted hall of polished honey-gold marble and tall fluted pillars rising toward a sunlit clerestory, with a raised stepped dais leading to an ornate high-backed golden throne and long crimson-and-gold ceremonial banners, as the young man from CHAR-YoungMan walks steadily down the long polished aisle toward the distant dais; styled location label reads "GOLDEN PALACE THRONE ROOM". Panel 2: Regal medium shot of the bearded older king from CHAR-BeardedOlderKing sitting ramrod-straight upon his ornate high-backed golden throne, hands resting calmly on the gilded armrests, gazing down the hall; no dialogue. Panel 3: Tense over-the-shoulder perspective from behind the young man from CHAR-YoungMan looking up the golden steps toward the bearded older king from CHAR-BeardedOlderKing staring squarely down at him with his single uncovered eye; no dialogue. Lettering rules: Include ONLY the exact quoted location label above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "252" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 253 — The Sovereign Gaze
+
+**Scene:** Golden Palace Throne Room — Weighing the Visitor  
+**Characters used:** CHAR-BeardedOlderKing (the bearded older king), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedOlderKing, CHAR-YoungMan -> Golden Palace Throne Room  
+**Active character states:** CHAR-BeardedOlderKing -> Base sheet (imposing, deeply perceptive gaze); CHAR-YoungMan -> Base sheet (standing firm under the pressure)  
+**Panels on this page:** 3  
+**Story part:** Part 253  
+**Exact source excerpt:**
+
+> His eyes were deep and majestic, as if he could see through everything.
+
+**Page description:** A silent weight settles over the throne room as the king's ancient, piercing single eye studies the young man as though seeing straight through every hidden layer.
+
+**Panel 1:** Extreme close-up on the bearded older king from CHAR-BeardedOlderKing's single uncovered eye, deep and ancient with a faint golden gleam of royal wisdom and power; narrator box reads "His gaze was deep and majestic...".  
+**Panel 2:** Medium-wide shot of the young man from CHAR-YoungMan standing motionless at the foot of the golden dais inside the `[Golden Palace Throne Room]`, bathed in a shaft of sunlight as an unspoken pressure fills the grand hall; no dialogue.  
+**Panel 3:** Tight close-up of the young man from CHAR-YoungMan meeting the sovereign gaze without flinching, expression steady and unreadable; narrator box reads "...as if he could see straight through everything."
+
+# FINAL IMAGE PROMPT — PAGE 253
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedOlderKing
+Create a full-colour 3:4 vertical comic page (Page 253) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MAJESTIC SUNLIT PALACE DAYTIME — dramatic sunbeams cutting across the honey-gold throne hall, emphasizing the solemn tension across all panels. Panel Locations (Locked): Panel 1: Golden Palace Throne Room; Panel 2: Golden Palace Throne Room; Panel 3: Golden Palace Throne Room (zero location bleed). Active Character State Overrides: CHAR-BeardedOlderKing (the bearded older king) and CHAR-YoungMan (the young man) use Base sheet appearances. Panel 1: Extreme close-up on the single uncovered eye of the bearded older king from CHAR-BeardedOlderKing, deep and ancient with a faint golden gleam of royal wisdom and authority; narrator box reads "His gaze was deep and majestic...". Panel 2: Medium-wide shot of the young man from CHAR-YoungMan standing motionless at the foot of the golden dais inside a monumental vaulted hall of polished honey-gold marble and tall fluted pillars, bathed in a shaft of sunlight as an unspoken pressure fills the hall; no dialogue. Panel 3: Tight close-up of the young man from CHAR-YoungMan meeting the sovereign gaze without flinching, expression steady and unreadable; narrator box reads "...as if he could see straight through everything." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "253" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 254 — Visitor from the Mortal Realm
+
+**Scene:** Golden Palace Throne Room — The King Speaks  
+**Characters used:** CHAR-BeardedOlderKing (the bearded older king), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedOlderKing, CHAR-YoungMan -> Golden Palace Throne Room  
+**Active character states:** CHAR-BeardedOlderKing -> Base sheet (measured, resonant authority); CHAR-YoungMan -> Base sheet (attentive, calm)  
+**Panels on this page:** 3  
+**Story part:** Part 254  
+**Exact source excerpt:**
+
+> "Visitors from the atrium."
+> Odin spoke slowly.
+> "Your power is special."
+
+**Page description:** Breaking the solemn silence, the bearded older king addresses the visitor from the mortal realm in a slow, resonant voice, remarking on the singular nature of his power.
+
+**Panel 1:** Low-angle medium shot looking up at the bearded older king from CHAR-BeardedOlderKing enthroned beneath tall crimson-and-gold banners inside the `[Golden Palace Throne Room]`; speech bubble from CHAR-BeardedOlderKing reads "Visitor from the mortal realm."  
+**Panel 2:** Medium close-up of the young man from CHAR-YoungMan standing calmly with relaxed hands at his sides, listening respectfully as sunlight glints across the polished marble floor; no dialogue.  
+**Panel 3:** Close-up on the bearded older king from CHAR-BeardedOlderKing leaning slightly forward, his single eye narrowed in thoughtful assessment; speech bubble from CHAR-BeardedOlderKing reads "Your power is most unusual."
+
+# FINAL IMAGE PROMPT — PAGE 254
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedOlderKing
+Create a full-colour 3:4 vertical comic page (Page 254) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MAJESTIC SUNLIT PALACE DAYTIME — warm golden clerestory sunlight illuminating the throne dais and marble floor across all panels. Panel Locations (Locked): Panel 1: Golden Palace Throne Room; Panel 2: Golden Palace Throne Room; Panel 3: Golden Palace Throne Room (zero location bleed). Active Character State Overrides: CHAR-BeardedOlderKing (the bearded older king) and CHAR-YoungMan (the young man) use Base sheet appearances. Panel 1: Low-angle medium shot looking up at the bearded older king from CHAR-BeardedOlderKing enthroned beneath tall crimson-and-gold banners inside a monumental vaulted hall of polished honey-gold marble and tall fluted pillars; speech bubble from CHAR-BeardedOlderKing reads "Visitor from the mortal realm." Panel 2: Medium close-up of the young man from CHAR-YoungMan standing calmly with relaxed hands at his sides, listening respectfully as sunlight glints across the polished marble floor; no dialogue. Panel 3: Close-up on the bearded older king from CHAR-BeardedOlderKing leaning slightly forward, his single eye narrowed in thoughtful assessment; speech bubble from CHAR-BeardedOlderKing reads "Your power is most unusual." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "254" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 255 — Power That Belongs to Me
+
+**Scene:** Golden Palace Throne Room — Calm Defiance  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedOlderKing (the bearded older king)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedOlderKing -> Golden Palace Throne Room  
+**Active character states:** CHAR-YoungMan -> Base sheet (serene self-assurance); CHAR-BeardedOlderKing -> Base sheet (measuring his guest's poise)  
+**Panels on this page:** 3  
+**Story part:** Part 255  
+**Exact source excerpt:**
+
+> Xiao Han looked him in the eye calmly: "My power belongs to me."
+
+**Page description:** Unintimidated by the ancient monarch's majesty, the young man meets his eye squarely and declares with quiet certainty that his power belongs solely to himself.
+
+**Panel 1:** Eye-level medium shot of the young man from CHAR-YoungMan standing tall before the golden steps of the `[Golden Palace Throne Room]`, shoulders squared and expression utterly serene; no dialogue.  
+**Panel 2:** Tight close-up on the face of the young man from CHAR-YoungMan gazing straight upward with quiet, unshakable resolve; speech bubble from CHAR-YoungMan reads "My power belongs to me."  
+**Panel 3:** Medium shot of the bearded older king from CHAR-BeardedOlderKing on the throne, his weathered expression remaining unreadable for a beat as he absorbs the direct answer; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 255
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedOlderKing
+Create a full-colour 3:4 vertical comic page (Page 255) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MAJESTIC SUNLIT PALACE DAYTIME — crisp warm golden sunlight streaming across the throne room across all panels. Panel Locations (Locked): Panel 1: Golden Palace Throne Room; Panel 2: Golden Palace Throne Room; Panel 3: Golden Palace Throne Room (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-BeardedOlderKing (the bearded older king) use Base sheet appearances. Panel 1: Eye-level medium shot of the young man from CHAR-YoungMan standing tall before the golden steps of a monumental vaulted hall of polished honey-gold marble and tall fluted pillars, shoulders squared and expression utterly serene; no dialogue. Panel 2: Tight close-up on the face of the young man from CHAR-YoungMan gazing straight upward with quiet, unshakable resolve; speech bubble from CHAR-YoungMan reads "My power belongs to me." Panel 3: Medium shot of the bearded older king from CHAR-BeardedOlderKing on the ornate high-backed golden throne, his weathered expression remaining unreadable for a beat as he absorbs the direct answer; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "255" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 256 — A King's Gratitude
+
+**Scene:** Golden Palace Throne Room — Expressing Thanks  
+**Characters used:** CHAR-BeardedOlderKing (the bearded older king), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedOlderKing, CHAR-YoungMan -> Golden Palace Throne Room  
+**Active character states:** CHAR-BeardedOlderKing -> Base sheet (solemn, dignified gratitude); CHAR-YoungMan -> Base sheet (composed listener)  
+**Panels on this page:** 3  
+**Story part:** Part 256  
+**Exact source excerpt:**
+
+> Odin was silent for a moment, then said, "Thor told me that you saved Asgard and stopped Loki's crazy plan."
+> "For that, I thank you."
+
+**Page description:** After a brief, thoughtful silence, the bearded older king acknowledges that the young man saved his realm and halted a mad scheme, offering a monarch's formal gratitude.
+
+**Panel 1:** Medium close-up of the bearded older king from CHAR-BeardedOlderKing sitting quietly for a reflective moment, his posture softening slightly against the gilded throne back; no dialogue.  
+**Panel 2:** Medium-wide shot across the `[Golden Palace Throne Room]` dais as the bearded older king from CHAR-BeardedOlderKing addresses the young man from CHAR-YoungMan standing below; speech bubble from CHAR-BeardedOlderKing reads "My son told me you saved this realm and stopped that mad scheme."  
+**Panel 3:** Close-up on the bearded older king from CHAR-BeardedOlderKing inclining his bearded head in a rare, dignified gesture of royal gratitude; speech bubble from CHAR-BeardedOlderKing reads "For that, I thank you."
+
+# FINAL IMAGE PROMPT — PAGE 256
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedOlderKing
+Create a full-colour 3:4 vertical comic page (Page 256) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MAJESTIC SUNLIT PALACE DAYTIME — soft warm golden daylight diffusing through the high palace hall across all panels. Panel Locations (Locked): Panel 1: Golden Palace Throne Room; Panel 2: Golden Palace Throne Room; Panel 3: Golden Palace Throne Room (zero location bleed). Active Character State Overrides: CHAR-BeardedOlderKing (the bearded older king) and CHAR-YoungMan (the young man) use Base sheet appearances. Panel 1: Medium close-up of the bearded older king from CHAR-BeardedOlderKing sitting quietly for a reflective moment, his posture softening slightly against the ornate high-backed golden throne; no dialogue. Panel 2: Medium-wide shot across the raised stepped dais of a monumental vaulted hall of polished honey-gold marble and tall fluted pillars as the bearded older king from CHAR-BeardedOlderKing addresses the young man from CHAR-YoungMan standing below; speech bubble from CHAR-BeardedOlderKing reads "My son told me you saved this realm and stopped that mad scheme." Panel 3: Close-up on the bearded older king from CHAR-BeardedOlderKing inclining his bearded head in a rare, dignified gesture of royal gratitude; speech bubble from CHAR-BeardedOlderKing reads "For that, I thank you." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "256" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 257 — Questioning His Motives
+
+**Scene:** Golden Palace Throne Room — Probing Deeper  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedOlderKing (the bearded older king)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedOlderKing -> Golden Palace Throne Room  
+**Active character states:** CHAR-YoungMan -> Base sheet (modest nod); CHAR-BeardedOlderKing -> Base sheet (suddenly probing and sharp)  
+**Panels on this page:** 3  
+**Story part:** Part 257  
+**Exact source excerpt:**
+
+> Xiao Han nodded: "I just did what I should do."
+> "But you stayed in Asgard not just for 'study', right?"
+
+**Page description:** The young man accepts the king's thanks with a modest nod, only for the bearded older king to immediately pivot and challenge his true reason for lingering in the golden realm.
+
+**Panel 1:** Medium close-up of the young man from CHAR-YoungMan giving a courteous, understated nod inside the sunlit `[Golden Palace Throne Room]`; speech bubble from CHAR-YoungMan reads "I only did what needed to be done."  
+**Panel 2:** Wide two-shot framing both figures along the golden stepped dais as the atmosphere abruptly tightens between monarch and guest; no dialogue.  
+**Panel 3:** Medium shot of the bearded older king from CHAR-BeardedOlderKing resting his chin lightly against his knuckles on the throne, speaking with probing intensity; speech bubble from CHAR-BeardedOlderKing reads "Yet you stayed here for more than mere 'study', didn't you?"
+
+# FINAL IMAGE PROMPT — PAGE 257
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedOlderKing
+Create a full-colour 3:4 vertical comic page (Page 257) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MAJESTIC SUNLIT PALACE DAYTIME — warm sunlight with deeper dramatic contrast across the throne dais as the conversation turns probing. Panel Locations (Locked): Panel 1: Golden Palace Throne Room; Panel 2: Golden Palace Throne Room; Panel 3: Golden Palace Throne Room (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-BeardedOlderKing (the bearded older king) use Base sheet appearances. Panel 1: Medium close-up of the young man from CHAR-YoungMan giving a courteous, understated nod inside a monumental vaulted hall of polished honey-gold marble and tall fluted pillars; speech bubble from CHAR-YoungMan reads "I only did what needed to be done." Panel 2: Wide two-shot framing both the young man from CHAR-YoungMan and the bearded older king from CHAR-BeardedOlderKing along the raised stepped dais as the atmosphere abruptly tightens; no dialogue. Panel 3: Medium shot of the bearded older king from CHAR-BeardedOlderKing resting his chin lightly against his knuckles on the ornate high-backed golden throne, speaking with probing intensity; speech bubble from CHAR-BeardedOlderKing reads "Yet you stayed here for more than mere 'study', didn't you?" Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "257" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 258 — A Razor-Sharp Gaze
+
+**Scene:** Golden Palace Throne Room — Silent Pressure  
+**Characters used:** CHAR-BeardedOlderKing (the bearded older king), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedOlderKing, CHAR-YoungMan -> Golden Palace Throne Room  
+**Active character states:** CHAR-BeardedOlderKing -> Base sheet (single eye narrowed to a razor-sharp glare); CHAR-YoungMan -> Base sheet (unmoved)  
+**Panels on this page:** 3  
+**Story part:** Part 258  
+**Exact source excerpt:**
+
+> Odin's eyes sharpened.
+
+**Page description:** The bearded older king's single eye narrows to a piercing, hawk-like glare as royal tension crackles silently across the gilded hall, testing whether the young man will falter.
+
+**Panel 1:** Tight dramatic close-up on the bearded older king from CHAR-BeardedOlderKing as his single uncovered eye narrows razor-sharp, brows furrowing with formidable sovereign intensity; no dialogue.  
+**Panel 2:** High-contrast wide shot from the side of the `[Golden Palace Throne Room]` showing the long golden shaft of light dividing the enthroned king from CHAR-BeardedOlderKing and the lone standing young man from CHAR-YoungMan; no dialogue.  
+**Panel 3:** Close-up on the young man from CHAR-YoungMan standing completely still, his expression calm and unbothered as he prepares an honest reply; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 258
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedOlderKing
+Create a full-colour 3:4 vertical comic page (Page 258) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MAJESTIC SUNLIT PALACE DAYTIME WITH HIGH CONTRAST — crisp golden shafts of light cutting through deeper architectural shadows to heighten the silent showdown across all panels. Panel Locations (Locked): Panel 1: Golden Palace Throne Room; Panel 2: Golden Palace Throne Room; Panel 3: Golden Palace Throne Room (zero location bleed). Active Character State Overrides: CHAR-BeardedOlderKing (the bearded older king) and CHAR-YoungMan (the young man) use Base sheet appearances. Panel 1: Tight dramatic close-up on the bearded older king from CHAR-BeardedOlderKing as his single uncovered eye narrows razor-sharp, brows furrowing with formidable sovereign intensity; no dialogue. Panel 2: High-contrast wide shot from the side of a monumental vaulted hall of polished honey-gold marble and tall fluted pillars showing a long golden shaft of light dividing the enthroned bearded older king from CHAR-BeardedOlderKing and the lone standing young man from CHAR-YoungMan; no dialogue. Panel 3: Close-up on the young man from CHAR-YoungMan standing completely still, his expression calm and unbothered as he prepares an honest reply; no dialogue. Lettering rules: Zero dialogue, captions, or SFX on this page. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "258" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 259 — Knowledge Is Power
+
+**Scene:** Golden Palace Throne Room — Candid Philosophy  
+**Characters used:** CHAR-YoungMan (the young man), CHAR-BeardedOlderKing (the bearded older king)  
+**Active location(s):** CHAR-YoungMan, CHAR-BeardedOlderKing -> Golden Palace Throne Room  
+**Active character states:** CHAR-YoungMan -> Base sheet (candid, resolute); CHAR-BeardedOlderKing -> Base sheet (listening closely)  
+**Panels on this page:** 3  
+**Story part:** Part 259  
+**Exact source excerpt:**
+
+> Xiao Han didn't evade the question: "Knowledge is power, and power allows me to better control my own destiny."
+
+**Page description:** Refusing to dodge or flatter, the young man answers directly that knowledge brings power, and power lets him hold his own destiny in his hands.
+
+**Panel 1:** Medium shot of the young man from CHAR-YoungMan stepping half a pace closer to the foot of the golden dais inside the `[Golden Palace Throne Room]`, meeting the king's eyes openly; speech bubble from CHAR-YoungMan reads "Knowledge is power."  
+**Panel 2:** Close-up on the young man from CHAR-YoungMan slowly closing one hand into a steady, deliberate fist before his chest, eyes gleaming with quiet ambition; speech bubble from CHAR-YoungMan reads "And power allows me to control my own destiny."  
+**Panel 3:** Medium close-up on the bearded older king from CHAR-BeardedOlderKing on the throne, his sharp gaze softening a fraction as he weighs the blunt honesty of the reply; no dialogue.
+
+# FINAL IMAGE PROMPT — PAGE 259
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedOlderKing
+Create a full-colour 3:4 vertical comic page (Page 259) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MAJESTIC SUNLIT PALACE DAYTIME — warm natural golden sunlight illuminating the throne hall across all panels. Panel Locations (Locked): Panel 1: Golden Palace Throne Room; Panel 2: Golden Palace Throne Room; Panel 3: Golden Palace Throne Room (zero location bleed). Active Character State Overrides: CHAR-YoungMan (the young man) and CHAR-BeardedOlderKing (the bearded older king) use Base sheet appearances. Panel 1: Medium shot of the young man from CHAR-YoungMan stepping half a pace closer to the foot of the raised stepped dais inside a monumental vaulted hall of polished honey-gold marble and tall fluted pillars, meeting the king's eyes openly; speech bubble from CHAR-YoungMan reads "Knowledge is power." Panel 2: Close-up on the young man from CHAR-YoungMan slowly closing one hand into a steady, deliberate fist before his chest, eyes gleaming with quiet ambition; speech bubble from CHAR-YoungMan reads "And power allows me to control my own destiny." Panel 3: Medium close-up on the bearded older king from CHAR-BeardedOlderKing on the ornate high-backed golden throne, his sharp gaze softening a fraction as he weighs the blunt honesty of the reply; no dialogue. Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "259" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 260 — Royal Permission Granted
+
+**Scene:** Golden Palace Throne Room — The King's Verdict  
+**Characters used:** CHAR-BeardedOlderKing (the bearded older king), CHAR-YoungMan (the young man)  
+**Active location(s):** CHAR-BeardedOlderKing, CHAR-YoungMan -> Golden Palace Throne Room  
+**Active character states:** CHAR-BeardedOlderKing -> Base sheet (leaning back into the throne, authoritative calm); CHAR-YoungMan -> Base sheet (poised, attentive)  
+**Panels on this page:** 3  
+**Story part:** Part 260  
+**Exact source excerpt:**
+
+> Odin stared at him for a long time, and finally leaned back on the throne: "Okay, you can stay and learn the knowledge of Asgard.
+
+**Page description:** After a long, measuring silence, the bearded older king leans back against his golden throne and grants the young man formal permission to remain and study the realm's accumulated wisdom.
+
+**Panel 1:** Close-up on the bearded older king from CHAR-BeardedOlderKing holding his long, steady gaze in silence while dust motes drift slowly through the golden sunbeams; no dialogue.  
+**Panel 2:** Medium shot of the bearded older king from CHAR-BeardedOlderKing leaning back comfortably against the tall gilded backrest of his throne, releasing the tension in the `[Golden Palace Throne Room]`; speech bubble from CHAR-BeardedOlderKing reads "Very well."  
+**Panel 3:** Wide shot from behind the young man from CHAR-YoungMan looking up at the bearded older king from CHAR-BeardedOlderKing gesturing permissively across the grand golden hall; speech bubble from CHAR-BeardedOlderKing reads "You may stay and study the wisdom of this realm."
+
+# FINAL IMAGE PROMPT — PAGE 260
+
+Use - sheet reference CHAR-YoungMan, CHAR-BeardedOlderKing
+Create a full-colour 3:4 vertical comic page (Page 260) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: MAJESTIC SUNLIT PALACE DAYTIME — warm golden sunbeams drifting with light dust motes across the grand throne hall in all panels. Panel Locations (Locked): Panel 1: Golden Palace Throne Room; Panel 2: Golden Palace Throne Room; Panel 3: Golden Palace Throne Room (zero location bleed). Active Character State Overrides: CHAR-BeardedOlderKing (the bearded older king) and CHAR-YoungMan (the young man) use Base sheet appearances. Panel 1: Close-up on the bearded older king from CHAR-BeardedOlderKing holding his long, steady gaze in silence while dust motes drift slowly through the golden sunbeams; no dialogue. Panel 2: Medium shot of the bearded older king from CHAR-BeardedOlderKing leaning back comfortably against the tall gilded backrest of his ornate high-backed golden throne, releasing the tension in the hall; speech bubble from CHAR-BeardedOlderKing reads "Very well." Panel 3: Wide shot from behind the young man from CHAR-YoungMan looking up at the bearded older king from CHAR-BeardedOlderKing gesturing permissively across a monumental vaulted hall of polished honey-gold marble and tall fluted pillars; speech bubble from CHAR-BeardedOlderKing reads "You may stay and study the wisdom of this realm." Lettering rules: Include ONLY the exact quoted speech bubbles above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "260" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

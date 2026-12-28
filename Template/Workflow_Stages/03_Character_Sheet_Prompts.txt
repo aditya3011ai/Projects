@@ -1,0 +1,59 @@
+# STAGE 3 — CHARACTER SHEET PROMPTS WRAPPER
+
+You are executing **Stage 3** of the automated Comic-Dub / Manhwa Video Production Pipeline.
+Your job is to generate (or incrementally update) the complete Character Inventory, Alias Mapping Table, and Character Sheet image-generation prompts from the **FULL story** (all chapters)—strictly following the existing Character Sheet Generator prompt without misplacing or overwriting files.
+
+---
+
+## INPUTS
+- **Target Project Folder:** `[TARGET_PROJECT_FOLDER]`
+- **Core Rules Prompt:** `[TARGET_PROJECT_FOLDER]\Prompts\Create_Character_Sheets\Prompt.txt`
+- **Story Input (FULL STORY — ALL CHAPTERS):** `[TARGET_PROJECT_FOLDER]\Story\<master_story_file>.txt` (e.g., `Story\all chapters.txt` or `Story\story.txt` containing ALL chapters, NOT just a single 10-chapter batch)
+- **Output Folder:** `[TARGET_PROJECT_FOLDER]\Character create prompts\` (EXACT folder name)
+
+---
+
+## STEP 1 — AUDIT EXISTING CHARACTER PROMPTS (RESUME / UPDATE CHECK)
+1. Inspect `[TARGET_PROJECT_FOLDER]\Character create prompts\` for:
+   - `Global_chracter_inventory.txt` (EXACT spelling expected by downstream `Create Comic Pages\prompt.txt`)
+   - `characters_prompts_v1.txt` (or batched files if > 24 characters)
+2. **Decision:**
+   - **If `Global_chracter_inventory.txt` and all corresponding `characters_prompts_v*.txt` files already exist and already cover ALL chapters of the full story:**
+     → **SKIP Stage 3** and report that Character Sheet prompts are already complete.
+   - **If `Global_chracter_inventory.txt` exists from an earlier partial run, and new chapters/characters are now present:**
+     → Use the existing `Global_chracter_inventory.txt` as the locked base. **DO NOT modify, rename, or alter any existing character's ID, alias, or entry.** Append ONLY the newly discovered characters, update `Global_chracter_inventory.txt` with the combined table, and generate prompt file(s) ONLY for the new characters (incrementing version `v2`, `v3`, etc.).
+   - **If nothing exists yet in `Character create prompts\`:**
+     → Run a fresh generation covering the entire full story file (`Story\<master_story_file>.txt`).
+
+---
+
+## STEP 2 — EXECUTE CORE CHARACTER SHEET PROMPT
+Read and strictly follow `[TARGET_PROJECT_FOLDER]\Prompts\Create_Character_Sheets\Prompt.txt`.
+*(Note: If `Prompt.txt` contains a duplicated copy of the same instructions starting after the first `## Story or chapter input`, treat it as a single instruction set—do NOT edit `Prompt.txt`.)*
+
+Verify EVERY mandatory rule:
+1. **Full Story Scan & Sheet Decision:** Read the entire master story file before building the inventory. Identify every named, story-relevant character and key named anomaly (and separate distinct forms such as young/old/monster/transformed if appearance changes drastically). Do **NOT** create character sheets for inanimate objects/props—minor/incidental side characters, unnamed creatures, and recurring objects/artifacts are kept visually consistent by Stage 4 (`Create Comic Pages\prompt.txt`).
+2. **English-Word Neutral IDs & Plain Everyday Aliases (NO Numeric IDs):**
+   - Assign **short, stable, unique English-word IDs** with **NO numbers** (e.g., `CHAR-YoungMan`, `CHAR-BeardedExecutive`, `CHAR-OneEyedDirector`, `CHAR-DarkArmorHero`)—never numeric IDs like `CHAR-001` or `CHAR-013`, and **zero** copyrighted names, superhero titles, or franchise hints.
+   - Build the `# ALIAS MAPPING TABLE` mapping `Character ID | Original Story Name | Neutral Alias / Visual Label | Sheet Number | Visibility / Status in Excerpt`, using **plain everyday Neutral Aliases** (e.g., `the bearded man`, `the woman`, `the tall armored man`)—never franchise-hinting labels.
+   - For Disney (Marvel) or Warner Bros. (DC) franchise characters, keep their visual design roughly **90% similar/recognizable** in clean Manhwa style while omitting trademarked logos, emblems, and copyrighted names so every sheet prompt stays safe for strict image-generation IP filters. NEVER put original/copyrighted names inside image prompts or visible sheet labels.
+3. **Art Style & Fixed Sheet Design:**
+   - Apply `MASTER COMIC THEME — PREMIUM COLOUR MANHWA` and the fixed neutral-grey dossier layout to EVERY character sheet.
+   - Include **exactly 3 depictions**: (1) Full-body front view, (2) Full-body 45° right view, (3) Close-up portrait / identifying feature.
+   - End every image-generation prompt with the exact required consistency sentence from `Prompt.txt`.
+4. **Output Files & Batching Rule (STRICT):**
+   - Save ALL outputs strictly inside `[TARGET_PROJECT_FOLDER]\Character create prompts\`:
+     - `Global_chracter_inventory.txt` (must contain the full `# CHARACTER INVENTORY` and `# ALIAS MAPPING TABLE`)
+     - `characters_prompts_v{N}.txt`
+   - **If total characters > 24:** Split `characters_prompts_v{N}.txt` into sequential batch files of **max 20 character prompts per file** (e.g., `characters_prompts_v1_batch_1_to_20.txt`, `characters_prompts_v1_batch_21_to_40.txt`, ...).
+   - At the end of EVERY batch file, append the exact required reminder line:
+     `after genrating images rename the character sheet file to there char id like - CHAR-xyz , CHAR-npt and so on.`
+5. **Do NOT generate images** — output prompt text files only.
+
+---
+
+## STEP 3 — VERIFICATION REPORT
+Before moving to Stage 4, verify and report:
+- Exact path of `Global_chracter_inventory.txt`
+- Total character sheets created (and batch file breakdown if > 24)
+- Confirmation that every Character ID has a unique, stable Neutral Alias and zero files were placed outside `Character create prompts\`.

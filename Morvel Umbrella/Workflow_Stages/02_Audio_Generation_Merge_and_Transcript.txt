@@ -1,0 +1,75 @@
+# STAGE 2 — AUDIO GENERATION, MERGING, TRANSCRIPT & PAGE COUNT PROMPT
+
+You are executing **Stage 2** of the automated Comic-Dub / Manhwa Video Production Pipeline.
+Your job is to generate narration audio for every split story part, merge each 10-chapter batch into a single audio file with a timestamped transcript, and calculate the exact Comic Page Count for each batch—with full resume support and zero duplicate work.
+
+---
+
+## INPUTS
+- **Target Project Folder:** `[TARGET_PROJECT_FOLDER]`
+- **Story Batches Folder:** `[TARGET_PROJECT_FOLDER]\Story\ch X-Y\`
+- **Audio Output Root:** `[TARGET_PROJECT_FOLDER]\Auido\` (EXACT spelling: `Auido`)
+- **Voice Config File:** `[TARGET_PROJECT_FOLDER]\Auido\saved_voices.txt`
+- **TTS Python Folder:** Pre-existing TTS Python folder (MUST NOT be created from scratch)
+
+---
+
+## STRICT GATES & RULES
+1. **TTS PYTHON FOLDER GATE (MANDATORY):**
+   - Look for the existing TTS Python folder (already present in the project or workspace environment).
+   - **DO NOT create a new TTS folder or write a replacement TTS tool from scratch.**
+   - **If the TTS Python folder is NOT present or cannot be found:** STOP immediately and ask the user to provide the path to the TTS Python folder. Wait for their reply before proceeding.
+2. **DEFAULT NARRATION VOICE ONLY:**
+   - Read `[TARGET_PROJECT_FOLDER]\Auido\saved_voices.txt`.
+   - Use the voice listed under `[DEFAULT PICKS] -> 1. Default Narration Voice` (e.g., `en-US-AndrewNeural`).
+   - Do NOT use the Host voice or other voices unless explicitly instructed by the user.
+3. **EXACT FOLDER NAME MIRRORING:**
+   - Inside `[TARGET_PROJECT_FOLDER]\Auido\`, create one subfolder per story batch using the **EXACT same folder name** as in `Story\` (e.g., `Auido\ch 1-10`, `Auido\ch 11-20`, ..., `Auido\ch 151-159`).
+4. **GENERATE PER PART — NEVER THE FULL 10-CHAPTER FILE AT ONCE:**
+   - For each batch `ch X-Y`, generate audio ONLY from `Story\ch X-Y\ch X-Y_Part-1.txt`, `ch X-Y_Part-2.txt`, ..., `ch X-Y_Part-N.txt`.
+   - **NEVER** pass the combined `ch X-Y.txt` into TTS.
+
+---
+
+## STEP 1 — AUDIT EXISTING AUDIO & TRANSCRIPTS (RESUME CHECK)
+For every batch folder `Story\ch X-Y\` (in numerical order):
+1. List all part text files in strict numerical order: `ch X-Y_Part-1.txt`, `ch X-Y_Part-2.txt`, ..., `ch X-Y_Part-N.txt`.
+2. Check `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\`:
+   - Which part audio files (`ch X-Y_Part-1.mp3`, `Part-2.mp3`, etc.) already exist AND are valid (non-zero size, readable duration > 0)?
+   - Does the merged full-batch audio file (e.g., `ch X-Y_complete.mp3`) already exist and include all parts?
+   - Does the batch transcript file (e.g., `complete-timestamped.md` or `.srt`/`.txt` produced by the TTS pipeline) already exist inside `Auido\ch X-Y\`?
+3. Report what is already done vs. what remains before generating.
+
+---
+
+## STEP 2 — GENERATE MISSING PART AUDIO
+For each batch `ch X-Y`:
+1. Ensure `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\` exists.
+2. For each `ch X-Y_Part-k.txt` whose audio is missing or invalid:
+   - Run the existing TTS Python folder's script/tool using the **Default Narration Voice** from `Auido\saved_voices.txt`.
+   - Save the generated part audio directly inside `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\` with a clean matching name (e.g., `ch X-Y_Part-k.mp3`).
+   - Verify the output file exists and has a valid duration > 0 before moving to the next part.
+3. Skip any part whose valid audio already exists.
+
+---
+
+## STEP 3 — MERGE BATCH AUDIO & GENERATE TRANSCRIPT
+For each batch `ch X-Y`, once ALL part audio files (`Part-1` through `Part-N`) are verified:
+1. **Merge Audio:**
+   - If the merged audio file does not exist (or any part was newly regenerated), concatenate all part audio files in strict numeric order (`Part-1`, `Part-2`, ..., `Part-N`) into one merged audio file inside `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\` (e.g., `ch X-Y_complete.mp3`).
+2. **Generate Transcript:**
+   - If the merged transcript does not exist inside `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\`, generate/merge the timestamped transcript for the merged audio and save it inside `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\` (prefer `complete-timestamped.md` so it plugs directly into `Prompts\Thumnail\title-description.txt` and `Prompts\video eiditing\motions.txt.txt`).
+3. **Verify:** Confirm the merged audio duration equals the sum of all part audio durations (within rounding tolerance) and the transcript is non-empty and inside `Auido\ch X-Y\`.
+
+---
+
+## STEP 4 — CALCULATE COMIC PAGE COUNT PER BATCH (5-SECOND RULE)
+For every completed batch `Auido\ch X-Y\`:
+1. Measure the exact duration of the merged audio file: `HH:MM:SS` (and exact total seconds `T`).
+2. Apply the **5-second-per-image rule**:
+   - `Page Count = round(T / 5)` (i.e., 1 comic page image for every 5 seconds of audio; e.g., `1:00:00` = `3600 seconds` → `3600 / 5 = 720 pages`).
+3. Output a clean **Audio & Page Count Summary Table** for Stage 4:
+
+| Batch Folder | Parts Generated | Merged Audio File | Duration (`MM:SS` / Total Sec) | Calculated Page Count (`Sec / 5`) | Transcript Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `ch 1-10` | `N/N` | `Auido\ch 1-10\...` | `...` | `...` | Done |

@@ -1,0 +1,534 @@
+# PAGE PLAN
+
+- **Selected page count:** 974 (Batch 48/49: Pages 941–960 — freshly generated under updated Prompt v4 + neutral CHAR-YoungMan–CHAR-CloakedSkeletalFigure inventory)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Exact sequential, contiguous, unedited division of `Story\ch 1-10\ch 1-10.txt` covering Pages 941–960 from the verified audio-derived pacing manifest.
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `[Penthouse High-Tech Laboratory]` — Spacious modern skyscraper penthouse workshop at night with polished dark-concrete floors, sleek brushed-steel workbenches, glowing pale-cyan holographic projection tables, a recessed illuminated glass armor bay along the far wall, sliding brushed-steel elevator doors, and floor-to-ceiling panoramic glass windows overlooking a glittering dark-blue metropolitan skyline.
+  - `[Blue Super-Serum Vial]` — Slender medical-grade borosilicate glass cylindrical vial (~10 cm long) capped with brushed titanium rings, filled with luminous cobalt-blue bioluminescent liquid shimmering softly from within.
+  - `[Medical Auto-Injector]` — Sleek ergonomic brushed-silver and matte-black pneumatic medical auto-injector gun with a transparent central chamber holding the glowing cobalt-blue serum vial and a tiny cyan status LED along its spine.
+  - `[Armored Exo-Suit Display Units]` — Row of three unmanned sleek crimson-and-gold metallic powered exo-armor suits standing upright inside recessed vertical glass containment bays along the laboratory wall, with faint glowing circular cyan chest reactors.
+  - `[Heavy Steel Mechanic's Wrench]` — Thick 35 cm forged chrome-vanadium steel open-end wrench with matte-silver industrial finish.
+
+---
+
+# PAGE 941 — Weapons Ineffective
+
+**Scene:** Penthouse High-Tech Laboratory — AI Tactical Assessment  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (holding glowing serum vial, amused)  
+**Panels on this page:** 3  
+**Story part:** Part 941  
+**Exact source excerpt:**
+
+> "Executed, sir," Jarvis responded, "but based on an analysis of Mr. Xiao's abilities, our weapons systems are virtually ineffective against him."
+
+**Page description:** Confirming the combat-readiness order, the AI assistant helpfully points out that their entire arsenal would be virtually useless against his superpowered partner.
+
+**Panel 1:** Close-up on the glowing golden-cyan spherical AI voice waveform pulsing above the main console inside the [Penthouse High-Tech Laboratory]; angular electronic speech box reads "Executed, sir."  
+**Panel 2:** Medium shot of a translucent pale-cyan tactical comparison chart floating above the workbench showing weapon-output bars falling flat against an off-scale energy curve; angular electronic speech box reads "However, based on our analysis of your partner's abilities, our weapons are virtually ineffective against him."  
+**Panel 3:** Medium close-up on the bearded man from CHAR-BeardedMan standing by the operating workbench, holding the glowing [Blue Super-Serum Vial] near eye level with a knowing smile.
+
+# FINAL IMAGE PROMPT — PAGE 941
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 941) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — golden-cyan AI waveform glow, pale-cyan tactical hologram charts, and vivid cobalt-blue radiance from the serum vial across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Recurring Locked Objects: Slender borosilicate glass cylindrical vial (~10 cm) capped with brushed titanium rings and filled with luminous cobalt-blue liquid. Panel 1: Close-up on a glowing golden-cyan spherical AI voice waveform pulsing above the main console inside the penthouse workshop; angular electronic speech box reads "Executed, sir." Panel 2: Medium shot of a floating pale-cyan tactical comparison chart showing weapon-output bars dwarfed by an off-scale energy curve; angular electronic speech box reads "However, based on our analysis of your partner's abilities, our weapons are virtually ineffective against him." Panel 3: Medium close-up on the bearded man from CHAR-BeardedMan standing by the workbench holding the glowing cobalt-blue serum vial with a knowing smile. Lettering rules: Include ONLY the exact quoted electronic speech boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "941" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 942 — Not Meant for Him
+
+**Scene:** Penthouse High-Tech Laboratory — The Real Target  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (smiling slyly at the glowing vial)  
+**Panels on this page:** 3  
+**Story part:** Part 942  
+**Exact source excerpt:**
+
+> Tony looked at the liquid in the test tube, a smile on his face: "Who said it was used to deal with Xiao?"
+
+**Page description:** Smiling calmly as he gazes at the shimmering cobalt-blue formula, the bearded man clarifies that the armor fleet was never meant to fight his partner.
+
+**Panel 1:** Extreme close-up on the [Blue Super-Serum Vial] (slender borosilicate glass cylindrical vial capped with brushed titanium rings, filled with luminous cobalt-blue liquid) glowing vividly against the shadowy backdrop of the [Penthouse High-Tech Laboratory].  
+**Panel 2:** Medium close-up on the bearded man from CHAR-BeardedMan looking fondly at the shimmering blue liquid with a sharp, confident smile; speech bubble reads "Who ever said it was meant for him?"  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan reaching smoothly with his other hand toward the sterile steel tray where the [Medical Auto-Injector] awaits.
+
+# FINAL IMAGE PROMPT — PAGE 942
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 942) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — luminous cobalt-blue glow from the serum vial reflecting across brushed steel and warm overhead spotlights across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Recurring Locked Objects: Slender borosilicate glass cylindrical vial (~10 cm) capped with brushed titanium rings and filled with luminous cobalt-blue liquid; sleek ergonomic brushed-silver and matte-black pneumatic medical auto-injector gun with a transparent central chamber and cyan status LED. Panel 1: Extreme close-up on the titanium-capped cobalt-blue serum vial glowing vividly against the shadowy penthouse workshop. Panel 2: Medium close-up on the bearded man from CHAR-BeardedMan gazing at the shimmering blue vial with a sharp, confident smile; speech bubble reads "Who ever said it was meant for him?" Panel 3: Medium shot of the bearded man from CHAR-BeardedMan reaching toward the sterile steel tray where the brushed-silver and matte-black pneumatic medical auto-injector rests. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "942" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 943 — Loading the Auto-Injector
+
+**Scene:** Penthouse High-Tech Laboratory — Priming the Serum  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (eyes sharpening, loading vial into injector)  
+**Panels on this page:** 3  
+**Story part:** Part 943  
+**Exact source excerpt:**
+
+> He placed the serum into the auto-injector, his eyes sharpening.
+
+**Page description:** Sliding the glowing blue vial cleanly into the pneumatic auto-injector, the bearded man locks the chamber shut as his gaze turns razor-sharp.
+
+**Panel 1:** Tight close-up on the hands of the bearded man from CHAR-BeardedMan sliding the [Blue Super-Serum Vial] neatly into the transparent central chamber of the [Medical Auto-Injector] (sleek ergonomic brushed-silver and matte-black pneumatic medical auto-injector gun with tiny cyan status LED).  
+**Panel 2:** Extreme close-up as the brushed-silver breech of the [Medical Auto-Injector] clicks shut with a bright cyan LED pulse and soft pneumatic whine; SFX: `CLICK—BEEP!`.  
+**Panel 3:** Tight close-up on the bearded man from CHAR-BeardedMan's eyes narrowing with razor-sharp focus, cobalt-blue light from the primed injector gleaming across his face.
+
+# FINAL IMAGE PROMPT — PAGE 943
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 943) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — bright cobalt-blue glow radiating from the loaded auto-injector chamber against dark brushed steel and midnight shadows across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Recurring Locked Objects: Slender borosilicate glass cylindrical vial (~10 cm) capped with brushed titanium rings and filled with luminous cobalt-blue liquid; sleek ergonomic brushed-silver and matte-black pneumatic medical auto-injector gun with transparent central chamber and cyan status LED. Panel 1: Tight close-up on the hands of the bearded man from CHAR-BeardedMan sliding the glowing cobalt-blue serum vial into the transparent central chamber of the brushed-silver and matte-black pneumatic auto-injector. Panel 2: Extreme close-up as the silver breech of the auto-injector locks shut and its cyan status LED lights up; SFX reads "CLICK—BEEP!". Panel 3: Tight close-up on the bearded man from CHAR-BeardedMan's eyes sharpening with intense focus, cobalt-blue light gleaming across his face. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "943" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 944 — Confirming the Threat
+
+**Scene:** Penthouse High-Tech Laboratory — Reading the Chessboard  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (holding primed auto-injector, deeply analytical)  
+**Panels on this page:** 3  
+**Story part:** Part 944  
+**Exact source excerpt:**
+
+> The sudden visit from SHIELD confirmed his guess that Fury would not easily let go of someone like Xiao Han.
+
+**Page description:** Holding the primed auto-injector at his workbench, the bearded man pieces together the chess moves: tonight's sudden visit proves the agency will never leave his partner alone.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan standing beside the brushed-steel workbench inside the [Penthouse High-Tech Laboratory], turning the primed [Medical Auto-Injector] thoughtfully in his hand; narrator box reads "Tonight's sudden visit had confirmed his worst suspicion."  
+**Panel 2:** Medium close-up on the bearded man from CHAR-BeardedMan glancing briefly toward the closed brushed-steel elevator doors across the shadowy room; narrator box reads "That one-eyed director would never easily let go of someone that powerful."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan's determined profile illuminated by the cool cyan glow of the primed injector.
+
+# FINAL IMAGE PROMPT — PAGE 944
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 944) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — luminous cobalt-blue light from the primed auto-injector and cool ambient console glow across the quiet midnight workshop across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Recurring Locked Objects: Sleek ergonomic brushed-silver and matte-black pneumatic medical auto-injector gun holding the glowing cobalt-blue serum vial inside its transparent central chamber. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan standing by the steel workbench inside the penthouse workshop turning the primed auto-injector thoughtfully in his hand; narrator box reads "Tonight's sudden visit had confirmed his worst suspicion." Panel 2: Medium close-up on the bearded man from CHAR-BeardedMan glancing toward the closed brushed-steel elevator doors across the shadowy room; narrator box reads "That one-eyed director would never easily let go of someone that powerful." Panel 3: Close-up on the bearded man from CHAR-BeardedMan's determined profile lit by the cobalt-blue glow of the injector. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "944" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 945 — Enemies in the Shadows
+
+**Scene:** Penthouse High-Tech Laboratory — A Deeper Danger  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (grave, alert to hidden enemies)  
+**Panels on this page:** 3  
+**Story part:** Part 945  
+**Exact source excerpt:**
+
+> And if Hydra has indeed infiltrated SHIELD, then a more dangerous enemy may already be operating in the shadows.
+
+**Page description:** Considering the deeper implication of a compromised intelligence agency, the bearded man realizes an even deadlier enemy is already moving unseen in the shadows.
+
+**Panel 1:** Atmospheric wide shot inside the [Penthouse High-Tech Laboratory] showing the bearded man from CHAR-BeardedMan standing beneath a single spotlight while long, jagged shadows stretch across the dark concrete floor toward the panoramic windows; narrator box reads "And if that hidden syndicate truly had infiltrated the agency..."  
+**Panel 2:** Conceptual shadowy close-up framing the dark night city skyline beyond the rain-misty panoramic glass, where dark storm clouds gather over the glowing towers like an unseen web; narrator box reads "...then an even deadlier enemy was already moving in the shadows."  
+**Panel 3:** Tight close-up on the bearded man from CHAR-BeardedMan setting his jaw decisively, ready to upgrade everything—starting with his armor and himself.
+
+# FINAL IMAGE PROMPT — PAGE 945
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 945) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — moody overhead spotlight casting long dark shadows across the workshop toward the dark cloud-swept night skyline across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory (view out panoramic window); Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Atmospheric wide shot inside the penthouse workshop showing the bearded man from CHAR-BeardedMan standing under a single spotlight with long shadows stretching across the floor; narrator box reads "And if that hidden syndicate truly had infiltrated the agency..." Panel 2: Moody view through the tall panoramic workshop glass onto the dark glittering skyline beneath thickening night storm clouds; narrator box reads "...then an even deadlier enemy was already moving in the shadows." Panel 3: Tight close-up on the bearded man from CHAR-BeardedMan setting his jaw with fierce determination. Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "945" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 946 — Holographic Blueprints
+
+**Scene:** Penthouse High-Tech Laboratory — Calling Up the Design Bay  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (setting injector down briefly, gesturing to activate holograms)  
+**Panels on this page:** 3  
+**Story part:** Part 946  
+**Exact source excerpt:**
+
+> "Prepare the holographic projection.
+
+**Page description:** Stepping up to the central projection platform, the bearded man commands his workshop to bring up the full-scale holographic design array.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan gesturing sharply upward with two fingers beside the central projection platform inside the [Penthouse High-Tech Laboratory]; speech bubble reads "Bring up the holographic projection."  
+**Panel 2:** Dynamic wide shot as circular ceiling and floor emitters hum to life (`VMMMM—`), projecting dozens of layered translucent pale-cyan CAD grids and floating engineering telemetry rings across the middle of the workshop.  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan bathed in luminous cyan holographic wireframe lines, eyes already calculating next-generation schematics.
+
+# FINAL IMAGE PROMPT — PAGE 946
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 946) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — brilliant luminous pale-cyan holographic CAD arrays flooding the center of the dark midnight workshop across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan gesturing briskly upward beside the central projection platform inside the penthouse workshop; speech bubble reads "Bring up the holographic projection." Panel 2: Dynamic wide shot as circular emitters flare with SFX reading "VMMMM—", filling the center of the workshop with layered pale-cyan CAD grids and floating engineering rings. Panel 3: Close-up on the bearded man from CHAR-BeardedMan bathed in glowing cyan wireframe light, eyes focused and calculating. Lettering rules: Include ONLY the exact quoted speech bubble and SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "946" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 947 — Redesigning the Armor
+
+**Scene:** Penthouse High-Tech Laboratory — Next-Generation Exo-Suit  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (studying exploded 3D armor wireframe)  
+**Panels on this page:** 3  
+**Story part:** Part 947  
+**Exact source excerpt:**
+
+> I want to redesign the Mark armor."
+
+**Page description:** Pulling up a full-size exploded 3D wireframe of his powered exo-armor, the bearded man declares his intention to overhaul the entire design from the ground up.
+
+**Panel 1:** Dramatic medium wide shot inside the [Penthouse High-Tech Laboratory] showing a full-scale glowing pale-cyan 3D exploded wireframe hologram of a sleek powered exo-armor suit rotating in midair before the bearded man from CHAR-BeardedMan; speech bubble reads "I'm going to redesign the exo-armor from scratch."  
+**Panel 2:** Close-up on the bearded man from CHAR-BeardedMan reaching into the glowing cyan projection to pull apart overlapping holographic chest-plate and thruster schematics with both hands.  
+**Panel 3:** Tight close-up on the glowing wireframe core inside the floating hologram pulsing brightly as new structural reinforcement arcs sketch themselves around the suit silhouette.
+
+# FINAL IMAGE PROMPT — PAGE 947
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 947) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — bright pale-cyan and electric-blue wireframe hologram illumination lighting the bearded man and workshop steel across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) uses Base sheet appearance. Panel 1: Dramatic medium wide shot inside the penthouse workshop showing a full-scale glowing pale-cyan 3D exploded wireframe hologram of a sleek powered exo-armor suit rotating before the bearded man from CHAR-BeardedMan; speech bubble reads "I'm going to redesign the exo-armor from scratch." Panel 2: Close-up on the bearded man from CHAR-BeardedMan reaching into the glowing cyan projection to pull apart overlapping holographic armor plates with both hands. Panel 3: Tight close-up on the glowing wireframe suit core pulsing as new structural reinforcement arcs sketch themselves around it. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "947" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 948 — Rolling Up His Sleeves
+
+**Scene:** Penthouse High-Tech Laboratory — Canceling the Weekend Party  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (State detail: rolling dark shirt sleeves up to mid-forearm, preparing for injection)  
+**Panels on this page:** 3  
+**Story part:** Part 948  
+**Exact source excerpt:**
+
+> Tony rolled up his sleeves.
+> "Also, contact Rod and tell him that the weekend party is cancelled.
+
+**Page description:** Rolling up his shirt sleeves to bare his forearm for the injection, the bearded man tells his AI to notify his colonel friend that this weekend's party is off.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan unbuttoning his cuff and neatly rolling his dark casual shirt sleeve up past his left forearm beside the steel operating bench inside the [Penthouse High-Tech Laboratory].  
+**Panel 2:** Medium close-up on the bearded man from CHAR-BeardedMan finishing rolling up the sleeve while speaking casually over his shoulder to the AI console; speech bubble reads "Also, message the colonel and tell him the weekend party is cancelled."  
+**Panel 3:** Close-up on his hand picking up the primed [Medical Auto-Injector] (sleek brushed-silver and matte-black pneumatic auto-injector glowing vividly with the cobalt-blue serum vial inside) from the sterile tray.
+
+# FINAL IMAGE PROMPT — PAGE 948
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 948) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — cool pale-cyan hologram glow, warm overhead spotlights, and vivid cobalt-blue radiance from the auto-injector across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet outfit with shirt sleeves rolled up neatly to mid-forearm (preserving exact face and hair from CHAR-BeardedMan). Recurring Locked Objects: Sleek ergonomic brushed-silver and matte-black pneumatic medical auto-injector gun holding the luminous cobalt-blue serum vial inside its transparent chamber. Panel 1: Close-up on the bearded man from CHAR-BeardedMan neatly rolling his dark shirt sleeve up past his left forearm beside the steel workbench inside the penthouse workshop. Panel 2: Medium close-up on the bearded man from CHAR-BeardedMan speaking over his shoulder toward the console with rolled sleeves; speech bubble reads "Also, message the colonel and tell him the weekend party is cancelled." Panel 3: Close-up on his hand gripping the primed brushed-silver and matte-black auto-injector glowing vividly with the cobalt-blue serum vial. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "948" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 949 — More Important Matters
+
+**Scene:** Penthouse High-Tech Laboratory — Positioning the Injector  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (sleeves rolled up, pressing injector against bare forearm, calm and fearless)  
+**Panels on this page:** 3  
+**Story part:** Part 949  
+**Exact source excerpt:**
+
+> I have more important things to do."
+
+**Page description:** Taking a seat on the edge of the operating chair, the bearded man presses the nozzle of the glowing auto-injector firmly against his bare forearm—he has far more important things to do.
+
+**Panel 1:** Medium shot of the bearded man from CHAR-BeardedMan sitting down calmly on the edge of the brushed-steel operating chair inside the [Penthouse High-Tech Laboratory], resting his bare left forearm steady across his knee; speech bubble reads "I have far more important things to do."  
+**Panel 2:** Tight close-up on the ergonomic nozzle of the [Medical Auto-Injector] pressing firmly against the inner bend of the bearded man from CHAR-BeardedMan's bare forearm, cobalt-blue light glowing warmly against his skin.  
+**Panel 3:** Extreme close-up on the bearded man from CHAR-BeardedMan's thumb resting cleanly over the metallic trigger button on top of the [Medical Auto-Injector], poised to press.
+
+# FINAL IMAGE PROMPT — PAGE 949
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 949) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — intense cobalt-blue light from the auto-injector chamber illuminating skin and brushed steel against the shadowy midnight workshop across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet outfit with shirt sleeves rolled up to mid-forearm (preserving exact face and hair from CHAR-BeardedMan). Recurring Locked Objects: Sleek ergonomic brushed-silver and matte-black pneumatic medical auto-injector gun holding the luminous cobalt-blue serum vial inside its transparent chamber. Panel 1: Medium shot of the bearded man from CHAR-BeardedMan sitting calmly on the operating chair inside the penthouse workshop with rolled-up sleeves, resting his bare left forearm steadily; speech bubble reads "I have far more important things to do." Panel 2: Tight close-up on the brushed-silver auto-injector nozzle pressed cleanly against the inner crease of his bare forearm, cobalt-blue glow lighting his skin. Panel 3: Extreme close-up on the bearded man from CHAR-BeardedMan's thumb poised firmly over the metallic trigger button on the auto-injector. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "949" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 950 — Injection and Sudden Warmth
+
+**Scene:** Penthouse High-Tech Laboratory — The Serum Enters His Veins  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> State Override: Base sheet outfit with rolled-up sleeves, faint luminous cobalt-blue vein glow coursing momentarily beneath his forearm skin as warmth surges through him  
+**Panels on this page:** 3  
+**Story part:** Part 950  
+**Exact source excerpt:**
+
+> As the auto-injector pushed the blue liquid into Tony's vein, a strange warmth instantly flowed through his body.
+
+**Page description:** Pressing the trigger with a crisp pneumatic hiss, the bearded man injects the luminous cobalt serum—instantly feeling an extraordinary wave of warmth rush through his entire body.
+
+**Panel 1:** Close-up on the [Medical Auto-Injector] firing cleanly against the bearded man from CHAR-BeardedMan's bare forearm as the plunger drives the luminous cobalt-blue liquid swiftly out of the transparent chamber; crisp SFX: `PSSSSHT!`.  
+**Panel 2:** Dynamic close-up along the bearded man from CHAR-BeardedMan's bare forearm as a delicate, temporary web of luminous sapphire-blue energy shimmers briefly beneath his veins and races up toward his shoulder; narrator box reads "The instant the blue serum entered his vein, a strange warmth flooded through him."  
+**Panel 3:** Medium close-up on the bearded man from CHAR-BeardedMan tilting his head slightly back with parted lips and wide eyes, breathing deeply as a radiant warm-blue aura ripples subtly around his shoulders inside the [Penthouse High-Tech Laboratory].
+
+# FINAL IMAGE PROMPT — PAGE 950
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 950) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — luminous sapphire-blue glow flaring from the auto-injector and softly radiating along the bearded man's forearm against the dark midnight workshop across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet outfit with shirt sleeves rolled up to mid-forearm, showing a faint temporary luminous sapphire-blue shimmer tracing his forearm veins during the clean medical injection (preserving exact face and hair from CHAR-BeardedMan). Recurring Locked Objects: Sleek ergonomic brushed-silver and matte-black pneumatic medical auto-injector gun with transparent serum chamber. Panel 1: Close-up on the pneumatic auto-injector firing against the bearded man from CHAR-BeardedMan's bare forearm as the cobalt-blue liquid drains cleanly from the chamber; SFX reads "PSSSSHT!". Panel 2: Dynamic close-up on his bare forearm showing a delicate temporary web of luminous sapphire-blue light shimmering beneath his veins up toward his shoulder; narrator box reads "The instant the blue serum entered his vein, a strange warmth flooded through him." Panel 3: Medium close-up on the bearded man from CHAR-BeardedMan tilting his head back slightly with wide eyes and deep breath as a subtle warm-blue shimmer ripples across his shoulders inside the penthouse workshop. Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "950" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 951 — Rebuilding from Within
+
+**Scene:** Penthouse High-Tech Laboratory — Cellular Enhancement  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (sleeves rolled up, eyes intensely alert, subtle athletic poise sharpening)  
+**Panels on this page:** 3  
+**Story part:** Part 951  
+**Exact source excerpt:**
+
+> He felt his muscle fibers reorganizing, his nerve conduction speeding up, and his senses becoming unusually sharp.
+
+**Page description:** Gripping the arms of his chair as the serum works seamlessly, the bearded man feels his muscles knit denser, his nerves accelerate, and every sense snap into crystalline clarity.
+
+**Panel 1:** Medium close-up of the bearded man from CHAR-BeardedMan gripping the brushed-steel armrests of the operating chair inside the [Penthouse High-Tech Laboratory], muscles along his bare forearms tensing cleanly as a faint blue shimmer fades into his skin; narrator box reads "He felt his muscle fibers knitting denser and stronger..."  
+**Panel 2:** Dynamic stylized cutaway hologram floating right beside him on the medical monitor displaying glowing cyan neural pathways firing rapidly in crisp golden-blue pulses; narrator box reads "...his neural reflexes accelerating..."  
+**Panel 3:** Extreme close-up on the bearded man from CHAR-BeardedMan's eyes snapping wide open with extraordinary crystalline clarity, reflecting every tiny dust mote and holographic line in the room; narrator box reads "...and every sense sharpening to razor precision."
+
+# FINAL IMAGE PROMPT — PAGE 951
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 951) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — crisp electric-cyan medical hologram light and warm overhead spotlighting illuminating the workshop across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory (neural scan strictly inside floating medical hologram); Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet outfit with shirt sleeves rolled up to mid-forearm, poised and vibrantly energized (preserving exact face and hair from CHAR-BeardedMan). Panel 1: Medium close-up of the bearded man from CHAR-BeardedMan gripping the steel armrests of his chair inside the penthouse workshop, bare forearms tensing cleanly as the faint blue glow fades; narrator box reads "He felt his muscle fibers knitting denser and stronger..." Panel 2: Close-up on a floating cyan medical hologram displaying golden-blue neural pathways lighting up rapidly; narrator box reads "...his neural reflexes accelerating..." Panel 3: Extreme close-up on the bearded man from CHAR-BeardedMan's eyes opening with razor-sharp clarity reflecting the glowing lab displays; narrator box reads "...and every sense sharpening to razor precision." Lettering rules: Include ONLY the exact quoted narrator boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "951" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 952 — Vital Signs Soaring
+
+**Scene:** Penthouse High-Tech Laboratory — Biometric Confirmation  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (sleeves rolled up, flexing fingers in wonder)  
+**Panels on this page:** 3  
+**Story part:** Part 952  
+**Exact source excerpt:**
+
+> "Vital signs are stable, and all indicators have improved significantly," Jarvis reported.
+
+**Page description:** Sweeping him with holographic biometric beams, the AI assistant reports that his vital signs are rock-steady while every single physical indicator has surged dramatically upward.
+
+**Panel 1:** Medium shot inside the [Penthouse High-Tech Laboratory] as a soft horizontal cyan biometric scanning beam sweeps cleanly down over the bearded man from CHAR-BeardedMan seated on the operating chair; angular electronic speech box reads "Vital signs are completely stable..."  
+**Panel 2:** Close-up on the floating holographic medical dashboard beside him showing green heartbeat waves, rising cellular efficiency bars, and glowing upward arrows; angular electronic speech box reads "...and every physical indicator has improved dramatically."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan slowly opening and closing his right hand in front of his face, marveling at the effortless coiled strength humming through his fingers.
+
+# FINAL IMAGE PROMPT — PAGE 952
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 952) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — crisp cyan-and-emerald biometric scan beams illuminating the bearded man and sleek steel workshop at night across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet outfit with shirt sleeves rolled up to mid-forearm (preserving exact face and hair from CHAR-BeardedMan). Panel 1: Medium shot inside the penthouse workshop as a clean horizontal cyan biometric scan beam sweeps down over the bearded man from CHAR-BeardedMan seated in the operating chair; angular electronic speech box reads "Vital signs are completely stable..." Panel 2: Close-up on a floating holographic medical dashboard displaying steady green pulse waves and sharply rising diagnostic bars; angular electronic speech box reads "...and every physical indicator has improved dramatically." Panel 3: Close-up on the bearded man from CHAR-BeardedMan slowly flexing his fingers in quiet wonder. Lettering rules: Include ONLY the exact quoted electronic speech boxes above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "952" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 953 — Staggering Numbers
+
+**Scene:** Penthouse High-Tech Laboratory — Reading Out the Metrics  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (sleeves rolled up, astonished smile growing)  
+**Panels on this page:** 3  
+**Story part:** Part 953  
+**Exact source excerpt:**
+
+> "Preliminary tests show a 240% increase in muscle density, a 180% increase in bone strength, and a significant increase in metabolism..."
+
+**Page description:** Astonishing numbers cascade across the holographic display as the AI reads out a 240% leap in muscle density, a 180% surge in bone strength, and a supercharged metabolism.
+
+**Panel 1:** Close-up on a glowing 3D holographic anatomical scan floating above the console inside the [Penthouse High-Tech Laboratory], highlighting dense blue musculature and reinforced skeletal structure with crisp floating readouts `+240%` and `+180%`.  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan leaning forward slightly to read the soaring holographic metrics hovering in front of him; angular electronic speech box reads "Preliminary scans show a 240% increase in muscle density, 180% in bone strength, and a major metabolic surge..."  
+**Panel 3:** Tight close-up on the bearded man from CHAR-BeardedMan's eyes widening in genuine amazement as a thrilled grin spreads across his face.
+
+# FINAL IMAGE PROMPT — PAGE 953
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 953) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — brilliant pale-cyan and electric-blue holographic anatomical readouts lighting the bearded man's amazed face across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet outfit with shirt sleeves rolled up to mid-forearm (preserving exact face and hair from CHAR-BeardedMan). Panel 1: Close-up on a glowing 3D holographic anatomical scan floating above the workshop console with crisp floating numeric callouts "+240%" and "+180%". Panel 2: Medium shot of the bearded man from CHAR-BeardedMan leaning forward to read the soaring holographic metrics; angular electronic speech box reads "Preliminary scans show a 240% increase in muscle density, 180% in bone strength, and a major metabolic surge..." Panel 3: Tight close-up on the bearded man from CHAR-BeardedMan's eyes widening as an exhilarated grin spreads across his face. Lettering rules: Include ONLY the exact quoted numeric callouts and electronic speech box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "953" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 954 — 16.7 Tons of Force
+
+**Scene:** Penthouse High-Tech Laboratory — Calculating Peak Output  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (sleeves rolled up, exhaling in disbelief)  
+**Panels on this page:** 3  
+**Story part:** Part 954  
+**Exact source excerpt:**
+
+> "Based on muscle density analysis, it can exert a force of 16.7 tons at full strength."
+
+**Page description:** Calculating his peak physical output, the AI projects an almost unbelievable figure: 16.7 tons of raw force at full strength.
+
+**Panel 1:** Close-up on the holographic force-projection gauge inside the [Penthouse High-Tech Laboratory] climbing past human peak limits and locking brightly onto `16.7 TONS` in crisp glowing cyan digits.  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan looking down at his own bare forearms and hands in stunned, delighted disbelief while the cyan gauge reflects across his shirt; angular electronic speech box reads "Based on muscle density analysis, peak output reaches 16.7 tons of force."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan clenching his fist gently, feeling an unprecedented surge of effortless power ready to spring.
+
+# FINAL IMAGE PROMPT — PAGE 954
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 954) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — bright cyan holographic telemetry illuminating the bearded man and brushed-steel workbench across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet outfit with shirt sleeves rolled up to mid-forearm (preserving exact face and hair from CHAR-BeardedMan). Panel 1: Close-up on a glowing holographic force gauge climbing past peak human bars and locking brightly onto "16.7 TONS". Panel 2: Medium shot of the bearded man from CHAR-BeardedMan gazing down at his own bare forearms and hands in delighted disbelief inside the penthouse workshop; angular electronic speech box reads "Based on muscle density analysis, peak output reaches 16.7 tons of force." Panel 3: Close-up on the bearded man from CHAR-BeardedMan gently clenching his fist, testing his newfound strength. Lettering rules: Include ONLY the exact quoted "16.7 TONS" readout and electronic speech box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "954" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 955 — Surpassing the Original Super-Soldier
+
+**Scene:** Penthouse High-Tech Laboratory — Benchmark Comparison  
+**Characters used:** CHAR-BeardedMan (the bearded man), CHAR-AiAssistantVoice (the AI assistant voice — voice only)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (sleeves rolled up, thrilled)  
+**Panels on this page:** 3  
+**Story part:** Part 955  
+**Exact source excerpt:**
+
+> "Sir, you have surpassed Captain America..."
+
+**Page description:** Comparing his new baseline against historical wartime super-soldier records, the AI announces that he has cleanly surpassed the legendary original super-soldier.
+
+**Panel 1:** Close-up on a holographic comparative bar graph floating above the lab console inside the [Penthouse High-Tech Laboratory], where a soaring bright-cyan performance column towers far above a lower archival baseline bar marked `GEN 1.0`.  
+**Panel 2:** Medium close-up on the golden-cyan AI waveform pulsing beside the graph; angular electronic speech box reads "Sir, your physical benchmarks have surpassed the original super-soldier..."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan flashing a bright, triumphant smirk as he plants his boots firmly on the floor, eager to test it himself.
+
+# FINAL IMAGE PROMPT — PAGE 955
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 955) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — bright cyan-and-gold holographic benchmark charts glowing sharply across the dark midnight workshop across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet outfit with shirt sleeves rolled up to mid-forearm (preserving exact face and hair from CHAR-BeardedMan). Panel 1: Close-up on a floating holographic bar chart inside the penthouse workshop where a towering bright-cyan column rises far above a lower archival bar labeled "GEN 1.0". Panel 2: Medium close-up on the glowing golden-cyan AI voice waveform beside the chart; angular electronic speech box reads "Sir, your physical benchmarks have surpassed the original super-soldier..." Panel 3: Close-up on the bearded man from CHAR-BeardedMan flashing a bright, triumphant smirk, eager to test his strength. Lettering rules: Include ONLY the exact quoted "GEN 1.0" chart label and electronic speech box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "955" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 956 — Surging Power
+
+**Scene:** Penthouse High-Tech Laboratory — Rising to His Feet  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (sleeves rolled up, standing tall, radiating vibrant energy)  
+**Panels on this page:** 3  
+**Story part:** Part 956  
+**Exact source excerpt:**
+
+> Tony stood up before he finished listening, feeling the power surge through him.
+
+**Page description:** Unable to sit still a second longer, the bearded man springs smoothly to his feet before the AI can finish, feeling boundless new strength coursing through every limb.
+
+**Panel 1:** Dynamic low-angle medium shot inside the [Penthouse High-Tech Laboratory] as the bearded man from CHAR-BeardedMan rises effortlessly off the operating chair in one fluid motion, posture noticeably lighter and coiled with power.  
+**Panel 2:** Medium shot of the bearded man from CHAR-BeardedMan rolling his shoulders loosely and stretching his bare forearms beneath the warm overhead spotlight, feeling invigorated down to his bones; narrator box reads "He didn't even wait for the readout to finish—pure power surged through every muscle."  
+**Panel 3:** Close-up on the bearded man from CHAR-BeardedMan glancing down at the brushed-steel tool bench beside him, his eyes landing on a thick forged steel mechanic's wrench.
+
+# FINAL IMAGE PROMPT — PAGE 956
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 956) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — warm overhead spotlights and cool pale-cyan holographic light energizing the workshop across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet outfit with shirt sleeves rolled up to mid-forearm (preserving exact face and hair from CHAR-BeardedMan). Recurring Locked Objects: Thick 35 cm forged chrome-vanadium steel open-end wrench with matte-silver industrial finish. Panel 1: Dynamic low-angle medium shot inside the penthouse workshop as the bearded man from CHAR-BeardedMan rises effortlessly from the operating chair in one fluid motion. Panel 2: Medium shot of the bearded man from CHAR-BeardedMan rolling his shoulders and stretching his bare forearms under the overhead spotlight; narrator box reads "He didn't even wait for the readout to finish—pure power surged through every muscle." Panel 3: Close-up on the bearded man from CHAR-BeardedMan looking down at a thick forged matte-silver steel open-end wrench resting on the workbench. Lettering rules: Include ONLY the exact quoted narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "956" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 957 — Bending Solid Steel
+
+**Scene:** Penthouse High-Tech Laboratory — The Wrench Test  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (sleeves rolled up, effortlessly crumpling a steel wrench)  
+**Panels on this page:** 3  
+**Story part:** Part 957  
+**Exact source excerpt:**
+
+> He picked up a metal wrench and squeezed it gently, causing the hard steel to deform like plasticine.
+
+**Page description:** Picking up a thick forged steel wrench from the bench, the bearded man gives it a casual squeeze—and watches the solid steel buckle and crumple like soft clay.
+
+**Panel 1:** Close-up on the bearded man from CHAR-BeardedMan picking up the [Heavy Steel Mechanic's Wrench] (thick 35 cm forged chrome-vanadium steel open-end wrench with matte-silver finish) effortlessly in one hand inside the [Penthouse High-Tech Laboratory].  
+**Panel 2:** Dramatic macro close-up on his bare hand squeezing the solid shaft of the [Heavy Steel Mechanic's Wrench] gently as the thick forged metal caves inward and bends cleanly around his fingers like soft modeling clay; crisp metallic SFX: `CRRRNK!`.  
+**Panel 3:** Medium close-up on the bearded man from CHAR-BeardedMan holding up the mangled, folded [Heavy Steel Mechanic's Wrench] in front of his face, staring at his effortless handiwork in thrilled amazement.
+
+# FINAL IMAGE PROMPT — PAGE 957
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 957) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — crisp metallic highlights under warm overhead spotlights and cool cyan console reflections across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet outfit with shirt sleeves rolled up to mid-forearm (preserving exact face and hair from CHAR-BeardedMan). Recurring Locked Objects: Thick 35 cm forged chrome-vanadium steel open-end wrench with matte-silver industrial finish. Panel 1: Close-up on the bearded man from CHAR-BeardedMan lifting the thick forged matte-silver steel wrench effortlessly in one hand inside the penthouse workshop. Panel 2: Dramatic macro close-up on his bare hand gently squeezing the thick steel wrench shaft until the solid metal buckles and folds around his fingers like soft clay; crisp SFX reads "CRRRNK!". Panel 3: Medium close-up on the bearded man from CHAR-BeardedMan holding up the crumpled steel wrench before his eyes in thrilled amazement. Lettering rules: Include ONLY the exact quoted SFX above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "957" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 958 — Eyes Gleaming with Excitement
+
+**Scene:** Penthouse High-Tech Laboratory — Pure Awe  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (sleeves rolled up, eyes gleaming with boyish excitement)  
+**Panels on this page:** 3  
+**Story part:** Part 958  
+**Exact source excerpt:**
+
+> "Wow."
+> Tony exclaimed softly, his eyes gleaming with excitement.
+
+**Page description:** Tossing the crumpled steel wrench onto the bench, the bearded man breathes out a soft, awe-struck "Wow," his eyes shining with pure inventor's exhilaration.
+
+**Panel 1:** Close-up on the crumpled [Heavy Steel Mechanic's Wrench] clattering down onto the brushed-steel workbench inside the [Penthouse High-Tech Laboratory] with a dull metallic thud; SFX: `CLANK!`.  
+**Panel 2:** Tight close-up on the bearded man from CHAR-BeardedMan's face, his eyes shining brightly with genuine wonder and excitement; speech bubble reads "Wow."  
+**Panel 3:** Medium shot of the bearded man from CHAR-BeardedMan grinning wide as he looks down at both open hands, feeling like a kid who just unlocked a whole new world of physics.
+
+# FINAL IMAGE PROMPT — PAGE 958
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 958) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — bright overhead spotlight highlights and cool pale-cyan reflections catching the bearded man's excited expression across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet outfit with shirt sleeves rolled up to mid-forearm (preserving exact face and hair from CHAR-BeardedMan). Recurring Locked Objects: Crumpled thick 35 cm forged matte-silver steel wrench. Panel 1: Close-up on the crumpled forged steel wrench clattering down onto the brushed-steel workbench inside the penthouse workshop; SFX reads "CLANK!". Panel 2: Tight close-up on the bearded man from CHAR-BeardedMan's face, eyes gleaming with pure excitement; speech bubble reads "Wow." Panel 3: Medium shot of the bearded man from CHAR-BeardedMan grinning widely as he examines both open hands in exhilaration. Lettering rules: Include ONLY the exact quoted SFX and speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "958" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 959 — Truly Version 3.0
+
+**Scene:** Penthouse High-Tech Laboratory — Validating the Formula  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (sleeves rolled up, beaming with admiration)  
+**Panels on this page:** 3  
+**Story part:** Part 959  
+**Exact source excerpt:**
+
+> "Xiao wasn't lying, this is indeed version 3.0."
+
+**Page description:** Glancing back at the now-empty auto-injector on the tray, the bearded man grins in genuine admiration—his partner wasn't exaggerating at all; this truly is Version 3.0.
+
+**Panel 1:** Close-up on the empty [Medical Auto-Injector] resting on the sterile tray inside the [Penthouse High-Tech Laboratory], only a faint residual blue droplet gleaming inside its transparent chamber.  
+**Panel 2:** Medium close-up on the bearded man from CHAR-BeardedMan smiling broadly with impressed respect; speech bubble reads "He wasn't lying—this really is Version 3.0."  
+**Panel 3:** Medium wide shot of the bearded man from CHAR-BeardedMan striding briskly out toward the wide open center floor of the workshop, eager to test his speed and agility next.
+
+# FINAL IMAGE PROMPT — PAGE 959
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 959) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — warm overhead spotlights and cool cyan console glow across the wide polished workshop floor across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet outfit with shirt sleeves rolled up to mid-forearm (preserving exact face and hair from CHAR-BeardedMan). Recurring Locked Objects: Empty brushed-silver and matte-black pneumatic medical auto-injector gun with faint blue residual gleam in its chamber. Panel 1: Close-up on the empty brushed-silver and matte-black auto-injector resting on the steel tray inside the penthouse workshop. Panel 2: Medium close-up on the bearded man from CHAR-BeardedMan smiling broadly with genuine admiration; speech bubble reads "He wasn't lying—this really is Version 3.0." Panel 3: Medium wide shot of the bearded man from CHAR-BeardedMan striding out into the wide open center floor of the workshop to test his agility. Lettering rules: Include ONLY the exact quoted speech bubble above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "959" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 960 — Blur of Speed
+
+**Scene:** Penthouse High-Tech Laboratory — Testing Superhuman Velocity  
+**Characters used:** CHAR-BeardedMan (the bearded man)  
+**Active location(s):** CHAR-BeardedMan -> Penthouse High-Tech Laboratory  
+**Active character states:** CHAR-BeardedMan -> Base sheet (sleeves rolled up, sprinting at superhuman speed in crisp kinetic motion trails)  
+**Panels on this page:** 3  
+**Story part:** Part 960  
+**Exact source excerpt:**
+
+> He walked to the center of the laboratory and suddenly accelerated his running speed, almost becoming a blurry shadow in the eyes of ordinary people.
+
+**Page description:** Dropping into a quick sprinter's lean at the center of the workshop, the bearded man bursts forward so fast that he leaves crisp kinetic afterimages streaking across the lab floor.
+
+**Panel 1:** Low-angle medium shot of the bearded man from CHAR-BeardedMan pausing at the center of the [Penthouse High-Tech Laboratory], leaning slightly forward on the balls of his feet with an eager grin.  
+**Panel 2:** Dynamic wide action panel sweeping horizontally across the workshop as the bearded man from CHAR-BeardedMan rockets forward in a blistering burst of speed, leaving translucent kinetic speed-lines and shadowy afterimages trailing past the glowing holographic tables and glass armor bays; crisp SFX: `WHOOOSH!`.  
+**Panel 3:** Close-up on loose blueprint papers fluttering up off a steel side desk in his sudden slipstream wake as he zips past in a crisp motion blur; narrator box reads "In an instant, he accelerated into a blur faster than an ordinary eye could follow."
+
+# FINAL IMAGE PROMPT — PAGE 960
+
+Use - sheet reference CHAR-BeardedMan
+Create a full-colour 3:4 vertical comic page (Page 960) with EXACTLY 3 sequential panels arranged in left-to-right, top-to-bottom reading order with clean white panel gutters (do not add, omit, merge, or split panels). Lighting & Time-of-Day Continuity: LATE-NIGHT PENTHOUSE WORKSHOP — energetic streaks of cool cyan console light and warm overhead spotlight glare cutting through kinetic motion trails across all panels. Panel Locations (Locked): Panel 1: Penthouse High-Tech Laboratory; Panel 2: Penthouse High-Tech Laboratory; Panel 3: Penthouse High-Tech Laboratory (zero location bleed). Active Character State Overrides: CHAR-BeardedMan (the bearded man) wears Base sheet outfit with shirt sleeves rolled up to mid-forearm, sprinting at superhuman velocity with clean comic motion lines and subtle afterimage trails (preserving exact face and hair from CHAR-BeardedMan). Panel 1: Low-angle medium shot of the bearded man from CHAR-BeardedMan poised on the balls of his feet at the center of the penthouse workshop with an eager grin. Panel 2: Dynamic wide horizontal action panel as the bearded man from CHAR-BeardedMan rockets across the dark workshop floor past glowing cyan consoles and glass armor bays, trailing crisp kinetic speed-lines and shadowy afterimages; SFX reads "WHOOOSH!". Panel 3: Close-up on loose engineering papers fluttering upward off a brushed-steel desk in his slipstream wake as he streaks past; narrator box reads "In an instant, he accelerated into a blur faster than an ordinary eye could follow." Lettering rules: Include ONLY the exact quoted SFX and narrator box above. Zero character names, IDs, or aliases inside visible text. No logos or watermarks. Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "960" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
