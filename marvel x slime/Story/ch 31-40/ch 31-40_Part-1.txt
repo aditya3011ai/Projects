@@ -1,0 +1,471 @@
+Ned dove into a chair to start mapping out the sequel to the Captain America game.
+Peter pulled up the files I'd left for the block-building sandbox.
+Then I left them to it, deciding to wait until Peter was done with Minecraft before I started working on Warhammer.
+Over the next week, I let them cook.
+Honestly, I'd underestimated what happens when you give a genius like Peter Parker a clear design concept and a huge amount of computing power.
+He finished the basic game I'd described in about half an hour.
+Then, because he was Peter, he came to me with one more idea.
+Things in the game needed to obey the laws of physics, he said, so players would have real freedom to build whatever they wanted.
+I thought, 'Sure.
+Why not?
+Sounds like a nice touch.
+In hindsight, that was a mistake.
+A week later, he waved me over to his workstation to show off the final build.
+What he'd made was no longer a simple block game.
+"So, I started with the one-meter cubes, like your notes said," Peter said.
+"Full freedom to explore, mine, craft armor, and fight monsters at night.
+You can climb mountains, dig caves, or build a castle.
+"Looks great," I said.
+A familiar blocky landscape rolled out on the holographic screen in front of me.
+"Yeah, well, the old logic felt a little limiting," Peter said, rubbing the back of his neck.
+"So I added a slider that changes the size of the cubes, all the way down to whatever your PC can handle.
+I used a new octree I designed with the AI.
+"And then," Peter went on, "I sort of... wired a real-time physics engine into the material properties.
+I blinked.
+Then I blinked again.
+"Define real-time physics engine.
+"It follows the known laws of physics," Peter said.
+"Thermodynamics, electromagnetism, structural stress, fluid dynamics.
+If you build a machine inside the game, it doesn't run on game logic.
+It works because the actual math works.
+I stared at the screen.
+What Peter had built was a full-blown virtual laboratory.
+Anyone could use it to test materials, prototype engines, and develop serious technology without spending a dime on parts.
+'Sage, are you seeing this?' [Notice.
+Reviewing source code.
+The subject Peter Parker and the studio AI have co-developed an advanced compression algorithm for the physics calculations.
+Standard gameplay and ordinary engineering simulations can run on any high-end consumer computer.
+When a simulation exceeds local hardware limits, the program offloads the calculations to external servers.] Right.
+A chill ran down my back.
+If we released this as it was, every defense contractor, rogue scientist, and backyard terrorist on the planet would be using our game to prototype weapons by Tuesday.
+"Peter," I said, "this is incredible.
+But we can't release it.
+"What?
+Why?
+"Because it's not a game.
+It's a lab with no supervisor.
+I held up a hand before he could argue.
+"We're keeping the game.
+But I'm cutting the physics way down.
+Peter's shoulders sagged.
+He didn't fight me, though.
+That's one thing I liked about him.
+He was smart enough to see it.
+"Okay," he said slowly.
+"How far down?
+"Macro physics only.
+Mechanics, thermodynamics, fluids, structural stress.
+Everything you can see and touch at the size of a block or larger.
+A tower should fall the way a real tower does.
+Water should flow, fire should spread, and a bridge should snap if you build it badly.
+I tapped the screen.
+"Anything that could turn this into a virtual lab gets removed.
+Chemistry, nuclear reactions, materials design.
+All of it.
+I paused.
+"The TNT stays, by the way.
+And the other bombs the game already had.
+A block game without TNT would start a riot.
+Peter managed a small smile.
+"Fair.
+"And the server bridge?" he asked.
+"Gone.
+The public build runs on the player's own machine.
+No offloading.
+He nodded, but I could see the disappointment he was trying to hide.
+A week of work, and I'd just chopped off the best part.
+I felt bad.
+A little.
+Okay, a lot.
+"Hey," I said.
+"I didn't say you can't keep it.
+Peter looked up.
+"I'm going to build you a spin computer," I said.
+"Your own.
+Private.
+It'll run the full version, with a few improvements so you can use it as a virtual lab with no limits.
+I shrugged.
+"It's a lot safer than giving you a real lab.
+Peter's mouth fell open.
+"My own...
+Virtual lab?
+"Yep." .....
+I stared at the holographic screen floating in front of me.
+On it was the final cut of the game.
+It looked a lot like the Minecraft from my old world, except this version could run on pretty much any device that could handle it.
+Same blocks, same survival mechanics.
+The only real tweaks I made were in the settings menu: Macro Physics and Block Size and Splitting.
+Leave them off, and it was your standard, relaxing sandbox.
+Turn them on, though?
+Anyone with a craving for realism could go absolutely wild.
+The splitting function was exactly what it sounded like.
+You could break a single block down into tiny pieces, saving players from having to grind for astronomical amounts of material just to build something detailed.
+I even tossed in a sub-function to let you arrange those tiny blocks into complex shapes in one go.
+The recipe book got an overhaul, too, adding shortcuts for stuff like engines and fuel.
+'Good.
+Time for a trailer,' I thought, opening the media file.
+The first shot opened on a classic blocky sunrise.
+A cheery voice-over kicked in.
+"Welcome to a world where everything is built from blocks, and the only limit is your imagination.... .....Build a grand castle, a brand-new machine, or a roller coaster to ride with your friends.
+No rules.
+This adventure is yours.
+Short, sweet, and to the point.
+The title faded in over a sunset next to the Parker Games logo.
+I nodded to myself.
+Not bad at all.
+I left the server room and headed out onto the studio floor to show the others.
+The second floor was loud.
+A TV in the corner was blaring the news with the volume halfway up, reporting on two fighter jets that had "crashed during a training exercise.
+Yeah.
+"Training exercise.
+Right.
+Tony had clearly taken his Mark II out for a spin and paid a little visit to Yinsen's home village.
+Things were moving right along.
+I glanced over at Ned.
+He was playing the game strictly vanilla, Macro Physics and Block Size completely toggled off.
+And what was he doing?
+Chasing a cow around with a wooden pickaxe.
+When the poor thing bolted, he panic-slapped a pre-built wall right in front of its face.
+The cow bounced right off.
+Peter and MJ were huddled at the next workstation.
+I strolled over and looked at their screen.
+Sitting right in the middle of their world was an entire Formula One race car.
+Long, low, sharp nose, rear wing, driver's seat.
+The suspension and wheels were already done, and MJ was busy tweaking something in the back.
+I stopped and stared.
+The car was practically finished, and they had only been playing for a few hours!
+A normal player would still be punching trees for wood.
+"Guys, the trailer is ready," I said, pulling it up on a nearby holographic interface.
+"Peter, record your gameplay and splice it in once you finish—" Bzzzt.
+My phone vibrated in my pocket.
+I pulled it out.
+It was Tony. ..... [POV Tony Stark] The robotic arms whirred and tugged at the battered plating of the Mark III armor.
+"Please hold still, sir," JARVIS said.
+"If you continue to move, it will only hurt more.
+Tony gritted his teeth as a sparking, scorched chunk of the chest plate finally popped loose.
+Behind him, the glass doors of the workshop slid open.
+Pepper walked in.
+She stopped dead in her tracks.
+Her eyes darted from the ruined armor to the fresh bruises purpling Tony's face.
+"Let's face it," Tony said, trying for a smirk.
+"This isn't the worst thing you've caught me doing.
+Pepper wasn't amused.
+She stepped closer, her gaze locking onto a neat row of dents cratering the metal.
+"Are those bullet holes?
+Tony, what were you doing?
+The robotic assembly pulled the last piece of armor away.
+Tony stepped down from the platform with a heavy sigh.
+"I was fixing a problem," he said quietly.
+"Our weapons are still out there, Pepper.
+Someone is still selling Stark Industries weapons to terrorists.
+"Who's doing it?
+"We're about to find out.
+JARVIS, call the sorcerer.
+A few moments later, the secure line connected.
+"I need your portal trick.
+I'll pay you in cash—" He didn't even get to finish the sentence as a portal appeared in front of him, and Brandon stepped out of the portal, fully decked out in his armor.
+Tony didn't miss a beat.
+"I need you to get a laptop from the executive office at Stark Industries.
+Obadiah's laptop, specifically.
+I'll give you a hundred thousand dollars right now.
+He glanced at the portal as it snapped shut behind Brandon.
+"I don't need your money," Brandon said.
+"You'll owe me one.
+Tony shook his head immediately.
+"No. I'm not doing anything crazy.
+Take the money and be done with it.
+"You can refuse in the future if what I ask is something you don't want to do," Brandon offered calmly.
+Tony stared at the featureless faceplate.
+It gave him nothing to work with.
+Typical.
+"Fine," Tony agreed.
+"We have an agreement.
+Brandon just stood there for a few seconds, unmoving.
+"What are you doing?
+Tony asked, exasperated.
+"Open the portal.
+Or do you need a location?
+"No need.
+Great Sage had already looped the security cameras.
+Brandon casually swept a hand through the air, and another portal sparked open.
+Through it, Tony could clearly see the dark, familiar interior of Obadiah's office.
+Brandon just reached an arm through the hole, grabbed the laptop off the desk, and pulled it back into the workshop.
+The portal vanished.
+He set the laptop on the table next to Tony.
+Tony picked it up, walked over to his main desk, and hardwired it directly into his terminal.
+"JARVIS, you're up.
+Break the encryption.
+Get everything.
+"Right away, sir.
+Files began flashing rapidly across the glass screens.
+Spreadsheets, manifests, logs.
+Then, a video window popped open in the dead center of the display.
+Tony found himself staring at his own face.
+He was sitting in a chair in a dark cave, bound and bleeding.
+A terrorist flag hung on the stone wall behind him.
+Raza stepped into the frame and began barking in harsh Urdu.
+Tony's jaw tightened.
+"Translate it.
+JARVIS laid an English translation over the audio.
+"You did not tell us that the target we were hired to kill was the great Tony Stark.
+You lied to us, Obadiah.
+The price for killing Tony Stark will be much higher.
+Tony stared at the video.
+The words felt incredibly heavy.
+Obadiah had stood beside him his whole life.
+He had been his father's partner.
+Tony had trusted him to run the entire company!
+'He smiled right at me and ordered the hit.
+More files finished decrypting.
+Blueprints quickly replaced the video on the screens.
+Massive, bulky schematics of a robotic suit started spinning on the holographic display.
+Wait.
+Was Obadiah building his own armor?
+Out of the scraps from the desert, no less!
+"Sir," JARVIS said.
+"The design is nearly complete.
+However, Sector Sixteen records indicate their engineers have failed to miniaturize the power source.
+They have no way to build an arc reactor.
+Tony looked down at the blue light glowing in his chest.
+His mind raced.
+He remembered the original reactor.
+The crude one he had built in the cave.
+He'd told Pepper to destroy it, hadn't he?
+But she had taken it with her instead.
+He turned around.
+"Pepper.
+Do you still have it?
+The old reactor?
+"I took it to a gift shop to have it encased in glass," Pepper said as she pulled out her phone and frantically dialed the number.
+She held it to her ear, listening to the ring.
+Tony watched her face go deathly pale.
+Pepper slowly lowered the phone.
+"They're not picking up." ... [POV Obadiah Stane] Obadiah Stane stood in the dead center of Sector Sixteen.
+His lead security operative walked up and handed him a heavy ring of glass and metal.
+The original arc reactor.
+Before letting it go, the man casually wiped a small smear of blood off the casing with his thumb.
+Obadiah had tracked down the paper trail just yesterday.
+Pepper Potts had taken the old device to a local gift shop, of all places, to turn it into a neat little desk ornament for Tony.
+How sentimental.
+He turned the device over in his large hands.
+An engraved metal band circled the glowing blue core.
+It read: PROOF THAT TONY STARK HAS The engraving stopped right there.
+Before the artist could carve the word heart, Obadiah's man had put a bullet in his head and taken the reactor. .....
+Pepper had dialed the gift shop for the fourth time, but nobody answered.
+Waiting around on a dead line was a waste of time.
+'Sage.
+Turn the visuals from the shadow demon in Obadiah's shadow into a projection.' [Received.
+Projecting visual feed...] I raised my gauntlet, and a holographic screen opened in the air between Tony and Pepper.
+On the display, Obadiah was holding Tony's old arc reactor.
+He used his thumb to wipe a smear of blood off the glass ring.
+Then he slowly walked over to a massive steel suit hanging in a frame and locked the glowing core into its chest.
+Tony's face went pale.
+"I have to hurry.
+He rushed to his workbench and started pulling the Mark III back together.
+The red and gold plates were still banged up from earlier, and he didn't have time to fix them properly.
+Tony grabbed the Mark II's unpainted faceplate and chest piece and started modifying them.
+Because the two suits used the same base frame and differed only in materials and weapons, it took him only a few minutes to put the parts together.
+The bare silver plates looked out of place against the red and gold, but if it worked, it worked.
+Tony stepped onto the central ring, and the robotic arms started, locking the armor around him.
+I watched him suit up and spoke quietly to my suit AI.
+"Record the suit schematics and the reactor's design.
+Everything my sensors pick up.
+'Saving dimensional energy sense data as a blueprint.
+A notification appeared in my HUD as a detailed blueprint of the Mark III armor and the new reactor started drawing itself line by line.
+Even if I was not going to fly around in that thing, I could still keep the design as a collectible.
+The silver faceplate locked down over Tony's face.
+"JARVIS, get Rhodey on the line.
+"Connecting, sir...
+It took a few moments for Colonel Rhodes to pick up.
+"Tony!
+What were you doing up there in the sky?
+Rhodey asked.
+Tony tested the movement in his shoulders.
+"Rhodey, we will talk about it later, but keep the skies clear for me now!
+He didn't wait for an answer.
+He walked off the platform, shoved a broken car aside, and flew straight up through the hole in the roof.
+I opened a portal to Stark Industries headquarters and stepped through.
+I barely had time to look around.
+The pavement below me cracked open, and Obadiah stomped up out of the ground in his giant metal suit.
+He raised his right arm and fired a mini-missile straight at my face.
+'Telekinesis.
+I caught the missile in midair, three feet from my helmet.
+Its little thruster kept spitting fire, trying to push forward, but it wasn't going anywhere.
+"What the...?
+Obadiah grunted through his speakers.
+I flicked my fingers and sent it right back at his head.
+Boom!
+It hit him square in the faceplate.
+The blast knocked his armor backward into the street.
+"You fucking bastard!
+Obadiah roared while scrambling up.
+Clearly, I'd made an impression.
+He reached down, ripped a passing car off the road, and threw it toward me.
+"Let's see how you stop this!
+Through the windshield of the car, I could see a terrified woman and two kids in the back seat, screaming their lungs out.
+However, just like the missile, it stopped in midair.
+I slowly set all four tires back down on the road beside me.
+The woman slammed the gas and sped off as fast as the engine could take them.
+A red-and-silver streak dropped out of the sky and fired a missile straight into Obadiah's chest.
+Kaboom!
+Tony floated down beside me and turned his silver faceplate my way.
+"Hey.
+About that portal tech.
+Think you can give me a few pointers about that?
+I'll owe you another favor," he asked.
+Sheesh.
+Is he still on about that?
+"It's magic, buddy.
+Not tech.
+I saw Obadiah dragging himself up.
+"For thirty years, I've been holding you up!
+I built this company from nothing!
+Nothing's going to stand in my way.
+Least of all you two!
+Obadiah yelled as he tried to punch Tony.
+"Impressive.
+You upgraded your armor!
+I made some upgrades of my own!
+Tony said, dodging a clumsy swing and firing another missile at Obadiah's head, sending him flying for the third time.
+That did it.
+"I WILL KILL YOU!
+BOTH OF YOU!
+He roared and blasted his wrist guns and shoulder missiles at both of us, tearing up the street and sending chunks of concrete flying off the buildings around us.
+Tony dodged a burst and looked at me.
+"Get him out of here!
+Take it up.
+Tony fired his boot thrusters and shot into the clouds.
+I followed him using the levitation runes on my cloak.
+"Where do you think you're going?!
+Obadiah shouted.
+Twin jets activated below his legs as he followed after us.
+As we went higher and higher, the air started thinning, and the temperature continued to drop until it was way below the freezing point of water.
+That was when the frost started.
+It crawled over Tony's silver faceplate, then along the chest plate.
+The Mark II plates were normal titanium instead of the titanium-gold alloy.
+Tony lifted his right hand and fired a low-power repulsor at his faceplate, melting the ice.
+Then it crept back.
+Faster this time.
+"Tony," I said.
+"You know what will happen if that faceplate keeps freezing and unfreezing like that, right?
+He fired the repulsor again.
+The faceplate went clear for half a second before the frost came back.
+"Yeah.
+We will finish this before it happens," Tony said.
+Obadiah's thrusters were gaining.
+"You had a great run, Tony!" he laughed over the loudspeakers, grabbing Tony's leg.
+"Now it ends!
+Suddenly, Obadiah's helmet started freezing; however, he wasn't aware of what was happening outside of his armor.
+"You haven't solved the icing problem, right?
+Tony asked as he got himself free from Obadiah.
+"What icing—" Before Obadiah finished his words, his speakers stopped working, as his whole armor froze and shut down!
+I reached out with Telekinesis and caught it.
+The suit hung in the sky, arms out, like a giant puppet with its strings cut.
+Tony moved fast, even with his frozen faceplate.
+He grabbed the chest cavity, opened it, and yanked the arc reactor out of its socket.
+With the reactor in his hand, Obadiah was dead meat.
+I released Obadiah's frozen armor letting him fall.
+Then I opened a portal to the roof of a building opposite Stark Industries.
+Tony was already struggling with the ice encasing his faceplate, and the first fractures had begun to spread across the silver surface.
+I grabbed his arm and pulled him through.
+The portal closed behind us just as the faceplate began to shatter. .....
+As the portal closed behind us, Tony removed his frozen faceplate.
+Just as he did, he looked up toward the falling Obadiah.
+Without the arc reactor in his armor, there was no way Obadiah was getting out of this alive.
+CLANG-THUD!
+Obadiah hit the road, nearly crushing a black SUV that had just arrived.
+The impact shattered the armor and the man inside it.
+By the time the dust settled, there were only parts of shattered armor and a red stain in the crater.
+Beside me, Tony looked at the arc reactor in his hand.
+It was missing the final word.
+He tightened his grip around the reactor, trying to crush it.
+I caught his wrist.
+"Do you know why Pepper wanted to keep it?
+Tony looked at me.
+"She wanted proof that you could build something that saved lives.
+Something other than weapons.
+She wanted proof that you aren't a complete, self-centered asshole.
+Tony loosened his grip around the reactor.
+Black SUVs pulled up near the wreckage.
+Agent Coulson stepped out with several SHIELD agents and looked toward the remains of Obadiah's armor.
+I opened a portal beside him.
+"Mr. Stark.
+And… I don't know your name, sir, but good to see you again.
+Coulson adjusted his jacket.
+"Miss Potts informed us of what happened and provided evidence of Stane's activities.
+We're here to arrest him.
+I pointed toward the red stain on the road.
+"You'll need a bucket for that.
+"It is excessive, but not new for SHIELD We can handle that," Coulson said with the same sunny smile.
+'Guess you have to be a little bit psycho to be a good agent,' I thought.
+"Tell me, Coulson, how is your investigation about that bridge incident going?
+I asked.
+"We have some leads, but…" "So you guys found nothing?
+Your director sounded so confident that day," I said.
+My HUD wasn't picking up any connection to Coulson's earpiece.
+It would be much more fun if Fury were listening to this live.
+"Keep looking into it.
+I opened a portal to Tony's workshop and stepped through, with Tony following closely behind with the reactor in his hand.
+Pepper was there, and Colonel Rhodes had also arrived.
+Tony went to a nearby workbench with the reactor.
+He grabbed a precision rotary tool and started engraving the last word on the metal.
+"Tony, I'm so sorry!
+Pepper moved toward him and sobbed.
+"No need.
+It was all Obadiah's fault.
+Still, don't bring this type of serious tech to a local gift shop," Tony said.
+"Here.
+You can put this inside the glass by yourself, right?" he asked as he handed her the reactor, having finished carving the final word.
+Pepper took it and nodded.
+'Great Sage, how many Stark shares do we have?' [Notice.
+Host currently possesses 28% of Stark Industries shares.
+As the process of buying new Stark Industries shares continues, it will rise to 34% before the individual named Tony Stark announces that Stark Industries will focus on clean energy.] Rhodey moved close to me and raised his hand.
+"We haven't met yet.
+We shook hands.
+As we did, I looked into his cellular data on my HUD.
+He was human.
+I opened the mirror dimension and stepped through, then to my studio.
+Once the portal closed, I dismissed my armor.
+The metal dissolved into streams of light and vanished into the spatial storage rune on my hand.
+Peter, MJ, and Ned were waiting for me.
+A news broadcast played on the television, showing shaky footage of Tony's red-and-gold armor fighting Obadiah's massive machine.
+The video had already gone viral.
+Peter pointed at the screen.
+"That armor is incredible.
+The flight system, the weapons, the way it moves.
+How did Stark build something like that?
+"With a lot of money, a brilliant mind, and questionable safety standards.
+Now, did you finish the trailer?
+"Yep," Peter said. ...
+Three days later, I stood in my armor beside Tony backstage at the venue for his press conference.
+Tony looked at a newspaper with a headline asking who the Iron Man was.
+"'Iron Man.
+That's kind of catchy.
+It's got a nice ring to it.
+I mean, it's not technically accurate.
+The suit's a gold-titanium alloy, but it's kind of evocative, the imagery, anyway.
+Agent Coulson walked over and handed Tony a stack of index cards.
+"Here's your alibi.
+Tony took the cards and looked them over.
+"Okay.
+Coulson gestured to the notes.
+"You were on your yacht.
+Tony nodded.
+"Yeah.
+Tony lowered the cards slightly.
+"What about Stane?
+Coulson answered.
+"Well, that's being handled.
+He's on vacation.
+Small aircraft have such a poor safety record.
+Coulson turned and walked away.
+Tony tapped the cards against his hand and looked at me.
+"You need one?
+I shook my head.
+"No." Out in the conference room, Rhodey stood at the podium, speaking into the microphone.
+"You've all received the official statement of what occurred at Stark Industries.
+There have been unconfirmed reports that a robotic prototype malfunctioned and caused damage to the arc reactor.
+Fortunately, a member of Tony Stark's personal security staff was on the scene, as well as... the sorcerer.
+And now, Mr. Stark has prepared a statement.
+He will not be taking any questions.
+The doors opened, and we walked out into the press conference.

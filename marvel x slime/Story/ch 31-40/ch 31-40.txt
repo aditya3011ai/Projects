@@ -1,0 +1,1344 @@
+Ned dove into a chair to start mapping out the sequel to the Captain America game.
+Peter pulled up the files I'd left for the block-building sandbox.
+Then I left them to it, deciding to wait until Peter was done with Minecraft before I started working on Warhammer.
+Over the next week, I let them cook.
+Honestly, I'd underestimated what happens when you give a genius like Peter Parker a clear design concept and a huge amount of computing power.
+He finished the basic game I'd described in about half an hour.
+Then, because he was Peter, he came to me with one more idea.
+Things in the game needed to obey the laws of physics, he said, so players would have real freedom to build whatever they wanted.
+I thought, 'Sure.
+Why not?
+Sounds like a nice touch.
+In hindsight, that was a mistake.
+A week later, he waved me over to his workstation to show off the final build.
+What he'd made was no longer a simple block game.
+"So, I started with the one-meter cubes, like your notes said," Peter said.
+"Full freedom to explore, mine, craft armor, and fight monsters at night.
+You can climb mountains, dig caves, or build a castle.
+"Looks great," I said.
+A familiar blocky landscape rolled out on the holographic screen in front of me.
+"Yeah, well, the old logic felt a little limiting," Peter said, rubbing the back of his neck.
+"So I added a slider that changes the size of the cubes, all the way down to whatever your PC can handle.
+I used a new octree I designed with the AI.
+"And then," Peter went on, "I sort of... wired a real-time physics engine into the material properties.
+I blinked.
+Then I blinked again.
+"Define real-time physics engine.
+"It follows the known laws of physics," Peter said.
+"Thermodynamics, electromagnetism, structural stress, fluid dynamics.
+If you build a machine inside the game, it doesn't run on game logic.
+It works because the actual math works.
+I stared at the screen.
+What Peter had built was a full-blown virtual laboratory.
+Anyone could use it to test materials, prototype engines, and develop serious technology without spending a dime on parts.
+'Sage, are you seeing this?' [Notice.
+Reviewing source code.
+The subject Peter Parker and the studio AI have co-developed an advanced compression algorithm for the physics calculations.
+Standard gameplay and ordinary engineering simulations can run on any high-end consumer computer.
+When a simulation exceeds local hardware limits, the program offloads the calculations to external servers.] Right.
+A chill ran down my back.
+If we released this as it was, every defense contractor, rogue scientist, and backyard terrorist on the planet would be using our game to prototype weapons by Tuesday.
+"Peter," I said, "this is incredible.
+But we can't release it.
+"What?
+Why?
+"Because it's not a game.
+It's a lab with no supervisor.
+I held up a hand before he could argue.
+"We're keeping the game.
+But I'm cutting the physics way down.
+Peter's shoulders sagged.
+He didn't fight me, though.
+That's one thing I liked about him.
+He was smart enough to see it.
+"Okay," he said slowly.
+"How far down?
+"Macro physics only.
+Mechanics, thermodynamics, fluids, structural stress.
+Everything you can see and touch at the size of a block or larger.
+A tower should fall the way a real tower does.
+Water should flow, fire should spread, and a bridge should snap if you build it badly.
+I tapped the screen.
+"Anything that could turn this into a virtual lab gets removed.
+Chemistry, nuclear reactions, materials design.
+All of it.
+I paused.
+"The TNT stays, by the way.
+And the other bombs the game already had.
+A block game without TNT would start a riot.
+Peter managed a small smile.
+"Fair.
+"And the server bridge?" he asked.
+"Gone.
+The public build runs on the player's own machine.
+No offloading.
+He nodded, but I could see the disappointment he was trying to hide.
+A week of work, and I'd just chopped off the best part.
+I felt bad.
+A little.
+Okay, a lot.
+"Hey," I said.
+"I didn't say you can't keep it.
+Peter looked up.
+"I'm going to build you a spin computer," I said.
+"Your own.
+Private.
+It'll run the full version, with a few improvements so you can use it as a virtual lab with no limits.
+I shrugged.
+"It's a lot safer than giving you a real lab.
+Peter's mouth fell open.
+"My own...
+Virtual lab?
+"Yep." .....
+I stared at the holographic screen floating in front of me.
+On it was the final cut of the game.
+It looked a lot like the Minecraft from my old world, except this version could run on pretty much any device that could handle it.
+Same blocks, same survival mechanics.
+The only real tweaks I made were in the settings menu: Macro Physics and Block Size and Splitting.
+Leave them off, and it was your standard, relaxing sandbox.
+Turn them on, though?
+Anyone with a craving for realism could go absolutely wild.
+The splitting function was exactly what it sounded like.
+You could break a single block down into tiny pieces, saving players from having to grind for astronomical amounts of material just to build something detailed.
+I even tossed in a sub-function to let you arrange those tiny blocks into complex shapes in one go.
+The recipe book got an overhaul, too, adding shortcuts for stuff like engines and fuel.
+'Good.
+Time for a trailer,' I thought, opening the media file.
+The first shot opened on a classic blocky sunrise.
+A cheery voice-over kicked in.
+"Welcome to a world where everything is built from blocks, and the only limit is your imagination.... .....Build a grand castle, a brand-new machine, or a roller coaster to ride with your friends.
+No rules.
+This adventure is yours.
+Short, sweet, and to the point.
+The title faded in over a sunset next to the Parker Games logo.
+I nodded to myself.
+Not bad at all.
+I left the server room and headed out onto the studio floor to show the others.
+The second floor was loud.
+A TV in the corner was blaring the news with the volume halfway up, reporting on two fighter jets that had "crashed during a training exercise.
+Yeah.
+"Training exercise.
+Right.
+Tony had clearly taken his Mark II out for a spin and paid a little visit to Yinsen's home village.
+Things were moving right along.
+I glanced over at Ned.
+He was playing the game strictly vanilla, Macro Physics and Block Size completely toggled off.
+And what was he doing?
+Chasing a cow around with a wooden pickaxe.
+When the poor thing bolted, he panic-slapped a pre-built wall right in front of its face.
+The cow bounced right off.
+Peter and MJ were huddled at the next workstation.
+I strolled over and looked at their screen.
+Sitting right in the middle of their world was an entire Formula One race car.
+Long, low, sharp nose, rear wing, driver's seat.
+The suspension and wheels were already done, and MJ was busy tweaking something in the back.
+I stopped and stared.
+The car was practically finished, and they had only been playing for a few hours!
+A normal player would still be punching trees for wood.
+"Guys, the trailer is ready," I said, pulling it up on a nearby holographic interface.
+"Peter, record your gameplay and splice it in once you finish—" Bzzzt.
+My phone vibrated in my pocket.
+I pulled it out.
+It was Tony. ..... [POV Tony Stark] The robotic arms whirred and tugged at the battered plating of the Mark III armor.
+"Please hold still, sir," JARVIS said.
+"If you continue to move, it will only hurt more.
+Tony gritted his teeth as a sparking, scorched chunk of the chest plate finally popped loose.
+Behind him, the glass doors of the workshop slid open.
+Pepper walked in.
+She stopped dead in her tracks.
+Her eyes darted from the ruined armor to the fresh bruises purpling Tony's face.
+"Let's face it," Tony said, trying for a smirk.
+"This isn't the worst thing you've caught me doing.
+Pepper wasn't amused.
+She stepped closer, her gaze locking onto a neat row of dents cratering the metal.
+"Are those bullet holes?
+Tony, what were you doing?
+The robotic assembly pulled the last piece of armor away.
+Tony stepped down from the platform with a heavy sigh.
+"I was fixing a problem," he said quietly.
+"Our weapons are still out there, Pepper.
+Someone is still selling Stark Industries weapons to terrorists.
+"Who's doing it?
+"We're about to find out.
+JARVIS, call the sorcerer.
+A few moments later, the secure line connected.
+"I need your portal trick.
+I'll pay you in cash—" He didn't even get to finish the sentence as a portal appeared in front of him, and Brandon stepped out of the portal, fully decked out in his armor.
+Tony didn't miss a beat.
+"I need you to get a laptop from the executive office at Stark Industries.
+Obadiah's laptop, specifically.
+I'll give you a hundred thousand dollars right now.
+He glanced at the portal as it snapped shut behind Brandon.
+"I don't need your money," Brandon said.
+"You'll owe me one.
+Tony shook his head immediately.
+"No. I'm not doing anything crazy.
+Take the money and be done with it.
+"You can refuse in the future if what I ask is something you don't want to do," Brandon offered calmly.
+Tony stared at the featureless faceplate.
+It gave him nothing to work with.
+Typical.
+"Fine," Tony agreed.
+"We have an agreement.
+Brandon just stood there for a few seconds, unmoving.
+"What are you doing?
+Tony asked, exasperated.
+"Open the portal.
+Or do you need a location?
+"No need.
+Great Sage had already looped the security cameras.
+Brandon casually swept a hand through the air, and another portal sparked open.
+Through it, Tony could clearly see the dark, familiar interior of Obadiah's office.
+Brandon just reached an arm through the hole, grabbed the laptop off the desk, and pulled it back into the workshop.
+The portal vanished.
+He set the laptop on the table next to Tony.
+Tony picked it up, walked over to his main desk, and hardwired it directly into his terminal.
+"JARVIS, you're up.
+Break the encryption.
+Get everything.
+"Right away, sir.
+Files began flashing rapidly across the glass screens.
+Spreadsheets, manifests, logs.
+Then, a video window popped open in the dead center of the display.
+Tony found himself staring at his own face.
+He was sitting in a chair in a dark cave, bound and bleeding.
+A terrorist flag hung on the stone wall behind him.
+Raza stepped into the frame and began barking in harsh Urdu.
+Tony's jaw tightened.
+"Translate it.
+JARVIS laid an English translation over the audio.
+"You did not tell us that the target we were hired to kill was the great Tony Stark.
+You lied to us, Obadiah.
+The price for killing Tony Stark will be much higher.
+Tony stared at the video.
+The words felt incredibly heavy.
+Obadiah had stood beside him his whole life.
+He had been his father's partner.
+Tony had trusted him to run the entire company!
+'He smiled right at me and ordered the hit.
+More files finished decrypting.
+Blueprints quickly replaced the video on the screens.
+Massive, bulky schematics of a robotic suit started spinning on the holographic display.
+Wait.
+Was Obadiah building his own armor?
+Out of the scraps from the desert, no less!
+"Sir," JARVIS said.
+"The design is nearly complete.
+However, Sector Sixteen records indicate their engineers have failed to miniaturize the power source.
+They have no way to build an arc reactor.
+Tony looked down at the blue light glowing in his chest.
+His mind raced.
+He remembered the original reactor.
+The crude one he had built in the cave.
+He'd told Pepper to destroy it, hadn't he?
+But she had taken it with her instead.
+He turned around.
+"Pepper.
+Do you still have it?
+The old reactor?
+"I took it to a gift shop to have it encased in glass," Pepper said as she pulled out her phone and frantically dialed the number.
+She held it to her ear, listening to the ring.
+Tony watched her face go deathly pale.
+Pepper slowly lowered the phone.
+"They're not picking up." ... [POV Obadiah Stane] Obadiah Stane stood in the dead center of Sector Sixteen.
+His lead security operative walked up and handed him a heavy ring of glass and metal.
+The original arc reactor.
+Before letting it go, the man casually wiped a small smear of blood off the casing with his thumb.
+Obadiah had tracked down the paper trail just yesterday.
+Pepper Potts had taken the old device to a local gift shop, of all places, to turn it into a neat little desk ornament for Tony.
+How sentimental.
+He turned the device over in his large hands.
+An engraved metal band circled the glowing blue core.
+It read: PROOF THAT TONY STARK HAS The engraving stopped right there.
+Before the artist could carve the word heart, Obadiah's man had put a bullet in his head and taken the reactor. .....
+Pepper had dialed the gift shop for the fourth time, but nobody answered.
+Waiting around on a dead line was a waste of time.
+'Sage.
+Turn the visuals from the shadow demon in Obadiah's shadow into a projection.' [Received.
+Projecting visual feed...] I raised my gauntlet, and a holographic screen opened in the air between Tony and Pepper.
+On the display, Obadiah was holding Tony's old arc reactor.
+He used his thumb to wipe a smear of blood off the glass ring.
+Then he slowly walked over to a massive steel suit hanging in a frame and locked the glowing core into its chest.
+Tony's face went pale.
+"I have to hurry.
+He rushed to his workbench and started pulling the Mark III back together.
+The red and gold plates were still banged up from earlier, and he didn't have time to fix them properly.
+Tony grabbed the Mark II's unpainted faceplate and chest piece and started modifying them.
+Because the two suits used the same base frame and differed only in materials and weapons, it took him only a few minutes to put the parts together.
+The bare silver plates looked out of place against the red and gold, but if it worked, it worked.
+Tony stepped onto the central ring, and the robotic arms started, locking the armor around him.
+I watched him suit up and spoke quietly to my suit AI.
+"Record the suit schematics and the reactor's design.
+Everything my sensors pick up.
+'Saving dimensional energy sense data as a blueprint.
+A notification appeared in my HUD as a detailed blueprint of the Mark III armor and the new reactor started drawing itself line by line.
+Even if I was not going to fly around in that thing, I could still keep the design as a collectible.
+The silver faceplate locked down over Tony's face.
+"JARVIS, get Rhodey on the line.
+"Connecting, sir...
+It took a few moments for Colonel Rhodes to pick up.
+"Tony!
+What were you doing up there in the sky?
+Rhodey asked.
+Tony tested the movement in his shoulders.
+"Rhodey, we will talk about it later, but keep the skies clear for me now!
+He didn't wait for an answer.
+He walked off the platform, shoved a broken car aside, and flew straight up through the hole in the roof.
+I opened a portal to Stark Industries headquarters and stepped through.
+I barely had time to look around.
+The pavement below me cracked open, and Obadiah stomped up out of the ground in his giant metal suit.
+He raised his right arm and fired a mini-missile straight at my face.
+'Telekinesis.
+I caught the missile in midair, three feet from my helmet.
+Its little thruster kept spitting fire, trying to push forward, but it wasn't going anywhere.
+"What the...?
+Obadiah grunted through his speakers.
+I flicked my fingers and sent it right back at his head.
+Boom!
+It hit him square in the faceplate.
+The blast knocked his armor backward into the street.
+"You fucking bastard!
+Obadiah roared while scrambling up.
+Clearly, I'd made an impression.
+He reached down, ripped a passing car off the road, and threw it toward me.
+"Let's see how you stop this!
+Through the windshield of the car, I could see a terrified woman and two kids in the back seat, screaming their lungs out.
+However, just like the missile, it stopped in midair.
+I slowly set all four tires back down on the road beside me.
+The woman slammed the gas and sped off as fast as the engine could take them.
+A red-and-silver streak dropped out of the sky and fired a missile straight into Obadiah's chest.
+Kaboom!
+Tony floated down beside me and turned his silver faceplate my way.
+"Hey.
+About that portal tech.
+Think you can give me a few pointers about that?
+I'll owe you another favor," he asked.
+Sheesh.
+Is he still on about that?
+"It's magic, buddy.
+Not tech.
+I saw Obadiah dragging himself up.
+"For thirty years, I've been holding you up!
+I built this company from nothing!
+Nothing's going to stand in my way.
+Least of all you two!
+Obadiah yelled as he tried to punch Tony.
+"Impressive.
+You upgraded your armor!
+I made some upgrades of my own!
+Tony said, dodging a clumsy swing and firing another missile at Obadiah's head, sending him flying for the third time.
+That did it.
+"I WILL KILL YOU!
+BOTH OF YOU!
+He roared and blasted his wrist guns and shoulder missiles at both of us, tearing up the street and sending chunks of concrete flying off the buildings around us.
+Tony dodged a burst and looked at me.
+"Get him out of here!
+Take it up.
+Tony fired his boot thrusters and shot into the clouds.
+I followed him using the levitation runes on my cloak.
+"Where do you think you're going?!
+Obadiah shouted.
+Twin jets activated below his legs as he followed after us.
+As we went higher and higher, the air started thinning, and the temperature continued to drop until it was way below the freezing point of water.
+That was when the frost started.
+It crawled over Tony's silver faceplate, then along the chest plate.
+The Mark II plates were normal titanium instead of the titanium-gold alloy.
+Tony lifted his right hand and fired a low-power repulsor at his faceplate, melting the ice.
+Then it crept back.
+Faster this time.
+"Tony," I said.
+"You know what will happen if that faceplate keeps freezing and unfreezing like that, right?
+He fired the repulsor again.
+The faceplate went clear for half a second before the frost came back.
+"Yeah.
+We will finish this before it happens," Tony said.
+Obadiah's thrusters were gaining.
+"You had a great run, Tony!" he laughed over the loudspeakers, grabbing Tony's leg.
+"Now it ends!
+Suddenly, Obadiah's helmet started freezing; however, he wasn't aware of what was happening outside of his armor.
+"You haven't solved the icing problem, right?
+Tony asked as he got himself free from Obadiah.
+"What icing—" Before Obadiah finished his words, his speakers stopped working, as his whole armor froze and shut down!
+I reached out with Telekinesis and caught it.
+The suit hung in the sky, arms out, like a giant puppet with its strings cut.
+Tony moved fast, even with his frozen faceplate.
+He grabbed the chest cavity, opened it, and yanked the arc reactor out of its socket.
+With the reactor in his hand, Obadiah was dead meat.
+I released Obadiah's frozen armor letting him fall.
+Then I opened a portal to the roof of a building opposite Stark Industries.
+Tony was already struggling with the ice encasing his faceplate, and the first fractures had begun to spread across the silver surface.
+I grabbed his arm and pulled him through.
+The portal closed behind us just as the faceplate began to shatter. .....
+As the portal closed behind us, Tony removed his frozen faceplate.
+Just as he did, he looked up toward the falling Obadiah.
+Without the arc reactor in his armor, there was no way Obadiah was getting out of this alive.
+CLANG-THUD!
+Obadiah hit the road, nearly crushing a black SUV that had just arrived.
+The impact shattered the armor and the man inside it.
+By the time the dust settled, there were only parts of shattered armor and a red stain in the crater.
+Beside me, Tony looked at the arc reactor in his hand.
+It was missing the final word.
+He tightened his grip around the reactor, trying to crush it.
+I caught his wrist.
+"Do you know why Pepper wanted to keep it?
+Tony looked at me.
+"She wanted proof that you could build something that saved lives.
+Something other than weapons.
+She wanted proof that you aren't a complete, self-centered asshole.
+Tony loosened his grip around the reactor.
+Black SUVs pulled up near the wreckage.
+Agent Coulson stepped out with several SHIELD agents and looked toward the remains of Obadiah's armor.
+I opened a portal beside him.
+"Mr. Stark.
+And… I don't know your name, sir, but good to see you again.
+Coulson adjusted his jacket.
+"Miss Potts informed us of what happened and provided evidence of Stane's activities.
+We're here to arrest him.
+I pointed toward the red stain on the road.
+"You'll need a bucket for that.
+"It is excessive, but not new for SHIELD We can handle that," Coulson said with the same sunny smile.
+'Guess you have to be a little bit psycho to be a good agent,' I thought.
+"Tell me, Coulson, how is your investigation about that bridge incident going?
+I asked.
+"We have some leads, but…" "So you guys found nothing?
+Your director sounded so confident that day," I said.
+My HUD wasn't picking up any connection to Coulson's earpiece.
+It would be much more fun if Fury were listening to this live.
+"Keep looking into it.
+I opened a portal to Tony's workshop and stepped through, with Tony following closely behind with the reactor in his hand.
+Pepper was there, and Colonel Rhodes had also arrived.
+Tony went to a nearby workbench with the reactor.
+He grabbed a precision rotary tool and started engraving the last word on the metal.
+"Tony, I'm so sorry!
+Pepper moved toward him and sobbed.
+"No need.
+It was all Obadiah's fault.
+Still, don't bring this type of serious tech to a local gift shop," Tony said.
+"Here.
+You can put this inside the glass by yourself, right?" he asked as he handed her the reactor, having finished carving the final word.
+Pepper took it and nodded.
+'Great Sage, how many Stark shares do we have?' [Notice.
+Host currently possesses 28% of Stark Industries shares.
+As the process of buying new Stark Industries shares continues, it will rise to 34% before the individual named Tony Stark announces that Stark Industries will focus on clean energy.] Rhodey moved close to me and raised his hand.
+"We haven't met yet.
+We shook hands.
+As we did, I looked into his cellular data on my HUD.
+He was human.
+I opened the mirror dimension and stepped through, then to my studio.
+Once the portal closed, I dismissed my armor.
+The metal dissolved into streams of light and vanished into the spatial storage rune on my hand.
+Peter, MJ, and Ned were waiting for me.
+A news broadcast played on the television, showing shaky footage of Tony's red-and-gold armor fighting Obadiah's massive machine.
+The video had already gone viral.
+Peter pointed at the screen.
+"That armor is incredible.
+The flight system, the weapons, the way it moves.
+How did Stark build something like that?
+"With a lot of money, a brilliant mind, and questionable safety standards.
+Now, did you finish the trailer?
+"Yep," Peter said. ...
+Three days later, I stood in my armor beside Tony backstage at the venue for his press conference.
+Tony looked at a newspaper with a headline asking who the Iron Man was.
+"'Iron Man.
+That's kind of catchy.
+It's got a nice ring to it.
+I mean, it's not technically accurate.
+The suit's a gold-titanium alloy, but it's kind of evocative, the imagery, anyway.
+Agent Coulson walked over and handed Tony a stack of index cards.
+"Here's your alibi.
+Tony took the cards and looked them over.
+"Okay.
+Coulson gestured to the notes.
+"You were on your yacht.
+Tony nodded.
+"Yeah.
+Tony lowered the cards slightly.
+"What about Stane?
+Coulson answered.
+"Well, that's being handled.
+He's on vacation.
+Small aircraft have such a poor safety record.
+Coulson turned and walked away.
+Tony tapped the cards against his hand and looked at me.
+"You need one?
+I shook my head.
+"No." Out in the conference room, Rhodey stood at the podium, speaking into the microphone.
+"You've all received the official statement of what occurred at Stark Industries.
+There have been unconfirmed reports that a robotic prototype malfunctioned and caused damage to the arc reactor.
+Fortunately, a member of Tony Stark's personal security staff was on the scene, as well as... the sorcerer.
+And now, Mr. Stark has prepared a statement.
+He will not be taking any questions.
+The doors opened, and we walked out into the press conference.
+Cameras turned toward us immediately.
+Reporters raised their hands and began shouting questions before we even reached the stage.
+"Mr. Stark!
+What really happened on the freeway?
+"Who is that figure standing beside you?
+"Where did your technology come from?
+"Are you working with the government?
+Tony looked out at the crowd.
+I could almost hear him calculating how much trouble he could cause before Wall Street opened.
+I stepped up to the podium first.
+The questions immediately shifted toward me.
+A reporter stood up near the center aisle.
+"Jonah Jameson claims you're sacrificing people to demons in exchange for your powers.
+Is there any truth to that?
+I turned toward him.
+"Jameson runs a newspaper that needs people to buy it.
+For that, he will say anything that grabs people's attention.
+Several reporters began typing on their laptops.
+Another reporter raised her voice.
+"Are your abilities the result of advanced technology, or are you actually using magic?
+I looked her way.
+"Both.
+I use technology and the mystic arts.
+She leaned forward.
+"You're admitting that magic is real?
+I rested a hand on the podium.
+"I'm admitting that I use it.
+You can decide what to do with that information.
+A man near the front leaned toward his microphone.
+"If you have technology this advanced, why not share it with the government?
+They could put it to much better use.
+I laughed.
+"That's a wonderful idea.
+I'll hand over my technology to a committee, and they'll spend the next ten years arguing over who gets to control it.
+I'm sure nothing could go wrong.
+Now, any sensible questions?
+A blonde woman in the front row raised her hand.
+I recognized her from the news footage and from Tony's history with her.
+Christine Everhart.
+She stood up and looked right at me.
+"Is your technology related to Tony Stark?
+Are you two collaborating on weapons development?
+I met her gaze.
+"No. Our technology isn't related, and I'm not working with Stark Industries.
+Christine continues to stare at me, searching for a follow-up.
+I gave her nothing.
+"That's all I have to say.
+Tony will tell you the rest about what happened that night.
+I stepped away from the microphone and stood off to the side of the stage.
+Tony stepped up to take my place.
+"Thank you, that was helpful," he told me sarcastically.
+Rhodey gave him a warning look and pointed at the cards in his hand.
+Tony looked out at the room and set the cards on the podium.
+"Been a while since I was up here in front of you.
+Maybe I'll do us all a favor and stick to the cards.
+He glanced down at the first note.
+"There's been some speculation that I was involved in the events that occurred on the freeway...
+Christine Everhart interrupted him.
+"I'm sorry, Mr. Stark, do you honestly expect us to believe that that was a bodyguard in a suit that conveniently appeared, despite the fact that you sorely despise bodyguards?
+Tony cut in.
+"I know that it's confusing.
+It is one thing to question the official story, and another thing entirely to make wild accusations, or insinuate that I'm a superhero.
+Christine tilted her head.
+"I never said you were a superhero.
+Tony blinked and pointed a finger at her.
+"Didn't?
+Well, good, because that would be outlandish and, uh, fantastic.
+He looked down at the podium, then drifted away from the microphone as he spoke more to himself.
+"I'm just not the hero type.
+Clearly.
+With this laundry list of character defects, all the mistakes I've made, largely public.
+He picked up the index card and held it up in front of his face.
+"The truth is...
+He stopped.
+He lowered the card, looked out over the quiet room, and leaned toward the microphone.
+"I am Iron Man.
+For half a second, nobody moved.
+Then every reporter in the room jumped to their feet, shouting questions at the top of their lungs as camera flashes lit up the stage.
+In the middle of the chaos, Tony turned his head toward me and raised an eyebrow, gesturing toward the microphone as if offering me a turn to reveal my identity.
+I shook my head.
+"I'm not going to do that." ...
+After the press conference ended, Tony, Rhodey, and I sat down on the long leather sofa inside the private backstage lounge.
+Pepper stood near the glass coffee table, scrolling through her tablet.
+He stood, walked to a wooden cabinet, and brought back a wine bottle with a faded label.
+Tony set the bottle on the table.
+"A nineteen forty-five Domaine de la Romanée-Conti.
+Only six hundred bottles were ever made.
+If we are celebrating the birth of a new superhero, we are drinking the good stuff.
+Pepper let out a sigh, but she didn't say anything.
+Tony picked up four glasses from the side cart.
+He poured a generous measure of the dark red wine into each one.
+He stood up and gave the first glass to Pepper, then handed one to me and one to Rhodey.
+"Go ahead.
+Take a sip.
+You earned it.
+Instead of drinking from their glasses, Tony, Rhodey, and Pepper all looked directly at my faceplate.
+They were clearly waiting for me to unseal the helmet and show my face.
+I lifted the glass straight toward the visor.
+I had already thought about this problem.
+Unlike a certain white-haired ninja with a smut addiction, the thing covering my face was made of vibranium.
+With a few runes, I could pass things right through it.
+The glass passed straight through the solid metal plates, phasing into the interior without spilling a single drop.
+Inside the helmet, I tilted the glass back and emptied the wine in one swallow, it's not like I can get drunk.
+The flavor was rich, earthy, and layered with notes of dark fruit and oak.
+'Sage, analyze the molecular composition and record the chemical formula.' [Report.
+Target: 1945 Domaine de la Romanée-Conti.
+Analyzing organic compounds, flavor notes, and aging balance...
+Process complete.] I tilted the empty glass down and pushed my hand forward.
+The glass phased back out through the visor into the open room.
+I set the empty glass back on the table.
+Tony and the others stared at my helmet.
+"What is that thing even made of?
+Tony said.
+"It has a great finish.
+Now, let us talk about business.
+I told him.
+"Speaking of business, Wall Street is having a seizure.
+Our stock price dropped twenty-five percent.
+Pepper said.
+I pulled my phone out from my pocket.
+"I know.
+I bought the dip.
+As of five minutes ago, I own thirty-four percent of Stark Industries.
+Pepper shook her head.
+"That is impossible.
+Aside from Tony, no single investor holds more than five percent of the company.
+I turned the screen toward her.
+"I split the purchases across twenty separate shell corporations and offshore accounts.
+I can prove it.
+'Great Sage, send the request to vote for a new council member.
+Five seconds later, I heard JARVIS speak through Tony's phone.
+"Pardon the interruption, Mr. Stark.
+A formal resolution has just arrived from a major shareholder holding thirty-four percent of active voting shares.
+They have officially requested an emergency shareholder meeting to appoint a new director.
+Pepper stared at the device in disbelief.
+Tony took a slow sip from his glass.
+"Why waste that much cash on my company?
+We shut down weapons.
+The market thinks Stark Industries is heading straight into the ground.
+I pointed a finger directly at the glowing blue circle beneath his dress shirt.
+"Are you really going to sit on the couch and let your father's company rot?
+Or do you already have a plan to replace the munitions revenue?
+Tony looked down at his chest with a smirk.
+"A clean energy grid via arc technology.
+I nodded.
+"Exactly.
+Stark Industries will be worth nearly trillions in a few years.
+Tony set his glass down on the table.
+"Fine.
+You get the board seat.
+There is no need to waste time on a shareholder vote.
+I won't drag my ass into some council meeting.
+He leaned forward and asked, "What do you actually want to do with that seat?
+I answered, "I want Stark Industries to build a massive semiconductor fabrication facility.
+Rhodey raised an eyebrow.
+"Microchips?
+The semiconductor market is brutal.
+Designing high-end chips takes billions, and building the lithography tools takes decades of research.
+I shook my head.
+"I will provide the complete blueprints for next-generation extreme photolithography machines.
+I will even help assemble the first run of tools.
+'In the future, Parker Games will need top-tier custom hardware to run our future titles without performance limits.
+Also, it is profitable.
+Only one Dutch company controls the entire market for high-end lithography tools.
+Building our own facilities that can make better chips will give us a monopoly.
+Tony leaned back into the sofa, looking genuinely intrigued.
+"Lithography?
+You have working schematics for it?
+It's not that tough to build one, but still impressive, man.
+I nodded.
+"Far better than anything currently on the market." ... [POV: Ancient One] The Ancient One closed the Eye of Agamotto.
+The infinite ribbons of probable futures dissolved from her vision, leaving behind only the quiet chill of her private chamber in Kamar-Taj.
+What she had witnessed in the branching currents of time troubled her deeply.
+The boy had created something incredibly troublesome.
+It was an artifact with the power to summon demons from the outer dark and compel their complete, absolute loyalty.
+The artifact carried no upper ceiling.
+Lowly imps or great dukes of the pit would all fall under its command.
+'Once they find out, the rulers of the nether realms will get frantic.
+If Mephisto, Nightmare, Chthon, or the other Hell Lords confirm the existence of such a relic, they will unleash horrors across the multiverse to tear it from the boy's hands or burn it to dust; at the same time, it can be a weapon that will guard this reality.
+Suddenly, she felt a sharp prickle of cold across her forehead.
+She looked at herself in the reflection of a teacup near her.
+A cracked, burning sigil of the Dark Dimension was on her forehead.
+Dormammu was already after him.
+The dark entity had watched through the dimensions as the boy devoured three of his zealots whole.
+Now, he felt an insatiable desire to possess him.
+He wanted to claim that bottomless hunger for himself and turn the boy into his personal instrument.
+There was just one flaw in his plan: he mistook a predator for easy prey.
+She knew what he would do; that's why she had sent Brandon after those dark sorcerers.
+The Ancient One focused her own dimensional energy and effortlessly suppressed the mark.
+After all, she had done it countless times.
+She raised her hand and traced a small ring of golden light in the air, sending a silent summons through the temple wards.
+A minute later, a polite knock echoed from the entrance.
+The wooden door slid open, and Wong stepped inside.
+He bowed his head and asked, "You summoned me, Sorcerer Supreme?
+The Ancient One looked up from her teacup.
+"Go and find Brandon.
+Tell him I wish to speak with him here first thing tomorrow morning.
+Wong nodded.
+"It will be done." ... [POV: Brandon] The next morning, I walked into the Ancient One's private chamber and sat down on the cushion across from her.
+She poured two cups of hot tea and pushed one across the low wooden table toward me.
+She set the teapot down.
+"The New York Sanctum needs a new Master.
+I have decided to give the position to you.
+I blinked at the Ancient One and set my teacup down on the low wooden table.
+"Become the Master of the New York Sanctum?
+Pass.
+Not interested.
+Find someone else.
+"The position brings great respect; you also get to guard and use several sacred artifacts.
+For example, the Cauldron of the Cosmos would be yours to use.
+She spoke in a calm voice.
+"Still no." "Tell me what you want?
+She asked.
+"Tell me what you want?
+"Simple.
+Lend me the Eye of Agamotto for a few days.
+"The Eye is not a bargaining chip.
+Ask for something else.
+Well, it was worth a shot.
+Getting my hands on the Time Stone would have been the ultimate jackpot, but I figured she would shoot that down right away.
+A guy can dream, right?
+"Then how about the Book of Vishanti?
+"I myself don't know where it is," "If the Eye of Agamotto and the Book of Vishanti are off the table, how about full access to the lost library of Cagliostro?
+The Ancient One stared at me, looking to see if I was just messing with her or not.
+Then, under her yellow robes, a soft click echoed out, and a green glow covered her whole body.
+'She is using the Eye?
+Talk about cheating.
+If I had a rewind button like that in my old life, I would have spent my whole life in casinos.
+After a long moment, the green light faded.
+The Ancient One looked at me with serious eyes.
+"Very well.
+The knowledge of Cagliostro will be yours.
+However, the original books cannot leave the place they are stored.
+If you want to take what is inside them, you must make a tool that can record them.
+'Sage, assist me with the computer.
+I will handle the rune part.
+We are making a simpler version of the dimensional energy sense runes of my helmet and a small computer that can record and arrange data.
+I focused my cosmic energy inside my stomach space, creating a small cube made of bronze and vibranium.
+'Great Sage, handle the computer part.' [Received.
+Using matter manipulation to create processing unit…] As Great Sage started working on the core, I started engraving the outer shell with runes.
+In just a few moments, the device was ready.
+It was a small cube 4 cm or 1.5 inches wide, with an outer layer made of bronze.
+'Great Sage, put a simple LLM in it that can store and categorize data and execute simple commands through voice input.
+Use dimensional energy sense for voice input.' [Received.
+Using available LLM from Ego's ship….
+Removing unnecessary functions related to the ship…..
+Success.
+Using electromagnetic manipulation to install LLM in the artifact…..
+Success.] I took it out from my stomach space; it looked even smaller in my hand.
+I slid the cube across the table.
+"Here.
+All you have to do is drop this inside the lost library of Cagliostro, turn off any spell or rune that prevents a scan using dimensional energy, and ask it to start recording.
+It will send out an energy-sensing field and scan the pages right through the covers.
+The Ancient One picked up the bronze cube and turned it over in her hands.
+"The way both science and mystic arts work together….
+It's just remarkable.
+She tucked the bronze cube into her sleeve and met my eyes.
+"We have a deal, then.
+However, the other masters and disciples haven't seen what you can do.
+You must prove yourself.
+I raised an eyebrow.
+"Prove myself how?
+She picked up her teacup.
+"Tomorrow morning, everyone will gather in the Mirror Dimension.
+You will have a duel against Kaecilius.
+'A public spar to show off for the crowd, huh?
+Sounds like a bit of a pain in the ass.
+I stood up from the cushion and stretched my arms.
+"Deal, but don't leave any book in the lost library unscanned." ...
+That evening at the Parker Games studio, Peter, Ned, and MJ walked in through the front door.
+I told them about my upcoming duel at Kamar-Taj.
+"Wait.
+A duel?
+Like, a fight to the death?
+Peter asked.
+"No, I am just showing off in front of the other sorcerers.
+It is nothing too dangerous.
+Anyway, while I deal with that tomorrow, we have work to do tonight.
+We are releasing the trailer and sending out the preview links.
+"Minecraft?
+Today?!
+Ned asked.
+I nodded.
+"Today.
+I spent a few minutes running through our final checklist on the holographic screens.
+Everything looked solid.
+I uploaded the trailer to the web and sent private download links to the top gaming creators on my list.
+"May and I were talking earlier.
+We want to throw a party whenever we release a new trailer," Peter said, rubbing the back of his neck.
+I smiled and nodded.
+"Count me in.
+Compared to the loud launch of our Captain America game, the public response to our Minecraft started slow.
+The raw, pixelated graphics confused regular viewers at first glance.
+To them, it looked like an old arcade game.
+I pulled up a grid of live streams to watch their reactions in real time.
+Most creators kept the custom macro-physics setting turned off by default.
+They jumped in and treated it like basic Minecraft.
+On the top screen, a high-energy streamer named Rush was losing his mind.
+He ran his character through a dark forest while screaming at the top of his lungs.
+Rush slammed his fist onto his desk and yelled at his camera.
+"What the fuck is this shit?!
+I ain't playing no goddamn Lego game!
+On his screen, a green creeper walked out from behind an oak tree and let out a sharp hiss.
+"Get the fuck back!
+Arf!
+Arf!
+Don't touch me!
+Rush jumped up from his chair and barked right at his monitor.
+The creeper flashed white and exploded, killing his character on the spot.
+"Fuck this stupid game!
+Rush shouted, but despite the outburst, he sat right back down, grabbed his mouse, and clicked respawn.
+He was already hooked.
+On the next screen, a streamer named Spark took a different approach.
+That fellow was an engineering student in real life.
+He opened the options menu right away and flipped the macro-physics toggle on.
+Once he figured out he could split blocks and arrange moving parts, he ditched survival mode.
+Step by step, he started building a working replica of the exact F1 car from our trailer that Peter had built.
+On the biggest stream of the night, a creator named MeatballPie was inside a crude dirt hut.
+He had his macro-physics turned off.
+He clicked his mouse to place a wooden door and spoke into his microphone.
+"This is nice, bros.
+Just me and my little dirt house.
+No stress.
+Now I'm going to ride that horse I saw earlier!
+However, before he went after that horse, thousands of viewers spammed the same message.
+TURN ON MACRO-PHYSICS!
+SPARK BUILT A FUCKING F1 CAR!
+TURN IT ON!
+MeatballPie frowned at his chat monitor.
+"What the fuck are you bros talking about?
+A car?
+In a block game?
+You guys are trolling me.
+He grabbed his mouse and pulled up Spark's stream on his second monitor.
+Spark was in the middle of tweaking the axle on his F1 car.
+"Holy shit.
+Are you serious?
+I thought that F1 car in the trailer was some stupid event or an item drop.
+You can build that?
+He tabbed back into his own game right away.
+He exited his survival world, saying they would go after the horse tomorrow, and started a brand-new save in creative mode.
+He opened the advanced settings menu and turned on macro-physics, block sizing, and block splitting.
+He cracked his knuckles and grinned at his camera.
+"Alright, let's make some magic.
+'He catches on fast.
+That guy likes to act like a complete idiot for his audience, but he has a sharp brain.
+I kept his stream running in the background while I looked at comments on the trailer.
+A few hours passed.
+I glanced back up at the monitor.
+MeatballPie stood at the very edge of a massive mountain.
+He had spent the whole time putting together a giant glider out of wood and wool.
+He moved his character closer to the ledge and yelled into his mic.
+"Let's fucking go!
+He jumped off the cliff.
+The wide wings caught the wind and swooped upward, gliding over the deep valleys below.
+He threw both hands into the air.
+"Yes!
+Look at me, bros!
+I'm a fucking bird!
+I'm flying!?" ...
+(A/N: The Ancient One can't see Brandon's future directly, but she can see the results of his actions.)
+A few hours after the Minecraft trailer launch, I was in the living room of my apartment while Mom prepared dinner for the party, I had arrived home early, leaving Peter and the others at the studio.
+Calling it a party was a stretch.
+There were only eight of us, so it felt more like a family dinner.
+"So, Brandon, Peter mentioned the Grey sisters.
+What happened?
+Mom asked.
+"Their mother was about to send them to a children's home.
+When I found out, I offered them jobs at the studio," I lied.
+"My baby is all grown up now!
+I'm so proud of you!
+Mom said as she ruffled my hair.
+"Stop it!
+Peter and the others will be here at any moment!
+"There's nothing wrong with being proud of my son," she replied.
+Before I could answer, the doorbell rang.
+Peter and the others had arrived, including Betty.
+"Hi, Mrs. Parker.
+Thank you for having us," Jean said.
+"Oh, please call me May.
+Make yourself at home.
+May pulled her into a hug.
+Jean seemed surprised, but she returned it after a moment.
+"Thank you.
+"You're welcome, dear.
+Dinner is almost ready.
+"I can help if you need anything," Jean asked.
+"That would be lovely.
+Could you carry these plates to the table?
+Jean took the plates while May brought out the food.
+Sara followed them into the kitchen and picked up the serving bowls.
+"Where do you want these?
+Sara asked.
+"Over there, please," Mom told her.
+Sara nodded and carried the bowls to the table.
+While they worked, May asked Sara about her job at Parker Games.
+"How are you finding the work?
+"I'm enjoying it.
+There's a lot to learn, but I like figuring out how things work.
+"And are you and Jean settling into the apartment?
+"We are.
+It's been a big change, but we're managing," Sara answered.
+The conversation moved on, and dinner continued without any trouble.
+May made sure everyone had enough to eat, while Sara and Jean gradually became more involved in the conversation.
+After dinner, everyone moved into the living room.
+Sara stayed with May on the couch, while Jean joined me in the kitchen as I poured myself a glass of water.
+We could see them from where we stood.
+May was listening to Sara tell a story about something that had happened at work.
+"Your mother is amazing.
+I haven't seen Sara this happy since she awakened her powers," Jean said.
+"She is," I said.
+On TV, a news channel was showing footage of the press conference following the fight with Iron Monger.
+The reporter was asking me questions about my abilities.
+"Are your abilities the result of advanced technology, or are you actually using magic?" the reporter asked.
+"Both," I answered on the screen.
+Jean watched the footage, then turned toward me.
+"Can you teach me magic?" she asked in a low voice.
+"Why the sudden interest?
+"I've been thinking about it for a while.
+Sara's control has improved so much, but I'm still struggling.
+Sometimes I feel like the weakest person in the room.
+"You are not weak, Jean.
+In truth, you're much stronger than you realize.
+She looked at me with confusion.
+"Your X-gene is ninety percent dormant.
+You're using only a fraction of your potential.
+Once you undergo a secondary awakening, your strength could increase exponentially," I told her.
+"Can you awaken it?
+"I can, but I won't do it yet.
+Keep following your training routine and work on your control; however, starting next week, I will teach you the mystic arts.
+It will help you with the control.
+"Really?
+"Yeah.
+In the next six months, things will start to get crazy.
+You guys at least have to be strong enough to protect yourselves." ...
+The next day arrived.
+Kamar-Taj had prepared everything for the duel inside the Mirror Dimension.
+All the masters, disciples, and the other Sanctum Masters gathered around the courtyard to watch the match.
+I looked over to the side of the training ground.
+Peter, Ned, and MJ stood there with Wong.
+Master Drumm, the current Master of the New York Sanctum, walked out and stood in the middle of the training ground.
+"I have guarded the New York Sanctum for half a century.
+Today is the day I pass that noble job on to a worthy sorcerer," he said.
+Kaecilius stepped inside the courtyard.
+Master Drumm gestured toward him.
+"This is Kaecilius.
+He is a senior master here and a direct disciple of the Ancient One herself.
+Then I walked out into the yard to join them.
+The disciples started whispering to each other right away.
+Most of them did not know much about me beyond my name and a handful of crazy rumors.
+Master Drumm held up a hand to quiet the whispers.
+"The rules of this duel are simple.
+You cannot cause fatal injuries or kill your opponent.
+Accepting defeat or passing out will count as a loss.
+Up on the balcony, the Ancient One made a small hand gesture toward him.
+Master Drumm paused, nodded, and turned back to us.
+"There is one more rule.
+Both of you must stick to the teachings of Kamar-Taj.
+No outside sources of power or foreign magic are allowed.
+'Well, that rule is aimed right at me.
+Not that it matters.
+Regular Kamar-Taj magic is more than enough.
+Master Drumm stepped back out of the way to start the match.
+Kaecilius dropped into a fighting stance.
+"I will not hold back.
+You are too strong for that.
+He swept his arms forward and cast the Winds of Watoomb.
+A huge tornado took shape in the courtyard and roared straight toward me.
+I pictured a barrier in my head.
+A spherical shield made of golden dimensional energy formed around my body.
+The tornado slammed into my shield, howling and kicking up dust, but it couldn't get through.
+While the wind raged, Kaecilius opened a portal right behind me.
+He formed a sword out of dimensional energy and thrust it through the portal toward my back.
+Before the tip of the sword could pierce my clothes, I formed a hexagonal shield of dimensional energy behind my back.
+The blade hit the barrier and stopped cold.
+I opened a portal right beside Kaecilius and threw a punch through the gap, holding back my strength so I didn't kill him.
+My fist hit him in the side and threw him across the stone floor.
+Kaecilius rolled across the ground, sprang back to his feet, and formed two glowing Tao Mandalas in his hands.
+He rushed forward to attack me.
+He swung his glowing shields at my head.
+"You are the strongest sorcerer I have ever met after the Ancient One!
+Kaecilius said.
+'Here it comes,' I thought.
+"Tell me, what do you think about death?" he asked.
+I dodged his swings without much effort and cast a spell that prevented others from hearing us.
+"From what I found out, the soul is made of cosmic energy, and the astral body around it is made of dimensional energy from the local dimension.
+If we can retrieve the information from the past and use those two energies…" I stopped talking right there and left the rest hanging.
+Kaecilius froze in the middle of his attack.
+"Are you saying that we can…" Before he could finish his question, I stepped through space right behind him and kicked him in the side.
+The blow sent him flying across the courtyard again.
+Kaecilius hit the stones and pushed himself back up.
+After hearing what I had just said, the look in his eyes was way more determined than before.
+He formed the Sword of Vishanti, gripped the hilt with both hands, and swung the glowing blade at me.
+"We can do the astral body part with a spell!
+Recreating a soul or retrieving it is impossible, though!
+And there is Death!
+Reviving someone goes right against her authority!
+He said.
+I stepped back to let the blade pass by my chest.
+"To be honest, I do not know the whole thing.
+Still, there are countless entities across the multiverse, both good and evil, who can do it.
+And for your knowledge, Dormammu isn't one of them." ....
+(A/N: Here Brandon is saying what he learned while creating that artifact for summoning demons, especially what he learned after devouring Soul Eater.
+Also, you can create souls using cosmic energy and even revive people in Marvel (not normal cosmic energy, but something like the Power Cosmic of Galactus in comics) )
+"To be honest, I do not know the whole thing.
+Still, there are countless entities across the multiverse, both good and evil, who can do it.
+And for your knowledge, Dormammu isn't one of them.
+Kaecilius froze right in the middle of his swing.
+He looked like a deer caught in the headlights.
+I could not blame him for the reaction.
+Over the past few months, Kaecilius had been out hunting rogue dark sorcerers.
+Those guys had beaten him into the dirt several times, right up until my clone stepped in and took care of them.
+Through that whole mess, he had been spending a huge amount of time in the Kamar-Taj library, digging through knowledge about the Dark Dimension and Dormammu.
+As he continued to learn about the Dark Dimension, how there is no concept of time or death, and how you can extend life using the energy of the Dark Dimension, he had found hope, a hope that he could get his family back with help of Dormammu.
+But I had just busted that bubble.
+Needing space to clear his head, Kaecilius jumped backward, putting a good distance between us.
+He wove his hands together and cast the Images of Ikkon.
+Four duplicates of him stepped out of his body.
+However, one of the clones flickered and merged right back into him after a second.
+That left three copies and the real one.
+All four of them formed swords of eldritch energy and rushed at me from different angles.
+I shaped two floating orbs of dimensional energy in the air in front of me.
+A second later, hundreds of eldritch whips sprouted from the cores of both spheres.
+Seeing countless whips slashing toward him, Kaecilius and his clones stopped mid-attack and created a shield.
+I sent both orbs flying toward them.
+They spun at high speed, lashing out with all their whips at the same time.
+As the whips continued to collide with their shield, the shield started flickering.
+Kaecilius knew it would break, so he made one of his clones stop pouring its dimensional energy into the shield and create a portal.
+The clone was instantly attacked by the whips, but before it dispersed, it opened a portal right in the path of my spinning orbs and pushed the gateway forward to swallow them up and send them away.
+With the whip orbs out of his hair, Kaecilius raised his hands to cast the Sword of Vishanti again.
+However, as the sword formed in his hands, a green pulse of dimensional energy hit him.
+The sword in his hand turned into golden sparks and faded away.
+Beside him, his remaining clones flickered and merged back into his body.
+Kaecilius blinked down at his empty hands.
+He looked at me, then at the source of that green eldritch energy wave.
+High above the courtyard, a giant hourglass filled with glowing green sand hovered in the air.
+As the sand poured down into the bottom bulb, the glass sent out spherical pulses of green dimensional energy.
+I had cast the Sands of Nisanti, a spell that I learned after analyzing that artifact.
+Those green waves washed past the crowd and hit the outer wall of the Mirror Dimension surrounding us.
+The spell was strong enough to mess with the dimension itself.
+Jagged cracks spread through the empty air, showing little glimpses of the real Kamar-Taj courtyard outside.
+I looked at the Ancient One.
+She was using the Eye of Agamotto to shield herself; otherwise, a particular mark would have appeared, as she didn't have the dimensional energy of our dimension to suppress the dimensional energy of the Dark Dimension.
+'Let's end this.
+I raised my right hand.
+A stack of amplification magic circles formed in front of my palm, and a massive amount of dimensional energy gathered into the center of my palm.
+It was the same spell that Great Sage used to tear open Ego's crust. [Notice.
+If the host uses that spell here, the individual named Kaecilius and the people standing behind him will instantly die.
+Furthermore, there will be a huge amount of destruction in the outside world.] 'I'm not going to use it, Great Sage.
+Kaecilius stared at the spell I was about to fire at him.
+He didn't know what it was; however, the amount of dimensional energy it was concentrating was frighteningly high.
+"I… I accept defeat!" he shouted.
+I shut down the amplification circles and let the dimensional energy fade from my palm.
+Then I gave a quick wave of my hand to cancel the Sands of Nisanti.
+The giant hourglass up in the sky vanished, and the cracks in the Mirror Dimension sealed themselves back up.
+Kaecilius stood there for a moment, then he walked over to me and held out his hand.
+I took it and gave it a firm shake.
+He was pale and still trembling, but the guy looked a lot less grumpy than he did before.
+Maybe knowing that Dormammu was a dead end lifted some weight off his shoulders, or that he really could get his family back.
+Either way, he did not say another word.
+He turned around and walked out of the courtyard.
+Master Drumm walked out to the center of the stones, carrying a folded ceremonial robe in both hands.
+He stopped in front of me and held it out.
+"The New York Sanctum is yours," Drumm said.
+I took the robe and gave him a nod.
+"Thank you.
+To be honest, I had zero plans to ever wear the thing.
+Still, I kept my mouth shut and held onto it.
+A second later, Peter, Ned, MJ, and Wong walked over to join us.
+Ned and Peter did not even wait a beat before rapid-firing questions, talking right over each other in their rush to ask about the fight.
+"Dude, how did you turn off everyone's magic like that?!
+Ned asked, pointing up at the empty sky.
+"And what were those spinning whip balls?!
+Peter leaned in with wide eyes.
+"How can you control that many eldritch whips at once?
+Can I do it with my webs?!
+I noticed Wong standing right beside them, leaning in a bit.
+He was trying to keep a straight face, but he looked just as curious about the answers as his students.
+"The Sands of Nisanti.
+The texts in our archives state that the spell cuts off the dimensional energy of the caster alongside the target.
+How did you maintain your own connection?
+Wong asked.
+Well, he was right about the original spell.
+In its standard form, the Sands of Nisanti is a flawed technique.
+It lasts for three minutes at most, and it strips the caster of their magic right along with everyone else in range.
+However, after I got my hands on the artifact, I had Great Sage take a look at it.
+By taking inspiration from the rune structures used by witches, Great Sage reworked the spell from the ground up.
+Now there is no time limit, and I get to keep all my magic like those witches.
+It even works on dark sorcerers.
+As long as I know which dimension my opponent pulls their energy from, I can slam the door on their connection.
+"I tweaked the original spell structure and took out the drawbacks," I said to Wong.
+Wong stared at me for a long moment, trying to process that answer.
+"To think you could do something like that…" Before he could ask a follow-up question, the Ancient One walked toward us.
+"Follow me," the Ancient One said.
+I walked with her to a deeper part of Kamar-Taj, where the doors that lead to the other Sanctums are located.
+"You put on quite a spectacle over there.
+Now even if I appoint you as Sorcerer Supreme, no one will deny it," the Ancient One said as she conjured a small bronze cube in her hand.
+"Here, I have what you asked for.
+I hope you will take care of the New York Sanctum.
+She handed me the cube.
+"Sure.
+"However, before you get there, you should change your robes and leave old things behind.
+She looked toward my shadow.
+"No need to worry, they are not with me currently." .....
+"However, before you get there, you should change your robes and leave old things behind.
+She looked toward my shadow.
+"No need to worry; they are not with me currently.
+I immediately put the cube inside my stomach space.
+We moved deeper into Kamar-Taj, where the doors that lead to other Sanctums are located, along with the Orb of Agamotto and the place where the Eye of Agamotto is kept.
+However, I doubt she'll remove that thing from her neck while I am around.
+The Ancient One moved toward the door that leads to the New York Sanctum and opened it.
+I stepped across the threshold right behind her.
+One step took us from the quiet halls of Kamar-Taj straight into the New York Sanctum.
+Before doing anything else, I activated Dimensional Energy Sense and let my perception spread out through the floorboards, the walls, and the high ceiling.
+Rows and rows of complex spells were woven through the whole building like hidden wires.
+Most of them connected to the planetary shield linking the three Sanctums together, while a secondary layer sat right on top to scan anyone who walked inside.
+'Great Sage, analyze the demon detection wards on the Sanctum.
+Our goal is to put together a cloaking spell so I can keep my shadow demons in my shadow without setting off the alarms or activating offensive wards.' [Received.
+Analyzing the Sanctum ward structure...] Having my own house try to fry my shadow demons every time I walked through the front door would have been a disaster.
+The Ancient One conjured keys, handed them to me, and then left. ...
+POV: Nick Fury "Tell me you found something," Fury said.
+He was inside his office at the Triskelion.
+Across from him stood a SHIELD communications officer.
+To anyone else in the building, the man looked like a standard mid-level agent, but it was Talos in disguise.
+"They are on the move again.
+We intercepted an encrypted signal a few hours ago," Talos said, placing a digital tablet flat on the desk.
+"Whoever infiltrated SHIELD is hunting an enhanced girl named Sara Grey.
+Right now, she is attending classes at Midtown High.
+Talos tapped the screen to pull up a video file.
+Fury looked down at the display.
+The footage was shaky, recorded on a cheap handheld camera inside a small living room.
+A teenage girl stood near the wall, staring at a grown man in the center of the room.
+The man was her father.
+His arms and legs jerked like a puppet on strings as he walked toward the kitchen counter against his will.
+In the background, a woman's shaky voice whispered into the camera microphone.
+It was Sara's mother.
+She was recording the incident for the priest of their church, begging the man to come and perform an exorcism on her child.
+'Midtown High.
+She had to go to that school.
+Fury thought.
+Midtown High.
+That was where his daughter, MJ, went to school every day.
+If a rogue strike team made a move in that neighborhood, MJ could get caught in the middle of it.
+His first thought was to send Natasha in.
+Putting Romanoff undercover at the high school would keep both Sara Grey and the other students safe.
+But Natasha was half a world away.
+He had sent her and Barton out on a deep-cover mission two days ago to dig up clues on the hostile group infiltrating SHIELD He needed someone else on the ground, and he needed them today.
+Fury pressed a button on his desk intercom.
+"Hill.
+Call Sharon Carter and get her on the line." ...
+POV: Kaecilius Night had fallen over Kamar-Taj.
+Kaecilius sat on the edge of the narrow bed in his quarters, resting his sore body after the morning duel.
+A knock sounded at the door before it swung open.
+Mordo stepped inside and pushed the door shut behind him.
+"How are you holding up?
+Mordo asked.
+"None of my injuries are serious," Kaecilius replied.
+"I will be back at my peak after one night of sleep.
+"Will you?
+That boy humiliated you in front of all the sorcerers today.
+"It seems you and I remember what happened this morning in very different ways.
+Losing that match didn't feel like a humiliation to Kaecilius.
+If anything, the things Brandon had told him during the clash had given him his first real hope.
+"He used witchcraft, Kaecilius.
+Think about it.
+The Sands of Nisanti is one of the most powerful artifacts, not a spell that can be cast by hand.
+He must have gone into the Mirror Dimension in advance and hidden runes across the courtyard.
+Kaecilius stayed quiet and let him speak.
+"A few months ago, I went on a mission with Brandon," Mordo said.
+"We encountered a demon that had taken over the body of a witch.
+That thing used runes to cut off our dimensional energy.
+This morning, when Brandon used that spell on us, the feeling was the same.
+"If what you are saying is right, why did the Ancient One allow it?
+She watched the whole match from the balcony and didn't stop him," Kaecilius said.
+"She is ignoring it!
+I have been telling her for months that he is a dark sorcerer, and she has done nothing against him!
+And now he is Master of the Sanctum!
+"You shouldn't let your personal feelings cloud your judgment," Kaecilius said.
+"What are you trying to say, Kaecilius?
+Mordo asked.
+"I have seen him study in the library, Mordo.
+Unlike us, he is different.
+I knew from the start he would win that duel, and I accepted the fact that all individuals are not the same.
+"You!...
+It's not because I envy his power!
+He isn't suited; he's a dark sorcerer.
+He hasn't dedicated his life to the mystic arts like us!
+It isn't fair!
+"You're right.
+He hasn't devoted most of his life to the mystic arts, but that doesn't make him less capable," Kaecilius said.
+Mordo let out a slow sigh, "I am leaving Kamar-Taj.
+Come with me, Kaecilius.
+Kaecilius shook his head.
+"I can not do that.
+Take a moment and think before you make any harsh decision, my friend.
+Mordo looked at Kaecilius for a for last time waiting if he would change his mind, before he left his quarters. . . .
+The next morning, Kaecilius woke at dawn and stepped out of his quarters.
+Right away, he noticed a commotion near the center of the grounds.
+A large crowd of masters and disciples had gathered in the main courtyard, speaking in hushed, tense voices.
+Kaecilius walked down the steps and pushed his way through the crowd to see what had happened.
+When he reached the front of the circle, he froze.
+Lying on the cold stones was the dead body of one of the disciples.
+The young man had been turned into a dried, shriveled husk, every last bit of magic sucked out of his body. ...
+Great Sage finished creating the new cloaking spell early the next morning. [Notice.
+Development of the unique cloaking spell is complete.] "Good work, Great Sage.
+Now I needed to gather my little shadow army and apply this new protective paint to them.
+I opened a portal directly onto the main floor of Parker Games Studio.
+The studio was empty and dark.
+Early morning sunlight crept through the window blinds, casting long gray shapes across the empty desks, rolling chairs, and silent server towers.
+"Alright, boys.
+Come on out," I said, giving my fingers a light snap.
+The floorboards rippled like black water.
+One by one, the shadow demons slid out from underneath the desks, cabinets, and server racks.
+They gathered in front of me, bowing their dark heads.
+'Show me the new spell, Great Sage.
+Gradually, a complex spell circle appeared in front of my vision.
+I used dimensional energy to construct that circle and the runes in it.
+After it took form, it turned into blue sparks and covered the bodies of all the shadow demons.
+"There.
+Now the front door will not fry you on sight," I told them.
+The lead shadow demon stepped forward.
+It lifted a thin tendril of darkness and tapped into our mental link to deliver the morning report.
+A flood of fresh data poured into my thoughts.
+'That many things at once?
+Let us sort this out one thing at a time.
+First, Kamar-Taj had a major crisis on its hands.
+Mordo had officially gone off the deep end.
+Last night, after failing to convince Kaecilius to run away with him, he decided to leave the order.
+Before he slipped out, he ambushed a disciple in the dark courtyard, drained every scrap of magic out of the young man, and left a dried, withered corpse on the stone floor.
+'I knew the guy had serious issues, but murdering a fellow student before packing his bags?
+That escalated super fast.
+Second on the list was Hydra.
+They had gathered enough intel on Sara.
+They had reviewed the video of her powers in action, and now they wanted her.
+Third was Nick Fury.
+Fury had caught the encrypted Hydra chatter with the help of the Skrulls, and he assigned Sharon Carter as a substitute teacher to watch the halls.
+Sharon was not alone, either.
+Fury sent five more undercover SHIELD agents with her, placing them across the campus disguised as maintenance staff, hall monitors, and security guards.
+I rubbed the back of my neck and let out a whistle.
+'Hydra, SHIELD, and Mordo running loose as a rogue sorcerer.
+I flicked my fingers.
+"Back in.
+The shadow demons melted into pools of ink.
+They slid across the floorboards and sank into the dark outline under my boots.
+I opened a portal and moved back to the New York Sanctum.
+Hydra had taken down Peter's parents.
+Peter was supposed to settle that debt.
+The problem was Peter himself.
+The kid was soft.
+He had spent months training with Wong at Kamar-Taj.
+Wong was a great teacher.
+The man did not pull punches.
+He drilled combat forms, defensive shields, and martial arts until Peter had bruises from head to toe.
+Yet even Wong could not scrub that gentle streak out of the kid.
+Peter held back his blows.
+He panicked whenever an opponent took a bad fall.
+When rogue sorcerers threw lethal dark curses at his head, Peter still aimed to disarm and trap them.
+If the kid refused to end the life of a dark sorcerer trying to butcher him, he would never finish Alexander Pierce in a business suit.
+I didn't want Peter to turn into a bloodthirsty maniac.
+Still, running around New York with a soft heart and zero stomach for blood was pure suicide.
+In this world, gods, aliens, and assassins dropped from the sky at any random moment.
+A man who refused to take a life when danger arrived would end up watching the people he loved turn to ash.
+Peter needed resolve.
+He needed to understand that some monsters cannot be redeemed or locked away. [Notice.
+Individual May Parker is walking toward your bedroom door.] I checked her status rune in my head.
+I had placed multiple tracking runes and protective runes over her skin.
+Five shadow demons also lived inside her shadow day and night.
+If anyone tried to attack her, they would be dragged inside their own shadow before they could take another breath.
+Still, getting caught in an empty room would lead to awkward questions.
+I could not leave the New York Sanctum with zero guards, either.
+'I have to create something that can guard the Sanctum so I don't have to stay here all the time.
+I cast the Images of Ikonn and created two clones.
+I opened a portal to my bedroom.
+After a few moments, there was a knock on my door, and the bedroom door clicked open.
+My mother peeked her head inside.
+She pointed a thumb toward the kitchen.
+"Breakfast is on the table.
+Come eat before the eggs get cold.
+"Coming right now.
+I tossed on my school jacket and walked down to the kitchen.
+Peter was already sitting at the table, scarfing down buttered toast while scrolling through his phone.
+The three of us ate breakfast together in peace.
+It was a nice, normal routine, worlds away from rogue sorcerers and secret spy wars.
+Once we cleared the plates, Peter and I grabbed our backpacks and headed out the front door.
+We walked down into the subway station and stepped onto the downtown train.
+At the next stop, the metal doors slid open.
+Ned and the Gray sisters walked into the train car, grabbing the overhead handrails right next to us.
+"Did you check the trailer views this morning?
+Five million in eight hours.
+The comment section is on fire," Ned said, looking at Peter.
+"People are building crazy stuff already," Peter said.
+"Guys, save the game talk for later.
+We have a serious problem," I told them.
+The entire group went quiet.
+Ever since the Brooklyn Bridge incident, Peter, Ned, and MJ knew about Hydra, and I had told Sara and Jean about them.
+"What happened?
+Sara asked.
+"Hydra has their sights on you, Sara.
+They got hold of the footage recorded by your mother.
+Now they want to take you.
+"Are they going to attack the school?
+Peter asked.
+"No, they will not take action publicly.
+"Are we just going to wait until they attack Sara?
+Jean asked. ....
+"Are we just going to wait until they attack Sara?
+Jean asked.
+I shook my head.
+"I'm going to craft combat suits for both of you, and we're starting your training this afternoon instead of waiting around.
+On top of that, I'll upgrade all of your suits so you can cast a cloning spell.
+The clones can attend school and work as decoys while you two train with me.
+Jean thought it over for a few moments, then gave a firm nod.
+The train slowed to a halt at our stop.
+We stepped off the platform and walked toward Midtown High.
+As we neared the front gate, MJ joined up with us.
+I immediately opened a telepathic link to fill her in on the Hydra situation.
+'What about my father?
+Did he know?' she asked through the link as we continued walking.
+'He knew,' I told her.
+'He sent six SHIELD agents to the school.
+One of them is going to be our new science teacher.
+I went ahead and used telepathy to tell Jean and Sara about the undercover agents, too.
+I deliberately left Peter and Ned out of the loop.
+If I told those two, they'd start sweating buckets and acting completely abnormal around the staff.
+Because there's always a clone of me with them, it's better to keep them in the dark.
+We split up and headed into our morning homerooms.
+As soon as I sat down, I heard the principal's voice through the classroom speakers.
+"Mr. Harrington has taken emergency leave, and a substitute named Sharon Rogers will take over all science classes.
+'Sharon Rogers.
+Wow.
+How creative.
+I activated my dimensional energy sense.
+My sensory field swept through the corridors, mapping out the school in my mind.
+Sure enough, I spotted Sharon Carter walking down the west wing, heading straight toward the third-year classroom where Jean and Sara had their morning lecture.
+Ned leaned across the aisle toward Peter and me with a huge grin on his face.
+"Did you guys hear the rumors in the hall?
+The new science teacher is hot!
+My science grade is about to shoot straight up!
+"What do our teacher's looks have to do with your grades?
+Peter asked.
+"It has every—" Before Ned could start educating Peter, MJ's voice cut in from the desk behind him.
+"I am sure Betty will be so happy to hear about your science grades improving.
+Ned choked on his own breath and sank deep into his seat.
+An hour passed, and the bell rang for the end of the period.
+Peter, Ned, and I sat at our lab benches for our science class.
+The door opened, and Sharon Carter walked in holding a clipboard.
+She placed her papers on the podium and looked over the room with a smile.
+"Good morning, class.
+I am Ms. Rogers. Mr. Harrington had personal matters to handle, so that I will cover your coursework for now.
+Before we start today's lab, let us go through a quick roll call so I can learn your names.
+'Great Sage, give me the data on Mr. Harrington.
+No one stabbed him in the heart or anything, right?' [Notice.
+Tracking cellular data of individual named Roger Harrington… Success.
+Individual named Roger Harrington is currently at Culver University, transferred as a temporary Assistant Professor for the chemistry lab.] Ah.
+Good.
+He's perfectly fine.
+But Culver University?
+I sure hope he transfers back before Banner gets there.
+Sharon called out names down the roster.
+When she reached Peter's name, he raised his hand.
+She looked up from her clipboard, her smile turning warm.
+"Peter Parker?
+Parker Games?
+Peter nodded nervously.
+"Wonderful!
+I'm a huge fan of that game you guys made!
+Sharon beamed.
+A bright red blush appeared on Peter's face.
+"Brandon Parker," she called out next.
+I raised my hand.
+She gave me a nod.
+Ned and the rest of the room gave their names.
+Sharon picked up a piece of chalk and began sketching formulas on the blackboard. ...
