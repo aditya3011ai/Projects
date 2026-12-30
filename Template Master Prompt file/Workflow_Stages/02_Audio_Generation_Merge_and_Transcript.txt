@@ -53,13 +53,27 @@ For each batch `ch X-Y`:
 
 ---
 
-## STEP 3 — MERGE BATCH AUDIO & GENERATE TRANSCRIPT
+## STEP 2B — MANDATORY 1 HOUR 10 MINUTE (`4,200s`) BATCH-SIZE CHECK (RUN ON 1ST BATCH `ch 1-10`)
+Always generate and merge the **1st batch (`ch 1-10`)** first before processing any later batches:
+1. Measure the exact merged duration of `Auido\ch 1-10\`.
+2. **If `ch 1-10` merged audio is UNDER 1 hour 10 minutes (`< 01:10:00` / `< 4,200 seconds`):**
+   - Delete all 10-chapter batch folders inside `Story\` (`ch 1-10`, `ch 11-20`, ...) and delete the temporary `Auido\ch 1-10\` folder (keep the original master story file inside `Story\` untouched).
+   - Re-divide the entire master story into **15-chapter batch folders** (`ch 1-15`, `ch 16-30`, `ch 31-45`, ..., matching the final chapter number at the end), each with `ch X-Y.txt` and `ch X-Y_Part-*.txt` (`<= 24,000` chars each, TTS-cleaned, chapter headings removed).
+   - Mirror the new 15-chapter batch folders inside `Auido\` and generate per-part audio, merged audio, and merged transcript for `ch 1-15` (and any remaining requested batches).
+3. **If `ch 1-10` merged audio is `>= 1 hour 10 minutes` (`>= 4,200 seconds`):**
+   - Keep the 10-chapter batches and continue normally.
+
+---
+
+## STEP 3 — MERGE BATCH AUDIO, GENERATE TRANSCRIPT & DELETE UNUSED PART FILES
 For each batch `ch X-Y`, once ALL part audio files (`Part-1` through `Part-N`) are verified:
 1. **Merge Audio:**
-   - If the merged audio file does not exist (or any part was newly regenerated), concatenate all part audio files in strict numeric order (`Part-1`, `Part-2`, ..., `Part-N`) into one merged audio file inside `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\` (e.g., `ch X-Y_complete.mp3`).
+   - If the merged audio file does not exist (or any part was newly regenerated), concatenate all part audio files in strict numeric order (`Part-1`, `Part-2`, ..., `Part-N`) into one merged audio file inside `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\` (e.g., `ch X-Y.mp3` or `ch X-Y_complete.mp3`).
 2. **Generate Transcript:**
    - If the merged transcript does not exist inside `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\`, generate/merge the timestamped transcript for the merged audio and save it inside `[TARGET_PROJECT_FOLDER]\Auido\ch X-Y\` (prefer `complete-timestamped.md` so it plugs directly into `Template\Prompts\Thumnail\title-description.txt` and `Template\Prompts\video eiditing\motions.txt.txt`).
-3. **Verify:** Confirm the merged audio duration equals the sum of all part audio durations (within rounding tolerance) and the transcript is non-empty and inside `Auido\ch X-Y\`.
+3. **Verify:** Confirm the merged audio duration equals the sum of all part audio durations (within rounding tolerance) and the merged transcript is non-empty and inside `Auido\ch X-Y\`.
+4. **Cleanup Unused Part Files (Mandatory):**
+   - Immediately after verifying the merged audio and merged transcript, **delete all intermediate per-part audio and per-part transcript/SRT files** (`ch X-Y_Part-1.mp3`, `Part-2.mp3`, `Part-3.mp3`, `Part-1.srt`, etc. — e.g., using `--cleanup-parts`) so ONLY the final combined audio and combined transcript/SRT remain inside `Auido\ch X-Y\`.
 
 ---
 
