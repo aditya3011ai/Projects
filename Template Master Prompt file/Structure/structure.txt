@@ -1,0 +1,55 @@
+# NEW PROJECT FOLDER STRUCTURE SPECIFICATION
+
+When setting up a new story project folder (`<PROJECTS_ROOT>\<PROJECT_NAME>`), create **this exact folder structure** and starter files—never "autocorrect" folder spellings, never overwrite existing files, and never copy central prompt/workflow folders into individual projects.
+
+---
+
+## EXACT NEW PROJECT DIRECTORY TREE
+
+```text
+<PROJECT_NAME>/
+├── Auido/                              <-- EXACT spelling (`Auido`, NOT `Audio`)
+│   ├── saved_voices.txt                <-- Copy from `Template Master Prompt file\Structure\saved_voices.txt`
+│   └── ch X-Y/                         <-- Created in Stage 2 (1:1 mirror of `Story\ch X-Y\`)
+│       ├── ch X-Y_complete.mp3         <-- Merged batch audio (temp Part audios deleted after merge)
+│       └── complete-timestamped.md     <-- Merged timestamped transcript
+├── Character create prompts/
+│   ├── Global_Character_and_Location_Inventory.txt   <-- Combined master file (Characters + Locations)
+│   ├── Character prompts/
+│   │   ├── Global_character_inventory.txt
+│   │   └── characters_prompts_v*.txt
+│   └── Location prompts/
+│       ├── Global_location_inventory.txt
+│       └── locations_prompts_v*.txt    <-- Anime/original locations (> 3 appearances; NO Marvel/DC)
+├── Chracter images/                    <-- EXACT spelling (`Chracter images`); stores `CHAR-...` & `LOC-...` sheet images
+├── Comic Pages/                        <-- Generated comic page images (`ch X-Y\PAGE_1`, `PAGE_2`, ...)
+├── Create Comic Pages prompts/
+│   └── ch X-Y/                         <-- Batch-isolated (`page_prompts_v4_*.txt` max 20 pages/file + `Sequence.txt`)
+├── Final video/                        <-- Final edited videos
+├── intro and outro/                    <-- Intro/outro audio, transcripts, and 16:9 host prompts (`part {X}\intro\`, `outro\`)
+├── Story/
+│   ├── <original_master_story>.txt     <-- Untouched original story (keeps `Chapter 1, 2, 3...` markers)
+│   ├── cleaned_story.txt               <-- Cleaned full story (1-word lines merged, zero chapter headings)
+│   ├── Master_Scene_Plan.txt           <-- Full-story Master Scene Plan (Stage 4)
+│   └── ch X-Y/                         <-- `ch 1-10`, `ch 11-20` (or `ch 1-15`, `ch 16-30` if `< 68 min`)
+│       ├── ch X-Y.txt                  <-- Cleaned batch story (zero chapter headings)
+│       ├── ch X-Y_Part-1.txt           <-- TTS-ready split parts (<= 24,000 chars each)
+│       └── Scene_Plan_ch_X-Y.txt       <-- Batch Scene Plan with exact 1-based line numbers matching `ch X-Y.txt`
+└── tts_tools/                          <-- Copy/reuse existing TTS Python tools if not shared at workspace level
+```
+
+---
+
+## SETUP RULES (FOR STAGE 1 / MASTER WORKFLOW)
+1. **Create all 8 top-level project folders** if missing:
+   - `Auido`
+   - `Character create prompts` (plus subfolders `Character prompts` and `Location prompts`)
+   - `Chracter images`
+   - `Comic Pages`
+   - `Create Comic Pages prompts`
+   - `Final video`
+   - `intro and outro`
+   - `Story`
+2. **Copy `saved_voices.txt`:** Copy `Template Master Prompt file\Structure\saved_voices.txt` into `<PROJECT_NAME>\Auido\saved_voices.txt` (only if not already present).
+3. **Move the Master Story:** If a raw story `.txt` file sits in `<PROJECT_NAME>\` root, move it into `<PROJECT_NAME>\Story\` untouched.
+4. **Do NOT copy central prompt/theme folders** (`Create Comic Pages`, `Create_Character_Sheets`, `Scene Plan`, `divide story prompt`, `Workflow_Stages`, `Structure`, `Theme`) into individual project folders—always read them directly from `<PROJECTS_ROOT>\Template Master Prompt file\` and `<PROJECTS_ROOT>\Theme\`.

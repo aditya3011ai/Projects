@@ -6,9 +6,10 @@ Your job is to prepare the target project folder using the exact Template struct
 ---
 
 ## INPUTS
-- **Template Folder:** `<PROJECTS_ROOT>\Template` (auto-detected as the sibling `Template` folder containing this prompt)
+- **Template Folder:** `<PROJECTS_ROOT>\Template Master Prompt file` (auto-detected sibling template folder)
+- **Project Structure Spec:** `<PROJECTS_ROOT>\Template Master Prompt file\Structure\structure.txt` (defines all folders & starter files to create for a new project)
 - **Target Project Folder:** `<PROJECTS_ROOT>\<PROJECT_NAME>` (e.g., `Superman`, `MCP`, `Marvel`)
-- **Divide Story Reference Prompt:** `[TARGET_PROJECT_FOLDER]\Prompts\divide story prompt\divide story and create parts.txt`
+- **Divide Story Reference Prompt:** `<PROJECTS_ROOT>\Template Master Prompt file\divide story prompt\divide story and create parts.txt`
 
 ---
 
@@ -35,10 +36,10 @@ Your job is to prepare the target project folder using the exact Template struct
 
 ---
 
-## STEP 2 — VERIFY & COPY TEMPLATE STRUCTURE
-1. Compare `[TARGET_PROJECT_FOLDER]` against the Template folder.
-2. Copy every missing folder and file from Template into `[TARGET_PROJECT_FOLDER]`, keeping the exact directory hierarchy and exact filenames.
-3. Verify `[TARGET_PROJECT_FOLDER]\Auido\saved_voices.txt` and `[TARGET_PROJECT_FOLDER]\Prompts\` are present.
+## STEP 2 — CREATE PROJECT FOLDER STRUCTURE (FROM `Structure\structure.txt`)
+1. Read `<PROJECTS_ROOT>\Template Master Prompt file\Structure\structure.txt`.
+2. Create every missing folder defined in `structure.txt` inside `[TARGET_PROJECT_FOLDER]` (`Auido`, `Character create prompts\Character prompts`, `Character create prompts\Location prompts`, `Chracter images`, `Comic Pages`, `Create Comic Pages prompts`, `Final video`, `intro and outro`, `Story`) — never overwrite existing files and never copy central prompt/workflow folders into individual projects.
+3. If `[TARGET_PROJECT_FOLDER]\Auido\saved_voices.txt` is missing, copy it from `<PROJECTS_ROOT>\Template Master Prompt file\Structure\saved_voices.txt`.
 4. **Place the Full Story inside `Story\`:**
    - If the master story `.txt` file is currently in `[TARGET_PROJECT_FOLDER]` root and NOT yet inside `Story\`, move it into `[TARGET_PROJECT_FOLDER]\Story\` keeping its original filename (e.g., `Story\all chapters.txt` or `Story\story.txt`).
    - If it is already inside `Story\`, leave it untouched and do not create a duplicate.
@@ -57,27 +58,25 @@ Your job is to prepare the target project folder using the exact Template struct
 
 ---
 
-## STEP 4 — DIVIDE & FORMAT STORY (FOLLOW EXISTING DIVIDE PROMPT)
-Read and strictly follow `[TARGET_PROJECT_FOLDER]\Prompts\divide story prompt\divide story and create parts.txt` with:
-- `SOURCE_FILE_PATH` = `[TARGET_PROJECT_FOLDER]\Story\<master_story_file>.txt`
+## STEP 4 — CLEAN & DIVIDE STORY (FOLLOW EXISTING DIVIDE PROMPT)
+Read and strictly follow `<PROJECTS_ROOT>\Template Master Prompt file\divide story prompt\divide story and create parts.txt` with:
+- `SOURCE_FILE_PATH` = `[TARGET_PROJECT_FOLDER]\Story\<master_story_file>.txt` (keep this original master file untouched!)
 - `OUTPUT_FOLDER_PATH` = `[TARGET_PROJECT_FOLDER]\Story`
 
 Enforce every rule from that prompt:
-1. Create 10-chapter batch folders inside `Story\`: `ch 1-10`, `ch 11-20`, ..., `ch X-Y`.
-2. Inside each `Story\ch X-Y\` folder, create:
-   - One complete 10-chapter file: `ch X-Y.txt`
+1. Detect all `Chapter` boundaries from the untouched original master story, clean the full text, strip all `Chapter X` headings, and save the cleaned full story as `Story\cleaned_story.txt`.
+2. Create 10-chapter batch folders inside `Story\`: `ch 1-10`, `ch 11-20`, ..., `ch X-Y`.
+3. Inside each `Story\ch X-Y\` folder, create:
+   - One complete 10-chapter file: `ch X-Y.txt` (cleaned, zero chapter headings)
    - Split part files: `ch X-Y_Part-1.txt`, `ch X-Y_Part-2.txt`, ..., each strictly `<= 24,000` characters.
-3. Clean TTS formatting in every output file:
-   - Unwrap hard mid-sentence line breaks.
+4. Clean TTS formatting in every output file (`cleaned_story.txt`, `ch X-Y.txt`, `ch X-Y_Part-*.txt`):
+   - **Fix fragmented / 1-word-per-line text:** Merge broken single-word or short-fragment lines (e.g., `I` / `I'm` / `so` / `hungry` across separate lines) back into complete natural sentences, and unwrap all hard mid-sentence line breaks.
    - Put each complete sentence on its own clean line (protecting abbreviations like `Mr.`, `Mrs.`, `Dr.`, `a.m.`, `p.m.`).
    - Split parts ONLY at complete sentence/line boundaries—never mid-word or mid-sentence.
    - Remove dots inside dotted organization acronyms (e.g., `S.H.I.E.L.D.` → `SHIELD`, `H.Y.D.R.A.` → `HYDRA`) so TTS reads them naturally as words.
    - Remove non-story author notes (e.g., Patreon plugs, apology notes, update notices).
    - **Spelling / Famous Character Name Gate:** Scan for misspelled famous character names. If found, list the exact corrections (`Wrong -> Correct`) and ask the user for confirmation before applying them.
-4. Chapter heading edge cases & removal:
-   - Detect `Chapter` headings case-insensitively regardless of punctuation (`.`, `,`, `:`, or none), ignoring inline mentions like `from chapter X`.
-   - Keep any opening text before the first heading as Chapter 1 so zero story text is dropped.
-   - **Remove all chapter headings** from every generated output file (`ch X-Y.txt` and `ch X-Y_Part-*.txt`) after splitting into the batch folders and files, so TTS reads the story seamlessly without announcing chapter titles (leaving the original master source file untouched).
+   - **Remove all chapter headings** (`Chapter 1`, `Chapter 2: ...`) from `cleaned_story.txt`, `ch X-Y.txt`, and `ch X-Y_Part-*.txt` (leaving the original master source file untouched).
 
 ---
 

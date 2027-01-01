@@ -1,0 +1,20 @@
+Process @[SOURCE_FILE_PATH] and output everything into @[OUTPUT_FOLDER_PATH] (the project's `Story\` folder):
+
+1. **Preserve Original & Create Cleaned Full Story (`cleaned_story.txt`):**
+   - **Never modify or overwrite the original master story file.**
+   - First detect all `Chapter` boundaries in the original file (case-insensitively, regardless of punctuation `.`, `,`, `:`, or none, ignoring inline mentions like `from chapter X`; include any opening text before the first heading as Chapter 1).
+   - Clean the full story text using all formatting/cleanup rules in Step 4 below, **remove all chapter headings** (`Chapter 1`, `Chapter 2: ...`, etc.), and save the complete cleaned full story as `@[OUTPUT_FOLDER_PATH]\cleaned_story.txt`.
+2. **Divide into 10-Chapter (or 15-Chapter) Batch Folders:**
+   - Using the cleaned story text and the chapter boundaries detected in Step 1, split the story into 10-chapter batch folders named `ch 1-10`, `ch 11-20`, `ch 21-30`, and so on (matching the final chapter number at the end, e.g., `ch 151-159`) — or 15-chapter batch folders (`ch 1-15`, `ch 16-30`, ...) when requested after the 1h10m audio duration check.
+3. **Batch Files Inside Each `ch X-Y\` Folder:**
+   - One full batch file named `ch X-Y.txt` (cleaned, zero chapter headings).
+   - Split part files named `ch X-Y_Part-1.txt`, `ch X-Y_Part-2.txt`, etc., each with a strict maximum of 24,000 characters.
+4. **Clean Text & TTS Formatting Rules (Applied to `cleaned_story.txt`, `ch X-Y.txt`, and `ch X-Y_Part-*.txt`):**
+   - **Fix Broken / Single-Word-Per-Line Text:** Aggressively detect and merge fragmented lines where a single sentence is broken across multiple lines with 1–3 words per line (e.g., `I` / `I'm` / `so` / `hungry` on separate lines → merged cleanly into `I'm so hungry.`), as well as any hard mid-sentence line breaks so no word or sentence is ever cut off mid-line.
+   - Put each complete sentence on its own clean line (protecting abbreviations like `Mr.`, `Mrs.`, `Dr.`, `p.m.`, `a.m.`).
+   - Split part files only at complete line/sentence boundaries—never mid-word or mid-sentence.
+   - Remove dots inside dotted organization acronyms (e.g., `S.H.I.E.L.D.` -> `SHIELD`, `H.Y.D.R.A.` -> `HYDRA`) so TTS reads them naturally as words instead of letter-by-letter.
+   - Remove non-story author notes and messages (e.g., Patreon plugs, apology notes, chapter update messages, polls).
+   - Check for spelling mistakes in famous character names and ask me first—list the correct name vs. the wrong spellings and ask whether to replace them before changing anything.
+   - **Remove all chapter headings** (`Chapter 1`, `Chapter 2: ...`, etc.) from `cleaned_story.txt`, `ch X-Y.txt`, and `ch X-Y_Part-*.txt` so TTS and downstream tools read the story seamlessly without chapter-title clutter.
+   - Verify total chapters, `cleaned_story.txt` creation, part count, zero remaining chapter headings or 1-word broken lines, and max character count (<= 24,000) after generating.

@@ -1,0 +1,78 @@
+# MASTER COMIC THEME — PREMIUM COLOUR MANHWA (DEFAULT THEME)
+
+Use this theme as the default visual style authority for both **Character & Location Sheets** and **Comic Pages** whenever no other theme file is explicitly selected.
+
+## 1. Core Art Style
+Premium Korean Manhwa and modern Webtoon-inspired illustration. Semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed hairstyles, and clean, professional digital artwork.
+
+The artwork should feel polished, immersive, and cinematic, with high-quality illustrations suitable for a professionally published Manhwa.
+
+## 2. Colour Palette
+- Rich, vibrant, and balanced colours.
+- Natural and consistent skin tones.
+- Deep, sophisticated environmental colours.
+- Soft colour gradients with controlled saturation.
+- Clear separation between characters and backgrounds.
+- Avoid excessively dark, washed-out, neon, or oversaturated colours.
+
+## 3. Line Art
+- Clean, sharp, and smooth outlines.
+- Controlled line thickness.
+- Thin, refined lines for facial features and internal details.
+- Slightly stronger outlines for character silhouettes.
+- No rough sketching, excessive cross-hatching, or heavy black outlines.
+
+## 4. Lighting and Shading
+- Cinematic directional lighting.
+- Soft cel shading blended with smooth gradients.
+- Natural shadows with subtle coloured undertones.
+- Refined highlights on hair, eyes, skin, and clothing.
+- Subtle ambient lighting and reflected light.
+- Maintain sufficient brightness and visual clarity, even during nighttime scenes.
+
+## 5. Character Rendering
+- Attractive, naturally proportioned Manhwa-style characters.
+- Expressive but anatomically believable facial features.
+- Detailed, layered hair with soft highlights.
+- Natural body posture and gestures.
+- Realistic clothing folds and fabric textures.
+- Strictly preserve character identity, facial structure, body proportions, hairstyles, colours, and accessories according to their reference sheets.
+
+## 6. Environment and Background
+- Detailed, immersive environments with realistic perspective.
+- Cinematic depth and atmospheric perspective.
+- Subtle background blur when focusing on characters.
+- Consistent architecture, objects, and environmental details across connected scenes.
+- Backgrounds should complement the characters without overpowering them.
+
+## 7. Cinematic Composition
+- Professional camera angles and visual storytelling.
+- Dynamic action compositions.
+- Expressive close-ups during emotional moments.
+- Wide establishing shots for important locations.
+- Natural depth between foreground, middle ground, and background.
+- Use motion effects and dramatic perspectives only when appropriate.
+
+## 8. Visual Consistency — Mandatory
+Every generated image must appear to belong to the same Manhwa series, illustrated by the same artist.
+
+Maintain identical:
+- Art style and rendering technique.
+- Line quality and thickness.
+- Colour grading and saturation.
+- Character design and anatomy.
+- Shading and lighting technique.
+- Overall illustration quality.
+
+Scene lighting, atmosphere, and emotional tone may change according to the story, but the fundamental art style must never change.
+
+## 9. Prohibited Styles
+Do not generate photorealistic artwork, 3D CGI, chibi characters, Western cartoon illustrations, monochrome manga, oil paintings, watercolour artwork, rough sketches, or excessively dark illustrations.
+
+Do not randomly introduce different rendering styles between pages.
+
+## 10. Comic Page Format
+- Full-colour Manhwa illustrations.
+- Left-to-right, top-to-bottom reading order.
+- Clean white panel gutters.
+- Dynamic panel layouts appropriate to the scene.

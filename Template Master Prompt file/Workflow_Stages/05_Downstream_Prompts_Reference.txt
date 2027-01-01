@@ -1,46 +1,46 @@
 # STAGE 5 — DOWNSTREAM PRODUCTION PROMPTS REFERENCE (OPTIONAL / ON-DEMAND)
 
-After Stages 1–4 are complete, use the remaining specialized prompts already located inside `[TARGET_PROJECT_FOLDER]\Prompts\` whenever the user requests image generation, safety rewrites, YouTube packaging, thumbnails, or video editing:
+After Stages 1–5 are complete, use the remaining specialized prompts located directly inside `<PROJECTS_ROOT>\Template Master Prompt file\` whenever the user requests image generation, safety rewrites, YouTube packaging, thumbnails, or video editing:
 
 ---
 
 ## 1. Generating Comic Page Images (Google Flow / Nano Banana 2.1)
-- **Prompt File:** `Template\Prompts\Create Comic Pages\rules_google_flow.txt`
+- **Prompt File:** `Template Master Prompt file\Create Comic Pages\rules_google_flow.txt`
 - **Inputs:**
-  - `Create Comic Pages Template\Prompts\ch X-Y\page_prompts_v4_*.txt`
-  - Character reference sheet images from `Chracter images\` (named `<CHAR-ID>`)
+  - `Create Comic Pages prompts\ch X-Y\page_prompts_v4_*.txt`
+  - Character (`CHAR-...`) and anime-world location (`LOC-...`) reference sheet images from `Chracter images\`
 - **Output Folder:** `Comic Pages\ch X-Y\` (renamed `PAGE_1`, `PAGE_2`, etc.)
-- **Key Gate:** Missing Character Sheet Gate — pause if any referenced `CHAR-...` image is missing from `Chracter images\`.
+- **Key Gate:** Missing Sheet Gate — pause if any referenced `CHAR-...` or `LOC-...` image is missing.
 
 ## 2. Fixing Filtered / Failed Comic Page Prompts
-- **Prompt File:** `Template\Prompts\Create Comic Pages\Safe Prompt.txt`
+- **Prompt File:** `Template Master Prompt file\Create Comic Pages\Safe Prompt.txt`
 - **When to use:** When specific page numbers fail IP/copyright or content-safety filters during image generation.
 
 ## 3. Post-Generation Image Rename & Missing-Page Check
-- **Prompt File:** `Template\Prompts\Create Comic Pages\renmae.txt`
+- **Prompt File:** `Template Master Prompt file\Create Comic Pages\renmae.txt`
 - **When to use:** After downloading generated comic page images into `Comic Pages\ch X-Y\`—trims hash IDs (`PAGE_1`, `PAGE_2_v2`) and reports any missing pages.
 
 ## 4. Intro & Outro Production (Audio, Transcripts, Sequence & 16:9 Host Prompts)
-- **Prompt File:** `Template\Prompts\intro outro\intro_outro_prompt.txt`
+- **Prompt File:** `Template Master Prompt file\intro outro\intro_outro_prompt.txt`
 - **Inputs:** Intro/Outro script(s), `Auido\saved_voices.txt` (Host voice), `<PROJECTS_ROOT>\Host chracter.txt`, Part number.
 - **Output Folder:** `intro and outro\part {X}\intro\` and `intro and outro\part {X}\outro\` (max 21 prompts per batch file).
 
 ## 5. YouTube Title, Description, Timestamps & SEO Tags
-- **Prompt File:** `Template\Prompts\Thumnail\title-description.txt`
+- **Prompt File:** `Template Master Prompt file\Thumnail\title-description.txt`
 - **Inputs:**
-  - `Create Comic Pages Template\Prompts\ch X-Y\Sequence.txt`
+  - `Create Comic Pages prompts\ch X-Y\Sequence.txt`
   - `Auido\ch X-Y\complete-timestamped.md`
 - **Output:** `Thumbnail\Title and Description-Part{x}.txt`
 
 ## 6. YouTube Thumbnail Concept & Prompt
-- **Prompt File:** `Template\Prompts\Thumnail\thumnail-prompt-genrator.txt`
+- **Prompt File:** `Template Master Prompt file\Thumnail\thumnail-prompt-genrator.txt`
 - **Inputs:** Selected Final Title, `Title and Description-Part{x}.txt`, `Sequence.txt`, Part Number.
 - **Output:** `Thumbnail\Thumbnail-Part{x}.txt`
 
 ## 7. Final Video Editing / Motion Assembly
-- **Prompt File:** `Template\Prompts\video eiditing\motions.txt.txt`
+- **Prompt File:** `Template Master Prompt file\video eiditing\motions.txt.txt`
 - **Inputs:**
   - Merged audio & transcript from `Auido\ch X-Y\`
-  - `Create Comic Pages Template\Prompts\ch X-Y\Sequence.txt`
+  - `Create Comic Pages prompts\ch X-Y\Sequence.txt`
   - Generated comic page images from `Comic Pages\ch X-Y\`
 - **Output Folder:** `Final video\`

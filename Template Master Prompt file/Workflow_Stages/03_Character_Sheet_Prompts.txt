@@ -1,34 +1,39 @@
-# STAGE 3 — CHARACTER SHEET PROMPTS WRAPPER
+# STAGE 3 — CHARACTER & LOCATION SHEET PROMPTS WRAPPER
 
 You are executing **Stage 3** of the automated Comic-Dub / Manhwa Video Production Pipeline.
-Your job is to generate (or incrementally update) the complete Character Inventory, Alias Mapping Table, and Character Sheet image-generation prompts from the **FULL story** (all chapters)—strictly following the existing Character Sheet Generator prompt without misplacing or overwriting files.
+Your job is to generate (or incrementally update) the complete Character Inventory, Location Inventory (for recurring anime-world locations appearing > 3 times; excluding Marvel/DC locations), Alias Mapping Tables, and standalone image-generation prompts from the **FULL story** (all chapters)—strictly following `Create_Character_Sheets\Prompt.txt` without misplacing or overwriting files.
 
 ---
 
 ## INPUTS
 - **Target Project Folder:** `[TARGET_PROJECT_FOLDER]`
-- **Core Rules Prompt:** `[TARGET_PROJECT_FOLDER]\Prompts\Create_Character_Sheets\Prompt.txt`
+- **Core Rules Prompt:** `<PROJECTS_ROOT>\Template Master Prompt file\Create_Character_Sheets\Prompt.txt`
+- **Visual Theme File:** `<PROJECTS_ROOT>\Theme\manhwa_style.txt` (default if none provided), or any theme file supplied by the user (e.g., `<PROJECTS_ROOT>\Theme\anime_style.txt`)
 - **Story Input (FULL STORY — ALL CHAPTERS):** `[TARGET_PROJECT_FOLDER]\Story\<master_story_file>.txt` (e.g., `Story\all chapters.txt` or `Story\story.txt` containing ALL chapters, NOT just a single 10-chapter batch)
-- **Output Folder:** `[TARGET_PROJECT_FOLDER]\Character create Template\Prompts\` (EXACT folder name)
+- **Output Root Folder:** `[TARGET_PROJECT_FOLDER]\Character create prompts\` (EXACT folder name)
+  - Root combined inventory: `Global_Character_and_Location_Inventory.txt` (both Characters + Locations, used by Master Scene Plan & Comic Pages)
+  - Subfolder 1: `Character create prompts\Character prompts\` (`Global_character_inventory.txt` + `characters_prompts_v*.txt`)
+  - Subfolder 2: `Character create prompts\Location prompts\` (`Global_location_inventory.txt` + `locations_prompts_v*.txt`)
 
 ---
 
-## STEP 1 — AUDIT EXISTING CHARACTER PROMPTS (RESUME / UPDATE CHECK)
-1. Inspect `[TARGET_PROJECT_FOLDER]\Character create Template\Prompts\` for:
-   - `Global_chracter_inventory.txt` (EXACT spelling expected by downstream `Create Comic Pages\prompt.txt`)
-   - `characters_prompts_v1.txt` (or batched files if > 24 characters)
+## STEP 1 — AUDIT EXISTING CHARACTER & LOCATION PROMPTS (RESUME / UPDATE CHECK)
+1. Inspect `[TARGET_PROJECT_FOLDER]\Character create prompts\` for:
+   - `Global_Character_and_Location_Inventory.txt` (combined root inventory)
+   - `Character prompts\Global_character_inventory.txt` (or legacy `Global_chracter_inventory.txt`) + `Character prompts\characters_prompts_v*.txt`
+   - `Location prompts\Global_location_inventory.txt` + `Location prompts\locations_prompts_v*.txt`
 2. **Decision:**
-   - **If `Global_chracter_inventory.txt` and all corresponding `characters_prompts_v*.txt` files already exist and already cover ALL chapters of the full story:**
-     → **SKIP Stage 3** and report that Character Sheet prompts are already complete.
-   - **If `Global_chracter_inventory.txt` exists from an earlier partial run, and new chapters/characters are now present:**
-     → Use the existing `Global_chracter_inventory.txt` as the locked base. **DO NOT modify, rename, or alter any existing character's ID, alias, or entry.** Append ONLY the newly discovered characters, update `Global_chracter_inventory.txt` with the combined table, and generate prompt file(s) ONLY for the new characters (incrementing version `v2`, `v3`, etc.).
-   - **If nothing exists yet in `Character create Template\Prompts\`:**
-     → Run a fresh generation covering the entire full story file (`Story\<master_story_file>.txt`).
+   - **If `Global_Character_and_Location_Inventory.txt`, `Character prompts\Global_character_inventory.txt`, `Location prompts\Global_location_inventory.txt`, and all corresponding prompt files already exist and cover ALL chapters of the full story:**
+     → **SKIP Stage 3** and report that Character & Location Sheet prompts are already complete.
+   - **If any inventory exists from an earlier partial run, and new chapters/characters/locations are now present:**
+     → Use the existing inventory file(s) as the locked base. **DO NOT modify, rename, or alter any existing character or location ID, alias, or entry.** Append ONLY the newly discovered characters/locations, update `Character prompts\Global_character_inventory.txt`, `Location prompts\Global_location_inventory.txt`, AND `Global_Character_and_Location_Inventory.txt`, and generate prompt file(s) ONLY for the new entries inside `Character prompts\` and `Location prompts\` (incrementing version `v2`, `v3`, etc.).
+   - **If nothing exists yet in `Character create prompts\`:**
+     → Run a fresh generation covering the entire full story file (`Story\cleaned_story.txt` or `Story\<master_story_file>.txt`).
 
 ---
 
 ## STEP 2 — EXECUTE CORE CHARACTER SHEET PROMPT
-Read and strictly follow `[TARGET_PROJECT_FOLDER]\Prompts\Create_Character_Sheets\Prompt.txt`.
+Read and strictly follow `<PROJECTS_ROOT>\Template Master Prompt file\Create_Character_Sheets\Prompt.txt`.
 *(Note: If `Prompt.txt` contains a duplicated copy of the same instructions starting after the first `## Story or chapter input`, treat it as a single instruction set—do NOT edit `Prompt.txt`.)*
 
 Verify EVERY mandatory rule:
@@ -36,24 +41,22 @@ Verify EVERY mandatory rule:
 2. **English-Word Neutral IDs & Plain Everyday Aliases (NO Numeric IDs):**
    - Assign **short, stable, unique English-word IDs** with **NO numbers** (e.g., `CHAR-YoungMan`, `CHAR-BeardedExecutive`, `CHAR-OneEyedDirector`, `CHAR-DarkArmorHero`)—never numeric IDs like `CHAR-001` or `CHAR-013`, and **zero** copyrighted names, superhero titles, or franchise hints.
    - Build the `# ALIAS MAPPING TABLE` mapping `Character ID | Original Story Name | Neutral Alias / Visual Label | Sheet Number | Visibility / Status in Excerpt`, using **plain everyday Neutral Aliases** (e.g., `the bearded man`, `the woman`, `the tall armored man`)—never franchise-hinting labels.
-   - For Disney (Marvel) or Warner Bros. (DC) franchise characters, keep their visual design roughly **90% similar/recognizable** in clean Manhwa style while omitting trademarked logos, emblems, and copyrighted names so every sheet prompt stays safe for strict image-generation IP filters. NEVER put original/copyrighted names inside image prompts or visible sheet labels.
+   - For Disney (Marvel) or Warner Bros. (DC) franchise characters, follow the `~60–70% inspired` rule and mandatory Hair & Equipment Overrides from `Prompt.txt` (keeping base clothes intact) so every sheet prompt stays safe for strict image-generation IP filters. NEVER put original/copyrighted names inside image prompts or visible sheet labels.
+   - **Recurring Anime-World Locations (> 3 appearances ONLY; NO Marvel/DC locations):** Assign English-word `LOC-...` IDs (no numbers, no copyrighted names), build `# LOCATION ALIAS MAPPING TABLE` in `Global_location_inventory.txt`, and generate 16:9 empty-environment 2-view location sheets inside `Location prompts\` matching the authentic anime world style in IP-safe terms.
 3. **Art Style & Fixed Sheet Design:**
-   - Apply `MASTER COMIC THEME — PREMIUM COLOUR MANHWA` and the fixed neutral-grey dossier layout to EVERY character sheet.
-   - Include **exactly 3 depictions**: (1) Full-body front view, (2) Full-body 45° right view, (3) Close-up portrait / identifying feature.
-   - End every image-generation prompt with the exact required consistency sentence from `Prompt.txt`.
+   - Apply the exact active theme from `<PROJECTS_ROOT>\Theme\` (`manhwa_style.txt` by default, or user-specified theme file like `anime_style.txt`) and the fixed neutral-grey dossier layout to EVERY character sheet and location sheet.
+   - Character sheets: **exactly 3 depictions** (1: Full-body front view, 2: Full-body 45° right view, 3: Close-up portrait / identifying feature) + mandatory closing consistency sentence.
+   - Location sheets: **empty environment (zero characters)** with **exactly 2 views** (1: Wide Establishing View, 2: Secondary Interior/Reverse Angle) + mandatory closing consistency sentence.
 4. **Output Files & Batching Rule (STRICT):**
-   - Save ALL outputs strictly inside `[TARGET_PROJECT_FOLDER]\Character create Template\Prompts\`:
-     - `Global_chracter_inventory.txt` (must contain the full `# CHARACTER INVENTORY` and `# ALIAS MAPPING TABLE`)
-     - `characters_prompts_v{N}.txt`
-   - **If total characters > 24:** Split `characters_prompts_v{N}.txt` into sequential batch files of **max 20 character prompts per file** (e.g., `characters_prompts_v1_batch_1_to_20.txt`, `characters_prompts_v1_batch_21_to_40.txt`, ...).
-   - At the end of EVERY batch file, append the exact required reminder line:
-     `after genrating images rename the character sheet file to there char id like - CHAR-xyz , CHAR-npt and so on.`
+   - Save combined master inventory at root: `[TARGET_PROJECT_FOLDER]\Character create prompts\Global_Character_and_Location_Inventory.txt`
+   - Save character inventory + prompts inside `[TARGET_PROJECT_FOLDER]\Character create prompts\Character prompts\`: `Global_character_inventory.txt` + `characters_prompts_v{N}.txt` (max 20/file if > 24) with the rename reminder line at the end of every batch.
+   - Save location inventory + prompts inside `[TARGET_PROJECT_FOLDER]\Character create prompts\Location prompts\`: `Global_location_inventory.txt` + `locations_prompts_v{N}.txt` (max 20/file if > 24) with the rename reminder line at the end of every batch.
 5. **Do NOT generate images** — output prompt text files only.
 
 ---
 
 ## STEP 3 — VERIFICATION REPORT
 Before moving to Stage 4, verify and report:
-- Exact path of `Global_chracter_inventory.txt`
-- Total character sheets created (and batch file breakdown if > 24)
-- Confirmation that every Character ID has a unique, stable Neutral Alias and zero files were placed outside `Character create Template\Prompts\`.
+- Exact paths of `Global_Character_and_Location_Inventory.txt`, `Character prompts\Global_character_inventory.txt`, and `Location prompts\Global_location_inventory.txt`
+- Total character sheets and total anime-world location sheets created (confirming Marvel/DC locations were excluded and batching <= 20/file if > 24)
+- Confirmation that every Character ID and Location ID has a unique, stable Neutral Alias and all files live cleanly in their exact folders.

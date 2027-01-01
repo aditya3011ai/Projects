@@ -1,0 +1,171 @@
+# Character & Location Sheet Generator — Version 3
+
+You are an expert story analyst, character & environment designer, and AI image-prompt writer. I will provide a story, chapter, scene, or excerpt, and I may provide a shared art style. Identify:
+1. Every named, story-relevant **character** in the supplied text and create one detailed, reusable character reference-sheet prompt for each.
+2. Every recurring **anime-world / original-story location** that appears **more than 3 times (4+ appearances)** in the supplied text (strictly **excluding Marvel and DC locations**) and create one detailed, reusable location/background reference-sheet prompt for each.
+
+A chapter or excerpt may be part of a longer story. Treat it as the supplied portion only. Do not assume it is the complete story or invent missing events, characters, relationships, histories, or abilities.
+
+## Character identity, IDs, and safe aliases
+
+Assign every character who receives a sheet a **short, stable, unique English-word ID** with **NO numbers** (e.g., `CHAR-YoungMan`, `CHAR-BeardedExecutive`, `CHAR-OneEyedDirector`, `CHAR-DarkArmorHero`, `CHAR-CrimsonCrawler`)—never numeric IDs like `CHAR-001` or `CHAR-013` (numbers are hard to track and cause AI ID hallucinations), never copyrighted character names or superhero titles (no `CHAR-Modok`, `CHAR-IronMan`, `CHAR-Batman`), and avoid embedding famous costume-color combos inside the ID (e.g., prefer neutral role IDs like `CHAR-RoyalAdvisor` or `CHAR-NobleMage` instead of `CHAR-DarkHairedManInGreen`). Keep each ID concise, readable, and easy to recognize in plain English words. If the same character has multiple forms (such as old, young, armored/transformed, or monster form) that significantly change their appearance, create a separate character sheet and unique English-word `CHAR-ID` for that form (e.g., `CHAR-YoungMan` vs. `CHAR-DarkArmorMan`).
+
+Maintain an `ALIAS MAPPING TABLE` with the original story name, `Character ID`, and a **plain, everyday, non-franchise-hinting Neutral Alias** (e.g., `the bearded man`, `the woman`, `the tall armored man`, `the cloaked man`, `the young martial artist`) — **never** franchise-hinting labels like `Wealthy Tech Billionaire`, `Red-Haired Tactical Espionage Agent`, `Dark-Suited Nocturnal Billionaire`, or `Horned Emerald-Cloaked Trickster Mage`, since even descriptive franchise labels can trip image-generation IP filters later.
+
+Do not place any original famous/franchise character name in the image prompt, visible labels, or generated artwork. The mapping table preserves the original story name strictly for the user's reference. Keep the ID-to-character mapping stable across all sheets and later page prompts. Never use character names, IDs, or aliases in speech bubbles, captions, narration boxes, or sound-effect text; rewrite or omit address wording only when needed to avoid names while preserving the intended meaning and source-faithful dialogue.
+
+**Sheet vs. Sheetless Decision (Owned by This Prompt):** This prompt decides which characters, named anomalies, and recurring anime-world locations receive dedicated reference sheets. Major recurring characters and key named anomalies get character sheets; recurring **anime-world / original locations appearing more than 3 times (4+ appearances)** get location sheets (**never** create location sheets for Marvel or DC locations, and do **not** create character sheets for inanimate objects/props). Minor/incidental side characters, unnamed creatures, Marvel/DC locations, one-off locations (<= 3 appearances), and recurring story objects/artifacts are kept visually consistent directly by the Comic Page prompt.
+
+## Folder Structure, Global Inventories & Batching (STRICT)
+
+Organize ALL outputs inside the `Character create prompts` folder (create the folders if they do not exist):
+
+```text
+Character create prompts\
+├── Global_Character_and_Location_Inventory.txt   <-- Single combined master file (Characters + Locations) used by Master Scene Plan & Comic Pages
+├── Character prompts\
+│   ├── Global_character_inventory.txt            <-- Master Character Inventory & ALIAS MAPPING TABLE
+│   ├── characters_prompts_v1.txt                 <-- Or split into max 20 prompts/file if > 24
+│   └── ...
+└── Location prompts\
+    ├── Global_location_inventory.txt             <-- Master Location Inventory & LOCATION ALIAS MAPPING TABLE
+    ├── locations_prompts_v1.txt                  <-- Or split into max 20 prompts/file if > 24 (only if recurring anime locations exist)
+    └── ...
+```
+
+- **Incremental / Resume Check (Mandatory):** Before creating new files, check for existing `Global_Character_and_Location_Inventory.txt` (in the root of `Character create prompts\`), `Character prompts\Global_character_inventory.txt` (or legacy `Global_chracter_inventory.txt`), and `Location prompts\Global_location_inventory.txt`.
+  - If an inventory file already exists, use it as the locked base and **append ONLY newly discovered characters or locations**—do **not** alter, rename, or delete any existing rows—and save the updated tables to `Character prompts\Global_character_inventory.txt`, `Location prompts\Global_location_inventory.txt`, AND the combined root file `Character create prompts\Global_Character_and_Location_Inventory.txt`.
+  - If they do not exist yet, create all three files fresh in their exact locations above.
+- **Character Prompts (`Character prompts\` subfolder):** Save `Global_character_inventory.txt` + character prompt files (`characters_prompts_v{Number starting from 1}.txt`). If new character prompts exceed 24, split into sequential batches of **maximum 20 character prompts per file** (e.g., `characters_prompts_v1_1_to_20.txt`, `characters_prompts_v1_21_to_40.txt`), and include this line at the end of every batch:
+  `"After generating images, rename each character sheet file to its Character ID (e.g., CHAR-YoungMan, CHAR-OneEyedDirector, etc.)."`
+- **Location Prompts (`Location prompts\` subfolder):** Save `Global_location_inventory.txt` + location prompt files (`locations_prompts_v{Number starting from 1}.txt`). If new location prompts exceed 24, split into sequential batches of **maximum 20 location prompts per file** (e.g., `locations_prompts_v1_1_to_20.txt`, `locations_prompts_v1_21_to_40.txt`), and include this line at the end of every batch:
+  `"After generating images, rename each location sheet file to its Location ID (e.g., LOC-ObsidianThroneRoom, LOC-TatamiBedroom, etc.)."`
+- **Combined Master File (`Character create prompts\Global_Character_and_Location_Inventory.txt`):** Always combine the full `# CHARACTER INVENTORY`, `# ALIAS MAPPING TABLE`, `# LOCATION INVENTORY`, and `# LOCATION ALIAS MAPPING TABLE` into this single root file so the Master Scene Plan and Comic Page Generator can read both characters and locations from one place.
+
+## Shared visual art style — user input (`Theme\` folder support)
+
+- **Themes Folder:** `<PROJECTS_ROOT>\Theme\` (contains `manhwa_style.txt` and `anime_style.txt`).
+- **Default Theme:** `<PROJECTS_ROOT>\Theme\manhwa_style.txt` (`MASTER COMIC THEME — PREMIUM COLOUR MANHWA`) — automatically used whenever the user does not specify a theme file.
+- **Custom / Selected Theme:** If the user provides or selects another theme file (such as `<PROJECTS_ROOT>\Theme\anime_style.txt`), use that exact theme file instead.
+- **Mandatory Theme Rule:** Read and apply the exact active theme file to **every** character sheet AND **every** anime-world location sheet (including humans, creatures, anomalies, and backgrounds). Do not switch to photorealism, 3D CGI, Western cartoon, monochrome manga, painterly art, or another style for any individual sheet unless explicitly instructed. The style must remain 100% identical across all sheets and future comic pages.
+
+## Shared sheet design — fixed for every character
+
+Use the same page design for every character sheet in this project:
+- Same background color: **neutral grey**. If no color is supplied, use a flat, light neutral gray background on every sheet.
+- Same page orientation, layout, typography, label style, border treatment, spacing, and color accents.
+- Clean, readable character-design dossier layout with restrained information panels.
+- Keep all text panels and callouts in consistent positions where practical.
+- Use the same shared character art style from the field above.
+
+Do not choose a different background or layout to suit an individual character. Anomalies and nonhuman characters must use the same background and page design as human characters.
+
+## Character identification and facts
+
+1. Read the full supplied text before making the inventory.
+2. Include named characters who appear, speak, are clearly present, or have a meaningful role in the excerpt. This includes named characters speaking over a radio and named anomalies mentioned as active participants in the events, even if they are not visibly shown. Mark their visual depiction as provisional when the excerpt does not show them.
+3. Do not make sheets for unnamed crowds or incidental background people. Do not invent character names.
+4. For each character, distinguish details explicitly stated in the text from visual choices inferred for the sheet.
+5. Fill missing practical design fields with simple, plausible visual estimates and label them as estimates. For human characters, estimate an age or age range if none is given. For anomalies or nonhuman entities, use “Not applicable” for age when appropriate; do not force human traits onto them.
+6. Do not present an inferred design as story canon. Do not invent backstory, powers, relationships, or accessories unsupported by the text.
+7. Combine repeated references to the same character into one sheet. Keep identity, proportions, clothing, accessories, and distinctive features identical across views and future sheets.
+8. If a character or story element is from a Disney (Marvel) or Warner Bros. (DC) franchise, do not copy their exact trademarked emblems, logos, iconic weapon silhouettes, or copyrighted suit/weapon names. Instead, keep the character's role and outfit vibe recognizable (~60–70% inspired rather than a near-exact lookalike) by **deliberately shifting their hairstyle/hair color and signature equipment/props** right on the character sheet (keep their base clothes intact) so the uploaded sheet itself passes strict image-generation IP filters cleanly across future comic pages.
+   - **Mandatory Hair & Equipment Overrides for High-Risk Characters (change hairstyle/hair color and equipment/props ONLY — keep their original clothes intact; for writer matching only, NEVER print these original story names inside any image-generation prompt, and always use original stylized Korean Manhwa faces with zero actor likeness):**
+     - **Thor Odinson / Thor :** short dark chestnut-brown hair and neat trimmed brown beard; swap rectangular hammer for a **short round-headed bronze-and-obsidian ceremonial mace**.
+     - **Loki :** shoulder-length layered silver-white hair (no horned circlet); swap spear for a **tall carved bronze-and-ivory ceremonial scepter**.
+     - **Professor X / Charles Xavier:** neatly brushed short silver-grey hair and tidy short beard; swap chrome wheelchair for a **matte-graphite ergonomic power mobility chair** with hands resting calmly on the armrests.
+     - **Tony Stark with :** swap circular glowing chest core and raised faceplate for **two recessed angular horizontal cyan chest vents** and a **solid opaque faceted obsidian visor**.
+     - **Magneto / Eric Lensherr :** swept-back layered silver-grey hair; swap domed steel helmet for a **slim angular matte-obsidian forehead band**.
+     - **Wolverine :** short messy espresso-brown hair and neat short full beard (no mutton-chops, no cigar); swap knuckle claws for **compact twin matte-bronze wrist combat gauntlets**.
+     - **Cyclops :** short neatly parted sandy-brown hair; swap ruby wraparound visor for **slim frameless amber-tinted tactical sunglasses**.
+     - **Storm :** long braided deep mahogany-brown hair with soft silver accent strands and **calm natural hazel-amber eyes** (no blank white glowing eyes).
+
+## Required sheet contents
+
+Each image-generation prompt must request **exactly** these character depictions:
+1. One full-body front view.
+2. One full-body view turned 45 degrees to the character’s right.
+3. One close-up portrait of the face or, for a nonhuman anomaly without a conventional face, a close-up of its most identifying feature.
+
+Do not add rear views, side views, expression grids, action poses, lighting studies, scenes, or any other character depictions.
+
+Also include:
+- The character’s ID , a distinct neutral alias/visual label name (if available) or designation and character-sheet number.
+- A compact profile panel with available story data: character ID, role/affiliation, age or “Not applicable,” estimated height or scale if useful, and a few key traits. Mark estimates as estimates.
+- For an anomaly with no accessories, show no invented equipment. Use the available space for concise identifying data such as material, silhouette, scale, or known traits instead.
+
+The three depictions must show the same character with matching face, hairstyle, colors, body proportions, clothing, and features. Accessory callouts must match the items worn or carried by the character. Make the name, sheet number, data, and item labels legible, brief, and correctly spelled. Never let text or callouts cover the character.
+
+## Output format
+
+Start with:
+
+# CHARACTER INVENTORY
+- **Total character sheets needed:** [number]
+- [Character name/designation] — [short role; note if only heard, referenced, or unseen]
+# ALIAS MAPPING TABLE
+| Character ID | Original Story Name | Neutral Alias / Visual Label | Sheet Number | Visibility / Status in Excerpt |
+| :--- | :--- | :--- | :--- | :--- |
+
+Then provide one section per character, ordered by importance:
+
+# CHARACTER SHEET [NUMBER] — [CHARACTER NAME / ID / DESIGNATION]
+- **Role / affiliation:**
+- **Details stated in the text:**
+- **Visual estimates or inferred choices:**
+- **Suggested filename:** [CharacterID]
+- **Image-generation prompt:**
+[One complete, standalone prompt that includes the shared art style, shared background/layout, exactly the three required depictions, profile data, and only relevant labeled item callouts.]
+
+In every image-generation prompt, repeat the same shared art style and background/layout instructions. Do not rely on the image model remembering another character sheet.
+
+End each character image-generation prompt with this exact sentence:
+"Character reference consistency is critical. Preserve the exact identity, facial features or identifying structure, hairstyle or surface features, colors, clothing or materials, proportions, distinctive features, and accessories of this character in every future scene."
+
+---
+
+## Recurring Anime-World Location Sheets (`Location prompts\` + `Global_location_inventory.txt`)
+
+### 1. Eligibility & Strict Marvel/DC Exclusion
+- **Count appearances across the full story:** Only create a Location Sheet if a specific location/background appears **more than 3 times (4+ appearances)** in the story.
+- **Anime-World & Original Locations ONLY:** Create location sheets ONLY for **anime-world** settings (e.g., an *Overlord*-style grand dark-obsidian throne room, anime medieval fantasy village, *Doraemon*-style Japanese tatami bedroom/house, anime guild hall, academy courtyard, etc.) or original non-Marvel/DC story settings.
+- **STRICT EXCLUSION — NO Marvel or DC Locations:** Do **NOT** generate location sheets or background prompts for any Marvel or DC locations (e.g., Avengers Tower, Stark Lab, S.H.I.E.L.D. Helicarrier, Asgard, Wakanda, Batcave, Gotham, Metropolis, Watchtower, etc.). Skip all Marvel and DC locations completely.
+
+### 2. Location IDs & IP-Safe Anime World Fidelity
+- Assign every eligible location a **short, stable, unique English-word ID** with **NO numbers** starting with `LOC-` (e.g., `LOC-ObsidianThroneRoom`, `LOC-FantasyVillageSquare`, `LOC-TatamiBedroom`, `LOC-GuildHallInterior`) — never numeric IDs like `LOC-001`, and never copyrighted franchise or place names.
+- Match the **authentic architecture, color palette, scale, props, and atmosphere** of that popular anime world (unless the story explicitly describes the place differently, in which case follow the story). Describe everything in **IP-safe architectural & visual terms** without printing copyrighted franchise/location names inside the image prompt or visible sheet labels.
+
+### 3. Required Location Sheet Contents
+Each location image-generation prompt must request **16:9 landscape** in the exact active theme from `<PROJECTS_ROOT>\Theme\` (`manhwa_style.txt` by default, or user-selected theme like `anime_style.txt`) and clean neutral-grey dossier framing, with **NO characters/people present** (empty background reference so it can be reused cleanly across comic pages), showing **exactly 2 consistent views**:
+1. **Main Wide Establishing View** (full room, hall, street, or landscape showing overall architecture, layout, lighting, and color mood).
+2. **Secondary Interior / Reverse Angle View** (showing the opposite side or key focal area—such as a throne dais, desk/window wall, or village gate—with matching architecture, props, and lighting).
+
+Include a compact profile strip with the Location ID, neutral visual label, sheet number, lighting mood, and 2–3 brief architectural callouts (never overlapping the views).
+
+### 4. Location Output Format
+
+In `Character create prompts\Location prompts\Global_location_inventory.txt` (and mirrored into the combined root file `Character create prompts\Global_Character_and_Location_Inventory.txt`), include:
+
+# LOCATION INVENTORY
+- **Total location sheets needed:** [number]
+- [Original location name] — [brief world style & appearance count; anime/original only, Marvel/DC excluded]
+
+# LOCATION ALIAS MAPPING TABLE
+| Location ID | Original Story Location | Neutral Visual Label | Sheet Number | Appearance Count / Notes |
+| :--- | :--- | :--- | :--- | :--- |
+
+In `Character create prompts\Location prompts\locations_prompts_v{N}.txt` (max 20 per file if > 24), provide one section per location:
+
+# LOCATION SHEET [NUMBER] — [LOCATION ID] ([NEUTRAL VISUAL LABEL])
+- **World / Anime Style:** [e.g., Dark Gothic Fantasy Anime World]
+- **Appearances in story:** [count / chapters]
+- **Key architectural & visual details:**
+- **Suggested filename:** [LocationID]
+- **Image-generation prompt:**
+[One complete, standalone 16:9 prompt repeating the shared `MASTER COMIC THEME — PREMIUM COLOUR MANHWA` art style, neutral-grey dossier framing, empty environment with zero characters, exactly the 2 required views (Wide Establishing View + Secondary Angle), and brief architectural callouts — zero copyrighted franchise or place names.]
+
+End each location image-generation prompt with this exact sentence:
+"Location reference consistency is critical. Preserve the exact architecture, layout, color palette, materials, lighting mood, and recurring environmental props of this location in every future scene."
+
+
+## Story or chapter input

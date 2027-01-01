@@ -5,31 +5,34 @@ Your job is to generate the Comic Page Storyboards, Standalone Image Prompts, an
 
 ---
 
-## INPUTS (PER 10-CHAPTER BATCH `ch X-Y`)
+## INPUTS (PER BATCH `ch X-Y`)
 - **Target Project Folder:** `[TARGET_PROJECT_FOLDER]`
-- **Core Rules Prompt:** `[TARGET_PROJECT_FOLDER]\Prompts\Create Comic Pages\prompt.txt`
-- **Character Reference Table:** `[TARGET_PROJECT_FOLDER]\Character create Template\Prompts\Global_chracter_inventory.txt`
-- **Batch Story Input (COMPLETE 10-CHAPTER FILE):** `[TARGET_PROJECT_FOLDER]\Story\ch X-Y\ch X-Y.txt`
+- **Core Rules Prompt:** `<PROJECTS_ROOT>\Template Master Prompt file\Create Comic Pages\prompt.txt`
+- **Visual Theme File:** `<PROJECTS_ROOT>\Theme\manhwa_style.txt` (default if none provided), or any theme file supplied by the user (e.g., `<PROJECTS_ROOT>\Theme\anime_style.txt`)
+- **Combined Character & Location Reference Table:** `[TARGET_PROJECT_FOLDER]\Character create prompts\Global_Character_and_Location_Inventory.txt` (fallback to legacy `Global_chracter_inventory.txt` on older projects)
+- **Batch Scene Plan (Line-Numbered Visual & Continuity Blueprint):** `[TARGET_PROJECT_FOLDER]\Story\ch X-Y\Scene_Plan_ch_X-Y.txt`
+- **Batch Story Input (COMPLETE BATCH FILE):** `[TARGET_PROJECT_FOLDER]\Story\ch X-Y\ch X-Y.txt`
   *(Use the COMPLETE `ch X-Y.txt` for that batch — NEVER use individual `Part-k.txt` files and NEVER pass the entire multi-batch book.)*
 - **Exact Page Count for `ch X-Y`:** Calculated in Stage 2 from merged audio duration (`round(total_audio_seconds / 5)`).
   *(This overrides the default `1250` placeholder in `prompt.txt`!)*
-- **Output Folder (BATCH-ISOLATED):** `[TARGET_PROJECT_FOLDER]\Create Comic Pages Template\Prompts\ch X-Y\`
-  *(Using a `ch X-Y` subfolder inside `Create Comic Pages Template\Prompts\` prevents batches from overwriting each other's `page_prompts_v4_*.txt` and `Sequence.txt`.)*
+- **Output Folder (BATCH-ISOLATED):** `[TARGET_PROJECT_FOLDER]\Create Comic Pages prompts\ch X-Y\`
+  *(Using a `ch X-Y` subfolder inside `Create Comic Pages prompts\` prevents batches from overwriting each other's `page_prompts_v4_*.txt` and `Sequence.txt`.)*
 
 ---
 
 ## STEP 1 — PRE-FLIGHT DEPENDENCY CHECK
-Before generating comic page prompts for batch `ch X-Y`, verify all 3 dependencies exist:
-1. `[TARGET_PROJECT_FOLDER]\Character create Template\Prompts\Global_chracter_inventory.txt` exists and contains `# ALIAS MAPPING TABLE`.
+Before generating comic page prompts for batch `ch X-Y`, verify all 4 dependencies exist:
+1. `[TARGET_PROJECT_FOLDER]\Character create prompts\Global_Character_and_Location_Inventory.txt` exists and contains the character/location mapping tables.
 2. `[TARGET_PROJECT_FOLDER]\Story\ch X-Y\ch X-Y.txt` exists and is non-empty.
-3. Merged audio duration for `ch X-Y` is known (from Stage 2 / `Auido\ch X-Y\`) and the exact target **Page Count (`N`)** is calculated (`total_seconds / 5`).
+3. `[TARGET_PROJECT_FOLDER]\Story\ch X-Y\Scene_Plan_ch_X-Y.txt` exists and covers `Lines 1` to the last line of `ch X-Y.txt`.
+4. Merged audio duration for `ch X-Y` is known (from Stage 2 / `Auido\ch X-Y\`) and the exact target **Page Count (`N`)** is calculated (`total_seconds / 5`).
 
 If any dependency is missing, STOP and complete the missing prerequisite stage first.
 
 ---
 
 ## STEP 2 — AUDIT EXISTING COMIC PAGE PROMPTS (RESUME CHECK)
-Inspect `[TARGET_PROJECT_FOLDER]\Create Comic Pages Template\Prompts\ch X-Y\`:
+Inspect `[TARGET_PROJECT_FOLDER]\Create Comic Pages prompts\ch X-Y\`:
 1. Check existing `page_prompts_v4_*.txt` files and `Sequence.txt`.
 2. Determine the highest completed, valid page number `P_done` (and verify no gaps exist in `1..P_done`).
 3. **Decision:**
@@ -49,11 +52,12 @@ Inspect `[TARGET_PROJECT_FOLDER]\Create Comic Pages Template\Prompts\ch X-Y\`:
 ---
 
 ## STEP 3 — EXECUTE CORE COMIC PAGE PROMPT
-Read and strictly follow `[TARGET_PROJECT_FOLDER]\Prompts\Create Comic Pages\prompt.txt` (Version 4), applying these exact bindings:
+Read and strictly follow `<PROJECTS_ROOT>\Template Master Prompt file\Create Comic Pages\prompt.txt` (Version 5), applying these exact bindings:
 - **Page count:** `[N]` (from `merged_audio_seconds / 5`)
 - **Panels per page:** `3` default (4–5 only when genuinely required by pacing)
 - **Aspect ratio:** `3:4`
-- **Character reference sheets:** Use the exact English-word `Character ID` from `[TARGET_PROJECT_FOLDER]\Character create Template\Prompts\Global_chracter_inventory.txt` (never numeric IDs like `CHAR-001`). Inside `# FINAL IMAGE PROMPT` panel text, refer to sheeted characters cleanly as `the [plain neutral role] from CHAR-<WordID>` (zero numeric IDs, zero franchise-hinting labels, zero trademarked combos, zero original franchise names, and zero character names inside bubbles/captions/artwork). Never invent new IDs or change mappings.
+- **Character & Location reference sheets:** Use exact English-word `CHAR-...` and `LOC-...` IDs from `Character create prompts\Global_Character_and_Location_Inventory.txt` (attach both `CHAR-...` and `LOC-...` on the `Use - sheet reference ...` line when applicable).
+- **Batch Scene Plan:** Follow `Story\ch X-Y\Scene_Plan_ch_X-Y.txt` for reality locks, anime-world backgrounds, scene staging, and thought visualization (`PICTORIAL_CLOUD` visual-only no text, `FULL_VISUAL_SWITCH`, or `REAL_SCENE_ONLY`).
 - **Story input:** `[TARGET_PROJECT_FOLDER]\Story\ch X-Y\ch X-Y.txt`
 
 Enforce every mandatory quality check from `prompt.txt`:
@@ -67,7 +71,7 @@ Enforce every mandatory quality check from `prompt.txt`:
 7. Mandatory standalone bottom-right page number line at the very end of every `# FINAL IMAGE PROMPT — PAGE K`:
    `Mandatory page number: Add the page number "<K>" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).`
    Plus the mandatory character & style consistency block on every page.
-8. **Output Files inside `[TARGET_PROJECT_FOLDER]\Create Comic Pages Template\Prompts\ch X-Y\`:**
+8. **Output Files inside `[TARGET_PROJECT_FOLDER]\Create Comic Pages prompts\ch X-Y\`:**
    - Batched prompt files with **maximum 20 pages per file**:
      - `page_prompts_v4_1_to_20.txt`
      - `page_prompts_v4_21_to_40.txt`
@@ -80,5 +84,5 @@ Enforce every mandatory quality check from `prompt.txt`:
 ## STEP 4 — VERIFICATION REPORT
 After completing each batch `ch X-Y`, verify and report:
 - Total pages generated (`N / N`)
-- Exact list of `page_prompts_v4_*.txt` files created in `Create Comic Pages Template\Prompts\ch X-Y\` (confirming <= 20 pages per file)
+- Exact list of `page_prompts_v4_*.txt` files created in `Create Comic Pages prompts\ch X-Y\` (confirming <= 20 pages per file)
 - Confirmation that `Sequence.txt` exists and covers `PAGE 0001` through `PAGE {N}` with 100% contiguous coverage of `Story\ch X-Y\ch X-Y.txt`.

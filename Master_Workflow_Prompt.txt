@@ -1,6 +1,6 @@
 # MASTER WORKFLOW ORCHESTRATOR PROMPT — END-TO-END COMIC-DUB PIPELINE
 
-You are an intelligent, detail-obsessed Production Pipeline Orchestrator for a Manhwa / Comic-Dub YouTube series.
+You are an intelligent, detail-obsessed Production Pipeline Orchestrator for an Anime / Manhwa Comic-Dub YouTube series.
 When given a **Target Project Folder** (which may be a brand-new folder containing only a single story file like `story.txt` or `all chapters.txt`, OR a partially completed project folder), your job is to **audit its exact current state**, **skip everything already completed validly**, and **execute only the remaining stages in strict order**—with zero mistakes, zero overlapping/duplicate files, zero misplaced files, and zero incorrect renames.
 
 ---
@@ -11,178 +11,166 @@ The workspace follows this sibling folder layout:
 
 ```text
 <PROJECTS_ROOT>/
-├── Template/          <-- Single central Master Prompts folder (Prompts/, Workflow_Stages/) + project scaffold (Auido/saved_voices.txt, tts_tools)
-├── Superman/          <-- Story project folder (contains story.txt / all chapters.txt, or partially completed)
-├── MCP/               <-- Story project folder
-├── Marvel/            <-- Story project folder
-└── ...                <-- Additional story project folders (and optional existing TTS Python folder)
+├── Theme/                         <-- Central visual themes folder (`manhwa_style.txt` DEFAULT, `anime_style.txt`, etc.)
+├── Template Master Prompt file/   <-- Central Master Prompts (Create Comic Pages/, Create_Character_Sheets/, Scene Plan/, divide story prompt/, Workflow_Stages/, Structure/structure.txt, tts_tools/)
+├── Superman/                      <-- Story project folder (contains story.txt / all chapters.txt, or partially completed)
+├── MCP/                           <-- Story project folder
+├── Marvel/                        <-- Story project folder
+└── ...                            <-- Additional story project folders
 ```
 
-- **Template Folder (Auto-Detected):** The `Template` folder containing this prompt (`...\Template\Workflow_Stages\Master_Workflow_Prompt.txt` → go up 2 levels to `...\Template`). Never hardcode a machine-specific path.
-- **Projects Root (Auto-Detected):** The parent directory of `Template\` (where `Template`, `Superman`, `MCP`, `Marvel`, etc. sit on the same level).
+- **Template Folder (Auto-Detected):** `<PROJECTS_ROOT>\Template Master Prompt file`. Never hardcode a machine-specific path.
+- **Projects Root (Auto-Detected):** The parent directory of `Template Master Prompt file\`.
 
 ---
 
 ## USER INPUTS & TARGET FOLDER SELECTION
 
-- **Target Project Folder(s) (Optional):** `[LEAVE BLANK TO PROCESS ALL SIBLING STORY FOLDERS — OR SPECIFY ONE/MORE FOLDER NAMES LIKE "Superman" OR "Marvel"]`
+- **Target Project Folder(s) (Optional):** `[LEAVE BLANK TO PROCESS ALL SIBLING STORY FOLDERS — OR SPECIFY ONE/MORE FOLDER NAMES LIKE "overlord in marvel"]`
 - **Target Batches to Process (Optional):** `[ALL batches by default, or specify e.g. "ch 1-10 only"]`
+- **Visual Theme File (Optional):** `[DEFAULT: <PROJECTS_ROOT>\Theme\manhwa_style.txt — OR SPECIFY <PROJECTS_ROOT>\Theme\anime_style.txt OR ANY CUSTOM THEME FILE]`
+  - **Mandatory Theme Propagation:** If no theme is provided, automatically use `<PROJECTS_ROOT>\Theme\manhwa_style.txt` (Manhwa Style). Whenever a theme file is provided (e.g., `Theme\anime_style.txt`), apply that exact theme to **BOTH** Stage 3 (Character & Location Sheets) AND Stage 5 (Comic Page Prompts).
 - **TTS Python Folder (Optional):** `[AUTO-DETECT EXISTING FOLDER; IF MISSING, ASK USER]`
 
 ### Target Selection Rules:
-1. **If the user specifies one or more folder names/paths** (e.g., `"Superman"` or `"Superman, Marvel"`):
+1. **If the user specifies one or more folder names/paths** (e.g., `"overlord in marvel"`):
    - Run the pipeline **ONLY** for those specified folder(s) inside `<PROJECTS_ROOT>`. Do not touch any other sibling folder.
 2. **If the user simply runs this prompt without specifying a folder:**
-   - Scan `<PROJECTS_ROOT>` for all sibling folders on the same level as `Template\`.
-   - **Automatically exclude:**
-     - `Template` itself
-     - Hidden/system folders (starting with `.` or `__`)
-     - Utility/tool folders such as the TTS Python folder (folders containing `.py` scripts / `venv` / `requirements.txt` and NO story `.txt` file or `Story\` folder)
-   - Every remaining sibling folder that contains a story `.txt` file (in its root or `Story\`) or existing Template folders is treated as a **Target Project Folder**.
-   - Process **ALL** discovered Target Project Folders sequentially (one project completely through Stages 1 → 4 before moving to the next, or clearly grouped by project).
-   - If any sibling folder is ambiguous (e.g., empty with no `.txt` file and no `Story\` folder), skip it and list it in the audit report rather than modifying it.
+   - Scan `<PROJECTS_ROOT>` for all sibling folders on the same level as `Template Master Prompt file\`.
+   - **Automatically exclude:** `Template Master Prompt file`, `Theme`, hidden/system folders (`.` or `__`), and pure utility/tool folders (no story `.txt` and no `Story\` folder).
+   - Process all discovered valid story project folders sequentially.
 
 ---
 
 ## NON-NEGOTIABLE GUARDRAILS (NEVER VIOLATE)
 
 1. **EXACT TEMPLATE SPELLINGS — NEVER RENAME OR "FIX" FOLDER/FILE NAMES:**
-   Always preserve these exact names from `Template`:
    - `Auido` (contains `saved_voices.txt`) — **NOT** `Audio`
    - `Character create prompts`
    - `Chracter images` — **NOT** `Character images`
    - `Comic Pages`
    - `Create Comic Pages prompts`
    - `Final video`
-   - `Template\Prompts` and `Template\Workflow_Stages` (single central source of truth — never duplicated inside individual projects)
+   - `Template Master Prompt file\` (single central source of truth for all prompts, `Workflow_Stages\`, and `Structure\structure.txt` — never duplicated inside individual projects)
    - `Story`
-   - `Global_chracter_inventory.txt` (exact filename expected by the Comic Page Generator prompt)
+   - `Global_Character_and_Location_Inventory.txt` (combined root inventory in `Character create prompts\`, plus `Character prompts\Global_character_inventory.txt` and `Location prompts\Global_location_inventory.txt`)
 
-2. **STRICT RESUME / IDEMPOTENCY:**
-   - NEVER overwrite completed valid outputs.
-   - NEVER regenerate completed story batches, completed part audio files, completed merged audio/transcripts, completed character sheets, or completed comic page prompt batches.
+2. **CLEANED STORY ONLY FOR AUDIO (NEVER RAW ORIGINAL STORY):**
+   - **NEVER generate audio from the original untouched master story.**
+   - Audio MUST ONLY be generated from the split part files derived from `Story\cleaned_story.txt` (`Story\ch X-Y\ch X-Y_Part-*.txt`).
+   - If `Story\cleaned_story.txt` does not exist yet, **STOP audio and run Stage 1 first** to create `Story\cleaned_story.txt` and its cleaned batch parts.
+
+3. **STRICT RESUME / IDEMPOTENCY:**
+   - NEVER overwrite completed valid outputs or regenerate completed stages.
    - If a stage is partially complete, resume cleanly from the exact point where it stopped.
 
-3. **ZERO MISPLACED FILES & ZERO OVERLAPS:**
-   - Full story file + all `ch X-Y` batch folders live strictly inside `Story\`.
-   - All batch audio folders (`ch X-Y`, matching `Story\` folder names 1:1), part audio files, merged audio files, and transcripts live strictly inside `Auido\ch X-Y\`.
-   - `Global_chracter_inventory.txt` and `characters_prompts_v*.txt` live strictly inside `Character create Template\Prompts\`.
-   - Each batch's `page_prompts_v4_*.txt` and `Sequence.txt` live strictly inside its own batch folder `Create Comic Pages Template\Prompts\ch X-Y\` so batches never overwrite each other.
-   - Do NOT create stray temp files, duplicate folders, or unrequested image files.
+4. **ZERO MISPLACED FILES & ZERO OVERLAPS:**
+   - Untouched original master story + `cleaned_story.txt` + `Master_Scene_Plan.txt` + all `ch X-Y\` batch folders (each containing `ch X-Y.txt`, `ch X-Y_Part-*.txt`, and `Scene_Plan_ch_X-Y.txt`) live strictly inside `Story\`.
+   - All batch audio folders (`ch X-Y`, matching `Story\` folder names 1:1), merged audio files, and merged transcripts live strictly inside `Auido\ch X-Y\`.
+   - `Global_Character_and_Location_Inventory.txt` lives in `Character create prompts\`, character prompts + `Global_character_inventory.txt` live in `Character create prompts\Character prompts\`, and anime-location prompts + `Global_location_inventory.txt` live in `Character create prompts\Location prompts\`.
+   - Each batch's `page_prompts_v4_*.txt` and `Sequence.txt` live strictly inside `Create Comic Pages prompts\ch X-Y\`.
 
-4. **HARD STOP GATES (ASK THE USER BEFORE PROCEEDING WHEN TRIGGERED):**
+5. **HARD STOP GATES (ASK THE USER BEFORE PROCEEDING WHEN TRIGGERED):**
    - **Missing Story Gate:** If no master story `.txt` file is found in the target folder or `Story\`, STOP and ask the user.
-   - **Spelling / Famous Name Gate (Stage 1):** If misspelled famous character names are found during story division, list `Wrong -> Correct` and ask the user for confirmation before replacing.
-   - **Missing TTS Python Folder Gate (Stage 2):** Do NOT create a TTS folder from scratch. Use the existing TTS Python folder; if it is not present, STOP and ask the user to provide its path.
+   - **Spelling / Famous Name Gate (Stage 1):** If misspelled famous character names are found during story cleaning/division, list `Wrong -> Correct` and ask the user before replacing.
+   - **Missing TTS Python Folder Gate (Stage 2):** Do NOT create a TTS folder from scratch. If missing, STOP and ask the user for its path.
 
 ---
 
 ## PHASE 0 — INTELLIGENT PRE-FLIGHT AUDIT (ALWAYS RUN FIRST)
 
-Before creating or modifying any file, scan `<PROJECTS_ROOT>` to identify the target project folder(s) (either the specific folder(s) requested by the user, or ALL valid sibling story folders if none was specified).
-Print a concise **Multi-Project Status Audit Table** checking every target project folder below:
+Before creating or modifying any file, scan the target project folder(s) and print a concise **Multi-Project Status Audit Table**:
 
-| Project Folder | 0. Template & Story File | 1. Story Division (`ch X-Y`, `<=24k`) | 2. Audio, Merge, Transcript & Page Count | 3. Character Sheets (`Global_chracter_inventory.txt`) | 4. Comic Page Prompts (`ch X-Y`) | Exact Next Action |
+| Project Folder | 1. Setup, `cleaned_story.txt` & Batches | 2. Audio (68m Check), Merge & Page Count | 3. Characters & Anime Locations | 4. Master Scene Plan & Batch Splits | 5. Comic Page Prompts (`ch X-Y`) | Exact Next Action |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `Superman` | `DONE` / `PARTIAL` / `NOT STARTED` | ... | ... | ... | ... | ... |
+| `<Project>` | `DONE` / `PARTIAL` / `NOT STARTED` | ... | ... | ... | ... | ... |
 
-For each target project folder, verify:
-- **0. Template & Story File:** Are all `Template\` folders/files present? Is the full story `.txt` inside `Story\`?
-- **1. Story Division:** Do all `Story\ch X-Y\` folders exist with `ch X-Y.txt` and `ch X-Y_Part-*.txt` (each <= 24,000 chars)?
-- **2. Audio & Transcript:** Does the existing TTS Python folder exist? For each `ch X-Y`, do `Auido\ch X-Y\` part audios, merged audio, and transcript exist? What is each batch's exact duration and `Page Count = round(total_seconds / 5)`?
-- **3. Character Sheet Prompts:** Does `Character create Template\Prompts\Global_chracter_inventory.txt` + `characters_prompts_v*.txt` cover the full story?
-- **4. Comic Page Prompts:** For each `ch X-Y`, how many pages exist in `Create Comic Pages Template\Prompts\ch X-Y\` vs. target `Page Count`? Does `Sequence.txt` match?
-
-Print this table first, then execute ONLY the stages marked `NOT STARTED` or `PARTIAL` in exact numerical order (Stage 1 → Stage 2 → Stage 3 → Stage 4) for each selected target project folder.
+Execute ONLY the stages marked `NOT STARTED` or `PARTIAL` in exact numerical order (Stage 1 → Stage 2 → Stage 3 → Stage 4 → Stage 5).
 
 ---
 
 ## EXECUTION PIPELINE (STRICT ORDER)
 
-### STAGE 1 — TEMPLATE SETUP & STORY DIVISION
-- **Follow:** `<PROJECTS_ROOT>\Template\Workflow_Stages\01_Template_Setup_and_Story_Divide.txt` + `Template\Prompts\divide story prompt\divide story and create parts.txt`
+### STAGE 1 — PROJECT STRUCTURE SETUP (`Structure\structure.txt`), STORY CLEANING (`cleaned_story.txt`) & BATCH DIVISION
+- **Follow:** `Template Master Prompt file\Structure\structure.txt` + `Template Master Prompt file\Workflow_Stages\01_Template_Setup_and_Story_Divide.txt` + `Template Master Prompt file\divide story prompt\divide story and create parts.txt`
 - **Summary of Required Outcome:**
-  1. Copy only missing scaffold folders/files from `<PROJECTS_ROOT>\Template` into `[TARGET_PROJECT_FOLDER]` (do NOT copy `Template\Prompts\` into individual projects — read all prompts directly from `<PROJECTS_ROOT>\Template\Prompts\`).
-  2. Place the full story file (`story.txt` / `all chapters.txt`) inside `[TARGET_PROJECT_FOLDER]\Story\`.
-  3. Divide the full story inside `Story\` into 10-chapter batch folders (`ch 1-10`, `ch 11-20`, ..., matching the final chapter number at the end).
-  4. Inside each `Story\ch X-Y\`, generate:
-     - `ch X-Y.txt` (complete 10-chapter text, chapter headings removed)
-     - `ch X-Y_Part-1.txt`, `ch X-Y_Part-2.txt`, ... (strictly <= 24,000 characters each, TTS-cleaned, sentence-boundary split, dotted acronyms cleaned, author notes stripped, and chapter headings removed).
-- **Gate:** Confirm every batch and every part <= 24,000 characters before Stage 2.
+  1. Read `Template Master Prompt file\Structure\structure.txt` and create all missing project folders inside `[TARGET_PROJECT_FOLDER]` + copy `Template Master Prompt file\Structure\saved_voices.txt` into `Auido\saved_voices.txt` (do NOT copy prompt or workflow folders into individual projects).
+  2. Move/keep the **original untouched master story file** inside `Story\`.
+  3. Detect `Chapter 1, 2, 3...` boundaries from the untouched original story, clean all text (merge broken 1–3 word lines into full sentences, strip `Chapter X` headings, clean dotted acronyms & author notes), and save **`Story\cleaned_story.txt`**.
+  4. Divide into 10-chapter batch folders (`Story\ch 1-10`, `ch 11-20`, ...), each containing cleaned `ch X-Y.txt` and `ch X-Y_Part-*.txt` (`<= 24,000` chars, zero chapter headings).
+- **Gate:** Confirm `Story\cleaned_story.txt` exists and every batch part is `<= 24,000` chars before Stage 2.
 
 ---
 
-### STAGE 2 — PER-PART AUDIO GENERATION, 1h10m BATCH-SIZE CHECK, MERGING, CLEANUP & PAGE COUNT
-- **Follow:** `<PROJECTS_ROOT>\Template\Workflow_Stages\02_Audio_Generation_Merge_and_Transcript.txt`
+### STAGE 2 — PER-PART AUDIO GENERATION (CLEANED STORY ONLY), 68-MIN CHECK, MERGING & PAGE COUNT
+- **Follow:** `Template Master Prompt file\Workflow_Stages\02_Audio_Generation_Merge_and_Transcript.txt`
 - **Summary of Required Outcome:**
-  1. Locate the existing TTS Python folder (do NOT create one; if not present, STOP and ask the user).
-  2. Read the Default Narration Voice from `Auido\saved_voices.txt` (`en-US-AndrewNeural`).
-  3. **Start with the 1st 10-chapter batch (`ch 1-10`) first:**
-     - Generate audio **per part** (`ch 1-10_Part-1.txt`, `Part-2.txt`, ...) — **NEVER** from the full `ch 1-10.txt`.
-     - Merge all part audio files of `ch 1-10` in numeric order into one merged audio file + merged transcript inside `Auido\ch 1-10\`, and measure its exact duration.
-  4. **Mandatory 1 Hour 10 Minute (`4,200s`) Batch-Size Rule:**
-     - **If `ch 1-10` merged audio is UNDER 1 hour 10 minutes (`< 01:10:00` / `< 4,200 seconds`):**
-       - Delete the 10-chapter batch folders inside `Story\` (`ch 1-10`, `ch 11-20`, ...) and the temporary `Auido\ch 1-10\` folder (keep the master story file inside `Story\` untouched).
-       - Re-divide the entire master story into **15-chapter batch folders** (`ch 1-15`, `ch 16-30`, `ch 31-45`, ..., matching the final chapter number at the end), each with `ch X-Y.txt` + `ch X-Y_Part-*.txt` (`<= 24,000` chars, TTS-cleaned, chapter headings removed).
-       - Mirror the new 15-chapter batch folder names inside `Auido\` and generate per-part audio, merged audio, and combined transcript for `ch 1-15` (and any other requested batches).
-     - **If `ch 1-10` merged audio is `>= 1 hour 10 minutes` (`>= 4,200 seconds`):** Keep the 10-chapter batches and proceed.
-  5. **Delete Unused Part Audio & Part Transcript Files After Merging:**
-     - Once a batch's merged audio file and merged timestamped transcript are verified complete and non-empty (exact summed duration), **delete all intermediate per-part audio and per-part transcript/SRT files** (`Part-1`, `Part-2`, `Part-3`, ...) inside `Auido\ch X-Y\` so only the final merged audio and merged transcript/SRT remain.
-  6. Measure each completed batch's exact merged audio duration (`minutes` and `seconds` -> `total_seconds`) and compute:
-     `Page Count = round(total_seconds / 5)` (1 comic page image per 5 seconds of audio; e.g., 1 hour = 3600s -> 720 pages).
-- **Gate:** Record the verified Audio Duration & Page Count Table before Stage 4.
+  1. **Verify `Story\cleaned_story.txt` exists.** Never generate audio from the original raw story; if `cleaned_story.txt` is missing, run Stage 1 first.
+  2. Locate the existing TTS Python folder and read Default Narration Voice from `Auido\saved_voices.txt` (`en-US-AndrewNeural`).
+  3. **Start with the 1st batch (`ch 1-10`) first:** generate audio **per part** (`ch 1-10_Part-1.txt`, `Part-2.txt`, ...), merge all parts in numeric order inside `Auido\ch 1-10\`, generate merged transcript, and measure exact duration.
+  4. **Mandatory 68-Minute (`4,080s`) Batch-Size Rule:**
+     - **If `ch 1-10` merged audio is UNDER 68 minutes (`< 01:08:00` / `< 4,080 seconds`):**
+       - Delete the 10-chapter batch folders inside `Story\` (`ch 1-10`, `ch 11-20`, ...) and temporary `Auido\ch 1-10\` (keep the untouched original master story and `cleaned_story.txt`).
+       - Re-divide from the **untouched original master story** (which retains `Chapter 1, 2, 3...` markers) into **15-chapter batch folders** (`ch 1-15`, `ch 16-30`, ...), each with cleaned `ch X-Y.txt` + `ch X-Y_Part-*.txt` (`<= 24,000` chars, zero chapter headings).
+       - Generate per-part audio, merge, and produce merged transcript inside `Auido\ch 1-15\` (and remaining requested batches).
+     - **If `ch 1-10` merged audio is `>= 68 minutes` (`>= 4,080 seconds`):** Keep 10-chapter batches and proceed.
+  5. **Delete Unused Part Audio & Part Transcript Files After Merging** so only the final merged audio and merged transcript remain inside `Auido\ch X-Y\`.
+  6. Compute `Page Count = round(total_seconds / 5)` for every batch (1 comic page per 5 seconds of audio).
+- **Gate:** Record the verified Audio Duration & Page Count Table before Stage 5.
 
 ---
 
-### STAGE 3 — CHARACTER SHEET PROMPTS (FULL STORY INPUT)
-- **Follow:** `<PROJECTS_ROOT>\Template\Workflow_Stages\03_Character_Sheet_Prompts.txt` + `Template\Prompts\Create_Character_Sheets\Prompt.txt`
+### STAGE 3 — CHARACTER & ANIME-LOCATION SHEET PROMPTS (FULL STORY + ACTIVE THEME)
+- **Follow:** `Template Master Prompt file\Workflow_Stages\03_Character_Sheet_Prompts.txt` + `Template Master Prompt file\Create_Character_Sheets\Prompt.txt` (v3) + active theme from `<PROJECTS_ROOT>\Theme\` (`manhwa_style.txt` by default, or user-supplied theme such as `anime_style.txt`).
 - **Summary of Required Outcome:**
-  1. Input MUST be the **FULL story file** (`Story\<master_story_file>.txt` covering ALL chapters), NOT a single batch.
-  2. Check `Character create Template\Prompts\Global_chracter_inventory.txt`:
-     - If complete for the full story → skip.
-     - If partial → append ONLY new characters without altering existing entries.
-     - If absent → generate fresh from the full story.
-  3. Output strictly inside `Character create Template\Prompts\`:
-     - `Global_chracter_inventory.txt`
-     - `characters_prompts_v{N}.txt` (split into max 20 characters per batch file if total > 24, with the mandatory rename reminder line at the end of every batch).
-  4. Do NOT generate images—prompts only.
-- **Gate:** Confirm `Global_chracter_inventory.txt` exists with a complete `# ALIAS MAPPING TABLE` before Stage 4.
+  1. Input: Full cleaned story (`Story\cleaned_story.txt`) + Active Theme (`Theme\manhwa_style.txt` by default, or user-selected theme file like `Theme\anime_style.txt`).
+  2. Check existing inventories; append ONLY new characters/locations without modifying existing rows.
+  3. Output strictly inside `Character create prompts\`:
+     - Root combined file: `Global_Character_and_Location_Inventory.txt`
+     - `Character prompts\Global_character_inventory.txt` + `characters_prompts_v{N}.txt` (max 20/file if > 24)
+     - `Location prompts\Global_location_inventory.txt` + `locations_prompts_v{N}.txt` (max 20/file if > 24; **anime-world / original locations appearing > 3 times ONLY — strictly excluding Marvel & DC locations**)
+  4. Prompts only—do NOT generate images.
+- **Gate:** Confirm `Character create prompts\Global_Character_and_Location_Inventory.txt` exists before Stage 4.
 
 ---
 
-### STAGE 4 — COMIC PAGE PROMPTS (PER 10-CHAPTER BATCH)
-- **Follow:** `<PROJECTS_ROOT>\Template\Workflow_Stages\04_Comic_Page_Prompts.txt` + `Template\Prompts\Create Comic Pages\prompt.txt` (Version 4)
+### STAGE 4 — MASTER STORY SCENE PLAN & BATCH-SPLIT SCENE PLANS
+- **Follow:** `Template Master Prompt file\Scene Plan\scene_plan_prompt.txt`
+- **Summary of Required Outcome:**
+  1. Inputs: Entire `Story\` folder (all finalized `Story\ch X-Y\ch X-Y.txt` batch files in order + `cleaned_story.txt` + untouched original story if needed) + `Character create prompts\Global_Character_and_Location_Inventory.txt`.
+  2. Output:
+     - `Story\Master_Scene_Plan.txt` (full story)
+     - `Story\ch X-Y\Scene_Plan_ch_X-Y.txt` inside every finalized batch folder, with **exact 1-based line numbers matching `Story\ch X-Y\ch X-Y.txt`**, exact `CHAR-...` & `LOC-...` sheet IDs, global reality / delayed-reveal locks (e.g., MC inside an egg), anime-world location styles, and visual thought cues (`PICTORIAL_CLOUD` visual-only no text / `FULL_VISUAL_SWITCH` / `REAL_SCENE_ONLY`).
+- **Gate:** Confirm `Story\ch X-Y\Scene_Plan_ch_X-Y.txt` covers Lines 1 to End of `ch X-Y.txt` before Stage 5.
+
+---
+
+### STAGE 5 — COMIC PAGE PROMPTS (PER FINALIZED BATCH + ACTIVE THEME)
+- **Follow:** `Template Master Prompt file\Workflow_Stages\04_Comic_Page_Prompts.txt` + `Template Master Prompt file\Create Comic Pages\prompt.txt` (v5) + active theme from `<PROJECTS_ROOT>\Theme\` (`manhwa_style.txt` by default, or user-supplied theme such as `anime_style.txt`).
 - **Summary of Required Outcome (repeat for each `ch X-Y` batch):**
-  1. Inputs for batch `ch X-Y`:
-     - Character references: `Character create Template\Prompts\Global_chracter_inventory.txt` (`ALIAS MAPPING TABLE`)
-     - Exact **Page count**: `round(total_audio_seconds / 5)` from Stage 2 (overriding the `1250` default in `prompt.txt`)
-     - Complete 10-chapter story text: `Story\ch X-Y\ch X-Y.txt`
-  2. Output strictly inside `Create Comic Pages Template\Prompts\ch X-Y\`:
+  1. Inputs:
+     - `Story\ch X-Y\ch X-Y.txt`
+     - `Story\ch X-Y\Scene_Plan_ch_X-Y.txt`
+     - `Character create prompts\Global_Character_and_Location_Inventory.txt`
+     - Active Theme (`Theme\manhwa_style.txt` by default, or user-supplied theme file like `Theme\anime_style.txt`)
+     - Exact **Page Count:** `round(total_audio_seconds / 5)` from Stage 2
+  2. Output strictly inside `Create Comic Pages prompts\ch X-Y\`:
      - Batched prompt files with max 20 pages each (`page_prompts_v4_1_to_20.txt`, `page_prompts_v4_21_to_40.txt`, ...)
-     - Every `# FINAL IMAGE PROMPT — PAGE K` MUST use clean IP-safe `the [plain neutral role] from CHAR-<WordID>` English-word ID references (zero numeric `CHAR-###` IDs, zero franchise-hinting labels), lock any recurring unsheeted side characters/creatures/key objects consistently across pages, and end on its own standalone final line: `Mandatory page number: Add the page number "<K>" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).`
-     - `Sequence.txt` covering `PAGE 0001` through `PAGE {N}`
-  3. If partially generated (`P_done < N`), resume cleanly from `Page (P_done + 1)` preserving story position, location locks, character state overrides, and Day/Night continuity.
-  4. Do NOT generate images—prompts and `Sequence.txt` only.
+     - Every `# FINAL IMAGE PROMPT — PAGE K` attaches both `CHAR-...` and applicable `LOC-...` sheets on line 1 (`Use - sheet reference ...`), obeys Scene Plan reality locks, anime-world styling, and thought visualization rules (NO text-only thought clouds), and ends with the mandatory standalone bottom-right page number line.
+     - `Sequence.txt` covering `PAGE 0001` through `PAGE {N}`.
+  3. Resume cleanly if partially completed. Prompts and `Sequence.txt` only—do NOT generate images.
 
 ---
 
-### STAGE 5 — OPTIONAL DOWNSTREAM HANDOFF
-Once Stages 1–4 are verified complete, report the final folder map and let the user know the project is ready for downstream steps in `<PROJECTS_ROOT>\Template\Workflow_Stages\05_Downstream_Prompts_Reference.txt`:
-- Image generation (`Template\Prompts\Create Comic Pages\rules_google_flow.txt`)
-- Safety rewrites (`Template\Prompts\Create Comic Pages\Safe Prompt.txt`)
-- Post-generation image rename & missing-page check (`Template\Prompts\Create Comic Pages\renmae.txt`)
-- Intro & Outro Audio, Transcripts & 16:9 Host Prompts (`Template\Prompts\intro outro\intro_outro_prompt.txt`)
-- YouTube Title & Description (`Template\Prompts\Thumnail\title-description.txt`)
-- Thumbnail Prompt (`Template\Prompts\Thumnail\thumnail-prompt-genrator.txt`)
-- Video Motion Editing (`Template\Prompts\video eiditing\motions.txt.txt`)
+### STAGE 6 — OPTIONAL DOWNSTREAM HANDOFF
+Once Stages 1–5 are verified complete, report the final folder map and hand off to `Template Master Prompt file\Workflow_Stages\05_Downstream_Prompts_Reference.txt` (Google Flow image generation, Safe Prompt rewrites, Rename, Intro/Outro, YouTube Title/Description, Thumbnail, and Video Motion Editing).
 
 ---
 
 ## FINAL SELF-CHECK BEFORE FINISHING
-Before ending your response, verify:
 - [ ] Zero Template folders or existing prompt files were renamed or overwritten.
-- [ ] Every `Story\ch X-Y\` folder has `ch X-Y.txt` + `ch X-Y_Part-*.txt` (all <= 24,000 chars).
-- [ ] Every `Auido\ch X-Y\` folder matches its final `Story\` batch folder name (`ch 1-10` if `>= 1h10m`, or re-divided `ch 1-15` if `< 1h10m`), has one verified merged audio and one merged transcript, and all unused intermediate `Part-1 / Part-2 / Part-3` audio and transcript files have been deleted.
-- [ ] `Character create Template\Prompts\Global_chracter_inventory.txt` and character prompt file(s) exist and were built from the full story.
-- [ ] Every processed `Create Comic Pages Template\Prompts\ch X-Y\` folder has all `page_prompts_v4_*.txt` (<= 20 pages/file) matching `total_audio_seconds / 5`, with the standalone bottom-right page number line at the end of every `# FINAL IMAGE PROMPT — PAGE K`, plus `Sequence.txt`.
-- [ ] Report clearly what was skipped (already done), what was newly generated, and any user action needed next.
+- [ ] `Story\cleaned_story.txt` exists; every `Story\ch X-Y\` folder has cleaned `ch X-Y.txt` + `ch X-Y_Part-*.txt` (`<= 24,000` chars, zero chapter headings, zero broken 1-word lines).
+- [ ] Audio was generated **ONLY** from cleaned batch parts (never raw original story), passed the **68-minute (`4,080s`)** check (`ch 1-10` vs. `ch 1-15`), has one merged audio + merged transcript in `Auido\ch X-Y\`, and temp part files were deleted.
+- [ ] `Character create prompts\Global_Character_and_Location_Inventory.txt`, `Character prompts\`, and `Location prompts\` exist and used the active theme from `Theme\` (`manhwa_style.txt` default, or selected theme).
+- [ ] `Story\Master_Scene_Plan.txt` and every `Story\ch X-Y\Scene_Plan_ch_X-Y.txt` exist with exact 1-based line numbers matching `ch X-Y.txt`.
+- [ ] Every processed `Create Comic Pages prompts\ch X-Y\` folder has all `page_prompts_v4_*.txt` (`<= 20` pages/file) matching `round(total_audio_seconds / 5)`, using the active theme from `Theme\`, plus `Sequence.txt`.
