@@ -1,0 +1,499 @@
+# PAGE PLAN
+
+- **Selected page count:** 863 (derived from verified merged audio duration `01:11:56` = `4,315.51s` -> `round(4315.51 / 5) = 863`)
+- **Panels per page:** 3 default (clean left-to-right, top-to-bottom Manhwa reading order)
+- **Aspect ratio:** 3:4
+- **Division approach:** All 884 lines of `Story\ch 1-10\ch 1-10.txt` are distributed contiguously in exact original order across 863 pages (merging only the 21 shortest consecutive same-scene beats) with zero skipped, duplicated, or altered lines.
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+  - `Protagonist's Giant Spider Egg` — large (~1.1m tall) matte pale-ivory oval spider egg with faint pearlescent organic webbing seams and a dim, cramped, curved inner shell cavity where faint cool cave light barely filters through the translucent shell membrane
+  - `Labyrinth Hatchling Spiders` — pale grey-white tarantula-sized spiderlings (~0.7m leg span) with dark glossy eyes, bristled legs, and cracked pale-ivory oval eggshells
+  - `Horo Neia White Spiderlings` — compact (~0.45m leg span) snow-white porcelain-chitin spiderlings with bright ruby eyes and slender nimble legs
+  - `Elder Black Ooze Guildmate` — roiling amorphous glossy tar-black viscous slime figure seated in a grand gothic wooden guild chair with faint dark-violet sheen
+  - `Guild Staff of the Tomb` — ornate 2-meter golden-and-obsidian mage staff topped with seven coiled golden serpents clutching glowing multicolored elemental gems
+  - `Temporal Handheld Pad & Glowing Amber Time-Door` — brushed retro-brass pocket rectangular device with a warm amber monochrome screen that projects a tall glowing rectangular golden-orange portal doorway in mid-air
+  - `Temporal Enforcement Squad & Glow-Tip Batons` — armored dark-charcoal helmeted field officers carrying sleek matte-black batons with glowing warm-orange energy tips
+  - `Translucent Blue Appraisal / Status Window` — floating semi-transparent pale-cyan holographic interface panel with clean geometric borders and abstract glowing symbols (zero readable character names)
+
+# PAGE 1 — Awakening Inside the Dark Egg
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — curled inside closed egg)
+**Active location(s):** Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest
+**Active character states:** Curled tightly inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 1 (Lines 1-2)
+**Exact source excerpt:**
+
+> Uwa!
+> My head hurts.
+
+**Page description:** Adapts Part 1 (Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest): Uwa! My head hurts.
+
+**Panel 1:** Wide atmospheric exterior shot of a vast, dimly lit subterranean cavern floor blanketed in hundreds of large pale-ivory oval spider eggs nestled in silk webbing; one foreground egg gives a sudden tiny shudder.
+**Panel 2:** Claustrophobic interior view inside the dark, curved pale-ivory eggshell cavity: the small pale-white spider from CHAR-WhiteSpider is curled tightly in the cramped gloom, her ruby-red eyes snapping suddenly wide open in shock.
+**Panel 3:** Tight close-up inside the dim curved eggshell on the dazed, squinting ruby-red eyes of the small pale-white spider from CHAR-WhiteSpider as faint concentric pain ripples radiate around her head.
+
+# FINAL IMAGE PROMPT — PAGE 1
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR & SUBTERRANEAN CAVERN LIGHTING — shadowy slate-blue darkness inside the closed translucent pale-ivory eggshell paired with faint bioluminescent cave moss light outside across all panels. Locked Panel Backgrounds: Panel 1 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior); Panel 2 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 3 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled tightly inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Wide atmospheric exterior shot of a vast, dimly lit subterranean cavern floor blanketed in hundreds of large pale-ivory oval spider eggs nestled in silk webbing; one foreground egg gives a sudden tiny shudder. Panel 2: Claustrophobic interior view inside the dark, curved pale-ivory eggshell cavity: the small pale-white spider from CHAR-WhiteSpider is curled tightly in the cramped gloom, her ruby-red eyes snapping suddenly wide open in shock. Panel 3: Tight close-up inside the dim curved eggshell on the dazed, squinting ruby-red eyes of the small pale-white spider from CHAR-WhiteSpider as faint concentric pain ripples radiate around her head. Visible lettering: clean legible lettering away from faces with zero character names: first-person narrator box "Uwa! My head hurts.". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "1" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 2 — Fading Memory of Reading Before Sleep
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Memory Vignette (Bedroom) & Inside Closed Pale-Ivory Spider Egg
+**Active character states:** Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 2 (Lines 3-3)
+**Exact source excerpt:**
+
+> I remember I was re-reading volume 14 of overlord before falling asleep and waking up over here…wherever here is!
+
+**Page description:** Adapts Part 2 (Memory Vignette (Bedroom) & Inside Closed Pale-Ivory Spider Egg): I remember I was re-reading volume 14 of overlord before falling asleep and waking up over here…wherever here is!
+
+**Panel 1:** Softly faded, dreamlike memory vignette panel showing an open thick fantasy light-novel book resting on a cozy bedroom pillow beside a warm bedside lamp as sleep takes over (no visible character face).
+**Panel 2:** Abrupt cut back to the cramped, shadowy curved interior of the closed pale-ivory eggshell where the small pale-white spider from CHAR-WhiteSpider blinks in bewilderment, surrounded by smooth curved shell walls.
+**Panel 3:** Exterior medium shot of the closed pale-ivory spider egg sitting silently among rows of identical large eggs in the dim subterranean spider cavern nest.
+
+# FINAL IMAGE PROMPT — PAGE 2
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR WITH SOFT WARM MEMORY VIGNETTE — warm faded lamp-lit bedroom flashback in Panel 1 transitioning back to shadowy slate-blue closed eggshell interior in Panels 2 and 3. Locked Panel Backgrounds: Panel 1 Location: Soft Faded Memory Vignette of a Cozy Dim Bedroom at Night; Panel 2 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 3 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior) (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Softly faded, dreamlike memory vignette panel showing an open thick fantasy light-novel book resting on a cozy bedroom pillow beside a warm bedside lamp as sleep takes over (no visible character face). Panel 2: Abrupt cut back to the cramped, shadowy curved interior of the closed pale-ivory eggshell where the small pale-white spider from CHAR-WhiteSpider blinks in bewilderment, surrounded by smooth curved shell walls. Panel 3: Exterior medium shot of the closed pale-ivory spider egg sitting silently among rows of identical large eggs in the dim subterranean spider cavern nest. Visible lettering: clean legible lettering away from faces with zero character names: first-person narrator box "Waking up over here... wherever here is!". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "2" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 3 — Trapped in Pitch Darkness
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest
+**Active character states:** Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 3 (Lines 4-4)
+**Exact source excerpt:**
+
+> I can't see anything as its dark.
+
+**Page description:** Adapts Part 3 (Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest): I can't see anything as its dark.
+
+**Panel 1:** Inside the enclosed pale-ivory eggshell, a tight subjective shot of the small pale-white spider from CHAR-WhiteSpider straining her glowing ruby-red eyes into the surrounding gloom, seeing only the dim curved inner shell wall inches away.
+**Panel 2:** Close-up inside the dark eggshell showing a pale articulated leg of the small pale-white spider from CHAR-WhiteSpider cautiously tapping the smooth, curved, solid inner shell surface.
+**Panel 3:** Exterior angle of the intact, uncracked pale-ivory spider egg resting motionless in the shadowy cavern nest, completely sealing the occupant inside.
+
+# FINAL IMAGE PROMPT — PAGE 3
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR & SUBTERRANEAN CAVERN LIGHTING — deep muffled slate-blue shadow inside the closed translucent eggshell with only faint rim-light silhouettes for Manhwa clarity across all panels. Locked Panel Backgrounds: Panel 1 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 2 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 3 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior) (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Inside the enclosed pale-ivory eggshell, a tight subjective shot of the small pale-white spider from CHAR-WhiteSpider straining her glowing ruby-red eyes into the surrounding gloom, seeing only the dim curved inner shell wall inches away. Panel 2: Close-up inside the dark eggshell showing a pale articulated leg of the small pale-white spider from CHAR-WhiteSpider cautiously tapping the smooth, curved, solid inner shell surface. Panel 3: Exterior angle of the intact, uncracked pale-ivory spider egg resting motionless in the shadowy cavern nest, completely sealing the occupant inside. Visible lettering: clean legible lettering away from faces with zero character names: first-person narrator box "I can't see anything... it's dark.". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "3" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 4 — Muffled Rustling Outside the Shell
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest
+**Active character states:** Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 4 (Lines 5-5)
+**Exact source excerpt:**
+
+> I can also hear some sort of rustling sound.
+
+**Page description:** Adapts Part 4 (Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest): I can also hear some sort of rustling sound.
+
+**Panel 1:** Inside the closed eggshell, the small pale-white spider from CHAR-WhiteSpider freezes and tilts her head attentively toward the curved outer shell wall as faint sound-vibration ripples travel through the shell.
+**Panel 2:** Exterior wide shot of the cavern egg nest just outside the protagonist's closed egg: several nearby pale-ivory eggs are cracking open as pale grey-white Labyrinth Hatchling Spiders (~0.7m leg span, dark glossy eyes, bristled legs) scurry and rustle across the silk-covered stone.
+**Panel 3:** Close-up inside the dark egg on the alert, widened ruby-red eyes of the small pale-white spider from CHAR-WhiteSpider listening intently to the muffled scraping noises outside.
+
+# FINAL IMAGE PROMPT — PAGE 4
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR & SUBTERRANEAN CAVERN LIGHTING — muted slate-blue darkness inside the closed egg paired with cool bioluminescent cavern glow outside across all panels. Locked Panel Backgrounds: Panel 1 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 2 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior); Panel 3 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Inside the closed eggshell, the small pale-white spider from CHAR-WhiteSpider freezes and tilts her head attentively toward the curved outer shell wall as faint sound-vibration ripples travel through the shell. Panel 2: Exterior wide shot of the cavern egg nest just outside the protagonist's closed egg: several nearby pale-ivory eggs are cracking open as pale grey-white Labyrinth Hatchling Spiders (~0.7m leg span, dark glossy eyes, bristled legs) scurry and rustle across the silk-covered stone. Panel 3: Close-up inside the dark egg on the alert, widened ruby-red eyes of the small pale-white spider from CHAR-WhiteSpider listening intently to the muffled scraping noises outside. Visible lettering: clean legible lettering away from faces with zero character names: styled comic SFX "SHHHK... SKITTER...". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "4" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 5 — Wondering About a Vegetative State
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Inside Closed Pale-Ivory Spider Egg & Brief Imagination Vignette
+**Active character states:** Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 5 (Lines 6-6)
+**Exact source excerpt:**
+
+> Am I in a vegetative state?
+
+**Page description:** Adapts Part 5 (Inside Closed Pale-Ivory Spider Egg & Brief Imagination Vignette): Am I in a vegetative state?
+
+**Panel 1:** Inside the cramped dark eggshell, the small pale-white spider from CHAR-WhiteSpider sits curled up and motionless, her ruby-red eyes staring blankly upward in stunned contemplation.
+**Panel 2:** Softly faded, hazy imagination panel depicting an anonymous still figure lying under a white sheet in a quiet sterile hospital room beside a softly glowing heart-monitor silhouette.
+**Panel 3:** Cut back to reality outside the egg: the protagonist's large closed pale-ivory spider egg sits quietly in the cavernous subterranean nest as shadowy spiderlings crawl in the background.
+
+# FINAL IMAGE PROMPT — PAGE 5
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR WITH COOL CLINICAL IMAGINATION VIGNETTE — shadowy slate-blue eggshell interior in Panels 1 and 3, soft pale-white translucent hospital-room thought vignette in Panel 2. Locked Panel Backgrounds: Panel 1 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 2 Location: Soft Faded Thought Vignette of a Quiet Hospital Room; Panel 3 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior) (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Inside the cramped dark eggshell, the small pale-white spider from CHAR-WhiteSpider sits curled up and motionless, her ruby-red eyes staring blankly upward in stunned contemplation. Panel 2: Softly faded, hazy imagination panel depicting an anonymous still figure lying under a white sheet in a quiet sterile hospital room beside a softly glowing heart-monitor silhouette. Panel 3: Cut back to reality outside the egg: the protagonist's large closed pale-ivory spider egg sits quietly in the cavernous subterranean nest as shadowy spiderlings crawl in the background. Visible lettering: clean legible lettering away from faces with zero character names: first-person narrator box "Am I in a vegetative state?". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "5" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 6 — Sudden Bump Against the Eggshell
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Exterior Cavern Egg Nest & Inside Closed Pale-Ivory Spider Egg
+**Active character states:** Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 6 (Lines 7-7)
+**Exact source excerpt:**
+
+> Although I love webnovels, manga, anime and their fanfics, realistically speaking I would prefer to believe I am in some sort of semi-aware coma, if that's a thing, rather than being reborn like a fiction protagonist. *Bam* Ouch!
+
+**Page description:** Adapts Part 6 (Exterior Cavern Egg Nest & Inside Closed Pale-Ivory Spider Egg): Although I love webnovels, manga, anime and their fanfics, realistically speaking I would prefer to believe I am in some sort of semi-aware coma, if that's a thing, rather than being reborn like a fiction protagonist. *Bam* Ouch!
+
+**Panel 1:** Inside the dark curved eggshell, the small pale-white spider from CHAR-WhiteSpider looks deep in skeptical thought, trying to rationalize her strange confinement.
+**Panel 2:** Dynamic exterior action shot in the cavern egg nest: a newly hatched pale grey-white Labyrinth Hatchling Spider (~0.7m leg span, dark glossy eyes, bristled legs) clumsily tumbles off a neighboring egg and slams sideways right into the protagonist's closed pale-ivory egg, rocking it hard.
+**Panel 3:** Inside the violently jostled eggshell, the small pale-white spider from CHAR-WhiteSpider gets knocked sideways against the curved inner wall, her ruby-red eyes squeezing shut in startled pain.
+
+# FINAL IMAGE PROMPT — PAGE 6
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR & SUBTERRANEAN CAVERN LIGHTING — deep slate-blue cavern glow outside and shadowy enclosed eggshell interior inside across all panels. Locked Panel Backgrounds: Panel 1 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 2 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior); Panel 3 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Inside the dark curved eggshell, the small pale-white spider from CHAR-WhiteSpider looks deep in skeptical thought, trying to rationalize her strange confinement. Panel 2: Dynamic exterior action shot in the cavern egg nest: a newly hatched pale grey-white Labyrinth Hatchling Spider (~0.7m leg span, dark glossy eyes, bristled legs) clumsily tumbles off a neighboring egg and slams sideways right into the protagonist's closed pale-ivory egg, rocking it hard. Panel 3: Inside the violently jostled eggshell, the small pale-white spider from CHAR-WhiteSpider gets knocked sideways against the curved inner wall, her ruby-red eyes squeezing shut in startled pain. Visible lettering: clean legible lettering away from faces with zero character names: styled comic SFX "BAM!". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "6" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 7 — Did Someone Just Bump Into Me?
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Exterior Cavern Egg Nest & Inside Closed Pale-Ivory Spider Egg
+**Active character states:** Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 7 (Lines 8-8)
+**Exact source excerpt:**
+
+> Did someone just bump into me?
+
+**Page description:** Adapts Part 7 (Exterior Cavern Egg Nest & Inside Closed Pale-Ivory Spider Egg): Did someone just bump into me?
+
+**Panel 1:** Exterior medium shot of the protagonist's closed pale-ivory egg wobbling back and forth on its silk-lined nest floor after the impact.
+**Panel 2:** Inside the rocking eggshell, the small pale-white spider from CHAR-WhiteSpider steadies herself with her pale legs against the curved inner wall, eyes wide in offended confusion.
+**Panel 3:** Exterior side angle showing the clumsy pale grey-white Labyrinth Hatchling Spider (~0.7m leg span, dark glossy eyes) casually skittering away from the still-wobbling closed egg.
+
+# FINAL IMAGE PROMPT — PAGE 7
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR & SUBTERRANEAN CAVERN LIGHTING — cool slate-blue bioluminescent cave light outside and shadowy curved shell interior inside across all panels. Locked Panel Backgrounds: Panel 1 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior); Panel 2 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 3 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior) (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Exterior medium shot of the protagonist's closed pale-ivory egg wobbling back and forth on its silk-lined nest floor after the impact. Panel 2: Inside the rocking eggshell, the small pale-white spider from CHAR-WhiteSpider steadies herself with her pale legs against the curved inner wall, eyes wide in offended confusion. Panel 3: Exterior side angle showing the clumsy pale grey-white Labyrinth Hatchling Spider (~0.7m leg span, dark glossy eyes) casually skittering away from the still-wobbling closed egg. Visible lettering: clean legible lettering away from faces with zero character names: first-person narrator box "Did someone just bump into me?". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "7" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 8 — Indignant Protest From Inside the Egg
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest
+**Active character states:** Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 8 (Lines 9-9)
+**Exact source excerpt:**
+
+> HELLO!!!Pay attention to the injured (self-assumed) or critically ill (again self-assumed) patient.
+
+**Page description:** Adapts Part 8 (Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest): HELLO!!!Pay attention to the injured (self-assumed) or critically ill (again self-assumed) patient.
+
+**Panel 1:** Comedic close-up inside the dark eggshell showing the small pale-white spider from CHAR-WhiteSpider waving her front pale legs indignantly at the curved shell wall in exasperated protest.
+**Panel 2:** Exterior deadpan wide shot of the closed pale-ivory spider egg sitting silently among dozens of eggs in the dim cavern nest — completely unheard by the scurrying pale grey-white Labyrinth Hatchling Spiders around it.
+**Panel 3:** Inside the dark eggshell, the small pale-white spider from CHAR-WhiteSpider slumps slightly against the inner shell wall in annoyed silence.
+
+# FINAL IMAGE PROMPT — PAGE 8
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR & SUBTERRANEAN CAVERN LIGHTING — shadowy curved shell interior with dramatic Manhwa comic emphasis lines and dim slate-blue cavern exterior across all panels. Locked Panel Backgrounds: Panel 1 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 2 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior); Panel 3 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Comedic close-up inside the dark eggshell showing the small pale-white spider from CHAR-WhiteSpider waving her front pale legs indignantly at the curved shell wall in exasperated protest. Panel 2: Exterior deadpan wide shot of the closed pale-ivory spider egg sitting silently among dozens of eggs in the dim cavern nest — completely unheard by the scurrying pale grey-white Labyrinth Hatchling Spiders around it. Panel 3: Inside the dark eggshell, the small pale-white spider from CHAR-WhiteSpider slumps slightly against the inner shell wall in annoyed silence. Visible lettering: clean legible lettering away from faces with zero character names: first-person narrator box "HELLO?! Pay attention to the patient!". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "8" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 9 — Second Thoughts in the Dark
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest
+**Active character states:** Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 9 (Lines 10-10)
+**Exact source excerpt:**
+
+> Maybe not?
+
+**Page description:** Adapts Part 9 (Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest): Maybe not?
+
+**Panel 1:** Inside the cramped dark eggshell, the small pale-white spider from CHAR-WhiteSpider pauses mid-motion, tilting her head with a skeptical narrow-eyed look.
+**Panel 2:** Close-up inside the shell as she presses her pale forelegs lightly against the tight, curved, solid oval wall surrounding her on all sides — realizing this feels nothing like a hospital bed.
+**Panel 3:** Exterior shot of the closed pale-ivory egg resting in the dim cavern nest, its smooth matte shell faintly catching the cool blue subterranean glow.
+
+# FINAL IMAGE PROMPT — PAGE 9
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR & SUBTERRANEAN CAVERN LIGHTING — muted slate-blue gloom inside the closed eggshell and faint cave moss glow outside across all panels. Locked Panel Backgrounds: Panel 1 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 2 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 3 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior) (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Inside the cramped dark eggshell, the small pale-white spider from CHAR-WhiteSpider pauses mid-motion, tilting her head with a skeptical narrow-eyed look. Panel 2: Close-up inside the shell as she presses her pale forelegs lightly against the tight, curved, solid oval wall surrounding her on all sides — realizing this feels nothing like a hospital bed. Panel 3: Exterior shot of the closed pale-ivory egg resting in the dim cavern nest, its smooth matte shell faintly catching the cool blue subterranean glow. Visible lettering: clean legible lettering away from faces with zero character names: first-person narrator box "Maybe not?". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "9" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 10 — Imagining a Kidnapper's Crate
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Inside Closed Pale-Ivory Spider Egg & Brief Imagination Vignette
+**Active character states:** Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 10 (Lines 11-11)
+**Exact source excerpt:**
+
+> Maybe some pervert has kidnapped me and I'm in some sort of crate.
+
+**Page description:** Adapts Part 10 (Inside Closed Pale-Ivory Spider Egg & Brief Imagination Vignette): Maybe some pervert has kidnapped me and I'm in some sort of crate.
+
+**Panel 1:** Inside the dark curved eggshell, the small pale-white spider from CHAR-WhiteSpider narrows her glowing ruby eyes suspiciously while feeling the confining walls around her.
+**Panel 2:** Softly faded comedic imagination panel showing a nailed-shut wooden shipping crate sitting inside a shadowed storeroom with dramatic question-mark atmosphere.
+**Panel 3:** Cut back to the exterior of the real cavern nest: the smooth, rounded pale-ivory spider egg surrounded by silk strands and other giant spider eggs — nothing like a wooden crate.
+
+# FINAL IMAGE PROMPT — PAGE 10
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR WITH SHADOWY IMAGINATION VIGNETTE — dark slate-blue eggshell interior in Panels 1 and 3, moody dim warehouse thought vignette in Panel 2. Locked Panel Backgrounds: Panel 1 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 2 Location: Soft Faded Thought Vignette of a Dim Wooden Shipping Crate; Panel 3 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior) (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Inside the dark curved eggshell, the small pale-white spider from CHAR-WhiteSpider narrows her glowing ruby eyes suspiciously while feeling the confining walls around her. Panel 2: Softly faded comedic imagination panel showing a nailed-shut wooden shipping crate sitting inside a shadowed storeroom with dramatic question-mark atmosphere. Panel 3: Cut back to the exterior of the real cavern nest: the smooth, rounded pale-ivory spider egg surrounded by silk strands and other giant spider eggs — nothing like a wooden crate. Visible lettering: clean legible lettering away from faces with zero character names: first-person narrator box "Am I stuck in some sort of crate?". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "10" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 11 — Reality Check — Just an Ordinary Person
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest
+**Active character states:** Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 11 (Lines 12-13)
+**Exact source excerpt:**
+
+> Who am I kidding?
+> I'm as normal as they come.
+
+**Page description:** Adapts Part 11 (Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest): Who am I kidding? I'm as normal as they come.
+
+**Panel 1:** Inside the dim eggshell, the small pale-white spider from CHAR-WhiteSpider lets out a deflated, unimpressed stare, immediately dismissing her own wild kidnapping theory.
+**Panel 2:** Close-up inside the curved pale-ivory shell on the small pale-white spider from CHAR-WhiteSpider resting her front legs lazily against the inner wall in dry self-deprecation.
+**Panel 3:** Exterior high-angle shot looking down at the protagonist's closed pale-ivory egg nestled seamlessly among dozens of identical giant eggs on the cavern floor.
+
+# FINAL IMAGE PROMPT — PAGE 11
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR & SUBTERRANEAN CAVERN LIGHTING — deep slate-blue enclosed eggshell shadow and subtle subterranean glow outside across all panels. Locked Panel Backgrounds: Panel 1 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 2 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 3 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior) (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Inside the dim eggshell, the small pale-white spider from CHAR-WhiteSpider lets out a deflated, unimpressed stare, immediately dismissing her own wild kidnapping theory. Panel 2: Close-up inside the curved pale-ivory shell on the small pale-white spider from CHAR-WhiteSpider resting her front legs lazily against the inner wall in dry self-deprecation. Panel 3: Exterior high-angle shot looking down at the protagonist's closed pale-ivory egg nestled seamlessly among dozens of identical giant eggs on the cavern floor. Visible lettering: clean legible lettering away from faces with zero character names: first-person narrator box "Who am I kidding? I'm as normal as they come.". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "11" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 12 — No Enemies or Grand Grudges
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest
+**Active character states:** Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 12 (Lines 14-14)
+**Exact source excerpt:**
+
+> Done nothing of significance or offended anyone.
+
+**Page description:** Adapts Part 12 (Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest): Done nothing of significance or offended anyone.
+
+**Panel 1:** Inside the enclosed pale-ivory egg, the small pale-white spider from CHAR-WhiteSpider shifts uncomfortably in the tight oval space, pondering her completely quiet past life.
+**Panel 2:** Exterior medium shot of the cavern nest outside her closed egg: more neighboring eggs tremble and split open while pale grey-white Labyrinth Hatchling Spiders emerge into the gloom.
+**Panel 3:** Tight close-up inside the closed egg on the calm, pensive ruby-red eyes of the small pale-white spider from CHAR-WhiteSpider glowing softly in the dark shell.
+
+# FINAL IMAGE PROMPT — PAGE 12
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR & SUBTERRANEAN CAVERN LIGHTING — muted slate-blue darkness inside the closed eggshell and faint bioluminescent cave glow outside across all panels. Locked Panel Backgrounds: Panel 1 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 2 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior); Panel 3 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Inside the enclosed pale-ivory egg, the small pale-white spider from CHAR-WhiteSpider shifts uncomfortably in the tight oval space, pondering her completely quiet past life. Panel 2: Exterior medium shot of the cavern nest outside her closed egg: more neighboring eggs tremble and split open while pale grey-white Labyrinth Hatchling Spiders emerge into the gloom. Panel 3: Tight close-up inside the closed egg on the calm, pensive ruby-red eyes of the small pale-white spider from CHAR-WhiteSpider glowing softly in the dark shell. Visible lettering: None (clean cinematic visual storytelling with zero unrequested text). Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "12" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 13 — Definitely No Obsessed Stalker Either
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest
+**Active character states:** Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 13 (Lines 15-15)
+**Exact source excerpt:**
+
+> I also don't think I have anyone obsessed with me to yandere levels that they would need to kidnap me.
+
+**Page description:** Adapts Part 13 (Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest): I also don't think I have anyone obsessed with me to yandere levels that they would need to kidnap me.
+
+**Panel 1:** Inside the dark curved eggshell, the small pale-white spider from CHAR-WhiteSpider shakes her head with a dry, exasperated expression in her ruby-red eyes.
+**Panel 2:** Medium close-up inside the tight shell cavity showing the small pale-white spider from CHAR-WhiteSpider curling her slender pale legs closer, feeling how strangely organic and curved the enclosing walls are.
+**Panel 3:** Exterior shot of the protagonist's closed pale-ivory egg rocking faintly as another pale grey-white Labyrinth Hatchling Spider brushes past its outer shell.
+
+# FINAL IMAGE PROMPT — PAGE 13
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR & SUBTERRANEAN CAVERN LIGHTING — deep slate-blue enclosed eggshell shadow and subtle cool cavern lighting outside across all panels. Locked Panel Backgrounds: Panel 1 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 2 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 3 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior) (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Inside the dark curved eggshell, the small pale-white spider from CHAR-WhiteSpider shakes her head with a dry, exasperated expression in her ruby-red eyes. Panel 2: Medium close-up inside the tight shell cavity showing the small pale-white spider from CHAR-WhiteSpider curling her slender pale legs closer, feeling how strangely organic and curved the enclosing walls are. Panel 3: Exterior shot of the protagonist's closed pale-ivory egg rocking faintly as another pale grey-white Labyrinth Hatchling Spider brushes past its outer shell. Visible lettering: None (clean cinematic visual storytelling with zero unrequested text). Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "13" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 14 — Admitting She Is in Denial
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest
+**Active character states:** Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 14 (Lines 16-16)
+**Exact source excerpt:**
+
+> I guess I'm just in denial to whatever is happening.
+
+**Page description:** Adapts Part 14 (Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest): I guess I'm just in denial to whatever is happening.
+
+**Panel 1:** Inside the closed pale-ivory egg, the small pale-white spider from CHAR-WhiteSpider exhales quietly, her ruby-red eyes shifting from denial to calm, sharpened focus.
+**Panel 2:** Close-up inside the curved inner shell showing the small pale-white spider from CHAR-WhiteSpider bracing her back and legs firmly against the opposite inner walls of the egg.
+**Panel 3:** Exterior tense shot of the protagonist's large closed pale-ivory egg sitting in the foreground of the dimly lit cavern nest, trembling with newfound determination from within.
+
+# FINAL IMAGE PROMPT — PAGE 14
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR & SUBTERRANEAN CAVERN LIGHTING — shadowy slate-blue eggshell interior and cool dim cavern glow outside across all panels. Locked Panel Backgrounds: Panel 1 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 2 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 3 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior) (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Inside the closed pale-ivory egg, the small pale-white spider from CHAR-WhiteSpider exhales quietly, her ruby-red eyes shifting from denial to calm, sharpened focus. Panel 2: Close-up inside the curved inner shell showing the small pale-white spider from CHAR-WhiteSpider bracing her back and legs firmly against the opposite inner walls of the egg. Panel 3: Exterior tense shot of the protagonist's large closed pale-ivory egg sitting in the foreground of the dimly lit cavern nest, trembling with newfound determination from within. Visible lettering: clean legible lettering away from faces with zero character names: first-person narrator box "I guess I'm just in denial...". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "14" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 15 — Resolving to Break Out of the Egg
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside closed egg)
+**Active location(s):** Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest
+**Active character states:** Curled inside unbroken pale-ivory spider egg, bracing to push out (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 15 (Lines 17-17)
+**Exact source excerpt:**
+
+> Anyway I should try to escape from here.
+
+**Page description:** Adapts Part 15 (Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest): Anyway I should try to escape from here.
+
+**Panel 1:** Inside the dark eggshell, the small pale-white spider from CHAR-WhiteSpider narrows her glowing ruby-red eyes with fierce resolve, fixing her gaze on the curved pale-ivory shell wall directly in front of her.
+**Panel 2:** Dynamic angled interior shot inside the egg as the small pale-white spider from CHAR-WhiteSpider coils her body and plants her pale articulated legs squarely against the inner eggshell surface.
+**Panel 3:** Exterior close-up on the intact matte pale-ivory spider egg in the shadowy cavern nest, straining and shuddering slightly as force builds inside.
+
+# FINAL IMAGE PROMPT — PAGE 15
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR & SUBTERRANEAN CAVERN LIGHTING — focused slate-blue shadow inside the closed egg with dramatic highlight glints on her ruby eyes and pale chitin across all panels. Locked Panel Backgrounds: Panel 1 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 2 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 3 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior) (each panel keeps its own locked background with zero location bleed). Active Character State Override: Curled inside unbroken pale-ivory spider egg, bracing to push out (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Inside the dark eggshell, the small pale-white spider from CHAR-WhiteSpider narrows her glowing ruby-red eyes with fierce resolve, fixing her gaze on the curved pale-ivory shell wall directly in front of her. Panel 2: Dynamic angled interior shot inside the egg as the small pale-white spider from CHAR-WhiteSpider coils her body and plants her pale articulated legs squarely against the inner eggshell surface. Panel 3: Exterior close-up on the intact matte pale-ivory spider egg in the shadowy cavern nest, straining and shuddering slightly as force builds inside. Visible lettering: clean legible lettering away from faces with zero character names: first-person narrator box "Anyway, I should try to escape from here.". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "15" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 16 — Shoving Against the Enclosing Shell
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — pushing from inside egg)
+**Active location(s):** Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest
+**Active character states:** Pushing with full force from inside unbroken pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 16 (Lines 18-18)
+**Exact source excerpt:**
+
+> I tried to apply whatever force I can muster and shove open whatever is binding me.
+
+**Page description:** Adapts Part 16 (Inside Closed Pale-Ivory Spider Egg & Exterior Cavern Egg Nest): I tried to apply whatever force I can muster and shove open whatever is binding me.
+
+**Panel 1:** High-energy action shot inside the closed eggshell: the small pale-white spider from CHAR-WhiteSpider drives her front pale legs and body violently forward against the curved inner shell wall with sharp Manhwa motion lines.
+**Panel 2:** Exterior shot of the large pale-ivory egg in the cavern nest lurching sharply sideways and bulging faintly from the sudden internal shove.
+**Panel 3:** Tight interior close-up of the small pale-white spider from CHAR-WhiteSpider straining with every ounce of strength, her ruby eyes blazing as tiny hairline stress-lines begin forming on the inner shell.
+
+# FINAL IMAGE PROMPT — PAGE 16
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR & SUBTERRANEAN CAVERN LIGHTING — tense slate-blue cavern glow outside and dramatic high-contrast shadow inside the straining eggshell across all panels. Locked Panel Backgrounds: Panel 1 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg; Panel 2 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior); Panel 3 Location: Cramped Dark Interior of Closed Pale-Ivory Spider Egg (each panel keeps its own locked background with zero location bleed). Active Character State Override: Pushing with full force from inside unbroken pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: High-energy action shot inside the closed eggshell: the small pale-white spider from CHAR-WhiteSpider drives her front pale legs and body violently forward against the curved inner shell wall with sharp Manhwa motion lines. Panel 2: Exterior shot of the large pale-ivory egg in the cavern nest lurching sharply sideways and bulging faintly from the sudden internal shove. Panel 3: Tight interior close-up of the small pale-white spider from CHAR-WhiteSpider straining with every ounce of strength, her ruby eyes blazing as tiny hairline stress-lines begin forming on the inner shell. Visible lettering: clean legible lettering away from faces with zero character names: styled comic SFX "CREAK...!". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "16" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 17 — First Crack Through the Eggshell
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — cracking the egg from inside)
+**Active location(s):** Exterior Cavern Egg Nest & Inside Cracking Pale-Ivory Spider Egg
+**Active character states:** Breaking through the pale-ivory spider egg from inside (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 17 (Lines 19-19)
+**Exact source excerpt:**
+
+> Crack!
+
+**Page description:** Adapts Part 17 (Exterior Cavern Egg Nest & Inside Cracking Pale-Ivory Spider Egg): Crack!
+
+**Panel 1:** Dramatic exterior close-up of the protagonist's pale-ivory spider egg in the cavern nest: a sharp jagged fracture suddenly splits outward across the front of the shell with flying tiny ivory shell splinters.
+**Panel 2:** Interior shot inside the egg as a thin, bright beam of cool slate-blue cavern light slices dramatically across the surprised, hopeful ruby-red eyes of the small pale-white spider from CHAR-WhiteSpider.
+**Panel 3:** Exterior angled shot showing the fractured pale-ivory egg trembling on the silk-covered cavern floor, a narrow dark crack now splitting its curved wall open.
+
+# FINAL IMAGE PROMPT — PAGE 17
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: DIM ENCLOSED EGG INTERIOR PIERCED BY COOL SUBTERRANEAN CAVERN LIGHT — crisp pale-blue cavern light bursting through the fresh jagged crack in the matte ivory eggshell across all panels. Locked Panel Backgrounds: Panel 1 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior); Panel 2 Location: Cracking Interior of Pale-Ivory Spider Egg; Panel 3 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior) (each panel keeps its own locked background with zero location bleed). Active Character State Override: Breaking through the pale-ivory spider egg from inside (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Dramatic exterior close-up of the protagonist's pale-ivory spider egg in the cavern nest: a sharp jagged fracture suddenly splits outward across the front of the shell with flying tiny ivory shell splinters. Panel 2: Interior shot inside the egg as a thin, bright beam of cool slate-blue cavern light slices dramatically across the surprised, hopeful ruby-red eyes of the small pale-white spider from CHAR-WhiteSpider. Panel 3: Exterior angled shot showing the fractured pale-ivory egg trembling on the silk-covered cavern floor, a narrow dark crack now splitting its curved wall open. Visible lettering: clean legible lettering away from faces with zero character names: styled comic SFX "CRACK!". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "17" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 18 — A Piece of the Shell Falls Away
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — inside partially cracked egg)
+**Active location(s):** Exterior Cavern Egg Nest & Inside Partially Cracked Pale-Ivory Spider Egg
+**Active character states:** Inside partially cracked pale-ivory spider egg with small opening (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 18 (Lines 20-20)
+**Exact source excerpt:**
+
+> Some part of this 'wall' has fallen apart.
+
+**Page description:** Adapts Part 18 (Exterior Cavern Egg Nest & Inside Partially Cracked Pale-Ivory Spider Egg): Some part of this 'wall' has fallen apart.
+
+**Panel 1:** Exterior close-up of the protagonist's spider egg as a jagged palm-sized chunk of pale-ivory eggshell breaks loose and tumbles down onto the silk-strewn cavern stone.
+**Panel 2:** Interior view from behind the small pale-white spider from CHAR-WhiteSpider inside the broken egg, looking out through the small ragged hole into the dimly glowing subterranean cavern.
+**Panel 3:** Exterior tight shot peering into the small broken gap of the pale-ivory egg, revealing a glimpse of glowing ruby-red eyes and pale-white spider legs shifting inside.
+
+# FINAL IMAGE PROMPT — PAGE 18
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: SUBTERRANEAN CAVERN LIGHTING FILTERING INTO CRACKED EGG — cool slate-blue bioluminescent cave light pouring through the broken gap in the pale-ivory eggshell across all panels. Locked Panel Backgrounds: Panel 1 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior); Panel 2 Location: Partially Cracked Interior of Pale-Ivory Spider Egg; Panel 3 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior) (each panel keeps its own locked background with zero location bleed). Active Character State Override: Inside partially cracked pale-ivory spider egg with small opening (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Exterior close-up of the protagonist's spider egg as a jagged palm-sized chunk of pale-ivory eggshell breaks loose and tumbles down onto the silk-strewn cavern stone. Panel 2: Interior view from behind the small pale-white spider from CHAR-WhiteSpider inside the broken egg, looking out through the small ragged hole into the dimly glowing subterranean cavern. Panel 3: Exterior tight shot peering into the small broken gap of the pale-ivory egg, revealing a glimpse of glowing ruby-red eyes and pale-white spider legs shifting inside. Visible lettering: clean legible lettering away from faces with zero character names: first-person narrator box "Part of this wall fell apart!". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "18" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 19 — One More Push — Breaking Wide Open
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — shattering open the egg)
+**Active location(s):** Inside Cracking Pale-Ivory Spider Egg & Exterior Cavern Egg Nest
+**Active character states:** Bursting open the pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 19 (Lines 21-22)
+**Exact source excerpt:**
+
+> Deep breath.
+> One more time and…Crack!
+
+**Page description:** Adapts Part 19 (Inside Cracking Pale-Ivory Spider Egg & Exterior Cavern Egg Nest): Deep breath. One more time and…Crack!
+
+**Panel 1:** Inside the cracked egg, the small pale-white spider from CHAR-WhiteSpider steadies herself, taking a deep determined breath as cool cavern air streams through the gap.
+**Panel 2:** Explosive exterior action shot: the front half of the pale-ivory spider egg bursts outward in jagged ivory fragments as the small pale-white spider from CHAR-WhiteSpider shoves forcefully through the opening.
+**Panel 3:** Dynamic exterior medium shot of the freshly shattered pale-ivory eggshell resting open in the cavern nest, jagged shell pieces scattered around its base.
+
+# FINAL IMAGE PROMPT — PAGE 19
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND CAVERN LIGHTING — cool luminous slate-blue cavern glow flooding over the shattering pale-ivory eggshell across all panels. Locked Panel Backgrounds: Panel 1 Location: Partially Cracked Interior of Pale-Ivory Spider Egg; Panel 2 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior); Panel 3 Location: Dark Subterranean Spider Cavern Egg Nest (Exterior) (each panel keeps its own locked background with zero location bleed). Active Character State Override: Bursting open the pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Inside the cracked egg, the small pale-white spider from CHAR-WhiteSpider steadies herself, taking a deep determined breath as cool cavern air streams through the gap. Panel 2: Explosive exterior action shot: the front half of the pale-ivory spider egg bursts outward in jagged ivory fragments as the small pale-white spider from CHAR-WhiteSpider shoves forcefully through the opening. Panel 3: Dynamic exterior medium shot of the freshly shattered pale-ivory eggshell resting open in the cavern nest, jagged shell pieces scattered around its base. Visible lettering: clean legible lettering away from faces with zero character names: styled comic SFX "CRACK!". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "19" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+# PAGE 20 — First Breath of Cavern Air
+
+**Scene:** Scene 1 — Awakening Inside the Spider Egg
+**Characters used:** CHAR-WhiteSpider (the small pale-white spider — emerging from broken egg)
+**Active location(s):** Dark Subterranean Spider Cavern & Broken Pale-Ivory Eggshell
+**Active character states:** Emerging headfirst from shattered pale-ivory spider egg (CHAR-WhiteSpider)
+**Panels on this page:** 3
+**Story part:** Part 20 (Lines 23-23)
+**Exact source excerpt:**
+
+> Fuaa, I can finally breathe properly.
+
+**Page description:** Adapts Part 20 (Dark Subterranean Spider Cavern & Broken Pale-Ivory Eggshell): Fuaa, I can finally breathe properly.
+
+**Panel 1:** Medium exterior shot of the broken pale-ivory spider egg in the subterranean nest as the small pale-white spider from CHAR-WhiteSpider pokes her head and front pale legs out of the jagged opening into the open cavern air.
+**Panel 2:** Expressive close-up on the small pale-white spider from CHAR-WhiteSpider leaning over the broken ivory shell rim, her ruby-red eyes relaxing in huge relief as she breathes in the cool cave air.
+**Panel 3:** Over-the-shoulder shot from behind the small pale-white spider from CHAR-WhiteSpider perched at the rim of her cracked egg, just starting to look out across the vast dimly lit underground cavern.
+
+# FINAL IMAGE PROMPT — PAGE 20
+
+Use - sheet reference CHAR-WhiteSpider
+Full-colour Korean Manhwa comic page (3:4 vertical aspect ratio) in MASTER COMIC THEME — PREMIUM COLOUR MANHWA style: semi-realistic anime aesthetics, crisp smooth outlines, rich balanced colours, soft cel shading blended with smooth gradients, and clean white panel gutters in left-to-right, top-to-bottom reading order. Exact panel count: 3 panels (no added, merged, or split panels). Lighting & Time-of-Day Continuity: ENCLOSED UNDERGROUND CAVERN LIGHTING — crisp cool slate-blue cavern atmosphere illuminated by faint bioluminescent cave moss and crystal seams across all panels. Locked Panel Backgrounds: Panel 1 Location: Dark Subterranean Spider Cavern & Broken Pale-Ivory Eggshell; Panel 2 Location: Dark Subterranean Spider Cavern & Broken Pale-Ivory Eggshell; Panel 3 Location: Dark Subterranean Spider Cavern & Broken Pale-Ivory Eggshell (each panel keeps its own locked background with zero location bleed). Active Character State Override: Emerging headfirst from shattered pale-ivory spider egg (CHAR-WhiteSpider). Recurring unsheeted elements (locked visual profile): Protagonist's Giant Spider Egg (large ~1.1m tall matte pale-ivory oval spider egg with faint pearlescent webbing seams and a dim cramped curved inner shell cavity). Panel 1: Medium exterior shot of the broken pale-ivory spider egg in the subterranean nest as the small pale-white spider from CHAR-WhiteSpider pokes her head and front pale legs out of the jagged opening into the open cavern air. Panel 2: Expressive close-up on the small pale-white spider from CHAR-WhiteSpider leaning over the broken ivory shell rim, her ruby-red eyes relaxing in huge relief as she breathes in the cool cave air. Panel 3: Over-the-shoulder shot from behind the small pale-white spider from CHAR-WhiteSpider perched at the rim of her cracked egg, just starting to look out across the vast dimly lit underground cavern. Visible lettering: clean legible lettering away from faces with zero character names: first-person narrator box "Fuaa, I can finally breathe properly.". Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+Mandatory page number: Add the page number "20" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+

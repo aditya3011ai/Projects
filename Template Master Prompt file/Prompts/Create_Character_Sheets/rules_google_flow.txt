@@ -1,0 +1,6 @@
+Google Flow Character Sheet Generation Rules:
+
+1. Standalone Generation (No Sheet Attachment): Generate each character sheet fresh from its standalone prompt without attaching any reference sheets (unless explicitly instructed for an alternate form of an existing character).
+2. Generation Settings: Generate **1 image per character prompt** at **16:9 landscape aspect ratio** using **Nano Banana 2.1**, running all prompts in the batch (typically up to 20) in parallel.
+3. Exact Prompt Usage: Submit only the standalone `Image-generation prompt` text for each character—do not include markdown headers, bullet metadata, or original/copyrighted story names.
+4. Auto-Rename & Failed Sheet Report: Immediately after generation, rename every successfully generated workflow/image to its exact Character ID (`CHAR-YoungMan`, `CHAR-BaldCapedMan`, etc. — without `.png`) so they are ready for the `character` folder. If any images fail, still rename all successful character sheets first, and at the end clearly list the exact failed Character IDs and sheet numbers (e.g., `Failed sheets: Sheet 5 (CHAR-BeardedMan), Sheet 14 (CHAR-HornedGiant)`).

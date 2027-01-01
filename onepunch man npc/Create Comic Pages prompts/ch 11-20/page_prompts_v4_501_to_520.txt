@@ -1,0 +1,920 @@
+# PAGE PLAN
+
+- **Selected page count:** 20 (Pages 501–520 of 828)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Sequential contiguous story beats adapted from lines 789–820 of `ch 11-20.txt`, preserving natural dialogue, reactions, visual pacing, location locks, and continuous 8:00 PM brightly lit Meta-World Manga Studio lighting.
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+- `Wide Split Computer Monitor` — A large widescreen matte-black desktop monitor on the manga artist's studio desk, split cleanly down the center: the left half displays his digital manga illustration canvas with crisp monochrome line-art panels, and the right half displays a framed online anime video player streaming Episode 3 overlaid with scrolling translucent white viewer comments (all anime playback stays strictly inside the right monitor screen frame with zero background bleed).
+
+---
+
+# PAGE 501 — Scrolling Viewer Questions
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk), CHAR-BlackHairedYouth (the black-haired young man — strictly inside the right monitor screen frame)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet; CHAR-BlackHairedYouth -> Tailored black suit, crisp white dress shirt, black tie (strictly inside the right monitor screen frame)  
+**Panels on this page:** 3  
+**Story part:** Part 501  
+**Exact source excerpt:**
+
+> Will he still get all this time when the real arcs start?
+> Did the people making this talk to ONE and Murata?"
+
+**Page description:** As the anime stream plays on the right half of his wide studio monitor, a long string of translucent white viewer comments scrolls past, questioning whether the newcomer will keep getting so much screentime once the main arcs begin and whether the production team even consulted the original creators.
+
+**Panel 1:** Over-the-shoulder medium shot behind CHAR-MangaArtistMan seated at his cluttered manga studio desk at 8:00 PM, facing his wide split computer monitor where monochrome manga line-art sits on the left half and the framed anime video player runs on the right half.  
+**Panel 2:** Close-up on the right half of the matte-black computer monitor screen showing the animated silhouette of CHAR-BlackHairedYouth in a tailored black suit strictly inside the video player frame, overlaid with crisp scrolling translucent white viewer comment text: "Will he still get all this time when the real arcs start?"  
+**Panel 3:** Tight angle along the glowing monitor bezel as the final line of the scrolling white viewer comment glides across the right screen pane while reflecting faintly in CHAR-MangaArtistMan's attentive eyes. Overlaid screen comment text: "Did the people making this talk to the original creators?"  
+
+# FINAL IMAGE PROMPT — PAGE 501
+
+Use - sheet reference CHAR-MangaArtistMan, CHAR-BlackHairedYouth
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel studio-observation layout: over-the-shoulder studio desk view on top, tight monitor-screen close-up of the scrolling viewer comment in the middle, and crisp reflection angle across the artist's eyes at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (cluttered wooden artist desk, graphics drawing tablet and stylus, wide split matte-black computer monitor, manga bookshelves and reference stacks, studio blinds showing dark 8:00 PM night sky outside); Panel 2 Location: Strictly framed close-up of the right half of the wide split matte-black computer monitor sitting on the Meta-World Manga Studio desk; Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (close view across the glowing monitor edge toward the artist seated at his desk).
+Active Character State Overrides: The manga artist at his desk from CHAR-MangaArtistMan uses his base reference sheet. The black-haired young man from CHAR-BlackHairedYouth appears ONLY as a 2D animated character strictly inside the right half of the computer monitor video player frame, wearing an impeccably tailored black suit, crisp white dress shirt, and black tie, with zero bleed into the studio background.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Over-the-shoulder medium shot behind the manga artist at his desk from CHAR-MangaArtistMan seated at his cluttered studio desk in his brightly lit evening manga studio, facing a large wide split matte-black computer monitor whose left half shows digital monochrome manga line-art and whose right half plays an animated video stream overlaid with scrolling translucent white viewer comments.
+Panel 2: Close-up focused strictly on the right half of the wide split matte-black computer monitor bezel on the studio desk, showing a framed animated scene of the black-haired young man from CHAR-BlackHairedYouth in a tailored black suit, crisp white dress shirt, and black tie strictly inside the video player window, with scrolling translucent white viewer comment text overlaid across the video reading: "Will he still get all this time when the real arcs start?"
+Panel 3: Tight close-up past the glowing monitor frame onto the focused eyes and face of the manga artist at his desk from CHAR-MangaArtistMan in the bright studio light as another translucent white viewer comment scrolls strictly inside the right screen edge reading: "Did the people making this talk to the original creators?"
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "501" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 502 — Frozen at the Desk
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 502  
+**Exact source excerpt:**
+
+> At the long comment floating by among the others, the man at the computer went still.
+
+**Page description:** Catching sight of that long comment drifting across the stream among the others, the manga artist freezes mid-stroke at his computer desk.
+
+**Panel 1:** Close-up of CHAR-MangaArtistMan's right hand holding his digital stylus poised just millimeters above the dark surface of his graphics drawing tablet, abruptly stopping mid-motion.  
+**Panel 2:** Medium side-angle shot of CHAR-MangaArtistMan sitting completely motionless in his ergonomic desk chair in the brightly lit studio, staring steadily at the wide split computer monitor while scrolling white text streams past inside the right screen half.  
+**Panel 3:** Tight frontal close-up of CHAR-MangaArtistMan's still, contemplative face illuminated by the cool-white glow of the monitor, eyebrows faintly furrowed. Narrator caption: "At the long comment floating by among the others, the man at the computer went still."  
+
+# FINAL IMAGE PROMPT — PAGE 502
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel quiet pause layout: halted stylus hand over the graphics tablet on top, motionless side profile at the studio desk in the middle, and contemplative monitor-lit close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (desktop graphics drawing tablet, stylus, keyboard, and mug on wooden desk); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (cluttered artist desk, ergonomic chair, wide split computer monitor, manga bookshelves, dark 8:00 PM night window behind blinds); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist seated in front of his glowing wide split computer monitor).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Close-up on the wooden studio desk of the right hand of the manga artist at his desk from CHAR-MangaArtistMan gripping his sleek black digital stylus, abruptly frozen just above the dark surface of his graphics drawing tablet under bright studio light.
+Panel 2: Medium side-angle shot of the manga artist at his desk from CHAR-MangaArtistMan sitting completely still in his ergonomic chair inside his brightly lit evening manga studio, gazing intently at the wide split matte-black computer monitor where monochrome line-art sits on the left half and an animated stream with scrolling translucent white comments plays strictly inside the right half.
+Panel 3: Tight front-facing close-up of the manga artist at his desk from CHAR-MangaArtistMan bathed in cool-white monitor light against the warm-lit bookshelves of his studio, his expression motionless and thoughtful. Narrator caption: "At the long comment floating by among the others, the man at the computer went still."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "502" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 503 — How Was He Supposed to Know?
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 503  
+**Exact source excerpt:**
+
+> How would it tie into the main story?
+> How was he supposed to know?
+
+**Page description:** Leaning back in his studio chair, the manga artist rubs his chin with a wry, helpless expression—how it will tie into the main story is as much a mystery to him as to anyone else.
+
+**Panel 1:** Medium shot of CHAR-MangaArtistMan leaning back slightly in his ergonomic studio chair, resting his chin thoughtfully against his thumb and forefinger while gazing toward the wide split monitor. Thought bubble: "How would it tie into the main story?"  
+**Panel 2:** Medium close-up of CHAR-MangaArtistMan shrugging one shoulder slightly with a dry, amusedly helpless half-smile, eyes glancing sideways in self-aware candor.  
+**Panel 3:** Close-up of CHAR-MangaArtistMan exhaling softly with a wry smirk, the bright studio shelves and drafting tools visible behind him. Thought bubble: "How am I supposed to know?"  
+
+# FINAL IMAGE PROMPT — PAGE 503
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel wry-reflection layout: leaning back thoughtfully on top, dry half-shrug in the middle, and candid wry close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (cluttered wooden artist desk, graphics tablet, wide split computer monitor, manga bookshelves); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (ergonomic studio chair in front of filled manga bookshelves and pinned layout sketches); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (warmly lit studio interior behind the artist at his desk).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Medium shot of the manga artist at his desk from CHAR-MangaArtistMan leaning back slightly in his ergonomic chair inside his brightly lit evening manga studio, resting his chin on his fingers as he stares at his wide split computer monitor. Thought bubble: "How would it tie into the main story?"
+Panel 2: Medium close-up of the manga artist at his desk from CHAR-MangaArtistMan giving a small, helpless one-shouldered shrug with a dry half-smile, surrounded by neat bookshelves of manga volumes and studio tools.
+Panel 3: Close-up of the manga artist at his desk from CHAR-MangaArtistMan letting out a quiet, wry breath in the bright studio light, eyebrows raised in amused candor. Thought bubble: "How am I supposed to know?"
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "503" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 504 — Full Creative Control
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 504  
+**Exact source excerpt:**
+
+> The One-Punch Man: Remake team had paid very generously for the adaptation rights.
+> Their contract gave them full creative control.
+
+**Page description:** Glancing toward a neatly stacked licensing folder on the corner of his desk, the manga artist recalls how generously the remake anime team had paid for the adaptation rights—and the full creative control written right into their contract.
+
+**Panel 1:** Medium shot of CHAR-MangaArtistMan turning his gaze slightly toward the corner of his wooden studio desk where a crisp navy-blue document folder sits beside reference binders and a pen cup. Narrator caption: "The remake anime team had paid very generously for the adaptation rights."  
+**Panel 2:** Clean insert close-up on the desk corner showing the open edge of the formal cream-paper licensing contract with neat printed clauses, an official red seal stamp, and a fountain pen resting beside it under the bright desk lamp.  
+**Panel 3:** Medium close-up of CHAR-MangaArtistMan folding his arms calmly in his studio chair, nodding slightly with matter-of-fact acceptance. Narrator caption: "Their contract gave them full creative control."  
+
+# FINAL IMAGE PROMPT — PAGE 504
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel studio-context layout: artist glancing toward the desk corner on top, crisp close-up of the formal adaptation contract folder in the middle, and calm folded-arms portrait at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (wooden artist desk corner with navy document folder, pen cup, graphics tablet, and shelves); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (close-up of formal adaptation contract papers on the wooden studio desk under warm desk lamp light); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist seated in his ergonomic chair beside his studio desk).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor and warm desk lamp, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Medium shot of the manga artist at his desk from CHAR-MangaArtistMan seated in his brightly lit evening manga studio, glancing toward a neat navy-blue document folder resting on the far corner of his cluttered wooden desk. Narrator caption: "The remake anime team had paid very generously for the adaptation rights."
+Panel 2: Clean overhead insert close-up on the wooden studio desk showing a crisp cream-paper formal adaptation contract peeking from the navy folder, complete with neat printed clauses, an official red stamp seal, and a sleek black pen beside it under bright studio lighting.
+Panel 3: Medium close-up of the manga artist at his desk from CHAR-MangaArtistMan crossing his arms calmly in his ergonomic chair, expression composed and matter-of-fact in the bright studio light. Narrator caption: "Their contract gave them full creative control."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "504" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 505 — Out of the Creators' Hands
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 505  
+**Exact source excerpt:**
+
+> Even he and ONE, the original author, had no say in where the anime went.
+> Ordinary viewers certainly didn't know.
+
+**Page description:** Setting his stylus down beside the graphics tablet, the manga artist reflects that neither he nor the original author had any say in where the anime went—something ordinary viewers streaming online certainly wouldn't guess.
+
+**Panel 1:** Close-up of CHAR-MangaArtistMan gently setting his black digital stylus down into its cradle beside his graphics drawing tablet on the bright studio desk.  
+**Panel 2:** Medium shot of CHAR-MangaArtistMan leaning one elbow on his desk, looking thoughtfully at the glowing split monitor. Narrator caption: "Even he and the original author had no say in where the anime went."  
+**Panel 3:** Over-the-shoulder view of the right half of the wide matte-black computer monitor where dozens of translucent white viewer comments continue scrolling briskly across the framed anime playback window. Narrator caption: "Ordinary viewers certainly didn't know."  
+
+# FINAL IMAGE PROMPT — PAGE 505
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel studio-perspective layout: stylus set into its stand on top, elbow-on-desk reflection in the middle, and over-the-shoulder view of the busy scrolling comment stream at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (graphics drawing tablet and stylus stand on the wooden artist desk); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (artist seated at his cluttered studio desk in front of his wide split monitor); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (over-the-shoulder view of the wide split matte-black computer monitor on the studio desk).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Close-up on the wooden studio desk as the hand of the manga artist at his desk from CHAR-MangaArtistMan sets his black digital stylus down into its small stand beside his graphics drawing tablet under bright studio light.
+Panel 2: Medium shot of the manga artist at his desk from CHAR-MangaArtistMan resting one elbow on his cluttered desk in the brightly lit evening studio, gazing thoughtfully toward his glowing monitor. Narrator caption: "Even he and the original author had no say in where the anime went."
+Panel 3: Over-the-shoulder shot past the manga artist at his desk from CHAR-MangaArtistMan looking at the wide split matte-black computer monitor on his desk, where monochrome manga line-art sits on the left half and a lively stream of translucent white viewer comments scrolls strictly inside the right half's anime playback window. Narrator caption: "Ordinary viewers certainly didn't know."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "505" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 506 — A Secretive Production Team
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 506  
+**Exact source excerpt:**
+
+> The strangest part was how secretive the production team was.
+
+**Page description:** His expression turns faintly puzzled as he recalls the oddest thing about the whole arrangement: just how unusually secretive the production team had been.
+
+**Panel 1:** Medium close-up of CHAR-MangaArtistMan sitting at his bright studio desk, eyebrows knitting slightly as a puzzled thought crosses his mind. Narrator caption: "The strangest part was how secretive the production team was."  
+**Panel 2:** Close-up of CHAR-MangaArtistMan's fingers lightly drumming against the wooden edge of his studio desk next to his keyboard and coffee mug, deep in thought.  
+**Panel 3:** Tight moody-yet-well-lit close-up of CHAR-MangaArtistMan's narrowed eyes glancing toward the studio window blinds where the dark 8:00 PM night sky shows between the slats, pondering the mysterious team behind the scenes.  
+
+# FINAL IMAGE PROMPT — PAGE 506
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel intrigued-reflection layout: puzzled seated portrait on top, fingers drumming on the studio desk in the middle, and sharp observant close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (cluttered wooden artist desk, wide split computer monitor, manga bookshelves); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (wooden desktop surface beside keyboard, graphics tablet, and ceramic mug); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist at his desk with horizontal window blinds showing dark 8:00 PM night sky in the background).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Medium close-up of the manga artist at his desk from CHAR-MangaArtistMan seated in his brightly lit evening manga studio, brow slightly furrowed in quiet curiosity. Narrator caption: "The strangest part was how secretive the production team was."
+Panel 2: Close-up on the wooden studio desk showing the fingers of the manga artist at his desk from CHAR-MangaArtistMan tapping thoughtfully beside his keyboard and warm ceramic coffee mug under bright overhead studio lights.
+Panel 3: Tight close-up of the manga artist at his desk from CHAR-MangaArtistMan glancing thoughtfully sideways with narrowed, curious eyes, the brightly lit studio wall and dark evening window blinds framed softly behind him.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "506" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 507 — Unreachable Contacts
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 507  
+**Exact source excerpt:**
+
+> They'd been quick to pay, but the rest of the time, nobody could find a contact.
+> There was no way to discuss the plot with them even if they wanted to.
+
+**Page description:** Glancing down at his silent smartphone resting beside his keyboard, the manga artist shakes his head—the team had paid promptly, yet vanished behind a wall of silence with no contact person to reach for plot discussions.
+
+**Panel 1:** Close-up on the studio desk of CHAR-MangaArtistMan's black smartphone lying face-up and silent next to his keyboard and a small stack of business cards. Narrator caption: "They'd been quick to pay, but the rest of the time, nobody could find a contact."  
+**Panel 2:** Medium shot of CHAR-MangaArtistMan picking up his coffee mug and taking a small, unhurried sip while gazing across his brightly lit studio desk.  
+**Panel 3:** Medium close-up of CHAR-MangaArtistMan setting the mug back down with a slight, resigned shake of his head. Narrator caption: "There was no way to discuss the plot with them even if they wanted to."  
+
+# FINAL IMAGE PROMPT — PAGE 507
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel quiet-studio layout: silent smartphone on the desk on top, artist taking a calm sip of coffee in the middle, and resigned head-shake close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (wooden desktop beside keyboard, silent smartphone, and neat stack of business cards); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (artist seated at his cluttered studio desk in front of his wide split monitor); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist at his desk with bookshelves and drafting materials behind him).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Close-up on the cluttered wooden studio desk showing a sleek matte-black smartphone lying silent and dark-screened next to the artist's keyboard and a neat small stack of white business cards under bright studio lighting. Narrator caption: "They'd been quick to pay, but the rest of the time, nobody could find a contact."
+Panel 2: Medium shot of the manga artist at his desk from CHAR-MangaArtistMan seated in his ergonomic chair inside his brightly lit evening manga studio, lifting a ceramic coffee mug for a calm sip as his wide split monitor glows beside him.
+Panel 3: Medium close-up of the manga artist at his desk from CHAR-MangaArtistMan setting the coffee mug down on his desk with a slight, resigned shake of his head and a mild half-smile. Narrator caption: "There was no way to discuss the plot with them even if they wanted to."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "507" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 508 — World-Class Animation
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 508  
+**Exact source excerpt:**
+
+> Fortunately, the animation was superb.
+> The storyboarding and the artwork were as good as anything in the world.
+
+**Page description:** Despite the secrecy, the artist's expression softens into genuine professional admiration as he leans in to appreciate the extraordinary animation, storyboarding, and artwork playing inside the right half of his monitor.
+
+**Panel 1:** Medium close-up of CHAR-MangaArtistMan leaning slightly forward toward his glowing monitor, his earlier perplexity giving way to a warm, appreciative smile. Narrator caption: "Fortunately, the animation was superb."  
+**Panel 2:** Crisp angled view of the wide split matte-black computer monitor on his desk, highlighting the vivid, fluid high-budget anime cinematography playing strictly inside the right screen half beside his own monochrome manga drafts on the left half.  
+**Panel 3:** Close-up of CHAR-MangaArtistMan's bright, admiring eyes reflecting the luminous color frames from the monitor, nodding slowly as one master craftsman recognizing another. Narrator caption: "The storyboarding and the artwork were as good as anything in the world."  
+
+# FINAL IMAGE PROMPT — PAGE 508
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel professional-admiration layout: warm appreciative smile leaning forward on top, crisp angled shot of the wide split monitor in the middle, and gleaming craftsman's eyes at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (artist leaning forward at his wooden desk facing his wide split computer monitor); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (wide split matte-black computer monitor resting on the cluttered studio desk); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (close-up of the artist at his desk lit by the glowing monitor).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Medium close-up of the manga artist at his desk from CHAR-MangaArtistMan leaning forward slightly in his brightly lit evening manga studio, smiling warmly with genuine professional respect as he watches his computer monitor. Narrator caption: "Fortunately, the animation was superb."
+Panel 2: Clean angled shot of the wide split matte-black computer monitor on the cluttered studio desk: the left half displays crisp monochrome manga panels in a drawing program, while the right half strictly frames vibrant, fluidly lit anime cityscape cinematography inside the video player window with translucent white comments scrolling across it.
+Panel 3: Tight close-up of the manga artist at his desk from CHAR-MangaArtistMan nodding slowly with bright, admiring eyes reflecting the vivid colours of the screen in his brightly lit studio. Narrator caption: "The storyboarding and the artwork were as good as anything in the world."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "508" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 509 — Watching the Premiere Together
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 509  
+**Exact source excerpt:**
+
+> When Episode 1 premiered two nights ago, he'd called ONE and watched it with him all the way through.
+
+**Page description:** Glancing fondly at his phone beside the keyboard, the manga artist smiles as he remembers calling the original author two nights ago when Episode 1 premiered and watching the entire broadcast together over the line.
+
+**Panel 1:** Medium close-up of CHAR-MangaArtistMan glancing down at his smartphone on the studio desk with a nostalgic, easygoing smile. Narrator caption: "When Episode 1 premiered two nights ago..."  
+**Panel 2:** Softly lit studio memory-beat shot of CHAR-MangaArtistMan seated at the same evening desk holding his phone on speaker beside his graphics tablet, leaning back happily as the monitor glows before him.  
+**Panel 3:** Warm close-up of CHAR-MangaArtistMan chuckling softly at his desk in the present 8:00 PM studio light, eyes crinkling at the memory of sharing the premiere from start to finish. Narrator caption: "...he'd called the original author and watched it with him all the way through."  
+
+# FINAL IMAGE PROMPT — PAGE 509
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel warm-recollection layout: fond glance at the desk phone on top, seated studio view with speakerphone in the middle, and gentle chuckling close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (artist at his cluttered wooden desk looking down toward his smartphone); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (artist seated at the same studio desk with his smartphone set on speaker beside the graphics tablet and glowing wide split monitor); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist smiling warmly at his desk in front of manga bookshelves).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Medium close-up of the manga artist at his desk from CHAR-MangaArtistMan seated in his brightly lit evening manga studio, glancing down at the smartphone beside his keyboard with a fond, relaxed smile. Narrator caption: "When Episode 1 premiered two nights ago..."
+Panel 2: Medium shot inside the brightly lit evening manga studio showing the manga artist at his desk from CHAR-MangaArtistMan leaning comfortably in his ergonomic chair with his smartphone resting on speaker mode beside his graphics tablet while watching his glowing wide split computer monitor.
+Panel 3: Warm close-up of the manga artist at his desk from CHAR-MangaArtistMan smiling softly with crinkling eyes under the bright studio lights. Narrator caption: "...he'd called the original author and watched it with him all the way through."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "509" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 510 — Unexpected Plot, Superb Craft
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 510  
+**Exact source excerpt:**
+
+> The plot had gone in a completely different direction from what they'd expected.
+> Even so, the top-notch production and well-chosen music made the episode a pleasure to watch.
+
+**Page description:** Even though the plot had veered in a completely unexpected direction, the top-notch production values and well-chosen music made watching the episode an undeniable pleasure.
+
+**Panel 1:** Medium close-up of CHAR-MangaArtistMan raising one eyebrow in remembered surprise as he looks at his glowing wide split monitor. Narrator caption: "The plot had gone in a completely different direction from what they'd expected."  
+**Panel 2:** Medium shot of CHAR-MangaArtistMan relaxing back into his ergonomic studio chair, resting his hands comfortably on the armrests as subtle glowing soundwaves emanate gently from the compact black studio speakers flanking his computer monitor.  
+**Panel 3:** Close-up of CHAR-MangaArtistMan nodding appreciatively with a relaxed, pleased smile in the bright evening studio light. Narrator caption: "Even so, the top-notch production and well-chosen music made the episode a pleasure to watch."  
+
+# FINAL IMAGE PROMPT — PAGE 510
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel appreciative-viewing layout: surprised raised eyebrow on top, relaxed studio chair view flanked by desktop speakers in the middle, and pleased nodding close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (artist at his cluttered wooden desk facing his wide split computer monitor); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (ergonomic studio chair, wooden desk, compact black desktop speakers flanking the wide split monitor); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist smiling in his brightly lit studio).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Medium close-up of the manga artist at his desk from CHAR-MangaArtistMan seated in his brightly lit evening manga studio, one eyebrow raised in amused recollection as he looks toward his glowing monitor. Narrator caption: "The plot had gone in a completely different direction from what they'd expected."
+Panel 2: Medium shot inside the brightly lit evening manga studio showing the manga artist at his desk from CHAR-MangaArtistMan relaxing comfortably in his ergonomic chair as compact black studio speakers flanking his wide split computer monitor play the episode's crisp soundtrack, with the anime video strictly confined inside the right monitor half.
+Panel 3: Close-up of the manga artist at his desk from CHAR-MangaArtistMan nodding slowly with a relaxed, pleased smile under the bright warm-white studio lights. Narrator caption: "Even so, the top-notch production and well-chosen music made the episode a pleasure to watch."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "510" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 511 — Soaring Manga Sales
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 511  
+**Exact source excerpt:**
+
+> And as One-Punch Man: Remake took off, sales of the manga remake he drew had soared, too.
+
+**Page description:** Glancing back at the neatly lined row of his published manga volumes on the studio bookshelf, the artist smiles with quiet pride—the anime's explosive rise has sent his own manga sales soaring as well.
+
+**Panel 1:** Medium shot of CHAR-MangaArtistMan swiveling slightly in his ergonomic studio chair to glance toward the tall wooden bookshelf behind his desk packed with colourful published tankobon manga volumes.  
+**Panel 2:** Crisp close-up of a neat row of glossy, brightly illustrated manga volumes lined up on the studio shelf with sleek spine numbers and vibrant cover art catching the bright overhead studio lights.  
+**Panel 3:** Close-up of CHAR-MangaArtistMan smiling with quiet, well-earned satisfaction in the bright evening studio. Narrator caption: "And as the remake anime took off, sales of the manga remake he drew had soared, too."  
+
+# FINAL IMAGE PROMPT — PAGE 511
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel quiet-satisfaction layout: artist glancing back toward his bookshelf on top, crisp close-up of neatly lined published manga volumes in the middle, and satisfied smiling close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (ergonomic studio chair, wooden desk edge, and tall wooden manga bookshelf behind the artist); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (close-up of a neat wooden bookshelf filled with colourful published manga volumes); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist seated at his studio desk).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Medium shot of the manga artist at his desk from CHAR-MangaArtistMan swiveling slightly in his ergonomic chair inside his brightly lit evening manga studio, looking warmly toward the tall wooden bookshelf behind his desk lined with published manga volumes.
+Panel 2: Clean close-up of a neat row of glossy, vividly illustrated paperback manga volumes standing upright on the wooden studio bookshelf, their crisp spines and colourful cover designs catching the bright warm-white overhead studio light (no readable franchise titles).
+Panel 3: Close-up of the manga artist at his desk from CHAR-MangaArtistMan smiling with quiet, genuine satisfaction under the bright studio lights. Narrator caption: "And as the remake anime took off, sales of the manga remake he drew had soared, too."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "511" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 512 — The Lingering Structural Question
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 512  
+**Exact source excerpt:**
+
+> But it did raise a question.
+> How would all this anime-original material connect to the main story?
+
+**Page description:** Turning back to his glowing split computer monitor, the artist's satisfied smile fades into serious concentration—the big structural question still hangs unanswered.
+
+**Panel 1:** Medium close-up of CHAR-MangaArtistMan turning back toward his studio desk, his relaxed smile fading into a focused, analytical expression. Narrator caption: "But it did raise a question."  
+**Panel 2:** Medium wide view across the cluttered desk showing CHAR-MangaArtistMan seated directly before his wide split matte-black computer monitor, contrasting his monochrome manga panels on the left screen half with the brightly coloured anime-original stream strictly inside the right screen half.  
+**Panel 3:** Tight close-up of CHAR-MangaArtistMan resting his fingertips together thoughtfully beneath his chin, eyes locked intently on the screen. Narrator caption: "How would all this anime-original material connect to the main story?"  
+
+# FINAL IMAGE PROMPT — PAGE 512
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel analytical-shift layout: expression turning serious on top, desk-side wide view contrasting the split monitor halves in the middle, and sharp focused close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (artist turning back to his cluttered wooden desk); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (wooden studio desk with graphics tablet and wide split matte-black computer monitor, manga bookshelves and dark evening blinds behind); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist seated in front of his glowing wide split monitor).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Medium close-up of the manga artist at his desk from CHAR-MangaArtistMan turning back toward his studio monitor in his brightly lit evening manga studio, his smile fading into serious concentration. Narrator caption: "But it did raise a question."
+Panel 2: Medium wide shot inside the brightly lit evening manga studio showing the manga artist at his desk from CHAR-MangaArtistMan seated before his wide split matte-black computer monitor, where detailed monochrome manga panels sit on the left half and the colourful anime-original episode streams strictly inside the right half's framed video window.
+Panel 3: Tight close-up of the manga artist at his desk from CHAR-MangaArtistMan resting his steepled fingertips beneath his chin, eyes sharp and analytical in the cool-white monitor glow. Narrator caption: "How would all this anime-original material connect to the main story?"
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "512" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 513 — Just Finished the Alien Conqueror's Arc
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 513  
+**Exact source excerpt:**
+
+> He'd just finished drawing Boros's arc for the manga remake.
+
+**Page description:** Shifting his gaze to the left half of his wide monitor and the neat stack of finished manuscript pages beside his tablet, the artist reflects that he has just wrapped up drawing the alien conqueror's arc for the manga remake.
+
+**Panel 1:** Close-up on the left half of the wide split matte-black computer monitor showing a crisp, hyper-detailed monochrome digital manga page of an explosive cosmic sci-fi battle inside the illustration software workspace, framed by digital tool palettes.  
+**Panel 2:** Close-up on the wooden studio desk beside the graphics tablet where a thick, neatly aligned stack of completed black-and-white manga manuscript drafts rests beneath a heavy metal paperweight.  
+**Panel 3:** Medium close-up of CHAR-MangaArtistMan glancing calmly from the finished manuscript stack back to his left monitor canvas. Narrator caption: "He'd just finished drawing the alien conqueror's arc for the manga remake."  
+
+# FINAL IMAGE PROMPT — PAGE 513
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel artist-milestone layout: digital manga illustration workspace on the left monitor half on top, completed manuscript stack on the desk in the middle, and calm reflective portrait at the bottom.
+Locked Panel Locations: Panel 1 Location: Strictly framed close-up of the left half of the wide split matte-black computer monitor on the Meta-World Manga Studio desk; Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (wooden desktop beside graphics drawing tablet with thick stack of monochrome manga manuscript drafts); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist seated at his studio desk).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Close-up focused strictly on the left half of the wide split matte-black computer monitor on the studio desk, displaying a digital manga drawing software interface with toolbars framing a completed, highly detailed monochrome black-and-white inked manga page of a dramatic cosmic spaceship battle.
+Panel 2: Close-up on the brightly lit wooden studio desk next to the graphics drawing tablet, showing a thick, neatly squared stack of finished monochrome manga manuscript sheets weighted down by a brushed-metal paperweight.
+Panel 3: Medium close-up of the manga artist at his desk from CHAR-MangaArtistMan looking calmly from his finished manuscript pages back toward his monitor under bright studio light. Narrator caption: "He'd just finished drawing the alien conqueror's arc for the manga remake."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "513" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 514 — Giving the Original Author Room
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 514  
+**Exact source excerpt:**
+
+> He'd considered adding plenty of original material himself to give ONE a chance to get further ahead.
+> There wasn't much choice.
+
+**Page description:** Rubbing the back of his neck thoughtfully as he looks over his rough storyboard notebook, the artist reflects that he had already been considering adding original chapters of his own to give the original author time to pull further ahead—there simply wasn't much choice.
+
+**Panel 1:** Medium shot of CHAR-MangaArtistMan sitting at his bright studio desk, raising one hand to rub the back of his neck thoughtfully as he glances down at an open rough storyboard notebook. Narrator caption: "He'd considered adding plenty of original material himself to give the original author a chance to get further ahead."  
+**Panel 2:** Close-up on the open spiral storyboard notebook on his wooden desk showing neat penciled thumbnail panel grids, small directional arrows, and margin notes beside a mechanical pencil.  
+**Panel 3:** Medium close-up of CHAR-MangaArtistMan letting out a quiet, pragmatic sigh in his ergonomic chair, expression steady and realistic. Narrator caption: "There wasn't much choice."  
+
+# FINAL IMAGE PROMPT — PAGE 514
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel planning-reflection layout: rubbing the back of his neck at the desk on top, close-up of the penciled storyboard notebook in the middle, and calm pragmatic sigh at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (cluttered wooden artist desk, open storyboard notebook, graphics tablet, wide split monitor); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (close-up of open spiral storyboard notebook and mechanical pencil on wooden studio desk); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist seated in ergonomic chair before manga bookshelves).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Medium shot of the manga artist at his desk from CHAR-MangaArtistMan seated in his brightly lit evening manga studio, rubbing the back of his neck thoughtfully while looking down at an open spiral storyboard notebook on his desk. Narrator caption: "He'd considered adding plenty of original material himself to give the original author a chance to get further ahead."
+Panel 2: Clean overhead close-up of the open spiral-bound storyboard notebook resting on the wooden studio desk beside a sleek silver mechanical pencil, showing tidy penciled rough comic panel grids and little flow arrows.
+Panel 3: Medium close-up of the manga artist at his desk from CHAR-MangaArtistMan exhaling calmly with a realistic, matter-of-fact expression under bright overhead studio lights. Narrator caption: "There wasn't much choice."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "514" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 515 — A Busy New Serialization
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 515  
+**Exact source excerpt:**
+
+> ONE was busy serializing his new manga, Mob Psycho 100.
+
+**Page description:** Glancing warmly toward a vibrant paperback volume of the original author's new psychic-powers manga displayed on his reference shelf, the artist understands why his collaborator's schedule is packed.
+
+**Panel 1:** Medium close-up of CHAR-MangaArtistMan looking fondly toward a small display rack on the side of his studio desk.  
+**Panel 2:** Clean close-up of a colourful Japanese manga paperback volume standing on the wooden studio reference shelf, featuring dynamic abstract psychic-aura cover artwork in vivid blues and magentas with no readable title lettering.  
+**Panel 3:** Warm close-up of CHAR-MangaArtistMan nodding with understanding respect in the bright evening studio light. Narrator caption: "The original author was busy serializing his new psychic-powers manga."  
+
+# FINAL IMAGE PROMPT — PAGE 515
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel collegial-respect layout: fond glance toward the desk rack on top, close-up of the vibrant psychic-themed manga paperback on the shelf in the middle, and understanding nod at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (artist at his cluttered desk looking toward a small wooden desktop bookshelf); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (close-up of a vibrant manga paperback on the studio reference shelf); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist seated at his studio desk).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Medium close-up of the manga artist at his desk from CHAR-MangaArtistMan looking warmly toward a small wooden reference rack on the side of his desk inside his brightly lit evening manga studio.
+Panel 2: Clean close-up of a glossy paperback manga volume displayed upright on the wooden studio shelf, showcasing energetic swirling cyan-and-magenta psychic-aura cover artwork (purely visual graphic cover with no readable franchise title).
+Panel 3: Warm close-up of the manga artist at his desk from CHAR-MangaArtistMan nodding with respectful understanding under the bright overhead studio lights. Narrator caption: "The original author was busy serializing his new psychic-powers manga."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "515" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 516 — Deliberate Pace and High Quality
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 516  
+**Exact source excerpt:**
+
+> To keep the quality of One-Punch Man's story up, he'd always put out the original at a fairly slow pace.
+> The original had only recently finished the Monster Association arc.
+
+**Page description:** Resting his elbows on his studio desk with fingers laced in deep thought, the artist reflects on how the original author deliberately kept a measured pace to preserve the story's high quality, having only recently wrapped up the sprawling monster organization arc.
+
+**Panel 1:** Medium shot of CHAR-MangaArtistMan leaning both elbows onto his cluttered wooden studio desk, fingers loosely laced together in calm concentration. Narrator caption: "To keep the quality of the original story up, he'd always put it out at a fairly slow pace."  
+**Panel 2:** Clean studio-desk insert showing a neat wall calendar pinned beside reference sketches above his desk, with circled release dates spaced carefully apart across the months under bright studio light.  
+**Panel 3:** Close-up of CHAR-MangaArtistMan's calm, appreciative expression looking back toward his monitor, respecting the craft behind that sprawling recent arc. Narrator caption: "The original had only recently finished the monster organization arc."  
+
+# FINAL IMAGE PROMPT — PAGE 516
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel thoughtful-pacing layout: elbows on desk with laced fingers on top, pinned wall calendar with spaced-out circled dates in the middle, and calm appreciative close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (artist leaning on his cluttered wooden studio desk in front of his wide split monitor); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (wall beside the studio desk showing a clean monthly calendar pinned next to sketch notes); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist at his desk under bright overhead studio lights).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Medium shot of the manga artist at his desk from CHAR-MangaArtistMan resting both elbows on his cluttered wooden desk inside his brightly lit evening manga studio, fingers laced calmly as he reflects. Narrator caption: "To keep the quality of the original story up, he'd always put it out at a fairly slow pace."
+Panel 2: Clean close-up of a minimalist white monthly wall calendar pinned to the corkboard above the studio desk beside rough reference sketches, with a few red-ink circled dates spaced well apart across the grid.
+Panel 3: Close-up of the manga artist at his desk from CHAR-MangaArtistMan gazing thoughtfully toward his glowing monitor with quiet professional respect. Narrator caption: "The original had only recently finished the monster organization arc."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "516" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 517 — Buying Time at Full Speed
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 517  
+**Exact source excerpt:**
+
+> At Murata's current pace, it wouldn't take long for the remake to catch up.
+> He wanted to add original material to buy time.
+
+**Page description:** Glancing down at his own drawing hand and the towering stack of finished pages beside his graphics tablet, the manga artist knows that at his rapid drawing speed, the remake would catch up before long unless he added original material to buy time.
+
+**Panel 1:** Close-up of CHAR-MangaArtistMan picking up his black digital stylus again and twirling it effortlessly once between his practiced fingers above his graphics drawing tablet. Narrator caption: "At his current pace, it wouldn't take long for the remake to catch up."  
+**Panel 2:** Medium shot of CHAR-MangaArtistMan glancing down at the impressively tall stack of completed manga pages beside his left elbow, a slight wry look of self-awareness on his face.  
+**Panel 3:** Close-up of CHAR-MangaArtistMan nodding once with quiet resolve as he gazes at the digital drawing canvas on the left half of his monitor. Narrator caption: "He wanted to add original material to buy time."  
+
+# FINAL IMAGE PROMPT — PAGE 517
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel artist-speed layout: practiced stylus hand above the graphics tablet on top, glance at the tall stack of finished manuscript pages in the middle, and determined close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (wooden desktop with graphics drawing tablet and artist's hand holding stylus); Panel 2 Location: Brightly Lit Meta-World Manga Studio on Earth (cluttered wooden studio desk with tall neat stack of finished manga drafts beside the artist); Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist looking toward his wide split computer monitor).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Close-up on the wooden studio desk as the practiced right hand of the manga artist at his desk from CHAR-MangaArtistMan lifts and lightly spins his sleek black digital stylus above his graphics drawing tablet under bright studio light. Narrator caption: "At his current pace, it wouldn't take long for the remake to catch up."
+Panel 2: Medium shot of the manga artist at his desk from CHAR-MangaArtistMan seated in his brightly lit evening manga studio, glancing with subtle self-awareness at the tall, impressive stack of completed monochrome manuscript pages stacked neatly beside his graphics tablet.
+Panel 3: Close-up of the manga artist at his desk from CHAR-MangaArtistMan nodding firmly as he looks at his glowing monitor canvas in the bright studio light. Narrator caption: "He wanted to add original material to buy time."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "517" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 518 — An Episode a Day
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet  
+**Panels on this page:** 3  
+**Story part:** Part 518  
+**Exact source excerpt:**
+
+> The anime team was probably doing the same.
+> At an episode a day, the anime would catch up to the remake before long.
+
+**Page description:** Suddenly, the logic clicks into place! Looking at the daily release schedule inside the right half of his monitor, the artist realizes the anime team is facing the exact same problem—at one episode a day, they'd overtake the manga remake in no time.
+
+**Panel 1:** Sharp close-up of CHAR-MangaArtistMan's eyes widening slightly as a crisp spark of realization hits him in the bright studio light. Narrator caption: "The anime team was probably doing the same."  
+**Panel 2:** Crisp close-up strictly on the right half of the matte-black computer monitor showing the online video player interface beneath the Episode 3 playback window, where tidy episode thumbnails labeled "EP 1", "EP 2", and "EP 3 — NEW" appear lined up in a daily-release row.  
+**Panel 3:** Medium close-up of CHAR-MangaArtistMan leaning slightly forward over his desk, nodding slowly as the math adds up. Narrator caption: "At an episode a day, the anime would catch up to the remake before long."  
+
+# FINAL IMAGE PROMPT — PAGE 518
+
+Use - sheet reference CHAR-MangaArtistMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel sudden-insight layout: widening eyes of realization on top, crisp monitor close-up of the daily episode list in the middle, and thoughtful forward-leaning close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (artist at his studio desk illuminated by the wide split monitor); Panel 2 Location: Strictly framed close-up of the right half of the wide split matte-black computer monitor on the Meta-World Manga Studio desk; Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist leaning forward at his wooden studio desk).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Tight close-up of the manga artist at his desk from CHAR-MangaArtistMan in his brightly lit evening manga studio, eyes widening slightly with a sudden flash of clarity. Narrator caption: "The anime team was probably doing the same."
+Panel 2: Clean close-up focused strictly on the right half of the wide split matte-black computer monitor on the studio desk, showing the sleek dark streaming website interface below the active video frame with three crisp episode selector cards labeled "EP 1", "EP 2", and "EP 3 — NEW" arranged in a daily-release bar.
+Panel 3: Medium close-up of the manga artist at his desk from CHAR-MangaArtistMan leaning forward over his cluttered wooden desk, nodding with sharp understanding under the bright studio lights. Narrator caption: "At an episode a day, the anime would catch up to the remake before long."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "518" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 519 — Why They Added an Original Character
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk), CHAR-BlackHairedYouth (the black-haired young man — strictly inside the right monitor screen frame)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet; CHAR-BlackHairedYouth -> Tailored black suit, crisp white dress shirt, black tie (strictly inside the right monitor screen frame)  
+**Panels on this page:** 3  
+**Story part:** Part 519  
+**Exact source excerpt:**
+
+> That might be why the studio had brought in an original supporting character at the beginning of Season 1.
+
+**Page description:** Leaning closer to his wide split monitor, the artist studies the black-haired newcomer framed inside the Episode 3 video player—that pacing crunch might be the exact reason the animation studio introduced an original supporting character right at the start of Season 1.
+
+**Panel 1:** Over-the-shoulder medium shot behind CHAR-MangaArtistMan as he leans closer toward his wide split matte-black computer monitor, focusing intently on the right half's animated video window.  
+**Panel 2:** Crisp close-up strictly on the right half of the computer monitor screen showing a sleek 2D animated shot of CHAR-BlackHairedYouth in his tailored black suit, crisp white shirt, and black tie standing composed strictly inside the video player frame with translucent white comments gliding across the top edge.  
+**Panel 3:** Medium close-up of CHAR-MangaArtistMan resting his chin lightly on his knuckles, eyes thoughtfully fixed on the monitor. Narrator caption: "That might be why the studio had brought in an original supporting character at the beginning of Season 1."  
+
+# FINAL IMAGE PROMPT — PAGE 519
+
+Use - sheet reference CHAR-MangaArtistMan, CHAR-BlackHairedYouth
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel deduction layout: over-the-shoulder lean toward the split monitor on top, strictly framed close-up of the animated newcomer inside the right monitor pane in the middle, and thoughtful chin-on-knuckles close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (cluttered wooden artist desk, graphics tablet, wide split matte-black computer monitor, manga bookshelves); Panel 2 Location: Strictly framed close-up of the right half of the wide split matte-black computer monitor sitting on the Meta-World Manga Studio desk; Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (artist seated at his studio desk lit by the monitor).
+Active Character State Overrides: The manga artist at his desk from CHAR-MangaArtistMan uses his base reference sheet. The black-haired young man from CHAR-BlackHairedYouth appears ONLY as a 2D animated character strictly inside the right half of the computer monitor video player frame, wearing an impeccably tailored black suit, crisp white dress shirt, and black tie, with zero bleed into the studio background.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Over-the-shoulder medium shot behind the manga artist at his desk from CHAR-MangaArtistMan leaning closer to his wide split matte-black computer monitor in his brightly lit evening manga studio, with monochrome manga art on the left screen half and Episode 3 streaming strictly inside the right screen half.
+Panel 2: Crisp close-up focused strictly on the right half of the matte-black computer monitor screen on the studio desk, displaying a 2D animated frame of the black-haired young man from CHAR-BlackHairedYouth wearing an impeccably tailored black suit, crisp white dress shirt, and black tie strictly inside the video player border, with scrolling translucent white viewer comments gliding across the top of the video.
+Panel 3: Medium close-up of the manga artist at his desk from CHAR-MangaArtistMan resting his chin thoughtfully against his knuckles in the bright studio light, eyes fixed steadily on the glowing monitor. Narrator caption: "That might be why the studio had brought in an original supporting character at the beginning of Season 1."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "519" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 520 — What Is His Role in the Outline?
+
+**Scene:** Scene 34 — Meta-World Manga Studio at 8:00 PM  
+**Characters used:** CHAR-MangaArtistMan (the manga artist at his desk), CHAR-BlackHairedYouth (the black-haired young man — strictly inside the right monitor screen frame)  
+**Active location(s):** CHAR-MangaArtistMan -> Meta-World Manga Studio on Earth  
+**Active character states:** CHAR-MangaArtistMan -> Base sheet; CHAR-BlackHairedYouth -> Tailored black suit, crisp white dress shirt, black tie, dark hair strands brushing over one eye, brooding expression (strictly inside the right monitor screen frame)  
+**Panels on this page:** 3  
+**Story part:** Part 520  
+**Exact source excerpt:**
+
+> The most important question was what Shu was supposed to be in the studio's outline.
+
+**Page description:** Focusing intently on the brooding black-suited newcomer framed inside the right half of his wide computer monitor, the manga artist zeroes in on the single most crucial mystery: what role is this original character truly meant to play in the studio's master outline?
+
+**Panel 1:** Tight close-up of CHAR-MangaArtistMan's sharp, scrutinizing eyes illuminated by the cool-white light of his monitor in the brightly lit evening studio. Narrator caption: "The most important question..."  
+**Panel 2:** Dramatic close-up strictly on the right half of the matte-black computer monitor screen, where the 2D animated frame shows CHAR-BlackHairedYouth in his tailored black suit, crisp white shirt, and black tie, dark hair strands brushing over one eye with a cool, enigmatic brooding gaze strictly inside the video player border.  
+**Panel 3:** Cinematic medium side-shot of CHAR-MangaArtistMan seated still at his brightly lit studio desk facing the glowing split computer monitor, stylus poised lightly in his hand as the mystery hangs in the air. Narrator caption: "...was what this newcomer was supposed to be in the studio's outline."  
+
+# FINAL IMAGE PROMPT — PAGE 520
+
+Use - sheet reference CHAR-MangaArtistMan, CHAR-BlackHairedYouth
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel intriguing-climax layout: sharp scrutinizing eyes of the artist on top, strictly framed monitor close-up of the enigmatic black-suited newcomer in the middle, and atmospheric desk-side portrait facing the glowing split monitor at the bottom.
+Locked Panel Locations: Panel 1 Location: Brightly Lit Meta-World Manga Studio on Earth (artist at his desk illuminated by the wide split monitor); Panel 2 Location: Strictly framed close-up of the right half of the wide split matte-black computer monitor sitting on the Meta-World Manga Studio desk; Panel 3 Location: Brightly Lit Meta-World Manga Studio on Earth (cluttered wooden artist desk, graphics tablet, ergonomic chair, wide split computer monitor, bookshelves, dark 8:00 PM night blinds).
+Active Character State Overrides: The manga artist at his desk from CHAR-MangaArtistMan uses his base reference sheet. The black-haired young man from CHAR-BlackHairedYouth appears ONLY as a 2D animated character strictly inside the right half of the computer monitor video player frame, wearing an impeccably tailored black suit, crisp white dress shirt, and black tie, with dark hair strands brushing over one eye and a brooding expression, with zero bleed into the studio background.
+Lighting & Time-of-Day Continuity: 8:00 PM EVENING BRIGHT STUDIO LIGHTING — bright warm-white overhead fluorescent studio ceiling lights combined with the crisp cool-white glow from the wide split computer monitor, with dark night sky visible through the window blinds across all panels.
+
+Panel 1: Tight close-up of the sharp, scrutinizing eyes and brow of the manga artist at his desk from CHAR-MangaArtistMan illuminated by the crisp cool-white light of his monitor inside his brightly lit evening manga studio. Narrator caption: "The most important question..."
+Panel 2: Dramatic close-up focused strictly on the right half of the matte-black computer monitor screen on the studio desk, displaying a 2D animated close-up of the black-haired young man from CHAR-BlackHairedYouth in an impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye with a cool, enigmatic brooding gaze strictly contained inside the video player frame alongside faint scrolling translucent white comments.
+Panel 3: Cinematic medium side-angle shot inside the brightly lit evening manga studio showing the manga artist at his desk from CHAR-MangaArtistMan seated thoughtfully at his desk with his stylus resting loosely in his fingers, gazing intently at his glowing wide split matte-black computer monitor. Narrator caption: "...was what this newcomer was supposed to be in the studio's outline."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "520" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).

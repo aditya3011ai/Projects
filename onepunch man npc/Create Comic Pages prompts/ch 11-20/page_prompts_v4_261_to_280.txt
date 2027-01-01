@@ -1,0 +1,919 @@
+# PAGE PLAN
+
+- **Selected page count:** 20 (Pages 261–280 of 828)
+- **Panels per page:** 3 default (occasionally 4–5 when required by story/visual pacing)
+- **Aspect ratio:** 3:4
+- **Division approach:** Sequential contiguous story beats adapted from lines 412–441 of `ch 11-20.txt`, preserving natural dialogue, reactions, visual pacing, location locks, and continuous time-of-day lighting.
+- **Recurring Unsheeted Cast, Creatures & Key Objects (Locked Visual Profiles):**
+- `Morning News Presenter` — A poised young woman in her late twenties with neat shoulder-length dark brown hair, subtle makeup, wearing a crisp navy-blue tailored blazer over a white blouse, seated behind a sleek curved broadcast news desk (strictly inside the giant building-side LED display screen).
+- `Enormous Mosquito Swarm` — A dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets.
+
+---
+
+# PAGE 261 — Emergency Bulletin Interruption
+
+**Scene:** Scene 13 — City Z Shopping District Broadcast Interruption  
+**Characters used:** CHAR-BaldingNewsResearcher (the balding bespectacled researcher), CHAR-BaldCapedMan (the bald caped man), CHAR-BlackHairedYouth (the black-haired young man)  
+**Active location(s):** CHAR-BaldingNewsResearcher -> Strictly inside the giant building-side LED display screen; CHAR-BaldCapedMan & CHAR-BlackHairedYouth -> Sunlit City Z Shopping District Street  
+**Active character states:** CHAR-BaldingNewsResearcher -> Base sheet (strictly inside LED screen); CHAR-BaldCapedMan -> Base sheet (yellow hero suit, white cape, red gloves/boots); CHAR-BlackHairedYouth -> Override: Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression  
+**Panels on this page:** 3  
+**Story part:** Part 261  
+**Exact source excerpt:**
+
+> Before Professor Ashika could finish, an emergency bulletin took over the screen.
+
+**Page description:** Mid-sentence on the giant building-side LED screen, the researcher's broadcast abruptly glitches out and is replaced by a flashing crimson emergency bulletin as bystanders below look up in surprise.
+
+**Panel 1:** Low-angle view of the giant building-mounted LED display screen high on a sunlit City Z commercial building; strictly inside the LED screen frame, CHAR-BaldingNewsResearcher is frozen mid-sentence as red-and-white horizontal static cuts violently across the broadcast. SFX: BZZT-KRRK!  
+**Panel 2:** Tight frame on the giant building-side LED display screen as the feed flips instantaneously to a stark crimson-and-white banner flashing "EMERGENCY BULLETIN" over a live news studio backdrop, strictly contained within the LED screen bezel.  
+**Panel 3:** Medium shot on the sunlit City Z shopping street below showing CHAR-BaldCapedMan (in his yellow hero suit and white cape) and CHAR-BlackHairedYouth (in his tailored black suit, crisp white shirt, and black tie) halting alongside startled pedestrians to look up at the giant LED screen. Narrator caption: "Before the researcher could finish, an emergency bulletin took over the screen."  
+
+# FINAL IMAGE PROMPT — PAGE 261
+
+Use - sheet reference CHAR-BaldingNewsResearcher, CHAR-BaldCapedMan, CHAR-BlackHairedYouth
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel urgent broadcast-interruption layout: glitching giant LED screen on top, bold flashing emergency bulletin takeover in the middle, and street-level reaction shot looking upward at the bottom.
+Locked Panel Locations: Panel 1 Location: Sunlit City Z Shopping District Street looking up at a giant building-mounted LED display screen (broadcast feed strictly inside the LED screen bezel); Panel 2 Location: Sunlit City Z Shopping District Street tight view of the giant building-mounted LED display screen (broadcast feed strictly inside the LED screen bezel); Panel 3 Location: Sunlit City Z Shopping District Street (paved commercial avenue, storefronts, pedestrians, bright daytime sky).
+Active Character State Overrides: CHAR-BlackHairedYouth -> Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression (override replacing casual base-sheet clothing). CHAR-BaldCapedMan uses his base reference sheet (yellow hero suit, white cape, red gloves and boots). CHAR-BaldingNewsResearcher uses his base reference sheet strictly inside the LED display screen.
+Lighting & Time-of-Day Continuity: BRIGHT DAYTIME SUNLIGHT — clear blue daytime sky over the City Z shopping district, crisp natural sunlit shadows across storefronts and pavement, bright illuminated LED screen surface clearly legible in daylight.
+
+Panel 1: Low-angle shot from the sunlit City Z shopping street looking up at the giant building-mounted LED display screen; strictly inside the LED screen frame, the balding bespectacled researcher from CHAR-BaldingNewsResearcher is caught mid-sentence as sharp red-and-white broadcast static slices across the screen. SFX: BZZT-KRRK!
+Panel 2: Focused shot of the giant building-mounted LED display screen framed by its dark metallic bezel against the bright sunlit concrete facade, flashing a stark crimson-and-white alert banner reading "EMERGENCY BULLETIN" strictly inside the LED screen.
+Panel 3: Medium shot on the sunlit City Z shopping street showing the bald caped man from CHAR-BaldCapedMan (in his base yellow hero suit, white cape, and red gloves) and the black-haired young man from CHAR-BlackHairedYouth (wearing an impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye with a brooding expression) stopping amid startled pedestrians to look up toward the giant screen. Narrator box: "Before the researcher could finish, an emergency bulletin took over the screen."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "261" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 262 — Swarm Heading for City Z
+
+**Scene:** Scene 13 — City Z Shopping District Broadcast Interruption  
+**Characters used:** None (sheeted); Morning News Presenter (strictly inside LED screen)  
+**Active location(s):** Sunlit City Z Shopping District Street & Giant Building-Side LED Display Screen  
+**Active character states:** None — no sheeted characters appear on this page  
+**Panels on this page:** 3  
+**Story part:** Part 262  
+**Exact source excerpt:**
+
+> "We're interrupting our broadcast.
+> An enormous swarm of mosquitoes is heading toward City Z.
+
+**Page description:** Strictly inside the giant building-side LED display, the morning news presenter delivers an urgent alert that an enormous swarm of mosquitoes is bearing down on City Z, sending ripples of shock through the sunlit shopping street.
+
+**Panel 1:** Focused view of the giant building-side LED display screen mounted on the sunlit concrete facade; strictly inside the LED screen frame, the Morning News Presenter sits tense and solemn behind her curved broadcast desk with a red breaking-news ticker below. Broadcast speech bubble from screen: "We're interrupting our broadcast."  
+**Panel 2:** Wider angle of the giant LED screen showing a red-highlighted radar map of City Z beside the Morning News Presenter strictly inside the screen frame, a dark pulsing danger zone converging on the city. Broadcast speech bubble from screen: "An enormous swarm of mosquitoes is heading toward City Z."  
+**Panel 3:** Street-level wide shot of the sunlit City Z shopping district as shoppers freeze in their tracks, faces paling and mouths parting as they stare up at the giant building-side screen.  
+
+# FINAL IMAGE PROMPT — PAGE 262
+
+Use - sheet reference None
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel broadcast-warning layout: grave news presenter on the giant LED screen on top, urgent radar map and warning in the middle, and stunned sunlit shopping crowd reacting below.
+Locked Panel Locations: Panel 1 Location: Sunlit City Z Shopping District Street looking at the giant building-mounted LED display screen (news studio strictly inside the LED screen bezel); Panel 2 Location: Sunlit City Z Shopping District Street looking at the giant building-mounted LED display screen (news studio and radar graphic strictly inside the LED screen bezel); Panel 3 Location: Sunlit City Z Shopping District Street (paved commercial street, awnings, storefronts, alarmed civilian shoppers).
+Active Character State Overrides: None — no sheeted characters appear on this page.
+Lighting & Time-of-Day Continuity: BRIGHT DAYTIME SUNLIGHT — clear blue daytime sky over City Z, bright direct sunlight across concrete storefronts and pavement, crisp high-contrast broadcast graphics glowing inside the giant LED screen.
+
+Panel 1: Focused low-angle shot of the giant building-mounted LED display screen on a sunlit City Z commercial building; strictly inside the LED screen frame, a poised young woman in her late twenties with neat shoulder-length dark brown hair, subtle makeup, wearing a crisp navy-blue tailored blazer over a white blouse, seated behind a sleek curved broadcast news desk (strictly inside the giant building-side LED display screen) looks gravely into the camera above a red alert ticker. Jagged broadcast speech bubble from the screen: "We're interrupting our broadcast."
+Panel 2: Slightly wider angle of the giant building-mounted LED display screen against the sunlit building facade; strictly inside the LED screen frame, a poised young woman in her late twenties with neat shoulder-length dark brown hair, subtle makeup, wearing a crisp navy-blue tailored blazer over a white blouse, seated behind a sleek curved broadcast news desk (strictly inside the giant building-side LED display screen) sits beside an inset red warning map showing a massive dark swarm marker closing in on City Z. Jagged broadcast speech bubble from the screen: "An enormous swarm of mosquitoes is heading toward City Z."
+Panel 3: Wide street-level shot of the sunlit City Z shopping district as dozens of civilian shoppers carrying grocery bags stop dead in their tracks, looking upward in rising alarm toward the giant building screen.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "262" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 263 — Livestock Drained of Blood
+
+**Scene:** Scene 13 — City Z Shopping District Broadcast Interruption  
+**Characters used:** CHAR-BaldCapedMan (the bald caped man), CHAR-BlackHairedYouth (the black-haired young man); Morning News Presenter (strictly inside LED screen)  
+**Active location(s):** Sunlit City Z Shopping District Street & Giant Building-Side LED Display Screen  
+**Active character states:** CHAR-BaldCapedMan -> Base sheet (yellow hero suit, white cape, red gloves/boots); CHAR-BlackHairedYouth -> Override: Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression  
+**Panels on this page:** 3  
+**Story part:** Part 263  
+**Exact source excerpt:**
+
+> We have reports of livestock being drained of blood.
+> Residents are urged to stay indoors."
+
+**Page description:** As the broadcast warns of livestock drained completely of blood and urges everyone indoors, panic erupts across the sunlit shopping district while the bald caped man and the black-haired young man stand unruffled.
+
+**Panel 1:** Tight view of the giant building-side LED display screen; strictly inside the LED screen frame, the Morning News Presenter reads urgently from her notes beside a red "DANGER LEVEL: CRITICAL" alert box. Broadcast speech bubble: "We have reports of livestock being drained of blood."  
+**Panel 2:** Dynamic wide shot of the sunlit City Z shopping street erupting into chaos—terrified civilians clutching children and shopping bags scramble toward nearby doorways and alleys. Broadcast speech bubble echoing from above: "Residents are urged to stay indoors."  
+**Panel 3:** Medium two-shot on the sunlit sidewalk where CHAR-BaldCapedMan (base yellow hero suit and white cape) stands deadpan with hands on hips beside CHAR-BlackHairedYouth (tailored black suit, crisp white shirt, black tie, brooding gaze) as fleeing shoppers blur past behind them.  
+
+# FINAL IMAGE PROMPT — PAGE 263
+
+Use - sheet reference CHAR-BaldCapedMan, CHAR-BlackHairedYouth
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel rising-panic layout: urgent LED screen broadcast on top, civilians scattering across the sunlit avenue in the middle, and calm contrasting hero-and-companion two-shot at the bottom.
+Locked Panel Locations: Panel 1 Location: Sunlit City Z Shopping District Street tight view of the giant building-mounted LED display screen (news desk strictly inside LED screen bezel); Panel 2 Location: Sunlit City Z Shopping District Street (wide commercial avenue, storefronts, panicked fleeing civilians); Panel 3 Location: Sunlit City Z Shopping District Street (sunlit sidewalk with fleeing pedestrians blurred in background).
+Active Character State Overrides: CHAR-BlackHairedYouth -> Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression (override replacing casual base-sheet clothing). CHAR-BaldCapedMan uses his base reference sheet (yellow hero suit, white cape, red gloves and boots).
+Lighting & Time-of-Day Continuity: BRIGHT DAYTIME SUNLIGHT — clear blue daytime sky over City Z, bright crisp sunlight casting clean shadows across the shopping district pavement and storefronts.
+
+Panel 1: Tight shot of the giant building-mounted LED display screen mounted on the sunlit building wall; strictly inside the LED screen frame, a poised young woman in her late twenties with neat shoulder-length dark brown hair, subtle makeup, wearing a crisp navy-blue tailored blazer over a white blouse, seated behind a sleek curved broadcast news desk (strictly inside the giant building-side LED display screen) leans forward gravely beside a crimson alert graphic. Jagged broadcast speech bubble from the screen: "We have reports of livestock being drained of blood."
+Panel 2: Dynamic wide shot down the sunlit City Z shopping district avenue as panic breaks out—frightened shoppers drop flyers, grab loved ones, and rush frantically toward shop entrances and side streets. Jagged broadcast speech bubble echoing from overhead speakers: "Residents are urged to stay indoors."
+Panel 3: Medium two-shot on the sunlit City Z sidewalk showing the bald caped man from CHAR-BaldCapedMan (in his base yellow hero suit, white cape, and red gloves) standing unbothered with a blank expression next to the black-haired young man from CHAR-BlackHairedYouth (wearing an impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye with a brooding expression), both completely still while panicked civilians hurry past behind them.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "263" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 264 — Shut All Doors and Windows
+
+**Scene:** Scene 13 — City Z Shopping District Evacuation  
+**Characters used:** CHAR-BaldCapedMan (the bald caped man), CHAR-BlackHairedYouth (the black-haired young man); Morning News Presenter (strictly inside LED screen)  
+**Active location(s):** Sunlit City Z Shopping District Street & Giant Building-Side LED Display Screen  
+**Active character states:** CHAR-BaldCapedMan -> Base sheet (yellow hero suit, white cape, red gloves/boots); CHAR-BlackHairedYouth -> Override: Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression  
+**Panels on this page:** 3  
+**Story part:** Part 264  
+**Exact source excerpt:**
+
+> "I repeat, shut all doors and windows immediately.
+> Do not go outdoors."
+
+**Page description:** Metal storefront shutters slam down along the avenue as the broadcast repeats its final shelter-in-place order, leaving only the bald caped man and the black-haired young man standing in the suddenly empty sunlit street.
+
+**Panel 1:** Angled shot of shopkeepers along the sunlit City Z commercial street frantically pulling down heavy corrugated metal security shutters and locking glass doors. Broadcast speech bubble echoing from overhead: "I repeat, shut all doors and windows immediately." SFX: CLANG-RATTLE!  
+**Panel 2:** High-angle view of the giant building-side LED display screen flashing bold crimson warning text beside the grim Morning News Presenter strictly inside the LED screen frame. Broadcast speech bubble from screen: "Do not go outdoors."  
+**Panel 3:** High wide establishing shot of the now-deserted sunlit City Z shopping street—abandoned plastic bags drifting across the sunlit asphalt—with only CHAR-BaldCapedMan and CHAR-BlackHairedYouth standing quietly in the middle of the empty road.  
+
+# FINAL IMAGE PROMPT — PAGE 264
+
+Use - sheet reference CHAR-BaldCapedMan, CHAR-BlackHairedYouth
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel evacuation-climax layout: slamming shop shutters on top, urgent final broadcast warning in the middle, and eerie high wide shot of the suddenly empty sunlit avenue at the bottom.
+Locked Panel Locations: Panel 1 Location: Sunlit City Z Shopping District Street (storefronts with metal rolling shutters being pulled down); Panel 2 Location: Sunlit City Z Shopping District Street looking at the giant building-mounted LED display screen (news studio strictly inside LED screen bezel); Panel 3 Location: Sunlit City Z Shopping District Street (suddenly deserted paved commercial street, closed shutters, empty crosswalk).
+Active Character State Overrides: CHAR-BlackHairedYouth -> Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression (override replacing casual base-sheet clothing). CHAR-BaldCapedMan uses his base reference sheet (yellow hero suit, white cape, red gloves and boots).
+Lighting & Time-of-Day Continuity: BRIGHT DAYTIME SUNLIGHT — clear bright daytime sky over the deserted City Z shopping street, sharp crisp sunlight across the closed shutters and empty asphalt just before the swarm arrives.
+
+Panel 1: Dynamic angled shot along the sunlit City Z shopping street showing frantic shopkeepers pulling down corrugated metal storefront shutters and bolting shop doors shut. Jagged broadcast speech bubble from overhead speakers: "I repeat, shut all doors and windows immediately." SFX: CLANG-RATTLE!
+Panel 2: Low-angle shot of the giant building-mounted LED display screen framed cleanly against the bright daytime building facade; strictly inside the LED screen frame, a poised young woman in her late twenties with neat shoulder-length dark brown hair, subtle makeup, wearing a crisp navy-blue tailored blazer over a white blouse, seated behind a sleek curved broadcast news desk (strictly inside the giant building-side LED display screen) speaks urgently beside flashing red shelter-in-place text. Jagged broadcast speech bubble from the screen: "Do not go outdoors."
+Panel 3: High wide shot looking down the suddenly deserted sunlit City Z shopping avenue lined with shut metal doors; only the bald caped man from CHAR-BaldCapedMan (in his base yellow hero suit, white cape, and red gloves) and the black-haired young man from CHAR-BlackHairedYouth (wearing an impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye with a brooding expression) remain standing calmly in the middle of the empty street.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "264" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 265 — The Clear Sky Darkened in Seconds
+
+**Scene:** Scene 13 — City Z Shopping District Sky Darkens  
+**Characters used:** CHAR-BaldCapedMan (the bald caped man), CHAR-BlackHairedYouth (the black-haired young man)  
+**Active location(s):** City Z Shopping District Street  
+**Active character states:** CHAR-BaldCapedMan -> Base sheet (yellow hero suit, white cape, red gloves/boots); CHAR-BlackHairedYouth -> Override: Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression  
+**Panels on this page:** 3  
+**Story part:** Part 265  
+**Exact source excerpt:**
+
+> The clear sky darkened in seconds.
+
+**Page description:** A sweeping, unnatural shadow races across the City Z shopping district as the bright blue daytime sky plunges into ominous twilight within seconds.
+
+**Panel 1:** Wide upward view between tall City Z commercial buildings as the bright blue daytime sky is rapidly swallowed from one edge by a fast-moving, sinister wall of darkness. Narrator caption: "The clear sky darkened in seconds."  
+**Panel 2:** Dramatic wide street shot showing a sharp line of deep shadow sweeping swiftly down the deserted shopping avenue, extinguishing the warm sunlight across storefronts and pavement like an eclipse. SFX: WHOOOOOSH...  
+**Panel 3:** Medium shot of CHAR-BaldCapedMan and CHAR-BlackHairedYouth standing on the shopping street as the sudden gloom washes directly over their faces and clothes, shifting the daylight into eerie cool twilight.  
+
+# FINAL IMAGE PROMPT — PAGE 265
+
+Use - sheet reference CHAR-BaldCapedMan, CHAR-BlackHairedYouth
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel atmospheric shift layout: bright sky swallowed by encroaching darkness on top, shadow wave sweeping across the deserted street in the middle, and both figures engulfed in sudden eerie gloom at the bottom.
+Locked Panel Locations: Panel 1 Location: Sky above City Z Shopping District Street framed by commercial rooftops; Panel 2 Location: Deserted City Z Shopping District Street (closed metal shutters, storefronts, asphalt avenue); Panel 3 Location: Deserted City Z Shopping District Street (wide paved road under rapidly darkening sky).
+Active Character State Overrides: CHAR-BlackHairedYouth -> Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression (override replacing casual base-sheet clothing). CHAR-BaldCapedMan uses his base reference sheet (yellow hero suit, white cape, red gloves and boots).
+Lighting & Time-of-Day Continuity: DAYTIME-TO-DARKENED-SWARM-SKY TRANSITION — Panel 1 shows bright blue daytime sky rapidly overtaken by encroaching ink-black shadow; Panel 2 shows a crisp moving shadow boundary turning sunlit concrete into cold dim overcast gloom; Panel 3 shows full darkened overcast twilight beneath the incoming cloud with clean subtle rim lighting for readability.
+
+Panel 1: Dramatic upward perspective between tall City Z commercial buildings as the clear blue daytime sky is rapidly overtaken from one side by an advancing, impenetrable wall of darkness. Narrator box: "The clear sky darkened in seconds."
+Panel 2: Wide shot along the deserted City Z shopping district street as a massive sweeping shadow races rapidly across the closed storefronts and empty asphalt, snuffing out the bright sunlight in an instant. Subtle SFX: WHOOOOOSH...
+Panel 3: Medium shot on the deserted City Z shopping street as the sudden unnatural gloom sweeps fully over the bald caped man from CHAR-BaldCapedMan (in his base yellow hero suit, white cape, and red gloves) and the black-haired young man from CHAR-BlackHairedYouth (wearing an impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye with a brooding expression), cooling the light across their faces and silhouettes.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "265" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 266 — A Vortex Black as Ink
+
+**Scene:** Scene 13 — City Z Shopping District Under the Swarm  
+**Characters used:** None (sheeted); Enormous Mosquito Swarm  
+**Active location(s):** Sky above City Z Shopping District  
+**Active character states:** None — no sheeted characters appear on this page  
+**Panels on this page:** 3  
+**Story part:** Part 266  
+**Exact source excerpt:**
+
+> A vortex black as ink swept in overhead, blotting out the sun like a storm cloud.
+
+**Page description:** A terrifying, ink-black maelstrom of tens of thousands of buzzing mosquitoes spirals across the sky above City Z, eclipsing the midday sun like a living thunderhead.
+
+**Panel 1:** Grand monumental wide shot looking straight up over City Z's commercial rooftops as the Enormous Mosquito Swarm spirals across the sky, completely eclipsing the sun in a churning ink-black vortex. Narrator caption: "A vortex black as ink swept in overhead, blotting out the sun like a storm cloud."  
+**Panel 2:** Tight atmospheric close-up inside the outer edge of the swirling cloud, revealing thousands of distinct sharp-winged dark mosquitoes densely packed and vibrating in unison. SFX: BZZZZZZZZZZ!  
+**Panel 3:** Sweeping aerial cityscape view of City Z's deserted shopping district completely shadowed beneath the towering funneling ink-black mosquito storm cloud.  
+
+# FINAL IMAGE PROMPT — PAGE 266
+
+Use - sheet reference None
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel apocalyptic reveal layout: monumental sky vortex eclipsing the sun on top, chilling close-up of the dense buzzing insect cloud in the middle, and wide shadowed cityscape under the towering storm funnel at the bottom.
+Locked Panel Locations: Panel 1 Location: Darkened sky directly above City Z Shopping District rooftops; Panel 2 Location: Midair inside the swirling insect cloud high over City Z; Panel 3 Location: High aerial overview of the deserted City Z Shopping District beneath the towering dark sky vortex.
+Active Character State Overrides: None — no sheeted characters appear on this page.
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive eerie dim slate-gray overcast daylight beneath the ink-black mosquito vortex eclipsing the sun, faint pale silver halo around the blotted sun disk, crisp atmospheric depth and readability.
+
+Panel 1: Monumental low-angle shot looking up past City Z commercial building roofs as a dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets spirals overhead like a living storm cloud, eclipsing the sun down to a faint dim halo. Narrator box: "A vortex black as ink swept in overhead, blotting out the sun like a storm cloud."
+Panel 2: Chilling midair close-up of the swirling dark cloud edge, revealing countless sharp-winged black mosquitoes swarming tightly in chaotic motion against the dim slate-gray overcast sky. Loud vibrating SFX: BZZZZZZZZZZ!
+Panel 3: Sweeping high-altitude wide shot of City Z's deserted shopping district and surrounding blocks submerged in eerie cool twilight beneath the colossal spiraling funnel of a dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "266" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 267 — Stopping with a Frown
+
+**Scene:** Scene 13 — City Z Shopping District Under the Swarm  
+**Characters used:** CHAR-BaldCapedMan (the bald caped man)  
+**Active location(s):** Deserted City Z Shopping District Street  
+**Active character states:** CHAR-BaldCapedMan -> Base sheet (yellow hero suit, white cape, red gloves/boots)  
+**Panels on this page:** 3  
+**Story part:** Part 267  
+**Exact source excerpt:**
+
+> Saitama stopped and looked up with a frown.
+
+**Page description:** Standing in the sudden gloom of the empty shopping street, the bald caped man halts mid-step and tilts his head up at the churning ink-black sky with a flat, irritated frown.
+
+**Panel 1:** Low-angle shot of CHAR-BaldCapedMan's red hero boots coming to a sudden stop on the shadowed, deserted City Z shopping street pavement, his white cape settling behind his ankles.  
+**Panel 2:** Medium shot of CHAR-BaldCapedMan (in his base yellow hero suit, white cape, and red gloves) turning his head upward toward the swirling ink-black sky, wind gently tugging at his white cape. Narrator caption: "He stopped and looked up with a frown."  
+**Panel 3:** Close-up of CHAR-BaldCapedMan's face looking upward under the eerie dim overcast light, eyebrows knitted in a plain, unimpressed frown with dark storm-cloud reflections across his eyes.  
+
+# FINAL IMAGE PROMPT — PAGE 267
+
+Use - sheet reference CHAR-BaldCapedMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel character-reaction layout: red boots halting on shadowed pavement on top, medium upward-gazing figure in the middle, and crisp close-up of his annoyed frown at the bottom.
+Locked Panel Locations: Panel 1 Location: Deserted City Z Shopping District Street (shadowed concrete pavement, closed storefronts in soft background); Panel 2 Location: Deserted City Z Shopping District Street under the darkened swirling sky; Panel 3 Location: Deserted City Z Shopping District Street close-up against the dim overcast darkened sky.
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets (CHAR-BaldCapedMan wears his base yellow hero suit, white cape, and red gloves and boots).
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, subtle crisp rim highlights along the yellow suit, white cape, and face for clear readability.
+
+Panel 1: Low-angle shot on the shadowed deserted City Z shopping street showing the red boots of the bald caped man from CHAR-BaldCapedMan halting abruptly on the empty asphalt as the hem of his white cape settles behind him.
+Panel 2: Medium shot on the deserted City Z shopping street showing the bald caped man from CHAR-BaldCapedMan (in his base yellow hero suit, white cape, and red gloves) standing still and tilting his head up toward the darkened sky while wind rustles his white cape. Narrator box: "He stopped and looked up with a frown."
+Panel 3: Tight close-up of the bald caped man from CHAR-BaldCapedMan looking upward in the eerie dim overcast daylight, brows drawn together in an irritated, unimpressed frown as the darkened sky reflects faintly in his eyes.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "267" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 268 — A Really Annoying Sound
+
+**Scene:** Scene 13 — City Z Shopping District Under the Swarm  
+**Characters used:** CHAR-BaldCapedMan (the bald caped man); Enormous Mosquito Swarm  
+**Active location(s):** Deserted City Z Shopping District Street  
+**Active character states:** CHAR-BaldCapedMan -> Base sheet (yellow hero suit, white cape, red gloves/boots)  
+**Panels on this page:** 3  
+**Story part:** Part 268  
+**Exact source excerpt:**
+
+> "The sky's gone dark.
+> That's a really annoying sound."
+
+**Page description:** Squinting up at the roaring vortex of mosquitoes eclipsing the daylight, the bald caped man grimaces at the deafening, relentless buzzing overhead.
+
+**Panel 1:** Over-the-shoulder shot past CHAR-BaldCapedMan's white-caped shoulder looking up at the churning Enormous Mosquito Swarm filling the sky between City Z's commercial buildings. Speech bubble: "The sky's gone dark."  
+**Panel 2:** Visual sound-wave emphasis across the darkened sky as the Enormous Mosquito Swarm pulses violently overhead with oppressive high-pitched humming. Loud SFX: BZZZZZZZZZZZZ!!  
+**Panel 3:** Medium close-up of CHAR-BaldCapedMan raising one red-gloved hand slightly near his ear with an annoyed deadpan grimace. Speech bubble: "That's a really annoying sound."  
+
+# FINAL IMAGE PROMPT — PAGE 268
+
+Use - sheet reference CHAR-BaldCapedMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel comedic-ominous contrast layout: over-the-shoulder gaze at the darkened sky on top, oppressive buzzing swarm sky in the middle, and deadpan annoyed grimace at the bottom.
+Locked Panel Locations: Panel 1 Location: Deserted City Z Shopping District Street looking up between commercial buildings; Panel 2 Location: Darkened sky directly over City Z Shopping District filled with the swirling mosquito vortex; Panel 3 Location: Deserted City Z Shopping District Street (shadowed closed storefronts behind).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets (CHAR-BaldCapedMan wears his base yellow hero suit, white cape, and red gloves and boots).
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, clear crisp character highlights for readability.
+
+Panel 1: Over-the-shoulder shot from behind the bald caped man from CHAR-BaldCapedMan (in his base yellow hero suit and white cape) on the deserted City Z shopping street, looking up at a dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets. Speech bubble: "The sky's gone dark."
+Panel 2: Wide dramatic sky panel showing a dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets pulsing heavily above the building roofs, radiating oppressive vibrating air. Loud jagged SFX: BZZZZZZZZZZZZ!!
+Panel 3: Medium close-up of the bald caped man from CHAR-BaldCapedMan on the shadowed deserted City Z shopping street raising one red-gloved hand slightly near his ear with a flat, mildly irritated grimace. Speech bubble: "That's a really annoying sound."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "268" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 269 — Lifting His Head Slowly
+
+**Scene:** Scene 13 — City Z Shopping District Under the Swarm  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man)  
+**Active location(s):** Deserted City Z Shopping District Street  
+**Active character states:** CHAR-BlackHairedYouth -> Override: Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression  
+**Panels on this page:** 3  
+**Story part:** Part 269  
+**Exact source excerpt:**
+
+> Shu lifted his head slowly.
+
+**Page description:** Beside him on the shadowed avenue, the black-haired young man slowly raises his gaze toward the darkened sky, composed and mysterious in his sharp black suit.
+
+**Panel 1:** Medium side-angle shot of CHAR-BlackHairedYouth standing poised on the deserted City Z shopping street, hands resting calmly at his sides as cool wind ruffles his tailored black jacket and black tie.  
+**Panel 2:** Slow-motion cinematic close-up of CHAR-BlackHairedYouth tilting his chin upward, dark hair strands parting slightly across one eye in the cool overcast breeze. Narrator caption: "He lifted his head slowly."  
+**Panel 3:** Low-angle heroic portrait of CHAR-BlackHairedYouth looking up into the darkened overcast sky, his crisp white collar and tailored black lapels catching pale silver ambient light.  
+
+# FINAL IMAGE PROMPT — PAGE 269
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel slow-build dramatic entrance layout: poised full-torso stance in wind on top, gradual upward tilt of the chin in the middle, and striking low-angle upward portrait at the bottom.
+Locked Panel Locations: Panel 1 Location: Deserted City Z Shopping District Street (closed storefronts, shadowed pavement); Panel 2 Location: Deserted City Z Shopping District Street (softly blurred darkened urban background); Panel 3 Location: Deserted City Z Shopping District Street looking upward against darkened overcast commercial skyline.
+Active Character State Overrides: CHAR-BlackHairedYouth -> Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression (override replacing casual base-sheet clothing).
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, cool pale silver rim light tracing his dark hair, cheekbones, and crisp white shirt collar.
+
+Panel 1: Medium side-angle shot on the deserted City Z shopping street showing the black-haired young man from CHAR-BlackHairedYouth (wearing an impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye with a brooding expression) standing poised and still as the cool wind ruffles his black tie and suit jacket.
+Panel 2: Cinematic close-up of the black-haired young man from CHAR-BlackHairedYouth slowly raising his chin, dark strands of hair drifting slightly in the breeze across one eye while his expression remains serene and unreadable. Narrator box: "He lifted his head slowly."
+Panel 3: Low-angle dramatic portrait of the black-haired young man from CHAR-BlackHairedYouth gazing steadily upward toward the darkened City Z sky, pale overcast light catching the sharp lines of his jaw, crisp white shirt collar, and tailored black suit shoulders.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "269" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 270 — A Profound Gaze at the Black Storm
+
+**Scene:** Scene 13 — City Z Shopping District Under the Swarm  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man); Enormous Mosquito Swarm  
+**Active location(s):** Deserted City Z Shopping District Street  
+**Active character states:** CHAR-BlackHairedYouth -> Override: Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression  
+**Panels on this page:** 3  
+**Story part:** Part 270  
+**Exact source excerpt:**
+
+> He contemplated the black storm swallowing up the sky, his gaze profound.
+
+**Page description:** Completely unfazed by the apocalyptic swarm swallowing the heavens, the black-haired young man contemplates the churning ink-black vortex with a deep, philosophical stillness.
+
+**Panel 1:** Sweeping low-angle composition framing CHAR-BlackHairedYouth from behind and to the side on the deserted City Z street, his crisp dark silhouette dwarfed yet utterly calm beneath the colossal swirling Enormous Mosquito Swarm swallowing the sky.  
+**Panel 2:** Tight intense close-up of CHAR-BlackHairedYouth's dark eyes, the swirling ink-black vortex reflected crisply across his calm, unfathomable pupils. Narrator caption: "He contemplated the black storm swallowing up the sky, his gaze profound."  
+**Panel 3:** Cinematic three-quarter portrait of CHAR-BlackHairedYouth in his tailored black suit, crisp white shirt, and black tie, wind sweeping his dark hair strands across his brow as he watches the sky with quiet, ancient-seeming composure.  
+
+# FINAL IMAGE PROMPT — PAGE 270
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel aura-building layout: dramatic low-angle silhouette against the churning black sky on top, piercing eye close-up reflecting the vortex in the middle, and atmospheric three-quarter brooding portrait at the bottom.
+Locked Panel Locations: Panel 1 Location: Deserted City Z Shopping District Street framed beneath the towering darkened vortex sky; Panel 2 Location: Deserted City Z Shopping District Street (tight eye close-up under dim overcast light); Panel 3 Location: Deserted City Z Shopping District Street (deserted shadowed storefronts and darkened sky behind).
+Active Character State Overrides: CHAR-BlackHairedYouth -> Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression (override replacing casual base-sheet clothing).
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, soft silvery-gray rim highlights across hair, suit fabric, and eyes for crisp dramatic clarity.
+
+Panel 1: Sweeping low-angle shot on the deserted City Z shopping street showing the black-haired young man from CHAR-BlackHairedYouth (wearing an impeccably tailored black suit, crisp white dress shirt, and black tie) standing utterly composed beneath a dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets.
+Panel 2: Extreme close-up of the dark eyes of the black-haired young man from CHAR-BlackHairedYouth, dark hair strands brushing near one eye, the swirling ink-black sky vortex reflected faintly within his calm, profound gaze. Narrator box: "He contemplated the black storm swallowing up the sky, his gaze profound."
+Panel 3: Cinematic three-quarter portrait of the black-haired young man from CHAR-BlackHairedYouth on the deserted City Z shopping street, wearing his impeccably tailored black suit, crisp white dress shirt, and black tie as cool wind sweeps strands of dark hair across his forehead, his expression deeply serene and brooding.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "270" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 271 — All Things Wither in Time
+
+**Scene:** Scene 13 — City Z Shopping District Under the Swarm  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man); Enormous Mosquito Swarm  
+**Active location(s):** Deserted City Z Shopping District Street  
+**Active character states:** CHAR-BlackHairedYouth -> Override: Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression  
+**Panels on this page:** 3  
+**Story part:** Part 271  
+**Exact source excerpt:**
+
+> "All things wither in time.
+> Even these insects are rushing headlong toward the void that awaits them."
+
+**Page description:** Speaking with solemn, poetic detachment beneath the howling mosquito vortex, the black-haired young man muses on impermanence and the void awaiting the swarming insects.
+
+**Panel 1:** Medium close-up of CHAR-BlackHairedYouth in his tailored black suit, crisp white shirt, and black tie gazing up calmly into the darkened sky, lips parting quietly. Speech bubble: "All things wither in time."  
+**Panel 2:** High dramatic view looking up into the churning funnel of the Enormous Mosquito Swarm racing across the sky like a river of ink over City Z's darkened rooftops.  
+**Panel 3:** Atmospheric profile close-up of CHAR-BlackHairedYouth as wind sweeps his dark hair across his cheek, his shadowed gaze deeply melancholic and poised. Speech bubble: "Even these insects are rushing headlong toward the void that awaits them."  
+
+# FINAL IMAGE PROMPT — PAGE 271
+
+Use - sheet reference CHAR-BlackHairedYouth
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel solemn monologue layout: serene upward-gazing medium close-up on top, roaring ink-black sky vortex in the middle, and dramatic windswept profile close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Deserted City Z Shopping District Street beneath the darkened overcast sky; Panel 2 Location: Darkened sky over City Z Shopping District rooftops; Panel 3 Location: Deserted City Z Shopping District Street (softly blurred shadowed storefronts behind).
+Active Character State Overrides: CHAR-BlackHairedYouth -> Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression (override replacing casual base-sheet clothing).
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, soft silvery-blue ambient rim light sculpting his facial profile and black suit for crisp readability.
+
+Panel 1: Medium close-up on the deserted City Z shopping street showing the black-haired young man from CHAR-BlackHairedYouth (wearing an impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye with a brooding expression) gazing serenely upward into the darkened sky as he speaks softly. Speech bubble: "All things wither in time."
+Panel 2: Dramatic upward shot of a dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets rushing rapidly across the shadowed commercial skyline.
+Panel 3: Atmospheric profile close-up of the black-haired young man from CHAR-BlackHairedYouth on the deserted City Z shopping street, cool wind sweeping dark hair strands across his cheek while his expression stays deeply composed and philosophical. Speech bubble: "Even these insects are rushing headlong toward the void that awaits them."
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "271" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 272 — What Has Come Uninvited
+
+**Scene:** Scene 13 — City Z Shopping District Under the Swarm  
+**Characters used:** CHAR-BlackHairedYouth (the black-haired young man), CHAR-BaldCapedMan (the bald caped man)  
+**Active location(s):** Deserted City Z Shopping District Street  
+**Active character states:** CHAR-BlackHairedYouth -> Override: Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression; CHAR-BaldCapedMan -> Base sheet (yellow hero suit, white cape, red gloves/boots)  
+**Panels on this page:** 3  
+**Story part:** Part 272  
+**Exact source excerpt:**
+
+> He looked sidelong at Saitama.
+> "Let us see what has come to City Z uninvited."
+
+**Page description:** Lowering his gaze from the dark sky, the black-haired young man turns a sidelong look toward the bald caped man and proposes they go see the uninvited intruder.
+
+**Panel 1:** Close-up of CHAR-BlackHairedYouth turning his eyes sharply to the side toward his companion, dark hair framing his composed face. Narrator caption: "He looked sidelong at him."  
+**Panel 2:** Medium two-shot on the deserted City Z shopping street showing CHAR-BlackHairedYouth (in his tailored black suit, crisp white shirt, and black tie) addressing CHAR-BaldCapedMan (in his base yellow hero suit and white cape), who blinks back in blank confusion. Speech bubble from CHAR-BlackHairedYouth: "Let us see what has come to City Z uninvited."  
+**Panel 3:** Tight reaction shot of CHAR-BaldCapedMan staring back with wide flat deadpan eyes, visibly trying to parse the overly dramatic phrasing.  
+
+# FINAL IMAGE PROMPT — PAGE 272
+
+Use - sheet reference CHAR-BlackHairedYouth, CHAR-BaldCapedMan
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel dialogue-exchange layout: sidelong glance close-up on top, contrasting duo two-shot in the middle, and deadpan confused reaction shot at the bottom.
+Locked Panel Locations: Panel 1 Location: Deserted City Z Shopping District Street (soft shadowed urban background); Panel 2 Location: Deserted City Z Shopping District Street (closed metal storefronts, empty paved avenue under darkened sky); Panel 3 Location: Deserted City Z Shopping District Street (shadowed commercial street behind).
+Active Character State Overrides: CHAR-BlackHairedYouth -> Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression (override replacing casual base-sheet clothing). CHAR-BaldCapedMan uses his base reference sheet (yellow hero suit, white cape, red gloves and boots).
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, clear crisp highlights keeping both characters' faces and costumes brightly legible.
+
+Panel 1: Tight close-up on the deserted City Z shopping street showing the black-haired young man from CHAR-BlackHairedYouth (wearing an impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye with a brooding expression) casting a calm sidelong glance to his side. Narrator box: "He looked sidelong at him."
+Panel 2: Medium two-shot on the deserted City Z shopping street showing the black-haired young man from CHAR-BlackHairedYouth turning slightly with cool gravitas toward the bald caped man from CHAR-BaldCapedMan (in his base yellow hero suit, white cape, and red gloves), who stands beside him looking mildly bewildered. Speech bubble from the black-haired young man: "Let us see what has come to City Z uninvited."
+Panel 3: Close-up reaction shot of the bald caped man from CHAR-BaldCapedMan on the shadowed deserted street blinking with flat, deadpan confusion at his companion's poetic remark.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "272" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 273 — There Really Is a Monster
+
+**Scene:** Scene 13 — City Z Shopping District Under the Swarm  
+**Characters used:** CHAR-BaldCapedMan (the bald caped man), CHAR-BlackHairedYouth (the black-haired young man); Enormous Mosquito Swarm  
+**Active location(s):** Deserted City Z Shopping District Street  
+**Active character states:** CHAR-BaldCapedMan -> Base sheet (yellow hero suit, white cape, red gloves/boots); CHAR-BlackHairedYouth -> Override: Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression  
+**Panels on this page:** 3  
+**Story part:** Part 273  
+**Exact source excerpt:**
+
+> Saitama scratched his head and sighed.
+> "I don't know what you're talking about, but I think there really is a monster."
+
+**Page description:** Completely baffled by the poetic speech, the bald caped man scratches the back of his head with a sigh—agreeing on one practical point: there really is a monster nearby.
+
+**Panel 1:** Medium close-up of CHAR-BaldCapedMan raising one red-gloved hand to scratch the back of his bald head, letting out a tired, deadpan sigh. Narrator caption: "He scratched his head and sighed." SFX: *Sigh...*  
+**Panel 2:** Medium two-shot on the deserted City Z shopping street as CHAR-BaldCapedMan points one thumb up toward the thickest churning core of the Enormous Mosquito Swarm overhead while CHAR-BlackHairedYouth listens serenely beside him. Speech bubble from CHAR-BaldCapedMan: "I don't know what you're talking about, but I think there really is a monster."  
+**Panel 3:** Tight shot of both men turning their gazes down the shadowed City Z avenue toward the darkest funnel of the swarm in the distance, expressions shifting into readiness.  
+
+# FINAL IMAGE PROMPT — PAGE 273
+
+Use - sheet reference CHAR-BaldCapedMan, CHAR-BlackHairedYouth
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel comedic-to-action beat layout: deadpan head-scratching sigh on top, blunt monster assessment two-shot in the middle, and focused glance down the darkened avenue at the bottom.
+Locked Panel Locations: Panel 1 Location: Deserted City Z Shopping District Street (shadowed closed storefronts behind); Panel 2 Location: Deserted City Z Shopping District Street beneath the towering ink-black swarm vortex; Panel 3 Location: Deserted City Z Shopping District Street looking toward the dark avenue ahead.
+Active Character State Overrides: CHAR-BlackHairedYouth -> Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression (override replacing casual base-sheet clothing). CHAR-BaldCapedMan uses his base reference sheet (yellow hero suit, white cape, red gloves and boots).
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, clear crisp highlights keeping both characters vividly readable.
+
+Panel 1: Medium close-up on the deserted City Z shopping street showing the bald caped man from CHAR-BaldCapedMan (in his base yellow hero suit, white cape, and red gloves) scratching the back of his bald head with one red-gloved hand while letting out a flat, exasperated sigh. Narrator box: "He scratched his head and sighed."
+Panel 2: Medium two-shot on the deserted City Z shopping street with the bald caped man from CHAR-BaldCapedMan gesturing casually toward a dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets, while the black-haired young man from CHAR-BlackHairedYouth (wearing an impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye with a brooding expression) stands calmly beside him. Speech bubble from the bald caped man: "I don't know what you're talking about, but I think there really is a monster."
+Panel 3: Tight side-by-side medium shot of both the bald caped man from CHAR-BaldCapedMan and the black-haired young man from CHAR-BlackHairedYouth turning sharply to look down the shadowed empty City Z avenue toward the thickest, darkest center of the swirling sky vortex.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "273" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 274 — Sprinting Toward the Heart of the Swarm
+
+**Scene:** Scene 13 — City Z Shopping District Under the Swarm  
+**Characters used:** CHAR-BaldCapedMan (the bald caped man), CHAR-BlackHairedYouth (the black-haired young man); Enormous Mosquito Swarm  
+**Active location(s):** Deserted City Z Shopping District Street  
+**Active character states:** CHAR-BaldCapedMan -> Base sheet (yellow hero suit, white cape, red gloves/boots); CHAR-BlackHairedYouth -> Override: Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression  
+**Panels on this page:** 3  
+**Story part:** Part 274  
+**Exact source excerpt:**
+
+> They changed direction immediately and ran toward the street beneath the thickest part of the swarm.
+
+**Page description:** Pivoting on their heels without hesitation, both men launch into a full sprint down the darkened avenue straight toward the densest core of the mosquito vortex.
+
+**Panel 1:** Dynamic low-angle shot of CHAR-BaldCapedMan's red hero boots and CHAR-BlackHairedYouth's polished black dress shoes pivoting sharply and kicking off the shadowed City Z asphalt in unison. SFX: KRAK-TAP!  
+**Panel 2:** High-speed side-tracking action shot of CHAR-BaldCapedMan (white cape whipping dramatically behind him) and CHAR-BlackHairedYouth (tailored black suit jacket and black tie streaming back in the wind) sprinting side by side down the deserted shuttered shopping avenue. Narrator caption: "They changed direction immediately and ran toward the street beneath the thickest part of the swarm."  
+**Panel 3:** Dramatic rear wide perspective watching the two sprinting figures race rapidly down the long shadowed City Z street straight toward the towering, darkest funnel of the Enormous Mosquito Swarm hanging blocks ahead.  
+
+# FINAL IMAGE PROMPT — PAGE 274
+
+Use - sheet reference CHAR-BaldCapedMan, CHAR-BlackHairedYouth
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel high-energy action layout: sharp footwork kickoff on top, dynamic side-tracking sprint in the middle, and sweeping rear wide shot racing toward the towering black swarm funnel at the bottom.
+Locked Panel Locations: Panel 1 Location: Deserted City Z Shopping District Street (close low angle on shadowed asphalt pavement); Panel 2 Location: Deserted City Z Shopping District Street (closed metal storefronts streaking past in motion blur); Panel 3 Location: Deserted City Z Shopping District Avenue leading straight toward the densest funnel of the overhead swarm blocks ahead.
+Active Character State Overrides: CHAR-BlackHairedYouth -> Impeccably tailored black suit, crisp white dress shirt, and black tie, dark hair strands brushing over one eye, brooding expression (override replacing casual base-sheet clothing). CHAR-BaldCapedMan uses his base reference sheet (yellow hero suit, white cape, red gloves and boots).
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, crisp motion streaks and cool rim lighting keeping both sprinting figures sharply defined.
+
+Panel 1: Dynamic low-angle shot on the shadowed deserted City Z shopping street showing the red hero boots of the bald caped man from CHAR-BaldCapedMan and the sleek black dress shoes of the black-haired young man from CHAR-BlackHairedYouth pivoting sharply and launching forward off the asphalt. SFX: KRAK-TAP!
+Panel 2: High-speed side-tracking action shot along the deserted City Z shopping street showing the bald caped man from CHAR-BaldCapedMan (in his base yellow hero suit, white cape streaming wildly behind him, and red gloves) and the black-haired young man from CHAR-BlackHairedYouth (wearing an impeccably tailored black suit, crisp white dress shirt, and black tie, jacket tails and tie whipping backward, dark hair blowing over one eye) sprinting rapidly side by side past closed metal shutters. Narrator box: "They changed direction immediately and ran toward the street beneath the thickest part of the swarm."
+Panel 3: Dramatic rear wide shot looking down the long shadowed deserted City Z avenue as the bald caped man from CHAR-BaldCapedMan and the black-haired young man from CHAR-BlackHairedYouth race directly toward the thickest, darkest funnel of a dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets towering blocks ahead.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "274" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 275 — The Deserted Intersection
+
+**Scene:** Scene 14 — Deserted City Z Intersection Under the Swarm  
+**Characters used:** None (sheeted)  
+**Active location(s):** Deserted City Z Intersection (several blocks away)  
+**Active character states:** None — no sheeted characters appear on this page  
+**Panels on this page:** 3  
+**Story part:** Part 275  
+**Exact source excerpt:**
+
+> …
+> Several blocks away, the intersection was already deserted.
+
+**Page description:** Cutting several blocks ahead, a wide City Z crossroads lies completely abandoned under the eerie twilight gloom—traffic lights blinking silently over empty crosswalks and drifting litter.
+
+**Panel 1:** Quiet transitional wide shot gliding over darkened City Z apartment and office rooftops toward a wide urban crossroads several blocks away. Narrator caption: "…"  
+**Panel 2:** High establishing wide shot of the completely deserted City Z intersection—broad white zebra crosswalks, empty asphalt lanes, abandoned parked cars along the curb, and sealed windows beneath the heavy overcast twilight. Narrator caption: "Several blocks away, the intersection was already deserted."  
+**Panel 3:** Ground-level eerie still shot across the empty intersection asphalt: a single dropped paper bag tumbling slowly in the cold breeze beneath a lone green traffic light glowing dimly in the shadowed gloom.  
+
+# FINAL IMAGE PROMPT — PAGE 275
+
+Use - sheet reference None
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel eerie scene-transition layout: shadowed rooftops gliding toward the next district on top, sweeping wide shot of the abandoned crossroads in the middle, and haunting ground-level still of empty asphalt and blinking traffic light at the bottom.
+Locked Panel Locations: Panel 1 Location: Darkened rooftops of City Z blocks leading toward a distant urban intersection; Panel 2 Location: Deserted City Z Intersection (wide multi-lane asphalt crossroads, white zebra crosswalks, multi-story concrete buildings, shuttered ground floors, empty sidewalks); Panel 3 Location: Deserted City Z Intersection (ground-level empty asphalt crosswalk with glowing traffic light overhead).
+Active Character State Overrides: None — no sheeted characters appear on this page.
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive eerie dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, lone green traffic light casting a subtle glow against the shadowed concrete urban intersection.
+
+Panel 1: Quiet atmospheric wide shot moving over darkened multi-story rooftops of City Z several blocks away beneath the heavy oppressive overcast gloom. Small narrator box: "…"
+Panel 2: High wide establishing shot of a broad, completely deserted City Z intersection—empty multi-lane asphalt roads, crisp white zebra crosswalks, locked glass storefronts, and silent concrete buildings bathed in eerie dim overcast twilight. Narrator box: "Several blocks away, the intersection was already deserted."
+Panel 3: Haunting low ground-level shot looking across the deserted City Z intersection asphalt as a single abandoned paper bag drifts in the cold wind beneath a silently glowing green traffic signal against the shadowed urban backdrop.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "275" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 276 — Wheeling and Whining Overhead
+
+**Scene:** Scene 14 — Deserted City Z Intersection Under the Swarm  
+**Characters used:** None (sheeted); Enormous Mosquito Swarm  
+**Active location(s):** Deserted City Z Intersection  
+**Active character states:** None — no sheeted characters appear on this page  
+**Panels on this page:** 3  
+**Story part:** Part 276  
+**Exact source excerpt:**
+
+> The swarm wheeled and whined overhead.
+
+**Page description:** Directly above the silent crossroads, the monstrous ink-black mosquito swarm coils and shrieks in a tightening spiral, preparing to part for its master.
+
+**Panel 1:** Straight-up worm's-eye view from the center of the deserted City Z intersection as the Enormous Mosquito Swarm wheels in a dizzying circular cyclone between the surrounding concrete buildings. Narrator caption: "The swarm wheeled and whined overhead."  
+**Panel 2:** Dynamic midair view of dense black ribbons of buzzing mosquitoes whipping violently around streetlamps and overhead power lines along the empty crossroads. Loud shrill SFX: WEEEEEEE-BZZZZZZZ!!  
+**Panel 3:** Ominous suspense shot as the center of the churning ink-black vortex high above the deserted intersection begins to spiral inward and part slightly, hinting at a presence within the eye of the storm.  
+
+# FINAL IMAGE PROMPT — PAGE 276
+
+Use - sheet reference None
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel building-dread layout: dizzying worm's-eye vortex view on top, violent buzzing insect ribbons whipping around streetlamps in the middle, and ominous parting eye of the dark swarm cloud at the bottom.
+Locked Panel Locations: Panel 1 Location: Deserted City Z Intersection looking straight up between surrounding multi-story buildings; Panel 2 Location: Deserted City Z Intersection (metal streetlamps, traffic poles, overhead cables against darkened sky); Panel 3 Location: Sky directly above the center of the Deserted City Z Intersection.
+Active Character State Overrides: None — no sheeted characters appear on this page.
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive eerie dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, stark silhouette contrast against pale storm-gray sky gaps for dramatic readability.
+
+Panel 1: Dramatic worm's-eye view looking straight upward from the center of the deserted City Z intersection framed by four dark multi-story building corners as a dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets wheels in a tight, dizzying cyclone overhead. Narrator box: "The swarm wheeled and whined overhead."
+Panel 2: Dynamic midair shot across the deserted City Z intersection showing thick dark ribbons of thousands of buzzing mosquitoes streaming furiously around metallic streetlamps and traffic signal poles. High-pitched vibrating SFX: WEEEEEEE-BZZZZZZZ!!
+Panel 3: Suspenseful low-angle view focused on the dark swirling eye of a dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets high above the empty crossroads, the churning insect cloud beginning to part ominously at its center.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "276" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 277 — Descending from the Black Vortex
+
+**Scene:** Scene 14 — Deserted City Z Intersection Monster Entrance  
+**Characters used:** CHAR-WingedInsectWoman (the winged striped woman); Enormous Mosquito Swarm  
+**Active location(s):** Deserted City Z Intersection (hovering midair above the crossroads)  
+**Active character states:** CHAR-WingedInsectWoman -> Base sheet (Base Form: black-and-white striped exoskeleton, transparent insect wings)  
+**Panels on this page:** 3  
+**Story part:** Part 277  
+**Exact source excerpt:**
+
+> A slender, alluring figure descended from the black vortex.
+
+**Page description:** Out of the swirling heart of the ink-black mosquito cyclone, a slender, alluring silhouette emerges and floats gracefully downward toward the deserted intersection.
+
+**Panel 1:** Dramatic low-angle shot as the Enormous Mosquito Swarm parts like living black curtains high above the deserted City Z intersection, revealing the graceful descending silhouette of CHAR-WingedInsectWoman emerging from the vortex center.  
+**Panel 2:** Medium-wide vertical descending shot of CHAR-WingedInsectWoman (Base Form) floating effortlessly downward through swirling eddies of dark mosquitoes, slender legs poised gracefully in midair above the shadowed crosswalks. Narrator caption: "A slender, alluring figure descended from the black vortex."  
+**Panel 3:** Close-up dramatic shot of CHAR-WingedInsectWoman's poise and alluring profile emerging cleanly from the parting dark insects, cool pale rim light outlining her graceful features and shimmering insect wings.  
+
+# FINAL IMAGE PROMPT — PAGE 277
+
+Use - sheet reference CHAR-WingedInsectWoman
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel villain-entrance reveal layout: parting black swarm revealing a graceful silhouette on top, floating midair descent above the deserted intersection in the middle, and alluring rim-lit profile close-up at the bottom.
+Locked Panel Locations: Panel 1 Location: Darkened sky directly above the Deserted City Z Intersection; Panel 2 Location: Midair hovering above the Deserted City Z Intersection (empty crosswalks and shadowed multi-story buildings below); Panel 3 Location: Midair above the Deserted City Z Intersection surrounded by parting swirling mosquitoes.
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets (CHAR-WingedInsectWoman appears in her base black-and-white striped form with transparent insect wings).
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, cool pale silver rim light tracing her slender silhouette and shimmering transparent wings for crisp readability.
+
+Panel 1: Dramatic low-angle shot looking up above the deserted City Z intersection as a dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets parts smoothly at its center, revealing the slender silhouetted figure of the winged striped woman from CHAR-WingedInsectWoman emerging from the vortex.
+Panel 2: Graceful midair descending shot of the winged striped woman from CHAR-WingedInsectWoman (in her base black-and-white striped form with transparent wings) floating effortlessly downward above the deserted City Z intersection as dark mosquitoes swirl obediently around her slender frame. Narrator box: "A slender, alluring figure descended from the black vortex."
+Panel 3: Alluring close-up profile of the winged striped woman from CHAR-WingedInsectWoman emerging cleanly from the parting black swarm in midair, pale cool overcast light glinting off her poised expression and the translucent edges of her insect wings.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "277" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 278 — Transparent Wings and Striped Exoskeleton
+
+**Scene:** Scene 14 — Deserted City Z Intersection Monster Reveal  
+**Characters used:** CHAR-WingedInsectWoman (the winged striped woman); Enormous Mosquito Swarm  
+**Active location(s):** Deserted City Z Intersection (hovering midair above the crossroads)  
+**Active character states:** CHAR-WingedInsectWoman -> Base sheet (Base Form: black-and-white striped exoskeleton, transparent insect wings)  
+**Panels on this page:** 3  
+**Story part:** Part 278  
+**Exact source excerpt:**
+
+> She was a female monster with transparent wings and a black-and-white striped exoskeleton.
+
+**Page description:** Hovering in full view above the empty City Z intersection, the female monster reveals her unmistakable silhouette—shimmering transparent insect wings beating softly behind a sleek black-and-white striped exoskeleton.
+
+**Panel 1:** Full-body showcase shot of CHAR-WingedInsectWoman (Base Form) hovering gracefully above the deserted City Z intersection, her large iridescent transparent insect wings spread wide and her sleek black-and-white striped exoskeleton clearly visible against the darkened sky and surrounding buildings. Narrator caption: "She was a female monster with transparent wings and a black-and-white striped exoskeleton."  
+**Panel 2:** Detailed close-up of CHAR-WingedInsectWoman's shimmering translucent insect wings fluttering rapidly with faint pearlescent veins, sending tiny gusts through the swirling mosquitoes behind her. Subtle SFX: Bzzzzz...  
+**Panel 3:** Medium heroic-villain shot from slightly below showing CHAR-WingedInsectWoman poised imperiously in midair, black-and-white striped exoskeleton gleaming smoothly under the cool overcast light while the Enormous Mosquito Swarm forms a living dark halo behind her.  
+
+# FINAL IMAGE PROMPT — PAGE 278
+
+Use - sheet reference CHAR-WingedInsectWoman
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel monster-design reveal layout: sweeping full-body hovering showcase on top, shimmering translucent wing detail in the middle, and imperious midair portrait framed by the swirling dark swarm halo at the bottom.
+Locked Panel Locations: Panel 1 Location: Midair hovering above the Deserted City Z Intersection (shadowed concrete buildings and empty crosswalks below); Panel 2 Location: Midair above the Deserted City Z Intersection (tight wing detail against darkened overcast sky); Panel 3 Location: Midair hovering above the Deserted City Z Intersection backed by the swirling ink-black swarm vortex.
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets (CHAR-WingedInsectWoman appears in her base black-and-white striped form with transparent insect wings).
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, crisp cool specular highlights gleaming across her striped exoskeleton and iridescent translucent wings.
+
+Panel 1: Full-body hovering reveal shot of the winged striped woman from CHAR-WingedInsectWoman (in her base black-and-white striped form with transparent wings) suspended gracefully in midair above the deserted City Z intersection, her large translucent insect wings unfurled cleanly against the darkened overcast sky and shadowed urban buildings. Narrator box: "She was a female monster with transparent wings and a black-and-white striped exoskeleton."
+Panel 2: Crisp detail close-up of the delicate, shimmering transparent insect wings of the winged striped woman from CHAR-WingedInsectWoman fluttering rapidly in midair, fine translucent wing veins catching pale overcast light against the dark swirling mosquitoes behind her. Subtle SFX: Bzzzzz...
+Panel 3: Imperious low-angle medium shot of the winged striped woman from CHAR-WingedInsectWoman hovering poised above the deserted City Z intersection, her sleek black-and-white striped exoskeleton gleaming smoothly while a dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets coils like a dark crown behind her.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "278" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 279 — Blade-Sharp Claws Over City Z
+
+**Scene:** Scene 14 — Deserted City Z Intersection Monster Reveal  
+**Characters used:** CHAR-WingedInsectWoman (the winged striped woman)  
+**Active location(s):** Deserted City Z Intersection (hovering high above the crossroads)  
+**Active character states:** CHAR-WingedInsectWoman -> Base sheet (Base Form: black-and-white striped exoskeleton, transparent insect wings)  
+**Panels on this page:** 3  
+**Story part:** Part 279  
+**Exact source excerpt:**
+
+> Her blade-sharp claws overlapped as she looked down on City Z.
+
+**Page description:** Crossing her razor-sharp dark claws gracefully in front of her, the winged monster gazes down imperiously over the silent, helpless streets of City Z as though surveying a banquet.
+
+**Panel 1:** Tight menacing close-up of CHAR-WingedInsectWoman's long, blade-sharp dark claws sliding smoothly across one another with a crisp metallic glint. Subtle SFX: Shing...  
+**Panel 2:** High-angle over-the-shoulder perspective looking past CHAR-WingedInsectWoman's hovering winged shoulders down across the shadowed, silent streets and deserted intersection of City Z below. Narrator caption: "Her blade-sharp claws overlapped as she looked down on City Z."  
+**Panel 3:** Close-up of CHAR-WingedInsectWoman's haughty, predatory eyes peering downward from above, a cold triumphant smile curving across her face.  
+
+# FINAL IMAGE PROMPT — PAGE 279
+
+Use - sheet reference CHAR-WingedInsectWoman
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel predatory-dominance layout: razor-sharp overlapping claws close-up on top, high over-the-shoulder view surveying darkened City Z in the middle, and haughty downward-gazing eyes at the bottom.
+Locked Panel Locations: Panel 1 Location: Midair above the Deserted City Z Intersection (tight close-up of overlapping claws); Panel 2 Location: High midair vantage looking down over the Deserted City Z Intersection and surrounding darkened City Z blocks; Panel 3 Location: Midair above the Deserted City Z Intersection (close-up portrait against darkened overcast sky).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets (CHAR-WingedInsectWoman appears in her base black-and-white striped form with transparent insect wings).
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, sharp pale glints along her razor claws and eyes for chilling readability.
+
+Panel 1: Tight menacing close-up in midair above the deserted City Z intersection showing the long, blade-sharp dark claws of the winged striped woman from CHAR-WingedInsectWoman overlapping smoothly across each other with a faint cold metallic sheen. Subtle SFX: Shing...
+Panel 2: High-angle over-the-shoulder shot from behind the hovering winged striped woman from CHAR-WingedInsectWoman (in her base black-and-white striped form with transparent wings), looking down imperiously across the silent deserted City Z intersection and surrounding shadowed city blocks far below. Narrator box: "Her blade-sharp claws overlapped as she looked down on City Z."
+Panel 3: Chilling close-up of the winged striped woman from CHAR-WingedInsectWoman peering downward with cruel, haughty amusement, her sharp eyes gleaming under the dim overcast sky.
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "279" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
+
+---
+
+# PAGE 280 — Every Drop of Fresh Blood
+
+**Scene:** Scene 14 — Deserted City Z Intersection Monster Command  
+**Characters used:** CHAR-WingedInsectWoman (the winged striped woman); Enormous Mosquito Swarm  
+**Active location(s):** Deserted City Z Intersection (hovering midair above the crossroads)  
+**Active character states:** CHAR-WingedInsectWoman -> Base sheet (Base Form: black-and-white striped exoskeleton, transparent insect wings)  
+**Panels on this page:** 3  
+**Story part:** Part 280  
+**Exact source excerpt:**
+
+> "Keep drinking, my darlings.
+> Bring me every drop of fresh blood in this city."
+> Mosquito Girl giggled and licked her red lips.
+
+**Page description:** Commanding her ravenous insect legion to drain City Z dry, the winged monster spreads her clawed arms as the black swarm surges outward, giggling wickedly as she licks her red lips.
+
+**Panel 1:** Dynamic medium shot of CHAR-WingedInsectWoman hovering above the deserted City Z intersection, spreading her clawed hands gracefully outward as though conducting an orchestra of darkness. Speech bubble: "Keep drinking, my darlings."  
+**Panel 2:** Sweeping wide shot as the Enormous Mosquito Swarm obeys her command, dark tendrils of tens of thousands of buzzing mosquitoes surging outward in all directions across City Z's shadowed rooftops and avenues. Speech bubble: "Bring me every drop of fresh blood in this city."  
+**Panel 3:** Chilling high-impact close-up of CHAR-WingedInsectWoman's face tilted slightly with wicked delight, giggling softly as she slowly licks her glossy red lips. Narrator caption: "She giggled and licked her red lips." Subtle SFX: *Heehee...*  
+
+# FINAL IMAGE PROMPT — PAGE 280
+
+Use - sheet reference CHAR-WingedInsectWoman
+Full-colour Manhwa comic page in 3:4 aspect ratio with exactly 3 clearly separated panels separated by clean white gutters (no added, omitted, merged, or split panels). Three-panel sinister-command climax layout: commanding winged conductor pose on top, dark mosquito legions surging outward across City Z in the middle, and chilling close-up of her wicked giggle and licked red lips at the bottom.
+Locked Panel Locations: Panel 1 Location: Midair hovering above the Deserted City Z Intersection; Panel 2 Location: Wide aerial view above the Deserted City Z Intersection and surrounding darkened City Z cityscape; Panel 3 Location: Midair above the Deserted City Z Intersection (tight face close-up against darkened swirling swarm backdrop).
+Active Character State Overrides: None — all visible sheeted characters use their base reference sheets (CHAR-WingedInsectWoman appears in her base black-and-white striped form with transparent insect wings).
+Lighting & Time-of-Day Continuity: DARKENED SWARM-CLOUDED DAYTIME SKY — oppressive dim cool slate-gray overcast daylight beneath the ink-black mosquito vortex blotting out the sun, vivid glossy crimson highlight on her red lips and crisp pale rim light across her face and wings for striking visual impact.
+
+Panel 1: Dynamic medium shot of the winged striped woman from CHAR-WingedInsectWoman (in her base black-and-white striped form with transparent wings) hovering gracefully above the deserted City Z intersection, spreading her blade-clawed arms wide in a commanding gesture. Speech bubble: "Keep drinking, my darlings."
+Panel 2: Sweeping wide shot over the deserted City Z intersection as a dense, swirling ink-black vortex cloud of tens of thousands of dark buzzing mosquitoes blotting out the daylight sky over City Z's deserted streets surges outward in massive dark streams across the shadowed rooftops and empty streets of City Z. Speech bubble: "Bring me every drop of fresh blood in this city."
+Panel 3: Chilling high-impact close-up of the winged striped woman from CHAR-WingedInsectWoman tilting her head with predatory glee, eyes gleaming as she giggles wickedly and licks her glossy red lips. Narrator box: "She giggled and licked her red lips." Subtle SFX: Heehee...
+
+MASTER COMIC THEME — PREMIUM COLOUR MANHWA:
+- Core Art Style: Premium Korean Manhwa and modern Webtoon-inspired full-colour illustration; semi-realistic anime aesthetics with refined facial features, realistic human proportions, expressive eyes, detailed layered hairstyles, and clean professional digital artwork.
+- Colour Palette: Rich, vibrant, balanced colours; natural consistent skin tones; deep sophisticated environmental colours; soft gradients with controlled saturation; clear separation between characters and backgrounds.
+- Line Art: Clean, sharp, smooth outlines with controlled line thickness; thin refined lines for facial features and internal details, slightly stronger outlines for character silhouettes; no rough sketching, cross-hatching, or heavy black outlines.
+- Lighting and Shading: Cinematic directional lighting, soft cel shading blended with smooth gradients, natural shadows with subtle coloured undertones, refined highlights on hair, eyes, skin, and clothing, maintaining visual clarity even during evening or night scenes.
+- Character & Environment Rendering: Natural body posture and gestures, realistic clothing folds and fabric textures, detailed immersive environments with realistic perspective and subtle background blur when focusing on characters.
+- Prohibited Styles: No photorealism, no 3D CGI, no chibi, no Western cartoon, no monochrome manga, no oil painting, no watercolour, no rough sketches, and no excessively dark illustrations.
+- Comic Page Format: Full-colour Manhwa comic page in 3:4 aspect ratio, left-to-right and top-to-bottom reading order, clean white panel gutters, readable lettering placed away from faces and key details, and no unrequested logos or watermarks.
+
+Use the uploaded character sheets as the exact base identity references. Preserve each character's core identity, facial structure, recognizable likeness, and unaltered features consistently. Whenever an Active Character State Override (such as armor, transformation, mutation, skin-color change, temporary outfit, or battle damage) is specified above, apply that active state over the reference sheet's default clothing, colors, or form while keeping the character recognizable. Follow the supplied comic-wide theme guide so this page looks like it belongs to the same comic as every other page.
+
+Mandatory page number: Add the page number "280" clearly in the bottom-right corner of the image (small, clear, legible, and neatly inside the page margin).
